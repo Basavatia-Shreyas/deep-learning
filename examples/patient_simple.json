@@ -1,0 +1,13 @@
+{
+  "patient_id": "demo-0002",
+  "medications": [
+    {"name": "Warfarin", "status": "active", "authored_on": "2023-09-12",
+     "dose_text": "3 mg daily, INR-adjusted"},
+    {"name": "Advair Diskus", "status": "active", "authored_on": "2024-03-01"},
+    {"name": "Metformin", "status": "active", "authored_on": "2022-05-30"},
+    {"name": "Ibuprofen", "status": "stopped", "authored_on": "2021-01-14"},
+    "Cholecalciferol"
+  ],
+  "allergies": ["Codeine"],
+  "conditions": ["Atrial fibrillation", "Asthma", "Type 2 diabetes"]
+}

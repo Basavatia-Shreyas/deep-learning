@@ -1,0 +1,27 @@
+# Core (Stage 1 + Stage 2, HuggingFace route)
+torch>=2.2
+transformers>=4.44
+datasets>=2.20
+accelerate>=0.33
+peft>=0.12            # LoRA
+evaluate>=0.4
+jiwer>=3.0            # WER / alignment
+librosa>=0.10
+soundfile>=0.12
+numpy>=1.26
+pandas>=2.2
+pyyaml>=6.0
+tqdm>=4.66
+matplotlib>=3.8
+
+# Catalog / clinical NLP
+rapidfuzz>=3.9        # fuzzy matching, Arm-B baseline
+g2p-en>=2.1           # grapheme-to-phoneme for the pronunciation channel
+
+# Optional, install only when you reach that phase
+# nemo_toolkit[asr]>=2.0      # Phase E (Parakeet) -- SEPARATE conda env, conflicts with transformers pins
+# sherpa-onnx>=1.10           # Phase E3 (hotword baseline)
+# scispacy>=0.5.4             # better medication NER; needs a matching spaCy pin
+
+# Dev
+pytest>=8.0

@@ -1,0 +1,12 @@
+# conda env create -f environment.yml
+# Use this for Phases A-D and F.  Phase E (NeMo/Parakeet) needs its own env --
+# NeMo and transformers pin conflicting versions of several packages.
+name: asr-hf
+channels: [conda-forge]
+dependencies:
+  - python=3.11
+  - pip
+  - ffmpeg
+  - libsndfile
+  - pip:
+      - -r requirements.txt

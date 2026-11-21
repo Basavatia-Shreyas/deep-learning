@@ -1,0 +1,310 @@
+"""Stage 2: train the patient-conditioning adapter on a FROZEN backbone.
+
+What moves and what does not
+----------------------------
+Frozen: all of Whisper (Stage 1's output).
+Trained: the bias encoder and the catalog cross-attention -- a few million
+parameters.
+
+That is what makes the result attributable. Whatever changes between the
+Stage-1 baseline and this model is caused by patient conditioning, because
+nothing else in the network moved. Assert it rather than trusting it:
+`param_counts()["trainable"] == param_counts()["adapter_total"]`.
+
+The two checks that catch almost every failure here
+---------------------------------------------------
+1. At step 0 the adapter is an exact no-op (zero-init output projection), so
+   the validation ASR loss must EQUAL the Stage-1 baseline's. If it does not,
+   the catalog is leaking through some other path, the backbone is not actually
+   frozen, or the frame mask is wrong. Stop and find out which -- it will not
+   fix itself.
+2. Log `sentinel` every epoch. Stuck near 1.0 means the adapter has learned to
+   ignore the catalog entirely (lambda too small, or the catalogs are so hard
+   that abstaining is optimal). Stuck near 0.0 means it is forcing a match on
+   every frame and the over-correction rate will be unusable.
+
+The lambda sweep
+----------------
+`--lam` is the one hyperparameter that matters. Run the grid, and for each
+value report BOTH the medication error rate and the over-correction rate. A
+lambda that improves the former while wrecking the latter has not helped; it
+has moved the failure somewhere the headline metric cannot see. Reporting the
+pair is the honest version of this experiment and it is also the most
+interesting figure in the paper.
+
+Usage
+-----
+    for LAM in 0.1 0.3 1.0 3.0; do
+      python -m sunoasr.train.stage2_adapter \\
+        --manifest data/processed/manifest.jsonl \\
+        --splits data/processed/splits.json \\
+        --stage1 checkpoints/stage1_lora/best \\
+        --lam $LAM --p-negative 0.3 \\
+        --out checkpoints/stage2_lam$LAM
+    done
+"""
+
+from __future__ import annotations
+
+import argparse
+import json
+import math
+import time
+from pathlib import Path
+
+import torch
+from torch.utils.data import DataLoader
+
+from ..catalog.build import ConfusableIndex
+from ..catalog.lexicon import DrugMatcher, default_lexicon
+from ..catalog.sampler import CatalogSampler, SamplerConfig
+from ..data.dataset import ClinicalASRDataset, load_split
+from ..models.biased_whisper import BiasedWhisper
+from ..models.losses import combined_loss
+from .collate import Collator
+
+
+def load_stage1(path: str, base_name: str):
+    """Load a Stage-1 checkpoint, folding LoRA adapters if present."""
+    from transformers import WhisperForConditionalGeneration
+
+    p = Path(path)
+    if (p / "adapter_config.json").exists():
+        from peft import PeftModel
+        base = WhisperForConditionalGeneration.from_pretrained(base_name)
+        merged = PeftModel.from_pretrained(base, str(p)).merge_and_unload()
+        print("loaded LoRA adapters and merged them into the base weights")
+        model = merged
+    else:
+        model = WhisperForConditionalGeneration.from_pretrained(str(p))
+        print(f"loaded full checkpoint from {p}")
+    model.config.forced_decoder_ids = None
+    model.generation_config.forced_decoder_ids = None
+    model.config.suppress_tokens = []
+    return model
+
+
+@torch.no_grad()
+def evaluate(model, loader, device, amp_dtype, lam, supervise_sentinel):
+    model.eval()
+    tot_asr = tot_bias = tot_sent = 0.0
+    ntok = nb = 0
+    for batch in loader:
+        batch = batch.to(device)
+        with torch.autocast(device_type=device.type, dtype=amp_dtype,
+                            enabled=amp_dtype is not None):
+            out = model(batch.input_features, catalogs=batch.catalogs,
+                        labels=batch.labels)
+            _, m = combined_loss(out.loss, model.last_attn, batch.targets,
+                                 batch.catalog_mask, lam=lam,
+                                 frame_mask=batch.frame_mask,
+                                 supervise_sentinel=supervise_sentinel)
+        k = int((batch.labels != -100).sum())
+        tot_asr += m["asr"] * k
+        ntok += k
+        tot_bias += m["bias"]
+        tot_sent += m["sentinel"]
+        nb += 1
+    model.train()
+    return {"val_asr": tot_asr / max(ntok, 1),
+            "val_bias": tot_bias / max(nb, 1),
+            "val_sentinel": tot_sent / max(nb, 1)}
+
+
+def main() -> None:
+    ap = argparse.ArgumentParser(description=__doc__,
+                                 formatter_class=argparse.RawDescriptionHelpFormatter)
+    ap.add_argument("--manifest", type=Path, required=True)
+    ap.add_argument("--splits", type=Path, required=True)
+    ap.add_argument("--stage1", required=True, help="Stage-1 checkpoint directory")
+    ap.add_argument("--base-model", default="openai/whisper-small")
+    ap.add_argument("--out", type=Path, required=True)
+    # adapter
+    ap.add_argument("--d-bias", type=int, default=256)
+    ap.add_argument("--n-heads", type=int, default=4)
+    ap.add_argument("--no-phonemes", action="store_true",
+                    help="ablation: grapheme channel only")
+    ap.add_argument("--inject-layer", type=int, default=None,
+                    help="encoder layer index; default = encoder output")
+    # objective
+    ap.add_argument("--lam", type=float, default=0.3)
+    ap.add_argument("--no-sentinel-loss", action="store_true",
+                    help="ablation: drop the explicit sentinel term")
+    ap.add_argument("--pos-weight", type=float, default=None)
+    # catalog sampling
+    ap.add_argument("--p-negative", type=float, default=0.3)
+    ap.add_argument("--confusable-fraction", type=float, default=0.5)
+    # optimization
+    ap.add_argument("--epochs", type=int, default=8)
+    ap.add_argument("--batch-size", type=int, default=8)
+    ap.add_argument("--grad-accum", type=int, default=2)
+    ap.add_argument("--lr", type=float, default=3e-4)
+    ap.add_argument("--warmup-frac", type=float, default=0.1)
+    ap.add_argument("--max-grad-norm", type=float, default=1.0)
+    ap.add_argument("--num-workers", type=int, default=4)
+    ap.add_argument("--seed", type=int, default=0)
+    ap.add_argument("--fp16", action="store_true")
+    ap.add_argument("--bf16", action="store_true")
+    ap.add_argument("--limit-train", type=int, default=None)
+    ap.add_argument("--baseline-asr-loss", type=float, default=None,
+                    help="Stage-1 val ASR loss. Supply it and the step-0 "
+                         "no-op check becomes an assertion instead of a note.")
+    a = ap.parse_args()
+
+    torch.manual_seed(a.seed)
+    from transformers import WhisperProcessor
+    processor = WhisperProcessor.from_pretrained(a.base_model)
+
+    base = load_stage1(a.stage1, a.base_model)
+    model = BiasedWhisper(base, d_bias=a.d_bias, n_heads=a.n_heads,
+                          use_phonemes=not a.no_phonemes,
+                          inject_layer=a.inject_layer).freeze_base()
+
+    counts = model.param_counts()
+    assert counts["trainable"] == counts["adapter_total"], (
+        f"backbone is not frozen: trainable={counts['trainable']} "
+        f"adapter={counts['adapter_total']}")
+    assert model.injector.is_identity(), "adapter must start as an exact no-op"
+
+    device = torch.device("cuda" if torch.cuda.is_available() else "cpu")
+    model.to(device)
+    amp_dtype = torch.bfloat16 if a.bf16 else (torch.float16 if a.fp16 else None)
+
+    matcher = DrugMatcher(default_lexicon())
+    index = ConfusableIndex(matcher.entries)
+    sampler = CatalogSampler(
+        SamplerConfig(p_negative=a.p_negative,
+                      confusable_fraction=a.confusable_fraction,
+                      seed=a.seed), matcher, index)
+
+    train_utts = load_split(a.manifest, a.splits, "train")
+    val_utts = load_split(a.manifest, a.splits, "val")
+    if a.limit_train:
+        train_utts = train_utts[:a.limit_train]
+
+    phrases = matcher.phrases()
+    ds_tr = ClinicalASRDataset(train_utts, processor, sampler=sampler,
+                               drug_phrases=phrases)
+    ds_va = ClinicalASRDataset(val_utts, processor, sampler=sampler,
+                               drug_phrases=phrases)
+    collate = Collator(decoder_start_token_id=base.config.decoder_start_token_id)
+    dl_tr = DataLoader(ds_tr, batch_size=a.batch_size, shuffle=True,
+                       num_workers=a.num_workers, collate_fn=collate,
+                       pin_memory=device.type == "cuda", drop_last=True)
+    dl_va = DataLoader(ds_va, batch_size=a.batch_size, shuffle=False,
+                       num_workers=a.num_workers, collate_fn=collate)
+
+    a.out.mkdir(parents=True, exist_ok=True)
+    meta = {"stage1": str(a.stage1), "base_model": a.base_model,
+            "lam": a.lam, "p_negative": a.p_negative,
+            "d_bias": a.d_bias, "n_heads": a.n_heads,
+            "use_phonemes": not a.no_phonemes,
+            "supervise_sentinel": not a.no_sentinel_loss,
+            "inject_layer": a.inject_layer, "lr": a.lr, "epochs": a.epochs,
+            "seed": a.seed, "params": counts,
+            "g2p_available": model.bias_encoder.g2p.available,
+            "n_train": len(ds_tr), "n_val": len(ds_va)}
+    (a.out / "config.json").write_text(json.dumps(meta, indent=2))
+    print(json.dumps(meta, indent=2))
+    if not model.bias_encoder.g2p.available:
+        print("WARNING: g2p_en unavailable, phoneme channel is running on the "
+              "crude letter-to-sound fallback. Do not report a phoneme "
+              "ablation from this run.")
+
+    # ---- Check 1: at step 0 the adapter must change nothing.
+    sup = not a.no_sentinel_loss
+    zero = evaluate(model, dl_va, device, amp_dtype, a.lam, sup)
+    print(f"step-0 val_asr (adapter is a no-op): {zero['val_asr']:.5f}")
+    if a.baseline_asr_loss is not None:
+        drift = abs(zero["val_asr"] - a.baseline_asr_loss)
+        assert drift < 1e-3, (
+            f"step-0 ASR loss {zero['val_asr']:.5f} != Stage-1 baseline "
+            f"{a.baseline_asr_loss:.5f} (drift {drift:.5f}). The zero-init "
+            "adapter cannot change the output, so something else differs: "
+            "backbone not frozen, wrong checkpoint, or a different split.")
+        print("  matches the Stage-1 baseline -- injection path is clean")
+
+    params = [p for p in model.parameters() if p.requires_grad]
+    steps_per_epoch = max(1, len(dl_tr) // a.grad_accum)
+    total_steps = steps_per_epoch * a.epochs
+    opt = torch.optim.AdamW(params, lr=a.lr, weight_decay=0.01)
+    sched = torch.optim.lr_scheduler.OneCycleLR(
+        opt, max_lr=a.lr, total_steps=total_steps, pct_start=a.warmup_frac)
+    scaler = torch.amp.GradScaler(enabled=a.fp16)
+
+    log_path = a.out / "train_log.jsonl"
+    with open(log_path, "a") as fh:
+        fh.write(json.dumps({"epoch": -1, **zero}) + "\n")
+
+    best = math.inf
+    step = 0
+    model.train()
+    for epoch in range(a.epochs):
+        ds_tr.set_epoch(epoch)
+        t0 = time.time()
+        opt.zero_grad(set_to_none=True)
+        for i, batch in enumerate(dl_tr):
+            batch = batch.to(device)
+            with torch.autocast(device_type=device.type, dtype=amp_dtype,
+                                enabled=amp_dtype is not None):
+                out = model(batch.input_features, catalogs=batch.catalogs,
+                            labels=batch.labels)
+                total, m = combined_loss(
+                    out.loss, model.last_attn, batch.targets,
+                    batch.catalog_mask, lam=a.lam,
+                    frame_mask=batch.frame_mask,
+                    supervise_sentinel=sup, pos_weight=a.pos_weight)
+                loss = total / a.grad_accum
+            scaler.scale(loss).backward() if a.fp16 else loss.backward()
+
+            if (i + 1) % a.grad_accum == 0:
+                if a.fp16:
+                    scaler.unscale_(opt)
+                torch.nn.utils.clip_grad_norm_(params, a.max_grad_norm)
+                if a.fp16:
+                    scaler.step(opt); scaler.update()
+                else:
+                    opt.step()
+                opt.zero_grad(set_to_none=True)
+                if step < total_steps - 1:
+                    sched.step()
+                step += 1
+                if step % 25 == 0:
+                    rec = {"epoch": epoch, "step": step,
+                           **{k: round(v, 4) for k, v in m.items()}}
+                    print(rec, flush=True)
+                    with open(log_path, "a") as fh:
+                        fh.write(json.dumps(rec) + "\n")
+
+        val = evaluate(model, dl_va, device, amp_dtype, a.lam, sup)
+        rec = {"epoch": epoch, **{k: round(v, 4) for k, v in val.items()},
+               "minutes": round((time.time() - t0) / 60, 1)}
+        print(rec, flush=True)
+        with open(log_path, "a") as fh:
+            fh.write(json.dumps(rec) + "\n")
+
+        # ---- Check 2: diagnose the sentinel before trusting the numbers.
+        s = val["val_sentinel"]
+        if s > 0.98:
+            print("  WARNING sentinel ~1.0: the adapter is ignoring the "
+                  "catalog. Raise --lam or make catalogs easier.")
+        elif s < 0.02:
+            print("  WARNING sentinel ~0.0: the adapter is forcing a match on "
+                  "every frame. Lower --lam or raise --p-negative; expect a "
+                  "bad over-correction rate.")
+
+        score = val["val_asr"] + a.lam * val["val_bias"]
+        if score < best:
+            best = score
+            torch.save(model.adapter_state_dict(), a.out / "adapter_best.pt")
+            (a.out / "best_metrics.json").write_text(
+                json.dumps({"epoch": epoch, "score": score, **val}, indent=2))
+            print(f"  saved adapter (score={score:.4f})", flush=True)
+
+    print(f"\ndone. best combined score={best:.4f} -> {a.out/'adapter_best.pt'}")
+    print("Adapter only (~5 MB). Reload with BiasedWhisper(...)"
+          ".load_adapter_state_dict(torch.load(path)) on the same Stage-1 base.")
+
+
+if __name__ == "__main__":
+    main()

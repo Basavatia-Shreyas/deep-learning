@@ -19,3 +19,16 @@ wandb/
 *.pth
 *.bin
 *.ckpt
+
+__pycache__/
+*.pyc
+data/raw/
+data/interim/
+data/processed/
+checkpoints/
+runs/
+results/
+figures/
+*.wav
+*.flac
+.ipynb_checkpoints/

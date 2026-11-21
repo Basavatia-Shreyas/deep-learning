@@ -1,0 +1,68 @@
+{
+  "resourceType": "Bundle",
+  "type": "collection",
+  "entry": [
+    {"resource": {"resourceType": "Patient", "id": "demo-0001"}},
+
+    {"resource": {
+      "resourceType": "MedicationRequest",
+      "status": "active",
+      "intent": "order",
+      "authoredOn": "2024-02-14",
+      "subject": {"reference": "Patient/demo-0001"},
+      "medicationCodeableConcept": {
+        "coding": [{"system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+                    "code": "6918", "display": "Metoprolol"}],
+        "text": "Metoprolol tartrate 50 mg tablet"},
+      "dosageInstruction": [{"text": "50 mg by mouth twice daily"}]}},
+
+    {"resource": {
+      "resourceType": "MedicationRequest",
+      "status": "active",
+      "intent": "order",
+      "authoredOn": "2023-11-02",
+      "medicationCodeableConcept": {
+        "coding": [{"system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+                    "code": "29046", "display": "Lisinopril"}]},
+      "dosageInstruction": [{"text": "10 mg daily"}]}},
+
+    {"resource": {
+      "resourceType": "MedicationRequest",
+      "status": "stopped",
+      "intent": "order",
+      "authoredOn": "2021-06-20",
+      "medicationCodeableConcept": {
+        "coding": [{"system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+                    "code": "1202", "display": "Atenolol"}]}}},
+
+    {"resource": {
+      "resourceType": "MedicationStatement",
+      "status": "active",
+      "effectiveDateTime": "2024-01-08",
+      "medicationCodeableConcept": {"text": "Atorvastatin"}}},
+
+    {"resource": {
+      "resourceType": "MedicationRequest",
+      "status": "active",
+      "intent": "order",
+      "authoredOn": "2024-06-01",
+      "medicationCodeableConcept": {"text": "Amoxicillin"},
+      "_comment": "PRESCRIBED AT THE 2024-06-01 VISIT. With --visit-date 2024-06-01 this is correctly EXCLUDED; without it, the catalog leaks the answer."}},
+
+    {"resource": {
+      "resourceType": "AllergyIntolerance",
+      "clinicalStatus": {"coding": [{"code": "active"}]},
+      "code": {"coding": [{"system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+                           "code": "7980", "display": "Penicillin"}]}}},
+
+    {"resource": {
+      "resourceType": "Condition",
+      "clinicalStatus": {"coding": [{"code": "active"}]},
+      "code": {"text": "Essential hypertension"}}},
+
+    {"resource": {
+      "resourceType": "Condition",
+      "clinicalStatus": {"coding": [{"code": "resolved"}]},
+      "code": {"text": "Acute bronchitis"}}}
+  ]
+}

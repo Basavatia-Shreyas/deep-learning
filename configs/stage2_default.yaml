@@ -1,0 +1,31 @@
+# Stage 2 reference configuration. The CLI flags override these; this file is
+# the record of what the reported run used. Commit it next to the results.
+stage1_checkpoint: checkpoints/stage1_lora/best
+base_model: openai/whisper-small
+
+adapter:
+  d_bias: 256          # 128 grapheme + 128 phoneme
+  n_heads: 4
+  dropout: 0.1
+  use_phonemes: true
+  inject_layer: null   # null = encoder output
+
+objective:
+  lambda: 0.3          # sweep 0.1 / 0.3 / 1.0 / 3.0
+  supervise_sentinel: true
+  pos_weight: null     # try (K - n_pos) / n_pos if positives are ignored
+
+catalog:
+  p_negative: 0.3      # ablate at 0.0 -- that row is the paper's best evidence
+  confusable_fraction: 0.5
+  size_choices: [5, 10, 20, 40, 60, 100]
+  size_weights: [0.15, 0.25, 0.25, 0.15, 0.10, 0.10]
+
+optim:
+  lr: 3.0e-4
+  epochs: 8
+  batch_size: 8
+  grad_accum: 2
+  warmup_frac: 0.1
+  max_grad_norm: 1.0
+  seed: 0
