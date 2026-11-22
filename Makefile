@@ -8,7 +8,7 @@ SPLITS   := data/processed/splits.json
 STAGE1   := checkpoints/stage1_lora/best
 ADAPTER  := checkpoints/stage2_lam0.3/adapter_best.pt
 
-.PHONY: help test data manifest splits audit stage1 stage2 decode score figures clean
+.PHONY: help test data manifest splits align audit stage1 stage2 decode score figures clean
 help:
 	@grep -hE '^[a-zA-Z0-9_-]+:.*?## .*$$' $(MAKEFILE_LIST) | \
 	  sed 's/:.*##/:/' | awk -F: '{printf "  \033[36m%-14s\033[0m%s\n", $$1, $$2}'
@@ -22,6 +22,9 @@ data:        ## download PriMock57 (git-lfs) and Fareez (1 GB)
 $(MANIFEST): ## build the utterance manifest
 	$(PY) -m sunoasr.data.segment --out $(MANIFEST)
 manifest: $(MANIFEST)  ## alias
+
+align:       ## forced-align Fareez (GPU; resumable) -> data/interim/fareez_align
+	$(PY) -m sunoasr.data.align --check-clips 1
 
 audit:       ## corpus statistics, no files written
 	$(PY) -m sunoasr.data.segment --audit

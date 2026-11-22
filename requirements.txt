@@ -1,9 +1,15 @@
 # Core (Stage 1 + Stage 2, HuggingFace route)
-torch>=2.2
-transformers>=4.44
+# Pinned to the versions verified on PACE (2026-11-21: driver 615.71, CUDA 13.4;
+# torch.cuda.is_available() True). The PyPI torch 2.15.0 wheel is the cu132
+# build. Bump these together and re-check the GPU before training.
+# Do NOT add torchaudio: nothing imports it, its version must match torch
+# exactly, and it is what broke this env before. Same for transformers[audio],
+# which pulls it in.
+torch==2.15.0
+transformers==5.23.0
 datasets>=2.20
 accelerate>=0.33
-peft>=0.12            # LoRA
+peft==0.22.0          # LoRA
 evaluate>=0.4
 jiwer>=3.0            # WER / alignment
 librosa>=0.10

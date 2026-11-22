@@ -21,8 +21,9 @@ PriMock57 ships TextGrid timings, so utterance segmentation is exact and free.
 Fareez ships whole-interview mp3s with whole-interview transcripts and NO
 timings, so an utterance-level manifest for it requires forced alignment. This
 module emits Fareez records with "needs_alignment" set rather than inventing
-boundaries; run `--align` (torchaudio) or chunk long-form with the caveat
-recorded in the manifest. Do not quietly feed a 10-minute reference to a model
+boundaries. `python -m sunoasr.data.align` produces word timings for them
+(data/interim/fareez_align/*.json); cutting those into utterances here is the
+next step and is not wired in yet. Do not quietly feed a 10-minute reference to a model
 with a 30-second window.
 """
 
