@@ -157,6 +157,20 @@ _ORDINAL = {"one": "first", "two": "second", "three": "third", "five": "fifth",
 _UNITS = {"mg": "milligrams", "mcg": "micrograms", "ml": "milliliters",
           "kg": "kilograms", "lb": "pounds", "lbs": "pounds",
           "cm": "centimeters", "km": "kilometers", "hr": "hours", "hrs": "hours"}
+# Written one way, said another. "OK" is said "okay"; aligning the letters O-K
+# to that sound leaves A and Y unexplained and scores it near zero.
+_WORD_MAP = {**_UNITS, "ok": "okay"}
+
+# The acoustic model was trained on read audiobooks (LibriSpeech), where
+# hesitations are not transcribed. It hears "uh" but never spells it, so
+# fillers always score near zero however well they are placed. They are still
+# aligned, but excluded from turn scores and the summary so they do not hide
+# real mismatches.
+FILLERS = frozenset("uh uhh uhm um umm er err erm ah eh hmm mm mhm mmhm hm".split())
+
+
+def is_filler(token: str) -> bool:
+    return re.sub(r"[^a-z]", "", token.lower()) in FILLERS
 
 
 def number_to_words(n: int) -> str:
@@ -244,7 +258,7 @@ def _spoken_part(p: str) -> list[str]:
             out.extend(_spoken_part(piece))
         return out
     letters = re.sub(r"[^a-z']", "", p).strip("'")
-    return [_UNITS.get(letters, letters)] if letters else []
+    return [_WORD_MAP.get(letters, letters)] if letters else []
 
 
 def spoken_form(token: str) -> list[str]:
@@ -500,12 +514,13 @@ def align_interview(audio_path: Path, transcript_path: Path, model, processor,
     for ti, turn in enumerate(turns):
         ws = [words[wi] for wi, w in enumerate(tg.words) if w.turn == ti]
         timed = [x for x in ws if x["score"] is not None]
+        content = [x for x in timed if not is_filler(x["text"])] or timed
         out_turns.append({
             "speaker": turn.speaker, "text": turn.text,
             "start": timed[0]["start"] if timed else None,
             "end": timed[-1]["end"] if timed else None,
-            "score": (round(sum(x["score"] for x in timed) / len(timed), 4)
-                      if timed else None),
+            "score": (round(sum(x["score"] for x in content) / len(content), 4)
+                      if content else None),
             "words": ws})
     rec = {"stem": audio_path.stem, "audio_path": str(audio_path),
            "transcript_path": str(transcript_path),
@@ -538,7 +553,7 @@ LOW_SCORE = 0.3
 
 def summarize(rec: dict) -> dict:
     scores = [w["score"] for t in rec["turns"] for w in t["words"]
-              if w["score"] is not None]
+              if w["score"] is not None and not is_filler(w["text"])]
     long_turns = sum(1 for t in rec["turns"] if t["start"] is not None
                      and t["end"] - t["start"] > 30.0)
     return {"stem": rec["stem"], "turns": len(rec["turns"]),

@@ -126,11 +126,31 @@ def test_spoken_form_numbers(token, spoken):
     ("café", ["cafe"]),
     ("&", ["and"]),
     ("COVID", ["covid"]),
+    ("OK,", ["okay"]),
+    ("OK.", ["okay"]),
     ("...", []),
     ("-", []),
 ])
 def test_spoken_form_words(token, spoken):
     assert spoken_form(token) == spoken
+
+
+@pytest.mark.parametrize("tok,expected", [
+    ("Uh,", True), ("um", True), ("Uhm", True), ("uhh", True), ("err", True),
+    ("Mm-hmm", False), ("OK", False), ("under", False), ("I", False),
+])
+def test_is_filler(tok, expected):
+    from sunoasr.data.align import is_filler
+    assert is_filler(tok) is expected
+
+
+def test_summary_ignores_fillers():
+    from sunoasr.data.align import summarize
+    rec = {"stem": "x", "turns": [{"start": 0.0, "end": 1.0, "words": [
+        {"text": "Uh,", "score": 0.01}, {"text": "pain", "score": 0.9},
+        {"text": "here.", "score": 0.7}]}]}
+    s = summarize(rec)
+    assert s["words"] == 2 and s["low_frac"] == 0.0 and s["mean_score"] == 0.8
 
 
 # --------------------------------------------------------------------------
