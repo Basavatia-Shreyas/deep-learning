@@ -157,9 +157,11 @@ _ORDINAL = {"one": "first", "two": "second", "three": "third", "five": "fifth",
 _UNITS = {"mg": "milligrams", "mcg": "micrograms", "ml": "milliliters",
           "kg": "kilograms", "lb": "pounds", "lbs": "pounds",
           "cm": "centimeters", "km": "kilometers", "hr": "hours", "hrs": "hours"}
-# Written one way, said another. "OK" is said "okay"; aligning the letters O-K
-# to that sound leaves A and Y unexplained and scores it near zero.
-_WORD_MAP = {**_UNITS, "ok": "okay"}
+# Do NOT respell "OK" as "okay". Tried on CAR0001-3 (2026-11-21): the model
+# spells the sound O-K, so "okay" left A and Y with nothing to match. OK scores
+# fell from ~0.97 to ~0.5 and its span grew from ~0.2 s to as much as 3 s,
+# reaching into the pause after it.
+_WORD_MAP = dict(_UNITS)
 
 # The acoustic model was trained on read audiobooks (LibriSpeech), where
 # hesitations are not transcribed. It hears "uh" but never spells it, so

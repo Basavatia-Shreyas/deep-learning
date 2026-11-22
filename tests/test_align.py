@@ -126,8 +126,8 @@ def test_spoken_form_numbers(token, spoken):
     ("café", ["cafe"]),
     ("&", ["and"]),
     ("COVID", ["covid"]),
-    ("OK,", ["okay"]),
-    ("OK.", ["okay"]),
+    ("OK,", ["ok"]),          # not "okay": the model spells it O-K
+    ("OK.", ["ok"]),
     ("...", []),
     ("-", []),
 ])
