@@ -54,7 +54,8 @@ decode:      ## decode all four arms on the held-out test set
 score:       ## score every decoded arm and write the results table
 	$(PY) -m sunoasr.eval.score --manifest $(MANIFEST) \
 	  --hyps results/b1.jsonl results/b2.jsonl results/b4.jsonl results/adapter.jsonl \
-	  --baseline results/b1.jsonl --out results/table.md --json-out results/table.json
+	  --baseline results/b1.jsonl --drop-fillers \
+	  --out results/table.md --json-out results/table.json
 
 figures:     ## render the six figures from results/table.json
 	$(PY) -m sunoasr.eval.figures --results results/table.json \

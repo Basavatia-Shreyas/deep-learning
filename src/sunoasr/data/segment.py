@@ -75,6 +75,25 @@ def _primock_audio_for(repo: Path, stem: str, speaker: str) -> Path | None:
     return hits[0] if hits else None
 
 
+_PRIMOCK_ROLE = re.compile(r"^(?P<cons>.+?)[_-](?P<role>doctor|patient)$", re.I)
+
+
+def primock_stem_parts(stem: str, tier_name: str) -> tuple[str, str]:
+    """(consultation, speaker) for one PriMock57 TextGrid.
+
+    PriMock57 ships doctor and patient as SEPARATE files
+    (day1_consultation01_doctor.TextGrid / ..._patient.TextGrid) whose tiers
+    are mostly just named "Speaker". The role therefore comes from the file
+    name, and both files must map to ONE encounter -- otherwise the two halves
+    of a visit get different simulated records and the bootstrap counts twice
+    as many clusters as there are consultations.
+    """
+    m = _PRIMOCK_ROLE.match(stem)
+    if m:
+        return m.group("cons"), m.group("role").lower()
+    return stem, tier_name.lower()
+
+
 def segment_primock(repo: Path, *, min_duration: float = 0.3,
                     max_duration: float = WHISPER_WINDOW_S,
                     drop_unintelligible: bool = True) -> list[Utt]:
@@ -86,25 +105,26 @@ def segment_primock(repo: Path, *, min_duration: float = 0.3,
 
     out: list[Utt] = []
     missing_audio: list[str] = []
+    per_speaker: Counter[tuple[str, str]] = Counter()
     for tg in tg_files:
         stem = tg.stem
-        enc = f"primock_{stem}"
-        per_speaker: Counter[str] = Counter()
-        for speaker, iv in utterances(tg, min_duration=min_duration,
-                                      max_duration=max_duration,
-                                      drop_unintelligible=drop_unintelligible):
+        for tier_name, iv in utterances(tg, min_duration=min_duration,
+                                        max_duration=max_duration,
+                                        drop_unintelligible=drop_unintelligible):
+            cons, speaker = primock_stem_parts(stem, tier_name)
+            enc = f"primock_{cons}"
             audio = _primock_audio_for(repo, stem, speaker)
             if audio is None:
                 missing_audio.append(f"{stem}/{speaker}")
                 continue
-            per_speaker[speaker] += 1
+            per_speaker[(enc, speaker)] += 1
             flags = []
             if iv.is_unsure:
                 flags.append("unsure")
             if iv.has_unintelligible:
                 flags.append("unintelligible")
             out.append(Utt(
-                uid=f"{enc}_{speaker}_{per_speaker[speaker]:04d}",
+                uid=f"{enc}_{speaker}_{per_speaker[(enc, speaker)]:04d}",
                 encounter_id=enc, corpus="primock57",
                 audio_path=str(audio), start=iv.xmin, end=iv.xmax,
                 duration=round(iv.duration, 3), speaker=speaker,
