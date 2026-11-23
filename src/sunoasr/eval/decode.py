@@ -145,15 +145,18 @@ def main() -> None:
 
             if a.arm == "b1":
                 rec["hyp"] = b1_unbiased(base, processor, u.audio_path,
+                                         start=u.start, end=u.end,
                                          device=device, num_beams=a.num_beams,
                                          max_new_tokens=a.max_new_tokens)
             elif a.arm == "b2":
                 rec["hyp"] = b2_prompt(base, processor, u.audio_path, catalog,
+                                       start=u.start, end=u.end,
                                        device=device, num_beams=a.num_beams,
                                        max_new_tokens=a.max_new_tokens,
                                        max_prompt_entries=a.b2_max_entries)
             elif a.arm == "b4":
-                plain = b1_unbiased(base, processor, u.audio_path, device=device,
+                plain = b1_unbiased(base, processor, u.audio_path,
+                                    start=u.start, end=u.end, device=device,
                                     num_beams=a.num_beams,
                                     max_new_tokens=a.max_new_tokens)
                 hyp, subs = b4_fuzzy_postcorrect(plain, catalog,

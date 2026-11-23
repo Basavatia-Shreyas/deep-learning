@@ -42,12 +42,19 @@ from ..normalize import normalize_for_scoring
 # ------------------------------------------------------------------ B1 / B2
 
 def b1_unbiased(model, processor, audio_path: str, *, device,
+                start: float = 0.0, end: float = -1.0,
                 num_beams: int = 1, max_new_tokens: int = 200) -> str:
+    """Transcribe [start, end) of `audio_path` with no biasing.
+
+    Pass the utterance's start/end. The defaults read the whole file, and
+    Whisper then sees only its first 30 s -- for a manifest utterance that is
+    the wrong audio entirely.
+    """
     import torch
 
     from ..data.dataset import SR, load_segment
 
-    audio = load_segment(audio_path, 0.0, -1.0)
+    audio = load_segment(audio_path, start, end)
     feats = processor.feature_extractor(
         audio, sampling_rate=SR, return_tensors="pt").input_features.to(device)
     whisper = getattr(model, "whisper", model)
@@ -58,7 +65,8 @@ def b1_unbiased(model, processor, audio_path: str, *, device,
 
 
 def b2_prompt(model, processor, audio_path: str, catalog: Sequence[str], *,
-              device, num_beams: int = 1, max_new_tokens: int = 200,
+              device, start: float = 0.0, end: float = -1.0,
+              num_beams: int = 1, max_new_tokens: int = 200,
               max_prompt_entries: int = 40) -> str:
     """Whisper prompt conditioning via `prompt_ids` (NOT `initial_prompt`).
 
@@ -72,7 +80,7 @@ def b2_prompt(model, processor, audio_path: str, catalog: Sequence[str], *,
 
     from ..data.dataset import SR, load_segment
 
-    audio = load_segment(audio_path, 0.0, -1.0)
+    audio = load_segment(audio_path, start, end)
     feats = processor.feature_extractor(
         audio, sampling_rate=SR, return_tensors="pt").input_features.to(device)
     whisper = getattr(model, "whisper", model)

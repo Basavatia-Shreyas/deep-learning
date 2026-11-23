@@ -12,15 +12,34 @@ SCHEME   ?= mixed
 HOLDOUT  ?= primock57
 TAG      := $(if $(filter holdout,$(SCHEME)),holdout_$(HOLDOUT),mixed)
 
+# Backbone the adapter sits on (and that the b1/b2/b4 arms decode with):
+#   BACKBONE=stage1  the domain fine-tuned model (default)
+#   BACKBONE=base    stock openai/whisper-small, no Stage 1 at all
+# Adapter checkpoints and results are kept apart per backbone.
+BACKBONE ?= stage1
+BB_SFX   := $(if $(filter base,$(BACKBONE)),_base,)
+
 MANIFEST := data/processed/manifest.jsonl
 SPLITS   := data/processed/splits_$(TAG).json
 CKPT     := checkpoints/$(TAG)
-RESULTS  := results/$(TAG)
-STAGE1   := $(CKPT)/stage1_lora/best
-ADAPTER  := $(CKPT)/stage2_lam0.3/adapter_best.pt
+RESULTS  := results/$(TAG)$(BB_SFX)
+STAGE1   := $(if $(filter base,$(BACKBONE)),openai/whisper-small,$(CKPT)/stage1_lora/best)
+LAM      ?= 0.3
+S2DIR    := $(CKPT)/stage2$(BB_SFX)_lam$(LAM)
+ADAPTER  := $(S2DIR)/adapter_best.pt
+
+# GPU settings, auto-detected so the same targets work in an interactive
+# session. bf16 on Ampere+ (A100/H100/L40/A40); fp16 elsewhere (V100 has no bf16).
+GPU_NAME    := $(shell nvidia-smi --query-gpu=name --format=csv,noheader 2>/dev/null | head -1)
+PREC        ?= $(if $(filter A100 H100 H200 L40 L40S A40,$(subst -, ,$(GPU_NAME))),--bf16,--fp16)
+NUM_WORKERS ?= $(shell n=$$(nproc 2>/dev/null || echo 4); echo $$(( n > 8 ? 8 : n )))
+EPOCHS1     ?= 5
+EPOCHS2     ?= 8
+# Stage-1 best val_loss; when set, stage2 asserts the zero-init no-op at step 0.
+BASELINE_ASR_LOSS ?=
 HYPS     := $(RESULTS)/b1.jsonl $(RESULTS)/b2.jsonl $(RESULTS)/b4.jsonl $(RESULTS)/adapter.jsonl
 
-.PHONY: help test data manifest splits align audit stage1 stage2 decode score figures clean
+.PHONY: help test data manifest splits align audit stage1 stage2 zeroshot decode score figures clean
 help:
 	@grep -hE '^[a-zA-Z0-9_-]+:.*?## .*$$' $(MAKEFILE_LIST) | \
 	  sed 's/:.*##/:/' | awk -F: '{printf "  \033[36m%-14s\033[0m%s\n", $$1, $$2}'
@@ -50,14 +69,29 @@ $(SPLITS): $(MANIFEST) $(SPLITS_SRC)
 	  --holdout $(HOLDOUT) --out $(SPLITS)
 splits: $(SPLITS)      ## encounter-level splits for SCHEME (mixed|holdout)
 
-stage1: $(SPLITS)      ## domain fine-tune (LoRA)
+stage1: $(SPLITS)      ## domain fine-tune (LoRA) -> checkpoints/<tag>/stage1_lora
+	@echo "GPU=$(GPU_NAME) precision=$(PREC) workers=$(NUM_WORKERS)"
 	$(PY) -m sunoasr.train.stage1_finetune --manifest $(MANIFEST) \
-	  --splits $(SPLITS) --variant lora --out $(CKPT)/stage1_lora --epochs 5
+	  --splits $(SPLITS) --variant lora --out $(CKPT)/stage1_lora \
+	  --epochs $(EPOCHS1) --batch-size 8 --grad-accum 2 \
+	  --num-workers $(NUM_WORKERS) $(PREC)
 
-stage2: $(SPLITS)      ## train the adapter at lambda=0.3
+stage2: $(SPLITS)      ## train the adapter at LAM on BACKBONE (stage1|base)
+	@echo "GPU=$(GPU_NAME) precision=$(PREC) workers=$(NUM_WORKERS) lam=$(LAM) backbone=$(STAGE1)"
 	$(PY) -m sunoasr.train.stage2_adapter --manifest $(MANIFEST) \
-	  --splits $(SPLITS) --stage1 $(STAGE1) --lam 0.3 \
-	  --out $(CKPT)/stage2_lam0.3 --epochs 8
+	  --splits $(SPLITS) --stage1 $(STAGE1) --lam $(LAM) --p-negative 0.3 \
+	  --out $(S2DIR) --epochs $(EPOCHS2) \
+	  --batch-size 8 --grad-accum 2 --num-workers $(NUM_WORKERS) $(PREC) \
+	  $(if $(BASELINE_ASR_LOSS),--baseline-asr-loss $(BASELINE_ASR_LOSS))
+
+zeroshot: $(SPLITS)    ## off-the-shelf whisper-small on the test split, scored per corpus
+	@mkdir -p $(RESULTS)
+	$(PY) -m sunoasr.eval.decode --manifest $(MANIFEST) --splits $(SPLITS) \
+	  --arm b1 --stage1 openai/whisper-small --out $(RESULTS)/b0_zeroshot.jsonl
+	for C in fareez primock57; do \
+	  $(PY) -m sunoasr.eval.score --manifest $(MANIFEST) --corpus $$C \
+	    --hyps $(RESULTS)/b0_zeroshot.jsonl --drop-fillers \
+	    --out $(RESULTS)/b0_$$C.md ; done
 
 decode:      ## decode all four arms on the test split of SCHEME
 	@mkdir -p $(RESULTS)
@@ -68,7 +102,7 @@ decode:      ## decode all four arms on the test split of SCHEME
 	  --arm adapter --stage1 $(STAGE1) --adapter $(ADAPTER) \
 	  --out $(RESULTS)/adapter.jsonl
 
-score:       ## score every decoded arm: pooled + per-corpus tables
+score:       ## score every decoded arm (pooled + per-corpus tables)
 	$(PY) -m sunoasr.eval.score --manifest $(MANIFEST) --hyps $(HYPS) \
 	  --baseline $(RESULTS)/b1.jsonl --drop-fillers \
 	  --out $(RESULTS)/table.md --json-out $(RESULTS)/table.json
@@ -79,7 +113,7 @@ score:       ## score every decoded arm: pooled + per-corpus tables
 
 figures:     ## render the six figures from results/<tag>/table.json
 	$(PY) -m sunoasr.eval.figures --results $(RESULTS)/table.json \
-	  --train-log $(CKPT)/stage2_lam0.3/train_log.jsonl --out figures/$(TAG)/
+	  --train-log $(S2DIR)/train_log.jsonl --out figures/$(TAG)$(BB_SFX)/
 
 figures-demo: ## render the six figures with placeholder numbers
 	$(PY) -m sunoasr.eval.figures --demo --out figures/
