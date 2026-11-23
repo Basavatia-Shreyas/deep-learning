@@ -31,9 +31,13 @@ test:        ## run the test suite (no GPU, no torch needed for most of it)
 data:        ## download PriMock57 (git-lfs) and Fareez (1 GB)
 	$(PY) -m sunoasr.data.download --dest data/raw
 
-$(MANIFEST): ## build the utterance manifest
+# Rebuild when the code that produces them changes, not only when missing.
+SEGMENT_SRC := src/sunoasr/data/segment.py src/sunoasr/data/textgrid.py
+SPLITS_SRC  := src/sunoasr/data/splits.py
+
+$(MANIFEST): $(SEGMENT_SRC)
 	$(PY) -m sunoasr.data.segment --out $(MANIFEST)
-manifest: $(MANIFEST)  ## alias
+manifest: $(MANIFEST)  ## build the utterance manifest
 
 align:       ## forced-align Fareez (GPU; resumable) -> data/interim/fareez_align
 	$(PY) -m sunoasr.data.align --check-clips 1
@@ -41,7 +45,7 @@ align:       ## forced-align Fareez (GPU; resumable) -> data/interim/fareez_alig
 audit:       ## corpus statistics, no files written
 	$(PY) -m sunoasr.data.segment --audit
 
-$(SPLITS): $(MANIFEST)
+$(SPLITS): $(MANIFEST) $(SPLITS_SRC)
 	$(PY) -m sunoasr.data.splits --manifest $(MANIFEST) --scheme $(SCHEME) \
 	  --holdout $(HOLDOUT) --out $(SPLITS)
 splits: $(SPLITS)      ## encounter-level splits for SCHEME (mixed|holdout)
