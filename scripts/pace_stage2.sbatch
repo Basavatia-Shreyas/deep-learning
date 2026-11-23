@@ -30,7 +30,7 @@ SPLITS="data/processed/splits_${TAG}.json"
 
 module load anaconda3
 conda activate asr-hf
-export HF_HOME="$HOME/scratch/hf_cache"
+export HF_HOME="$HOME/scratch/huggingface_cache"
 export TOKENIZERS_PARALLELISM=false
 export PYTHONPATH="$PWD/src:${PYTHONPATH:-}"
 mkdir -p logs

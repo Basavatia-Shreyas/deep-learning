@@ -39,10 +39,13 @@ EPOCHS2     ?= 8
 BASELINE_ASR_LOSS ?=
 HYPS     := $(RESULTS)/b1.jsonl $(RESULTS)/b2.jsonl $(RESULTS)/b4.jsonl $(RESULTS)/adapter.jsonl
 
-.PHONY: help test data manifest splits align audit stage1 stage2 zeroshot decode score figures clean
+.PHONY: help check test data manifest splits align audit stage1 stage2 zeroshot decode score figures clean
 help:
 	@grep -hE '^[a-zA-Z0-9_-]+:.*?## .*$$' $(MAKEFILE_LIST) | \
 	  sed 's/:.*##/:/' | awk -F: '{printf "  \033[36m%-14s\033[0m%s\n", $$1, $$2}'
+
+check:       ## GPU, Hugging Face cache location + free space, MP3 decoding
+	$(PY) -m sunoasr.check
 
 test:        ## run the test suite (no GPU, no torch needed for most of it)
 	$(PY) -m pytest tests/ -q

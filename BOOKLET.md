@@ -149,7 +149,7 @@ pip install -e .                          # installs sunoasr in editable mode
 
 # Caches on scratch, NOT home. Home has a hard quota and HF model caches plus
 # checkpoints will blow through it mid-run.
-export HF_HOME=$HOME/scratch/hf_cache
+export HF_HOME=$HOME/scratch/huggingface_cache   # sunoasr sets this itself on PACE
 mkdir -p $HF_HOME
 
 python -c "import torch; print(torch.__version__, torch.cuda.is_available(),

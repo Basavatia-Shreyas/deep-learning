@@ -37,8 +37,7 @@ conda activate asr-hf
 
 # Scratch, not home. Home has a hard quota and a 1 GB model checkpoint x 4
 # variants x 5 epochs will blow through it mid-run.
-export HF_HOME="$HOME/scratch/hf_cache"
-export TRANSFORMERS_CACHE="$HF_HOME"
+export HF_HOME="$HOME/scratch/huggingface_cache"
 export TOKENIZERS_PARALLELISM=false
 export PYTHONPATH="$PWD/src:${PYTHONPATH:-}"
 mkdir -p logs "$HF_HOME"
