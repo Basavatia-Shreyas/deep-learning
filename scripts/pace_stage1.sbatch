@@ -24,6 +24,13 @@
 
 set -euo pipefail
 VARIANT="${1:-lora}"
+# Split scheme: TAG=mixed (default) or TAG=holdout_primock57, matching the
+# splits file from `make splits [SCHEME=holdout]`. Outputs go under
+# checkpoints/$TAG/ so runs with different schemes never collide:
+#   sbatch --export=ALL,TAG=holdout_primock57 scripts/pace_stage1.sbatch
+TAG="${TAG:-mixed}"
+SPLITS="data/processed/splits_${TAG}.json"
+[[ -f "$SPLITS" ]] || { echo "missing $SPLITS -- run make splits first"; exit 1; }
 
 module load anaconda3
 conda activate asr-hf
@@ -47,10 +54,10 @@ echo "GPU=$GPU precision=$PREC variant=$VARIANT"
 
 srun python -m sunoasr.train.stage1_finetune \
     --manifest data/processed/manifest.jsonl \
-    --splits   data/processed/splits.json \
+    --splits   "$SPLITS" \
     --model    openai/whisper-small \
     --variant  "$VARIANT" \
-    --out      "checkpoints/stage1_${VARIANT}" \
+    --out      "checkpoints/${TAG}/stage1_${VARIANT}" \
     --epochs 5 --batch-size 8 --grad-accum 2 \
     --num-workers "${SLURM_CPUS_PER_TASK:-4}" \
     $PREC

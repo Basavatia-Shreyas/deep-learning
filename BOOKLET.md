@@ -376,13 +376,36 @@ scores beautifully and has learned nothing. The loss curves look perfect. The
 split uses a SHA-256 hash of the encounter id, not Python's `hash()`, which is
 salted per process and would reshuffle your "held-out" set between runs.
 
-PriMock57 is held out **whole** as out-of-domain test: different country,
-different clinicians, different recording setup from Fareez.
+**Two split schemes; pick one per run.** Both split by encounter, each
+corpus separately, with exact counts (encounters ordered by hash, cut at
+`round(frac * n)`).
+
+| Scheme | Fareez | PriMock57 | Claim it supports |
+|---|---|---|---|
+| `mixed` (default) | 70/15/15 | 50/15/35 | trained on diverse audio; per-corpus test results |
+| `holdout` | 70/15/15 | 0/0/100 (test only) | generalizes to a corpus never seen in training |
+
+PriMock gets a bigger test share under `mixed` because it has only 57
+consultations; at 15% its test set would be ~9 encounters. **The Fareez
+encounters land in the same splits under both schemes**, so Fareez test
+numbers are directly comparable across the two runs.
+
+```bash
+make splits                    # -> splits_mixed.json
+make splits SCHEME=holdout     # -> splits_holdout_primock57.json
+```
+
+Every later target takes the same `SCHEME=` and writes under
+`checkpoints/<tag>/` and `results/<tag>/`, so a second run with the other
+scheme never overwrites the first. For sbatch, pass the tag:
+`sbatch --export=ALL,TAG=holdout_primock57 scripts/pace_stage1.sbatch lora`.
+Always report test results **per corpus** as well as pooled (`make score`
+does both).
 
 > **The overlap you must resolve.** If you use the Ellis et al.
 > clinician-labelled severity judge set, note it is built from **21 PriMock57
-> consultations**. Using it to score a system while also holding PriMock57 out
-> as unseen test data is double-dipping — the judge's labels were derived from
+> consultations**. Using it to score a system while also training on PriMock57
+> is double-dipping — the judge's labels were derived from
 > those recordings. Either exclude those 21 encounters
 > (`--exclude-file ellis_overlap.txt`) or report the overlap explicitly. Pick
 > one and write it down.
@@ -467,7 +490,7 @@ test set, scored with your own metrics.
 
 ```bash
 python -m sunoasr.eval.decode --manifest data/processed/manifest.jsonl \
-    --splits data/processed/splits.json --split test_ood \
+    --splits data/processed/splits.json --split test \
     --arm b1 --stage1 openai/whisper-small --out results/b0_pretrained.jsonl
 
 python -m sunoasr.eval.score --manifest data/processed/manifest.jsonl \
@@ -484,7 +507,7 @@ is how you confirm your pipeline is sane before you start changing things. If
 you are 20 points off, the problem is your normalization or your segmentation,
 not the model.
 
-**Goes wrong.** Decoding the wrong split. Decode `test_ood`, score `test_ood`,
+**Goes wrong.** Decoding the wrong split. Decode `test`, score `test`,
 and never look at the test set again until Phase F. Every time you peek and
 adjust, you spend a little of its validity.
 
@@ -1129,7 +1152,7 @@ hours, scoring is instant and you will do it twenty times while arguing with the
 metrics.
 
 ```bash
-make decode      # all four arms on test_ood, hypotheses to results/*.jsonl
+make decode      # all four arms on test, hypotheses to results/*.jsonl
 make score       # metrics, CIs, paired deltas, confusion table
 make figures     # the six figures
 ```

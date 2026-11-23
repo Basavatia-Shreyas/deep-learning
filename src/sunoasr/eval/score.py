@@ -83,9 +83,17 @@ def main() -> None:
     ap.add_argument("--n-boot", type=int, default=2000)
     ap.add_argument("--drop-fillers", action="store_true")
     ap.add_argument("--confusions", type=int, default=15)
+    ap.add_argument("--corpus", default=None,
+                    help="score only this corpus (the test split mixes both; "
+                         "report each separately as well as pooled)")
     a = ap.parse_args()
 
     utts = read_manifest(a.manifest)
+    all_uids = {u.uid for u in utts}
+    if a.corpus:
+        utts = [u for u in utts if u.corpus == a.corpus]
+        if not utts:
+            raise SystemExit(f"no utterances for corpus {a.corpus!r}")
     by_uid = {u.uid: u for u in utts}
     matcher = DrugMatcher(default_lexicon())
 
@@ -93,6 +101,9 @@ def main() -> None:
     reports: dict[str, dict] = {}
     for p in a.hyps:
         hyps = load_hyps(p)
+        # Drop hypotheses from other corpora silently; keep truly unknown
+        # uids so score_arm still warns about stale hypothesis files.
+        hyps = {k: v for k, v in hyps.items() if k in by_uid or k not in all_uids}
         s = score_arm(by_uid, hyps, matcher=matcher, drop_fillers=a.drop_fillers)
         if not s:
             print(f"skipping {p}: nothing scored")

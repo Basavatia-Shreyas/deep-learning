@@ -3,10 +3,22 @@
 PY ?= python
 export PYTHONPATH := $(PWD)/src:$(PYTHONPATH)
 
+# Split scheme. Pick one per run; outputs are kept apart by TAG so a later run
+# with the other scheme never overwrites this one.
+#   make stage1                                  # mixed (default)
+#   make stage1 SCHEME=holdout                   # PriMock57 never trained on
+#   make stage1 SCHEME=holdout HOLDOUT=fareez    # the other direction
+SCHEME   ?= mixed
+HOLDOUT  ?= primock57
+TAG      := $(if $(filter holdout,$(SCHEME)),holdout_$(HOLDOUT),mixed)
+
 MANIFEST := data/processed/manifest.jsonl
-SPLITS   := data/processed/splits.json
-STAGE1   := checkpoints/stage1_lora/best
-ADAPTER  := checkpoints/stage2_lam0.3/adapter_best.pt
+SPLITS   := data/processed/splits_$(TAG).json
+CKPT     := checkpoints/$(TAG)
+RESULTS  := results/$(TAG)
+STAGE1   := $(CKPT)/stage1_lora/best
+ADAPTER  := $(CKPT)/stage2_lam0.3/adapter_best.pt
+HYPS     := $(RESULTS)/b1.jsonl $(RESULTS)/b2.jsonl $(RESULTS)/b4.jsonl $(RESULTS)/adapter.jsonl
 
 .PHONY: help test data manifest splits align audit stage1 stage2 decode score figures clean
 help:
@@ -30,39 +42,43 @@ audit:       ## corpus statistics, no files written
 	$(PY) -m sunoasr.data.segment --audit
 
 $(SPLITS): $(MANIFEST)
-	$(PY) -m sunoasr.data.splits --manifest $(MANIFEST) --out $(SPLITS)
-splits: $(SPLITS)      ## encounter-level splits
+	$(PY) -m sunoasr.data.splits --manifest $(MANIFEST) --scheme $(SCHEME) \
+	  --holdout $(HOLDOUT) --out $(SPLITS)
+splits: $(SPLITS)      ## encounter-level splits for SCHEME (mixed|holdout)
 
 stage1: $(SPLITS)      ## domain fine-tune (LoRA)
 	$(PY) -m sunoasr.train.stage1_finetune --manifest $(MANIFEST) \
-	  --splits $(SPLITS) --variant lora --out checkpoints/stage1_lora --epochs 5
+	  --splits $(SPLITS) --variant lora --out $(CKPT)/stage1_lora --epochs 5
 
 stage2: $(SPLITS)      ## train the adapter at lambda=0.3
 	$(PY) -m sunoasr.train.stage2_adapter --manifest $(MANIFEST) \
 	  --splits $(SPLITS) --stage1 $(STAGE1) --lam 0.3 \
-	  --out checkpoints/stage2_lam0.3 --epochs 8
+	  --out $(CKPT)/stage2_lam0.3 --epochs 8
 
-decode:      ## decode all four arms on the held-out test set
-	@mkdir -p results
+decode:      ## decode all four arms on the test split of SCHEME
+	@mkdir -p $(RESULTS)
 	for ARM in b1 b2 b4; do \
 	  $(PY) -m sunoasr.eval.decode --manifest $(MANIFEST) --splits $(SPLITS) \
-	    --arm $$ARM --stage1 $(STAGE1) --out results/$$ARM.jsonl ; done
+	    --arm $$ARM --stage1 $(STAGE1) --out $(RESULTS)/$$ARM.jsonl ; done
 	$(PY) -m sunoasr.eval.decode --manifest $(MANIFEST) --splits $(SPLITS) \
 	  --arm adapter --stage1 $(STAGE1) --adapter $(ADAPTER) \
-	  --out results/adapter.jsonl
+	  --out $(RESULTS)/adapter.jsonl
 
-score:       ## score every decoded arm and write the results table
-	$(PY) -m sunoasr.eval.score --manifest $(MANIFEST) \
-	  --hyps results/b1.jsonl results/b2.jsonl results/b4.jsonl results/adapter.jsonl \
-	  --baseline results/b1.jsonl --drop-fillers \
-	  --out results/table.md --json-out results/table.json
+score:       ## score every decoded arm: pooled + per-corpus tables
+	$(PY) -m sunoasr.eval.score --manifest $(MANIFEST) --hyps $(HYPS) \
+	  --baseline $(RESULTS)/b1.jsonl --drop-fillers \
+	  --out $(RESULTS)/table.md --json-out $(RESULTS)/table.json
+	for C in fareez primock57; do \
+	  $(PY) -m sunoasr.eval.score --manifest $(MANIFEST) --corpus $$C \
+	    --hyps $(HYPS) --baseline $(RESULTS)/b1.jsonl --drop-fillers \
+	    --out $(RESULTS)/table_$$C.md --json-out $(RESULTS)/table_$$C.json ; done
 
-figures:     ## render the six figures from results/table.json
-	$(PY) -m sunoasr.eval.figures --results results/table.json \
-	  --train-log checkpoints/stage2_lam0.3/train_log.jsonl --out figures/
+figures:     ## render the six figures from results/<tag>/table.json
+	$(PY) -m sunoasr.eval.figures --results $(RESULTS)/table.json \
+	  --train-log $(CKPT)/stage2_lam0.3/train_log.jsonl --out figures/$(TAG)/
 
 figures-demo: ## render the six figures with placeholder numbers
 	$(PY) -m sunoasr.eval.figures --demo --out figures/
 
-clean:       ## remove derived data, keep raw downloads and checkpoints
-	rm -rf data/processed results figures
+clean:       ## remove derived data; keeps raw data, checkpoints, splits files
+	rm -rf data/processed/manifest.jsonl results figures

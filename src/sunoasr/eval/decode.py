@@ -77,7 +77,7 @@ def main() -> None:
                                  formatter_class=argparse.RawDescriptionHelpFormatter)
     ap.add_argument("--manifest", type=Path, required=True)
     ap.add_argument("--splits", type=Path, required=True)
-    ap.add_argument("--split", default="test_ood")
+    ap.add_argument("--split", default="test")
     ap.add_argument("--arm", choices=ARMS, required=True)
     ap.add_argument("--stage1", required=True)
     ap.add_argument("--adapter", default=None, help="required for --arm adapter")
