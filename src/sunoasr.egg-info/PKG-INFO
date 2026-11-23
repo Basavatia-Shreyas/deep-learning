@@ -1,0 +1,5 @@
+Metadata-Version: 2.4
+Name: sunoasr
+Version: 0.1.0
+Summary: Patient-conditioned contextual biasing for on-device clinical ASR
+Requires-Python: >=3.10
