@@ -19,12 +19,13 @@ The two corpora are NOT symmetric
 ---------------------------------
 PriMock57 ships TextGrid timings, so utterance segmentation is exact and free.
 Fareez ships whole-interview mp3s with whole-interview transcripts and NO
-timings, so an utterance-level manifest for it requires forced alignment. This
-module emits Fareez records with "needs_alignment" set rather than inventing
-boundaries. `python -m sunoasr.data.align` produces word timings for them
-(data/interim/fareez_align/*.json); cutting those into utterances here is the
-next step and is not wired in yet. Do not quietly feed a 10-minute reference to a model
-with a 30-second window.
+timings, so an utterance-level manifest for it requires forced alignment. Run
+`python -m sunoasr.data.align` first: it writes word timings to
+data/interim/fareez_align/*.json, and `segment_fareez_aligned` below cuts each
+speaker turn into utterances (splitting turns longer than 30 s at their widest
+pause). If no alignment output exists, Fareez falls back to one
+"needs_alignment" record per interview, which `dataset.py` refuses. Do not
+quietly feed a 10-minute reference to a model with a 30-second window.
 """
 
 from __future__ import annotations
@@ -38,6 +39,7 @@ from dataclasses import asdict, dataclass, field
 from pathlib import Path
 
 from ..normalize import normalize_for_scoring
+from .align import is_filler  # torch-free at import
 from .textgrid import utterances
 
 WHISPER_WINDOW_S = 30.0
@@ -118,6 +120,7 @@ def segment_primock(repo: Path, *, min_duration: float = 0.3,
 # --------------------------------------------------------------------------
 
 AUDIO_EXT = (".mp3", ".wav", ".m4a", ".flac")
+FILLERS = {"uh", "um", "erm", "mm", "mhm", "hmm", "ah", "eh"}
 
 
 def segment_fareez(root: Path) -> list[Utt]:
@@ -156,12 +159,117 @@ def segment_fareez(root: Path) -> list[Utt]:
     return out
 
 
+LOW_ALIGN_SCORE = 0.3  # same threshold as align.LOW_SCORE
+
+
+def _piece_score(words: list[dict]) -> float | None:
+    """Mean aligner confidence over content words (fillers always score ~0)."""
+    sc = [w["score"] for w in words
+          if w.get("score") is not None and not is_filler(w["text"])]
+    if not sc:
+        sc = [w["score"] for w in words if w.get("score") is not None]
+    return sum(sc) / len(sc) if sc else None
+
+
+def split_at_pauses(words: list[dict], max_duration: float) -> list[list[dict]]:
+    """Recursively split a timed word list until every piece fits.
+
+    Cut at the widest pause, with a bonus for sentence/clause punctuation, and
+    never so close to an edge that one side is a sliver -- unless no other cut
+    exists. A single word longer than `max_duration` is returned as-is; the
+    caller drops it (it is an alignment failure, not speech).
+    """
+    if len(words) <= 1 or words[-1]["end"] - words[0]["start"] <= max_duration:
+        return [words]
+    total = words[-1]["end"] - words[0]["start"]
+    min_side = min(2.0, total / 4)
+
+    def gain(i: int) -> float:
+        g = words[i + 1]["start"] - words[i]["end"]
+        t = words[i]["text"].rstrip('"\')')
+        if t.endswith((".", "?", "!")):
+            g += 0.3
+        elif t.endswith((",", ";", ":")):
+            g += 0.1
+        return g
+
+    cands = [i for i in range(len(words) - 1)
+             if words[i]["end"] - words[0]["start"] >= min_side
+             and words[-1]["end"] - words[i + 1]["start"] >= min_side]
+    if not cands:
+        cands = list(range(len(words) - 1))
+    mid = (words[0]["start"] + words[-1]["end"]) / 2
+    cut = max(cands, key=lambda i: (round(gain(i), 3),
+                                    -abs(words[i]["end"] - mid)))
+    return (split_at_pauses(words[:cut + 1], max_duration) +
+            split_at_pauses(words[cut + 1:], max_duration))
+
+
+def segment_fareez_aligned(align_dir: Path, *, min_duration: float = 0.3,
+                           max_duration: float = WHISPER_WINDOW_S,
+                           pad_s: float = 0.1,
+                           min_align_score: float = LOW_ALIGN_SCORE,
+                           keep_low_align: bool = False) -> list[Utt]:
+    """Cut forced-alignment output (align.py) into utterance records.
+
+    One utterance per speaker turn; turns longer than the window are split at
+    pauses. Each cut is padded by `pad_s` (the aligner's word edges are tight)
+    and clipped to the file. Pieces whose mean content-word confidence is below
+    `min_align_score` are flagged "low_align" and dropped unless
+    `keep_low_align` -- a misaligned reference teaches the model to hallucinate
+    or delete, which is worse than less data.
+    """
+    files = sorted(p for p in align_dir.glob("*.json") if not p.name.startswith("_"))
+    out: list[Utt] = []
+    stats: Counter[str] = Counter()
+    for f in files:
+        rec = json.loads(f.read_text(encoding="utf-8"))
+        stem = rec["stem"]
+        enc = f"fareez_{stem}"
+        file_end = float(rec.get("duration_s") or 1e9)
+        per_speaker: Counter[str] = Counter()
+        for turn in rec["turns"]:
+            words = [w for w in turn["words"]
+                     if w.get("start") is not None and w.get("end") is not None]
+            if not words:
+                stats["turn_untimed"] += 1
+                continue
+            for piece in split_at_pauses(words, max_duration - 2 * pad_s):
+                start = max(0.0, piece[0]["start"] - pad_s)
+                end = min(file_end, piece[-1]["end"] + pad_s)
+                dur = end - start
+                if dur > max_duration:
+                    stats["drop_too_long"] += 1
+                    continue
+                if dur < min_duration:
+                    stats["drop_too_short"] += 1
+                    continue
+                score = _piece_score(piece)
+                flags = []
+                if score is None or score < min_align_score:
+                    flags.append("low_align")
+                    stats["low_align"] += 1
+                    if not keep_low_align:
+                        continue
+                speaker = turn["speaker"]
+                per_speaker[speaker] += 1
+                out.append(Utt(
+                    uid=f"{enc}_{speaker}_{per_speaker[speaker]:04d}",
+                    encounter_id=enc, corpus="fareez",
+                    audio_path=rec["audio_path"], start=round(start, 3),
+                    end=round(end, 3), duration=round(dur, 3), speaker=speaker,
+                    text=" ".join(w["text"] for w in piece), flags=flags))
+                stats["kept"] += 1
+    print(f"fareez aligned: {len(files)} interviews, {dict(stats)}",
+          file=sys.stderr)
+    if not files:
+        print(f"WARNING: no alignment JSONs in {align_dir}", file=sys.stderr)
+    return out
+
+
 # --------------------------------------------------------------------------
 # Audit
 # --------------------------------------------------------------------------
-
-FILLERS = {"uh", "um", "erm", "mm", "mhm", "hmm", "ah", "eh"}
-
 
 def audit(utts: list[Utt]) -> dict:
     """Numbers to look at BEFORE writing any training code.
@@ -213,6 +321,12 @@ def main() -> None:
                                  formatter_class=argparse.RawDescriptionHelpFormatter)
     ap.add_argument("--primock", type=Path, default=Path("data/raw/primock57"))
     ap.add_argument("--fareez", type=Path, default=Path("data/raw/fareez"))
+    ap.add_argument("--fareez-align", type=Path,
+                    default=Path("data/interim/fareez_align"),
+                    help="align.py output; used for Fareez when it has JSONs")
+    ap.add_argument("--min-align-score", type=float, default=LOW_ALIGN_SCORE)
+    ap.add_argument("--keep-low-align", action="store_true",
+                    help="keep low-confidence pieces (flagged 'low_align')")
     ap.add_argument("--out", type=Path, default=Path("data/processed/manifest.jsonl"))
     ap.add_argument("--min-duration", type=float, default=0.3)
     ap.add_argument("--max-duration", type=float, default=WHISPER_WINDOW_S)
@@ -228,7 +342,14 @@ def main() -> None:
                                 drop_unintelligible=not a.keep_unintelligible)
     else:
         print(f"skipping primock (not found at {a.primock})", file=sys.stderr)
-    if a.fareez.exists():
+    if a.fareez_align.exists() and any(a.fareez_align.glob("*.json")):
+        utts += segment_fareez_aligned(
+            a.fareez_align, min_duration=a.min_duration,
+            max_duration=a.max_duration, min_align_score=a.min_align_score,
+            keep_low_align=a.keep_low_align)
+    elif a.fareez.exists():
+        print(f"WARNING: no alignment output at {a.fareez_align}; emitting "
+              "unaligned Fareez records. Run `make align` first.", file=sys.stderr)
         utts += segment_fareez(a.fareez)
     else:
         print(f"skipping fareez (not found at {a.fareez})", file=sys.stderr)
