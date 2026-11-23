@@ -1,5 +1,6 @@
 .venv/
-.envcheckpoints/
+.env
+checkpoints/
 runs/
 outputs/
 wandb/
@@ -24,7 +25,10 @@ __pycache__/
 *.pyc
 data/raw/
 data/interim/
-data/processed/
+# Ignore derived data, but commit the split files: results from different
+# splits are not comparable, so the exact split must be versioned.
+data/processed/*
+!data/processed/splits_*.json
 checkpoints/
 runs/
 results/
