@@ -6,8 +6,12 @@ xmin, xmax and text, and the two speakers are on separate tiers -- which is
 also how the audio is recorded, one channel per speaker.
 
 Two tags appear in the text and both need handling, not deleting:
-    <UNSURE>   the transcriber was not confident in the words that follow
-    <UNIN/>    an unintelligible section
+    <UNSURE>...</UNSURE>   the transcriber was not confident in the enclosed words
+    <UNIN/>                an unintelligible section
+
+`clean()` must strip the CLOSING tag too. Stripping only "<UNSURE>" once left
+"</UNSURE>" in every reference, which normalization turned into a fake word
+"/unsure" -- one guaranteed deletion per uncertain span.
 
 `<UNIN/>` marks missing words. An utterance containing one has an incomplete
 reference, so scoring against it charges the model for words the transcriber
@@ -27,6 +31,8 @@ from pathlib import Path
 
 UNSURE = "<UNSURE>"
 UNINTELLIGIBLE = "<UNIN/>"
+# Any markup tag: <UNSURE>, </UNSURE>, <UNIN/>, and anything else of that shape.
+_TAG = re.compile(r"</?\s*[A-Za-z][A-Za-z0-9_]*\s*/?>")
 
 
 @dataclass(frozen=True)
@@ -53,7 +59,8 @@ class Interval:
 
     def clean(self) -> str:
         """Strip the transcriber tags, leaving the words."""
-        t = self.text.replace(UNSURE, " ").replace(UNINTELLIGIBLE, " ")
+        t = _TAG.sub(" ", self.text)
+        t = re.sub(r"\s+([,.?!;:])", r"\1", t)   # "how </UNSURE>." -> "how."
         return re.sub(r"\s+", " ", t).strip()
 
 

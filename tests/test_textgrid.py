@@ -139,3 +139,14 @@ def test_rejects_non_textgrid(tmp_path):
 def test_empty_interval_helper():
     assert Interval(0, 1, "   ").is_empty
     assert not Interval(0, 1, "x").is_empty
+
+
+def test_clean_strips_closing_unsure_tag():
+    # Regression: only "<UNSURE>" was removed, leaving "</UNSURE>" in every
+    # reference, which normalized to a fake word "/unsure".
+    iv = Interval(0, 1, "<UNSURE>Hello how</UNSURE> um. Good morning")
+    assert iv.clean() == "Hello how um. Good morning"
+    assert iv.is_unsure
+    assert Interval(0, 1, "<UNSURE>Okay</UNSURE>.").clean() == "Okay."
+    assert Interval(0, 1, "night <UNSURE>sweats</UNSURE>? No?").clean() == "night sweats? No?"
+    assert "<" not in Interval(0, 1, "a <UNIN/> b </UNSURE> c").clean()
