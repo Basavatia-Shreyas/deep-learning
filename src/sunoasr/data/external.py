@@ -11,7 +11,7 @@ Four corpora, all train-only (the test sets stay Fareez-test + PriMock57, so
                       train tar -- it is all train data to us.
     multimed_en       leduckhai/MultiMed, English config only (HF, open).
     kaggle_medspeech  paultimothymooney/medical-speech-transcription-and-intent
-                      (Kaggle; ~/.kaggle/kaggle.json or KAGGLE_USERNAME/KAGGLE_KEY). ~8 h of symptom
+                      (Kaggle; needs an API token, see kaggle_credentials_ok). ~8 h of symptom
                       phrases. Known label noise: run the Whisper sanity filter.
 
 The workflow is the same for every corpus and is driven from
@@ -389,18 +389,25 @@ def _fetch_afrispeech(sel, out_dir: Path, tmp_dir: Path, keep_archives: bool,
 # Kaggle medical speech
 # --------------------------------------------------------------------------
 
+def kaggle_credentials_ok() -> bool:
+    """Any of the ways the Kaggle CLI accepts credentials: the newer API token
+    (env var or ~/.kaggle/access_token) or the legacy kaggle.json / username+key."""
+    kdir = Path(os.environ.get("KAGGLE_CONFIG_DIR") or Path.home() / ".kaggle")
+    return bool(os.environ.get("KAGGLE_API_TOKEN")
+                or (kdir / "access_token").exists()
+                or (kdir / "kaggle.json").exists()
+                or (os.environ.get("KAGGLE_USERNAME") and os.environ.get("KAGGLE_KEY")))
+
+
 def kaggle_download(dest: Path = RAW / "kaggle_medspeech" / "src") -> Path:
     """`kaggle datasets download` into dest (5.9 GB zip, unzipped then deleted)."""
     dest.mkdir(parents=True, exist_ok=True)
     if any(dest.rglob("overview-of-recordings.csv")):
         return dest
-    if not (Path.home() / ".kaggle" / "kaggle.json").exists() and not (
-            os.environ.get("KAGGLE_USERNAME") and os.environ.get("KAGGLE_KEY")) \
-            and not os.environ.get("KAGGLE_API_TOKEN"):
+    if not kaggle_credentials_ok():
         raise RuntimeError(
             "No Kaggle credentials. kaggle.com -> Settings -> API -> 'Create New "
-            "Token', then either put kaggle.json in ~/.kaggle/ (chmod 600) or set "
-            "KAGGLE_USERNAME and KAGGLE_KEY (notebook 01 section 4.0 prompts for them).")
+            "Token'; notebook 01 section 4.0 prompts for it (or set KAGGLE_API_TOKEN).")
     subprocess.run(["kaggle", "datasets", "download", "-d", KAGGLE_SLUG,
                     "-p", str(dest), "--unzip"], check=True)
     return dest
