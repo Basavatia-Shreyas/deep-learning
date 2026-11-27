@@ -178,3 +178,20 @@ propofol	8782	anaesthetic
 lidocaine	6387	anaesthetic
 insulin	5856	insulin
 glargine	274783	insulin
+# Added after the corpus coverage scan (brand names common in Canadian/UK
+# dialogue, and generics that appear in Fareez/PriMock but were missing).
+tylenol	202433	analgesic
+advil	153010	nsaid
+motrin	152695	nsaid
+nurofen		nsaid
+reactine		antihistamine
+claritin	203136	antihistamine
+benadryl	1311629	antihistamine
+thyroxine	10582	thyroid
+hydromorphone	3423	opioid
+mebeverine		antispasmodic
+telmisartan	73494	arb
+epinephrine	3992	adrenergic
+adrenaline	3992	adrenergic
+sulfasalazine	9524	dmard
+rabeprazole	114979	ppi

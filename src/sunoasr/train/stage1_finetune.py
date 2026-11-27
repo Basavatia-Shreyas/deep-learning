@@ -42,7 +42,7 @@ import time
 from pathlib import Path
 
 import torch
-from torch.utils.data import DataLoader
+from torch.utils.data import DataLoader, WeightedRandomSampler
 
 from ..catalog.lexicon import DrugMatcher, default_lexicon
 from ..data.dataset import ClinicalASRDataset, load_split
@@ -129,6 +129,13 @@ def main() -> None:
     ap.add_argument("--seed", type=int, default=0)
     ap.add_argument("--fp16", action="store_true", help="V100 and older")
     ap.add_argument("--bf16", action="store_true", help="A100/H100; prefer this")
+    ap.add_argument("--lora-r", type=int, default=16, help="LoRA rank")
+    ap.add_argument("--lora-alpha", type=int, default=None,
+                    help="LoRA alpha (default 2 x rank)")
+    ap.add_argument("--corpus-weight", nargs=2, action="append", default=[],
+                    metavar=("CORPUS", "W"),
+                    help="sample this corpus's TRAIN clips W times as often "
+                         "(repeatable; default 1). E.g. --corpus-weight syn_med 0.5")
     ap.add_argument("--limit-train", type=int, default=None, help="smoke test")
     a = ap.parse_args()
 
@@ -140,7 +147,8 @@ def main() -> None:
 
     from transformers import WhisperProcessor
     processor = WhisperProcessor.from_pretrained(a.model)
-    model = build_model(a.model, a.variant)
+    model = build_model(a.model, a.variant, lora_r=a.lora_r,
+                        lora_alpha=a.lora_alpha or 2 * a.lora_r)
 
     device = torch.device("cuda" if torch.cuda.is_available() else "cpu")
     model.to(device)
@@ -159,7 +167,21 @@ def main() -> None:
     base = model.base_model.model if a.variant == "lora" else model
     collate = Collator(decoder_start_token_id=base.config.decoder_start_token_id)
 
-    dl_tr = DataLoader(ds_tr, batch_size=a.batch_size, shuffle=True,
+    cw = {c: float(w) for c, w in a.corpus_weight}
+    unknown = set(cw) - {u.corpus for u in train_utts}
+    if unknown:
+        raise SystemExit(f"--corpus-weight for corpora not in train: {sorted(unknown)}")
+    wsampler = None
+    if cw:
+        weights = [cw.get(u.corpus, 1.0) for u in train_utts]
+        wsampler = WeightedRandomSampler(weights, num_samples=len(weights),
+                                         replacement=True,
+                                         generator=torch.Generator().manual_seed(a.seed))
+    hours = {}
+    for u in train_utts:
+        hours[u.corpus] = hours.get(u.corpus, 0.0) + u.duration / 3600
+    dl_tr = DataLoader(ds_tr, batch_size=a.batch_size,
+                       shuffle=wsampler is None, sampler=wsampler,
                        num_workers=a.num_workers, collate_fn=collate,
                        pin_memory=device.type == "cuda", drop_last=True)
     dl_va = DataLoader(ds_va, batch_size=a.batch_size, shuffle=False,
@@ -179,11 +201,16 @@ def main() -> None:
             "batch_size": a.batch_size, "grad_accum": a.grad_accum,
             "seed": a.seed, "params": count_params(model),
             "n_train": len(ds_tr), "n_val": len(ds_va),
-            "train_encounters": len({u.encounter_id for u in train_utts})}
+            "train_encounters": len({u.encounter_id for u in train_utts}),
+            "train_hours_by_corpus": {k: round(v, 2) for k, v in sorted(hours.items())},
+            "corpus_weights": cw, "lora_r": a.lora_r,
+            "lora_alpha": a.lora_alpha or 2 * a.lora_r,
+            "manifest": str(a.manifest), "splits": str(a.splits)}
     (a.out / "config.json").write_text(json.dumps(meta, indent=2))
     print(json.dumps(meta, indent=2))
 
     log_path = a.out / "train_log.jsonl"
+    log_path.write_text("")          # a re-run into the same dir starts a fresh log
     best = math.inf
     step = 0
     model.train()

@@ -73,3 +73,8 @@ def test_fillers_opt_in_only():
 def test_idempotent():
     for s in ["take 10 mg of lisinopril", "bp 120 over 80", "1.5 tab"]:
         assert n(n(s)) == n(s)
+
+
+def test_reference_drug_misspellings_fold_to_lexicon_spelling():
+    assert normalize_for_scoring("Paracetemol and lisonopril") == "paracetamol and lisinopril"
+    assert normalize_for_scoring("amoxycillin") == "amoxicillin"

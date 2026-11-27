@@ -518,6 +518,15 @@ adjust, you spend a little of its validity.
 **Goal.** A Whisper checkpoint adapted to clinical speech, with no biasing in
 it at all.
 
+**Notebooks.** `notebooks/01_eda_and_data.ipynb` runs the medical-term EDA
+(RxNorm lexicon via RxNav, scispaCy UMLS tagging in a separate `med-eda` env,
+optional Claude second annotator) and builds the extra training data
+(AfriSpeech clinical, MultiMed English, United-Syn-Med, Kaggle medical speech;
+train-only) as `DATA=ext`. `notebooks/02_stage1.ipynb` runs Stage 1 with every
+knob exposed (`DATA`, `VARIANT`, `LORA_R`, `CORPUS_WEIGHTS`, ...), decodes the
+test set and compares runs. Makefile equivalents: `make stage1 SCHEME=holdout
+DATA=ext VARIANT=lora`.
+
 ### Why two stages
 
 If you fine-tune the backbone and add the adapter at once, you cannot say which

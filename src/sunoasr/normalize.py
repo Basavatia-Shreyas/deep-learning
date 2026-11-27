@@ -71,6 +71,16 @@ _UNIT_MAP = {
     "milliequivalent": "meq", "milliequivalents": "meq", "meq": "meq",
 }
 
+# Reference-transcript misspellings of drug names -> the lexicon spelling.
+# Found by the corpus coverage scan. Without this a correct hypothesis
+# ('paracetamol') is scored as an error against a typo'd reference.
+# Only unambiguous typos/variants; 'zinopril' (unclear which drug) is NOT here.
+_DRUG_SPELLING = {
+    "paracetemol": "paracetamol", "paracetamols": "paracetamol",
+    "lisonopril": "lisinopril", "amoxycillin": "amoxicillin",
+    "acetominophen": "acetaminophen", "ibuprofin": "ibuprofen",
+}
+
 _PUNCT_KEEP = re.compile(r"[^\w\s%./]")   # drop punctuation; keep % . / only
 _MULTISPACE = re.compile(r"\s+")
 _ANNOTATIONS = ("inaudible", "unintelligible", "crosstalk", "cross talk",
@@ -263,6 +273,7 @@ def normalize_for_scoring(
         tokens = _collapse_number_words(tokens)
     if map_units:
         tokens = [_UNIT_MAP.get(t, t) for t in tokens]
+    tokens = [_DRUG_SPELLING.get(t, t) for t in tokens]
     # Split digit-unit fusions: '10mg' -> '10 mg'
     split: list[str] = []
     for t in tokens:

@@ -36,3 +36,4 @@ figures/
 *.wav
 *.flac
 .ipynb_checkpoints/
+logs/

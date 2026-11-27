@@ -3,6 +3,7 @@
 from __future__ import annotations
 
 import csv
+import os
 import re
 from dataclasses import dataclass
 from functools import lru_cache
@@ -11,7 +12,11 @@ from typing import Iterable, Iterator
 
 from ..normalize import normalize_for_scoring
 
-DEFAULT_LEXICON = Path(__file__).resolve().parents[3] / "data" / "lexicons" / "drugs_seed.txt"
+SEED_LEXICON = Path(__file__).resolve().parents[3] / "data" / "lexicons" / "drugs_seed.txt"
+# SUNOASR_LEXICON switches every consumer (scoring, catalogs, Stage 2) to
+# another lexicon, e.g. data/lexicons/rxnorm_prescribable.tsv. Keep it the
+# same across arms of one comparison: the medication metric depends on it.
+DEFAULT_LEXICON = Path(os.environ.get("SUNOASR_LEXICON") or SEED_LEXICON)
 
 
 @dataclass(frozen=True)
@@ -107,3 +112,17 @@ class DrugMatcher:
     def phrases(self) -> list[str]:
         """Every multi-word name -- feed this to `normalize.atomize`."""
         return [e.name for e in self.entries if e.n_words > 1]
+
+
+def oversample_weights(texts: Iterable[str], matcher: DrugMatcher,
+                       factor: float) -> list[float]:
+    """Per-utterance sampling weights: `factor` if it mentions a drug, else 1.
+
+    Under 1% of conversational utterances name a drug, so with uniform
+    sampling the adapter's bias loss sees ~130 positive clips per epoch and
+    learns mostly to abstain. Weighting those clips by `factor` (fed to a
+    WeightedRandomSampler) raises that share without changing epoch length.
+    """
+    if factor < 1:
+        raise ValueError(f"factor must be >= 1, got {factor}")
+    return [factor if matcher.names_in(t) else 1.0 for t in texts]

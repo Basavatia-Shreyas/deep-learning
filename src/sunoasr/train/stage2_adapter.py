@@ -53,10 +53,10 @@ import time
 from pathlib import Path
 
 import torch
-from torch.utils.data import DataLoader
+from torch.utils.data import DataLoader, WeightedRandomSampler
 
 from ..catalog.build import ConfusableIndex
-from ..catalog.lexicon import DrugMatcher, default_lexicon
+from ..catalog.lexicon import DrugMatcher, default_lexicon, oversample_weights
 from ..catalog.sampler import CatalogSampler, SamplerConfig
 from ..data.dataset import ClinicalASRDataset, load_split
 from ..models.biased_whisper import BiasedWhisper
@@ -135,6 +135,9 @@ def main() -> None:
     ap.add_argument("--p-negative", type=float, default=0.3)
     ap.add_argument("--confusable-fraction", type=float, default=0.5)
     # optimization
+    ap.add_argument("--drug-oversample", type=float, default=1.0,
+                    help="sample training clips that mention a drug this many "
+                         "times more often (1 = uniform). Val is never reweighted.")
     ap.add_argument("--epochs", type=int, default=8)
     ap.add_argument("--batch-size", type=int, default=8)
     ap.add_argument("--grad-accum", type=int, default=2)
@@ -188,7 +191,20 @@ def main() -> None:
     ds_va = ClinicalASRDataset(val_utts, processor, sampler=sampler,
                                drug_phrases=phrases)
     collate = Collator(decoder_start_token_id=base.config.decoder_start_token_id)
-    dl_tr = DataLoader(ds_tr, batch_size=a.batch_size, shuffle=True,
+    weights = oversample_weights((u.text for u in train_utts), matcher,
+                                 a.drug_oversample)
+    n_drug = sum(w > 1 for w in weights)
+    if a.drug_oversample > 1:
+        print(f"drug oversampling x{a.drug_oversample:g}: {n_drug}/{len(weights)} "
+              f"train clips name a drug -> ~"
+              f"{100 * n_drug * a.drug_oversample / sum(weights):.1f}% of draws")
+        wsampler = WeightedRandomSampler(
+            weights, num_samples=len(weights), replacement=True,
+            generator=torch.Generator().manual_seed(a.seed))
+    else:
+        wsampler = None
+    dl_tr = DataLoader(ds_tr, batch_size=a.batch_size,
+                       shuffle=wsampler is None, sampler=wsampler,
                        num_workers=a.num_workers, collate_fn=collate,
                        pin_memory=device.type == "cuda", drop_last=True)
     dl_va = DataLoader(ds_va, batch_size=a.batch_size, shuffle=False,
@@ -203,7 +219,8 @@ def main() -> None:
             "inject_layer": a.inject_layer, "lr": a.lr, "epochs": a.epochs,
             "seed": a.seed, "params": counts,
             "g2p_available": model.bias_encoder.g2p.available,
-            "n_train": len(ds_tr), "n_val": len(ds_va)}
+            "n_train": len(ds_tr), "n_val": len(ds_va),
+            "drug_oversample": a.drug_oversample, "n_train_drug_clips": n_drug}
     (a.out / "config.json").write_text(json.dumps(meta, indent=2))
     print(json.dumps(meta, indent=2))
     if not model.bias_encoder.g2p.available:

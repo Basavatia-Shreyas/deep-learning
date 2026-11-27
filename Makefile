@@ -19,11 +19,22 @@ TAG      := $(if $(filter holdout,$(SCHEME)),holdout_$(HOLDOUT),mixed)
 BACKBONE ?= stage1
 BB_SFX   := $(if $(filter base,$(BACKBONE)),_base,)
 
-MANIFEST := data/processed/manifest.jsonl
-SPLITS   := data/processed/splits_$(TAG).json
-CKPT     := checkpoints/$(TAG)
-RESULTS  := results/$(TAG)$(BB_SFX)
-STAGE1   := $(if $(filter base,$(BACKBONE)),openai/whisper-small,$(CKPT)/stage1_lora/best)
+# Training-data version. base = Fareez + PriMock57 only. Any other name uses
+# the extended manifest built by `python -m sunoasr.data.extend --name <DATA>`
+# (external corpora added to TRAIN only; val/test identical to base).
+#   make stage1 SCHEME=holdout DATA=ext
+DATA     ?= base
+DSFX     := $(if $(filter base,$(DATA)),,_$(DATA))
+# Stage-1 variant: lora (default) | decoder_only | full
+VARIANT  ?= lora
+
+BASE_MANIFEST := data/processed/manifest.jsonl
+BASE_SPLITS   := data/processed/splits_$(TAG).json
+MANIFEST := data/processed/manifest$(DSFX).jsonl
+SPLITS   := data/processed/splits_$(TAG)$(DSFX).json
+CKPT     := checkpoints/$(TAG)$(DSFX)
+RESULTS  := results/$(TAG)$(DSFX)$(BB_SFX)
+STAGE1   := $(if $(filter base,$(BACKBONE)),openai/whisper-small,$(CKPT)/stage1_$(VARIANT)/best)
 LAM      ?= 0.3
 S2DIR    := $(CKPT)/stage2$(BB_SFX)_lam$(LAM)
 ADAPTER  := $(S2DIR)/adapter_best.pt
@@ -36,6 +47,7 @@ NUM_WORKERS ?= $(shell n=$$(nproc 2>/dev/null || echo 4); echo $$(( n > 8 ? 8 : 
 EPOCHS1     ?= 5
 EPOCHS2     ?= 8
 # Stage-1 best val_loss; when set, stage2 asserts the zero-init no-op at step 0.
+DRUG_OVERSAMPLE ?= 10
 BASELINE_ASR_LOSS ?=
 HYPS     := $(RESULTS)/b1.jsonl $(RESULTS)/b2.jsonl $(RESULTS)/b4.jsonl $(RESULTS)/adapter.jsonl
 
@@ -57,9 +69,9 @@ data:        ## download PriMock57 (git-lfs) and Fareez (1 GB)
 SEGMENT_SRC := src/sunoasr/data/segment.py src/sunoasr/data/textgrid.py
 SPLITS_SRC  := src/sunoasr/data/splits.py
 
-$(MANIFEST): $(SEGMENT_SRC)
-	$(PY) -m sunoasr.data.segment --out $(MANIFEST)
-manifest: $(MANIFEST)  ## build the utterance manifest
+$(BASE_MANIFEST): $(SEGMENT_SRC)
+	$(PY) -m sunoasr.data.segment --out $(BASE_MANIFEST)
+manifest: $(BASE_MANIFEST)  ## build the utterance manifest
 
 align:       ## forced-align Fareez (GPU; resumable) -> data/interim/fareez_align
 	$(PY) -m sunoasr.data.align --check-clips 1
@@ -67,27 +79,37 @@ align:       ## forced-align Fareez (GPU; resumable) -> data/interim/fareez_alig
 audit:       ## corpus statistics, no files written
 	$(PY) -m sunoasr.data.segment --audit
 
-$(SPLITS): $(MANIFEST) $(SPLITS_SRC)
-	$(PY) -m sunoasr.data.splits --manifest $(MANIFEST) --scheme $(SCHEME) \
-	  --holdout $(HOLDOUT) --out $(SPLITS)
-splits: $(SPLITS)      ## encounter-level splits for SCHEME (mixed|holdout)
+$(BASE_SPLITS): $(BASE_MANIFEST) $(SPLITS_SRC)
+	$(PY) -m sunoasr.data.splits --manifest $(BASE_MANIFEST) --scheme $(SCHEME) \
+	  --holdout $(HOLDOUT) --out $(BASE_SPLITS)
 
-stage1: $(SPLITS)      ## domain fine-tune (LoRA) -> checkpoints/<tag>/stage1_lora
+ifneq ($(DATA),base)
+EXT_FRAGMENTS := $(wildcard data/interim/external/*.jsonl)
+# extend.py writes both files; the manifest rule only re-runs it if missing.
+$(SPLITS): $(BASE_SPLITS) $(EXT_FRAGMENTS) src/sunoasr/data/extend.py
+	$(PY) -m sunoasr.data.extend --tag $(TAG) --name $(DATA)
+$(MANIFEST): $(SPLITS)
+	@test -f $@ || $(PY) -m sunoasr.data.extend --tag $(TAG) --name $(DATA)
+endif
+splits: $(SPLITS)      ## encounter-level splits for SCHEME (mixed|holdout) and DATA
+
+stage1: $(SPLITS) $(MANIFEST)      ## domain fine-tune (LoRA) -> checkpoints/<tag>/stage1_lora
 	@echo "GPU=$(GPU_NAME) precision=$(PREC) workers=$(NUM_WORKERS)"
 	$(PY) -m sunoasr.train.stage1_finetune --manifest $(MANIFEST) \
-	  --splits $(SPLITS) --variant lora --out $(CKPT)/stage1_lora \
+	  --splits $(SPLITS) --variant $(VARIANT) --out $(CKPT)/stage1_$(VARIANT) \
 	  --epochs $(EPOCHS1) --batch-size 8 --grad-accum 2 \
 	  --num-workers $(NUM_WORKERS) $(PREC)
 
-stage2: $(SPLITS)      ## train the adapter at LAM on BACKBONE (stage1|base)
+stage2: $(SPLITS) $(MANIFEST)      ## train the adapter at LAM on BACKBONE (stage1|base)
 	@echo "GPU=$(GPU_NAME) precision=$(PREC) workers=$(NUM_WORKERS) lam=$(LAM) backbone=$(STAGE1)"
 	$(PY) -m sunoasr.train.stage2_adapter --manifest $(MANIFEST) \
 	  --splits $(SPLITS) --stage1 $(STAGE1) --lam $(LAM) --p-negative 0.3 \
+	  --drug-oversample $(DRUG_OVERSAMPLE) \
 	  --out $(S2DIR) --epochs $(EPOCHS2) \
 	  --batch-size 8 --grad-accum 2 --num-workers $(NUM_WORKERS) $(PREC) \
 	  $(if $(BASELINE_ASR_LOSS),--baseline-asr-loss $(BASELINE_ASR_LOSS))
 
-zeroshot: $(SPLITS)    ## off-the-shelf whisper-small on the test split, scored per corpus
+zeroshot: $(SPLITS) $(MANIFEST)    ## off-the-shelf whisper-small on the test split, scored per corpus
 	@mkdir -p $(RESULTS)
 	$(PY) -m sunoasr.eval.decode --manifest $(MANIFEST) --splits $(SPLITS) \
 	  --arm b1 --stage1 openai/whisper-small --out $(RESULTS)/b0_zeroshot.jsonl
@@ -122,4 +144,4 @@ figures-demo: ## render the six figures with placeholder numbers
 	$(PY) -m sunoasr.eval.figures --demo --out figures/
 
 clean:       ## remove derived data; keeps raw data, checkpoints, splits files
-	rm -rf data/processed/manifest.jsonl results figures
+	rm -rf data/processed/manifest*.jsonl results figures

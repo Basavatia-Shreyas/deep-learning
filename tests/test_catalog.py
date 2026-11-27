@@ -394,3 +394,16 @@ def test_undated_medications_are_kept():
     rec = parse_simple_record({"patient_id": "p",
                                "medications": ["Warfarin", "Metformin"]})
     assert set(rec.to_catalog(as_of=dt.date(2024, 1, 1))) == {"warfarin", "metformin"}
+
+
+def test_coverage_scan_additions_are_in_lexicon(matcher):
+    for name in ("tylenol", "reactine", "thyroxine", "nurofen", "mebeverine"):
+        assert name in matcher.by_name, name
+
+
+def test_oversample_weights(matcher):
+    from sunoasr.catalog.lexicon import oversample_weights
+    w = oversample_weights(["take tylenol twice", "how are you"], matcher, 10)
+    assert w == [10, 1.0]
+    with pytest.raises(ValueError):
+        oversample_weights(["x"], matcher, 0.5)

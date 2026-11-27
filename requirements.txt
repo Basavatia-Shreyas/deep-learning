@@ -27,7 +27,12 @@ g2p-en>=2.1           # grapheme-to-phoneme for the pronunciation channel
 # Optional, install only when you reach that phase
 # nemo_toolkit[asr]>=2.0      # Phase E (Parakeet) -- SEPARATE conda env, conflicts with transformers pins
 # sherpa-onnx>=1.10           # Phase E3 (hotword baseline)
-# scispacy>=0.5.4             # better medication NER; needs a matching spaCy pin
+# EDA (notebooks/01_eda_and_data.ipynb)
+# anthropic                   # optional Claude annotation pass
+# kaggle                      # Kaggle medical-speech download
+# wordfreq                    # common-word filter for the RxNorm lexicon
+# pyarrow                     # MultiMed parquet
+# scispacy==0.6.2 goes in a SEPARATE conda env (`med-eda`): it pins numpy<2.
 
 # Dev
 pytest>=8.0
