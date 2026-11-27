@@ -11,7 +11,7 @@ Four corpora, all train-only (the test sets stay Fareez-test + PriMock57, so
                       train tar -- it is all train data to us.
     multimed_en       leduckhai/MultiMed, English config only (HF, open).
     kaggle_medspeech  paultimothymooney/medical-speech-transcription-and-intent
-                      (Kaggle; needs ~/.kaggle/kaggle.json). ~8 h of symptom
+                      (Kaggle; ~/.kaggle/kaggle.json or KAGGLE_USERNAME/KAGGLE_KEY). ~8 h of symptom
                       phrases. Known label noise: run the Whisper sanity filter.
 
 The workflow is the same for every corpus and is driven from
@@ -399,7 +399,8 @@ def kaggle_download(dest: Path = RAW / "kaggle_medspeech" / "src") -> Path:
             and not os.environ.get("KAGGLE_API_TOKEN"):
         raise RuntimeError(
             "No Kaggle credentials. kaggle.com -> Settings -> API -> 'Create New "
-            "Token', then put kaggle.json in ~/.kaggle/ (chmod 600).")
+            "Token', then either put kaggle.json in ~/.kaggle/ (chmod 600) or set "
+            "KAGGLE_USERNAME and KAGGLE_KEY (notebook 01 section 4.0 prompts for them).")
     subprocess.run(["kaggle", "datasets", "download", "-d", KAGGLE_SLUG,
                     "-p", str(dest), "--unzip"], check=True)
     return dest
