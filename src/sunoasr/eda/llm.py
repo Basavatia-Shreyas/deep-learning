@@ -14,6 +14,12 @@ Determinism and auditability:
   * results are cached per chunk under a key that includes the prompt
     version and model, so re-running is free and a prompt change is a new run.
 
+Providers: the Claude API (ANTHROPIC_API_KEY) or Claude in Amazon Bedrock
+(AWS_BEARER_TOKEN_BEDROCK or normal AWS credentials, plus AWS_REGION). Set
+SUNOASR_LLM_PROVIDER=anthropic|bedrock to force one. Model names stay in
+first-party form ("claude-opus-5-5") everywhere -- cache keys included -- and
+get the "anthropic." prefix only when the request goes to Bedrock.
+
 Cost control: `estimate_cost` counts tokens on sample chunks before you run
 anything; `annotate` takes `max_chunks` so you can start with a sample.
 """
@@ -22,6 +28,7 @@ from __future__ import annotations
 
 import hashlib
 import json
+import os
 import threading
 from concurrent.futures import ThreadPoolExecutor, as_completed
 from pathlib import Path
@@ -140,25 +147,51 @@ def validate(chunk: list[dict], terms: list[dict]) -> tuple[list[dict], int]:
     return kept, rejected
 
 
+def provider() -> str:
+    p = os.environ.get("SUNOASR_LLM_PROVIDER", "").lower()
+    if p in ("anthropic", "bedrock"):
+        return p
+    if os.environ.get("ANTHROPIC_API_KEY"):
+        return "anthropic"
+    if os.environ.get("AWS_BEARER_TOKEN_BEDROCK") or os.environ.get("AWS_ACCESS_KEY_ID"):
+        return "bedrock"
+    raise RuntimeError("No Claude credentials: set ANTHROPIC_API_KEY, or "
+                       "AWS_BEARER_TOKEN_BEDROCK + AWS_REGION for Bedrock.")
+
+
+def wire_model(model: str) -> str:
+    """Model id as the provider expects it (Bedrock adds an `anthropic.` prefix)."""
+    if provider() == "bedrock" and not model.startswith("anthropic."):
+        return f"anthropic.{model}"
+    return model
+
+
 def _client():
     import anthropic
+    if provider() == "bedrock":
+        # Claude in Amazon Bedrock (bedrock-mantle, Messages API). Credentials:
+        # AWS_BEARER_TOKEN_BEDROCK first, then the normal AWS credential chain.
+        return anthropic.AnthropicBedrockMantle(aws_region=os.environ.get("AWS_REGION"))
     return anthropic.Anthropic()
 
 
 def _request(client, chunk: list[dict], model: str):
-    # Server-side fallback: if a safety classifier declines (unlikely for
-    # clinical text, but possible), the API retries on a fallback model
-    # inside the same call instead of returning nothing.
-    return client.beta.messages.create(
-        model=model,
+    kw = dict(
+        model=wire_model(model),
         max_tokens=16000,
-        betas=["server-side-fallback-2026-07-01"],
-        fallbacks="default",
         system=[{"type": "text", "text": SYSTEM, "cache_control": {"type": "ephemeral"}}],
         output_config={"effort": "low",
                        "format": {"type": "json_schema", "schema": SCHEMA}},
         messages=[{"role": "user", "content": render(chunk)}],
     )
+    if provider() == "bedrock":
+        # Server-side fallback isn't offered on Bedrock; a refusal is recorded
+        # as status "refusal" (rare for clinical text).
+        return client.messages.create(**kw)
+    # Claude API: if a safety classifier declines, the API retries on a
+    # fallback model inside the same call instead of returning nothing.
+    return client.beta.messages.create(
+        betas=["server-side-fallback-2026-07-01"], fallbacks="default", **kw)
 
 
 def annotate_chunk(client, chunk: list[dict], model: str) -> dict:
@@ -179,24 +212,29 @@ def annotate_chunk(client, chunk: list[dict], model: str) -> dict:
 def estimate_cost(chunks: list[list[dict]], model: str = DEFAULT_MODEL,
                   n_sample: int = 5, output_ratio: float = 0.35) -> dict:
     """Count input tokens on a few chunks, extrapolate. Output tokens are a
-    guess (`output_ratio` x input); check real usage after a small run."""
-    import anthropic
+    guess (`output_ratio` x input); check real usage after a small run.
+    Prices are Claude API list prices; Bedrock pricing may differ."""
     client = _client()
     step = max(1, len(chunks) // n_sample)
     sample = chunks[::step][:n_sample]
     toks = []
     for c in sample:
-        r = client.messages.count_tokens(
-            model=model, system=SYSTEM,
-            messages=[{"role": "user", "content": render(c)}])
-        toks.append(r.input_tokens)
+        try:
+            r = client.messages.count_tokens(
+                model=wire_model(model), system=SYSTEM,
+                messages=[{"role": "user", "content": render(c)}])
+            toks.append(r.input_tokens)
+        except Exception as e:      # token counting may not be offered on every provider
+            print(f"count_tokens unavailable ({type(e).__name__}); estimating ~3.5 chars/token")
+            toks.append((len(SYSTEM) + len(render(c))) / 3.5)
     per = sum(toks) / len(toks)
     pin, pout = PRICES.get(model, (float("nan"), float("nan")))
     tin = per * len(chunks)
     tout = tin * output_ratio
     return {"chunks": len(chunks), "input_tokens_per_chunk": round(per),
             "est_input_tokens": int(tin), "est_output_tokens": int(tout),
-            "est_usd": round(tin / 1e6 * pin + tout / 1e6 * pout, 2), "model": model}
+            "est_usd": round(tin / 1e6 * pin + tout / 1e6 * pout, 2), "model": model,
+            "provider": provider()}
 
 
 def annotate(chunks: list[list[dict]], out_path: Path, model: str = DEFAULT_MODEL,
