@@ -69,6 +69,10 @@ STOP_MENTIONS = {
     "mum", "mom", "dad", "work", "home", "house", "help", "hi", "hello", "um",
     "uh", "mm", "hmm", "sure", "great", "thanks", "thank you", "please",
     "normal", "problem", "problems", "issue", "issues", "history", "family",
+    # false positives found in the Claude-vs-scispaCy disagreement review:
+    # filler ("mmm" -> myelofibrosis), everyday words, and generic umbrella words
+    "mmm", "mhm", "water", "exposure", "medication", "medications", "pharmacy",
+    "test", "tests", "investigation", "investigations",
 }
 
 # Category weights for clip selection (sunoasr.eda.analysis.select_clips):
