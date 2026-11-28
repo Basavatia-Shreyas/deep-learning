@@ -1,0 +1,16 @@
+{
+  "base_manifest": "data/processed/manifest.jsonl",
+  "base_splits": "data/processed/splits_holdout_primock57.json",
+  "fragments": [
+    "data/interim/external/kaggle_medspeech.jsonl",
+    "data/interim/external/multimed_en.jsonl",
+    "data/interim/external/syn_med.jsonl"
+  ],
+  "train_hours_by_corpus": {
+    "fareez": 29.03,
+    "kaggle_medspeech": 7.77,
+    "multimed_en": 7.58,
+    "syn_med": 6.84
+  },
+  "n_external_utts": 12400
+}
