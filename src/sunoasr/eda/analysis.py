@@ -21,7 +21,7 @@ from pathlib import Path
 import pandas as pd
 
 from ..normalize import normalize_for_scoring
-from .categories import CATEGORIES, SELECTION_WEIGHTS
+from .categories import CATEGORIES, SELECTION_WEIGHTS, STOP_MENTIONS
 
 
 # --------------------------------------------------------------------------
@@ -65,7 +65,9 @@ def scispacy_terms(tags_path: Path, utts: pd.DataFrame, id_col: str = "uid",
             continue
         rec = json.loads(l)
         for s in rec["spans"]:
-            if s["score"] >= min_score:
+            # STOP_MENTIONS is applied here too, so editing it takes effect
+            # without re-running the tagger.
+            if s["score"] >= min_score and s["text"].lower().strip() not in STOP_MENTIONS:
                 rows.append({"uid": rec["uid"], "text": s["text"], "category": s["category"],
                              "canonical": s["name"].lower(), "cui": s["cui"],
                              "start": s["start"], "end": s["end"], "source": "scispacy"})
