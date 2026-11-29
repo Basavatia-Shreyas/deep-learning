@@ -17,7 +17,7 @@ The five categories
     medication   drug names, scored atomically (see normalize.atomize)
     dosage       numbers and units
     negation     no / not / denies / without ...
-    laterality   left / right / bilateral
+    laterality   left / right (only when naming a side) / bilateral
     temporal     days / weeks / ago / daily / bid ...
 
 Error rate for a category = (substitutions + deletions on reference tokens of
@@ -61,6 +61,57 @@ LATERALITY_CUES = {
     "lefthand", "righthand", "proximal", "distal", "medial", "lateral",
     "ipsilateral", "contralateral",
 }
+# 'left' / 'right' are laterality only when they name a side. In
+# conversation 'right' is mostly a discourse marker ("right, okay", "is that
+# right", "all right", "right now") and 'left' is often a verb ("I left
+# work"). Counting those made the laterality rate measure transcription style:
+# on PriMock57, 126 of the 129 utterances where a fine-tuned model "lost" a
+# laterality word lost a "right", and the ones inspected were all discourse
+# markers written as "alright". The other cues are unambiguous.
+SIDE_WORDS = {"left", "right"}
+SIDE_CONTEXT_AFTER = {
+    "side", "sided", "hand", "hands", "handed", "arm", "arms", "forearm", "leg", "legs",
+    "foot", "feet", "heel", "toe", "toes", "big", "knee", "knees", "hip", "hips",
+    "thigh", "calf", "shin", "ankle", "ankles", "ear", "ears", "eye", "eyes",
+    "eyelid", "nostril", "cheek", "jaw", "temple", "shoulder", "shoulders",
+    "elbow", "elbows", "wrist", "wrists", "finger", "fingers", "thumb", "palm",
+    "chest", "breast", "breasts", "lung", "lungs", "rib", "ribs", "kidney",
+    "kidneys", "flank", "groin", "buttock", "testicle", "ovary", "tonsil",
+    "upper", "lower", "iliac", "lobe", "ventricle", "atrium", "abdomen",
+    "quadrant", "back", "neck", "head", "face", "lateral", "medial",
+}
+SIDE_CONTEXT_BEFORE = {"the", "your", "my", "his", "her", "their", "its"}
+
+
+def laterality_flags(tokens: Sequence[str]) -> list[bool]:
+    """Which tokens are laterality, using one token of context for left/right:
+    a body part or 'side' after it ("left knee", "right upper quadrant"), a
+    determiner before it ("on the right", "your left"), or the other side word
+    next to it ("left and right")."""
+    n = len(tokens)
+    flags = []
+    for i, t in enumerate(tokens):
+        if t not in LATERALITY_CUES:
+            flags.append(False)
+            continue
+        if t not in SIDE_WORDS:
+            flags.append(True)
+            continue
+        nxt = tokens[i + 1] if i + 1 < n else ""
+        nxt2 = tokens[i + 2] if i + 2 < n else ""
+        prv = tokens[i - 1] if i > 0 else ""
+        prv2 = tokens[i - 2] if i > 1 else ""
+        flags.append(nxt in SIDE_CONTEXT_AFTER or prv in SIDE_CONTEXT_BEFORE
+                     or (nxt in ("and", "or") and nxt2 in SIDE_WORDS)
+                     or (prv in ("and", "or") and prv2 in SIDE_WORDS))
+    return flags
+
+
+# Categories whose membership depends on neighbouring tokens.
+CONTEXT_CATEGORIES: dict[str, Callable[[Sequence[str]], list[bool]]] = {
+    "laterality": laterality_flags,
+}
+
 TEMPORAL_CUES = {
     "second", "seconds", "minute", "minutes", "hour", "hours", "day", "days",
     "week", "weeks", "month", "months", "year", "years", "yesterday", "today",
@@ -215,20 +266,32 @@ def combine(counts: Iterable[ErrorCounts]) -> ErrorCounts:
 
 
 def count_all(ref: Sequence[str], hyp: Sequence[str],
-              predicate: Callable[[str], bool] | None = None) -> ErrorCounts:
+              predicate: Callable[[str], bool] | None = None, *,
+              ref_flags: Sequence[bool] | None = None,
+              hyp_flags: Sequence[bool] | None = None) -> ErrorCounts:
     """Count errors, optionally restricted to reference tokens matching `predicate`.
 
     With a predicate, an insertion counts only if the INSERTED token matches --
-    that is how a hallucinated drug name gets caught.
+    that is how a hallucinated drug name gets caught. `ref_flags`/`hyp_flags`
+    (one bool per token) replace the predicate for context-dependent
+    categories such as laterality.
     """
     ops = align(ref, hyp)
     c = ErrorCounts()
+    flagged = ref_flags is not None and hyp_flags is not None
+
+    def in_ref(op):
+        return ref_flags[op.ref_i] if flagged else predicate(op.ref_tok or "")
+
+    def in_hyp(op):
+        return hyp_flags[op.hyp_i] if flagged else predicate(op.hyp_tok or "")
+
     for op in ops:
         if op.kind == "ins":
-            if predicate is None or predicate(op.hyp_tok or ""):
+            if (predicate is None and not flagged) or in_hyp(op):
                 c.ins += 1
             continue
-        if predicate is not None and not predicate(op.ref_tok or ""):
+        if (predicate is not None or flagged) and not in_ref(op):
             continue
         c.ref_n += 1
         if op.kind == "equal":
@@ -272,7 +335,11 @@ def score_utterance(
     cats["medication"] = is_med
 
     per_cat = {name: count_all(ref_tokens, hyp_tokens, pred)
-               for name, pred in cats.items()}
+               for name, pred in cats.items() if name not in CONTEXT_CATEGORIES}
+    for name, flags_fn in CONTEXT_CATEGORIES.items():
+        per_cat[name] = count_all(ref_tokens, hyp_tokens,
+                                  ref_flags=flags_fn(ref_tokens),
+                                  hyp_flags=flags_fn(hyp_tokens))
 
     cat_atoms = {c.replace(" ", ATOM_SEP) for c in catalog}
     ref_set, hyp_set = set(ref_tokens), set(hyp_tokens)

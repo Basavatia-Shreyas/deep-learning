@@ -168,3 +168,22 @@ def test_error_table_lists_confusions():
 def test_stat_category_helper():
     s = [_scored("u1", "e1", "100 mg daily", "10 mg daily")]
     assert stat_category("dosage")(s) == 0.5
+
+
+def test_laterality_needs_side_context():
+    from sunoasr.metrics import laterality_flags
+    toks = "right ok is that right my right knee on the left left and right i left work bilateral".split()
+    flagged = [t for t, f in zip(toks, laterality_flags(toks)) if f]
+    # discourse 'right', 'is that right', and the verb 'left' are not laterality
+    assert flagged == ["right", "left", "left", "right", "bilateral"]
+
+
+def test_discourse_right_not_charged_as_laterality():
+    from sunoasr.metrics import score_utterance
+    s = score_utterance("u", "e", "right ok so your left knee".split(),
+                        "alright ok so your left knee".split())
+    assert s.per_category["laterality"].ref_n == 1        # only 'left knee'
+    assert s.per_category["laterality"].errors == 0
+    s = score_utterance("u", "e", "pain in the right knee".split(),
+                        "pain in the left knee".split())
+    assert s.per_category["laterality"].sub == 1          # real side swap still caught

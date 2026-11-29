@@ -81,6 +81,28 @@ _DRUG_SPELLING = {
     "acetominophen": "acetaminophen", "ibuprofin": "ibuprofen",
 }
 
+# Spelling conventions for the SAME spoken words. Transcribers disagree on
+# these ('alright' / 'all right', 'okay' / 'ok' / 'o k'), so without folding
+# them a model is charged for matching one corpus's house style and not
+# another's. Applied to reference and hypothesis alike.
+_CONVENTION_BIGRAMS = {("all", "right"): "alright", ("o", "k"): "ok"}
+_CONVENTION_WORDS = {"okay": "ok", "okey": "ok", "allright": "alright"}
+
+
+def _fold_conventions(tokens: list[str]) -> list[str]:
+    out: list[str] = []
+    i = 0
+    while i < len(tokens):
+        pair = tuple(tokens[i:i + 2])
+        if pair in _CONVENTION_BIGRAMS:
+            out.append(_CONVENTION_BIGRAMS[pair])
+            i += 2
+            continue
+        out.append(_CONVENTION_WORDS.get(tokens[i], tokens[i]))
+        i += 1
+    return out
+
+
 _PUNCT_KEEP = re.compile(r"[^\w\s%./]")   # drop punctuation; keep % . / only
 _MULTISPACE = re.compile(r"\s+")
 _ANNOTATIONS = ("inaudible", "unintelligible", "crosstalk", "cross talk",
@@ -274,6 +296,7 @@ def normalize_for_scoring(
     if map_units:
         tokens = [_UNIT_MAP.get(t, t) for t in tokens]
     tokens = [_DRUG_SPELLING.get(t, t) for t in tokens]
+    tokens = _fold_conventions(tokens)
     # Split digit-unit fusions: '10mg' -> '10 mg'
     split: list[str] = []
     for t in tokens:

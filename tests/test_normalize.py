@@ -78,3 +78,11 @@ def test_idempotent():
 def test_reference_drug_misspellings_fold_to_lexicon_spelling():
     assert normalize_for_scoring("Paracetemol and lisonopril") == "paracetamol and lisinopril"
     assert normalize_for_scoring("amoxycillin") == "amoxicillin"
+
+
+def test_spelling_conventions_folded():
+    from sunoasr.normalize import normalize_for_scoring as n
+    assert n("All right, okay.") == n("Alright OK") == "alright ok"
+    assert n("o k all right") == "ok alright"
+    # 'right' on its own is untouched (it may be laterality)
+    assert n("my right knee") == "my right knee"
