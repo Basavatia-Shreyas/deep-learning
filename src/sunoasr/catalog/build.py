@@ -64,30 +64,66 @@ class ConfusableIndex:
     exactly the pairs that matter ('metoprolol'/'metolazone',
     'clonazepam'/'clonidine') at a fraction of the complexity.
 
-    O(n^2) over the lexicon at build time.  171 entries: instant.  30k RxNorm
-    entries: ~30s and 3.6GB if you keep the full matrix, so `top_k` is applied
-    during construction, not after.
+    O(n^2) over the lexicon at build time. Pure Python is fine for the 188-name
+    seed list but takes ~10 min for the 7.5k-name RxNorm list, so when
+    rapidfuzz is installed the same similarity is computed in C, in row
+    chunks (seconds, bounded memory). Both paths give identical neighbours:
+    highest similarity first, ties broken by name, descending.
     """
 
     def __init__(self, entries: Sequence[DrugEntry], top_k: int = 25):
         self.entries = list(entries)
         self.top_k = top_k
         names = [e.name for e in self.entries]
+        self._by_name = {e.name: e for e in self.entries}
         self.by_class: dict[str, list[str]] = {}
         for e in self.entries:
             if e.drug_class:
                 self.by_class.setdefault(e.drug_class, []).append(e.name)
-        self.neighbours: dict[str, list[str]] = {}
+        try:
+            self.neighbours = self._neighbours_fast(names, top_k)
+        except ImportError:
+            self.neighbours = self._neighbours_slow(names, top_k)
+
+    @staticmethod
+    def _neighbours_slow(names: list[str], top_k: int) -> dict[str, list[str]]:
+        out: dict[str, list[str]] = {}
         for i, a in enumerate(names):
             scored = [(similarity(a, b), b) for j, b in enumerate(names) if i != j]
             scored.sort(reverse=True)
-            self.neighbours[a] = [b for _, b in scored[:top_k]]
+            out[a] = [b for _, b in scored[:top_k]]
+        return out
+
+    @staticmethod
+    def _neighbours_fast(names: list[str], top_k: int,
+                         chunk: int = 512) -> dict[str, list[str]]:
+        import numpy as np
+        from rapidfuzz.distance import Levenshtein
+        from rapidfuzz.process import cdist
+
+        out: dict[str, list[str]] = {}
+        n = len(names)
+        k = min(top_k, n - 1)
+        if k <= 0:
+            return {a: [] for a in names}
+        for start in range(0, n, chunk):
+            block = cdist(names[start:start + chunk], names,
+                          scorer=Levenshtein.normalized_similarity,
+                          dtype=np.float64, workers=-1)
+            for r, row in enumerate(block):
+                i = start + r
+                row[i] = -1.0                              # never your own neighbour
+                kth = np.partition(row, n - k)[n - k]      # k-th largest score
+                cand = np.nonzero(row >= kth)[0]
+                ranked = sorted(cand, key=lambda j: (row[j], names[j]), reverse=True)
+                out[names[i]] = [names[j] for j in ranked[:k]]
+        return out
 
     def confusable(self, name: str, k: int) -> list[str]:
         """k distractors: same-class first, then orthographic neighbours."""
         name = normalize_for_scoring(name)
         out: list[str] = []
-        entry = next((e for e in self.entries if e.name == name), None)
+        entry = self._by_name.get(name)
         if entry and entry.drug_class:
             out += [n for n in self.by_class.get(entry.drug_class, []) if n != name]
         for n in self.neighbours.get(name, []):

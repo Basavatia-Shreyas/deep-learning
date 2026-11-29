@@ -13,10 +13,14 @@ from typing import Iterable, Iterator
 from ..normalize import normalize_for_scoring
 
 SEED_LEXICON = Path(__file__).resolve().parents[3] / "data" / "lexicons" / "drugs_seed.txt"
-# SUNOASR_LEXICON switches every consumer (scoring, catalogs, Stage 2) to
-# another lexicon, e.g. data/lexicons/rxnorm_prescribable.tsv. Keep it the
-# same across arms of one comparison: the medication metric depends on it.
-DEFAULT_LEXICON = Path(os.environ.get("SUNOASR_LEXICON") or SEED_LEXICON)
+RXNORM_LEXICON = SEED_LEXICON.with_name("rxnorm_prescribable.tsv")
+# Default: the RxNorm prescribable list (7.5k names, built by notebook 01 /
+# sunoasr.eda.vocab, includes the seed list) when present, else the seed list.
+# SUNOASR_LEXICON overrides it for every consumer (scoring, catalogs, Stage 2).
+# Keep it the same across arms of one comparison: the medication metric
+# depends on it. Results scored before 2026-11-29 used the seed list.
+DEFAULT_LEXICON = Path(os.environ.get("SUNOASR_LEXICON")
+                       or (RXNORM_LEXICON if RXNORM_LEXICON.exists() else SEED_LEXICON))
 
 
 @dataclass(frozen=True)
