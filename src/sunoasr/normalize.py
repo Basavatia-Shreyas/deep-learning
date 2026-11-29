@@ -110,7 +110,8 @@ _ANNOTATIONS = ("inaudible", "unintelligible", "crosstalk", "cross talk",
                 "silence", "pause", "noise", "redacted", "phi", "unk",
                 "background", "overlap", "beep", "music")
 
-_FILLERS = {"uh", "um", "uhm", "umm", "uhh", "er", "erm", "mm", "mmm", "mhm", "uhhuh",
+# Not "er": lowercased "ER" (emergency room) would be deleted.
+_FILLERS = {"uh", "um", "uhm", "umm", "uhh", "erm", "mm", "mmm", "mhm", "uhhuh",
             "hm", "hmm", "ah", "eh"}
 
 
