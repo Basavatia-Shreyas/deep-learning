@@ -110,7 +110,8 @@ _ANNOTATIONS = ("inaudible", "unintelligible", "crosstalk", "cross talk",
                 "silence", "pause", "noise", "redacted", "phi", "unk",
                 "background", "overlap", "beep", "music")
 
-_FILLERS = {"uh", "um", "erm", "mm", "mhm", "uhhuh", "hmm", "ah", "eh"}
+_FILLERS = {"uh", "um", "uhm", "umm", "uhh", "er", "erm", "mm", "mmm", "mhm", "uhhuh",
+            "hm", "hmm", "ah", "eh"}
 
 
 def _spoken_hundreds(tokens: Sequence[str]) -> str | None:

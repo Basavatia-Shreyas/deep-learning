@@ -86,3 +86,9 @@ def test_spelling_conventions_folded():
     assert n("o k all right") == "ok alright"
     # 'right' on its own is untouched (it may be laterality)
     assert n("my right knee") == "my right knee"
+
+
+def test_uhm_is_a_filler():
+    from sunoasr.normalize import normalize_for_scoring as n
+    # Fareez transcribes the filler as "uhm"; it must drop like "um"
+    assert n("uhm I take uh umm aspirin", drop_fillers=True) == "i take aspirin"
