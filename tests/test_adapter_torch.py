@@ -180,6 +180,32 @@ def test_utterance_loss_shapes_and_mask():
     assert loss.ndim == 0 and torch.isfinite(loss)
 
 
+def test_utterance_loss_bf16_saturated_is_finite():
+    """bf16 attention with probabilities of exactly 0 and 1 (bf16 rounds
+    1 - eps to 1.0) must still give a finite float32 loss and gradient."""
+    attn = torch.zeros(B, T, 4)
+    attn[0, :, 1] = 1.0                       # all mass on a real entry
+    attn[1, :, 0] = 1.0                       # all mass on the sentinel
+    attn = attn.to(torch.bfloat16).requires_grad_(True)
+    targets = torch.tensor([[0., 0., 1., 0.], [0., 1., 0., 0.]])   # both wrong
+    mask = torch.ones(B, 4, dtype=torch.bool)
+    loss = bias_loss_utterance(attn, targets, mask)
+    assert loss.dtype == torch.float32
+    assert torch.isfinite(loss)
+    loss.backward()
+    assert torch.isfinite(attn.grad.float()).all()
+
+
+@pytest.mark.skipif(not torch.cuda.is_available(), reason="CUDA autocast check")
+def test_utterance_loss_runs_under_cuda_autocast():
+    attn = torch.softmax(torch.randn(B, T, 4, device="cuda"), -1)
+    targets = torch.tensor([[1., 0., 0., 0.], [0., 1., 0., 0.]], device="cuda")
+    mask = torch.ones(B, 4, dtype=torch.bool, device="cuda")
+    with torch.autocast("cuda", dtype=torch.bfloat16):
+        loss = bias_loss_utterance(attn, targets, mask)
+    assert torch.isfinite(loss)
+
+
 def test_utterance_loss_rejects_bad_shapes():
     attn = torch.rand(B, T, 4)
     with pytest.raises(ValueError, match="shape mismatch"):

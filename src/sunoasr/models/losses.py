@@ -42,6 +42,15 @@ import torch.nn.functional as F
 IGNORE = -100
 
 
+def _bce(p: torch.Tensor, t: torch.Tensor) -> torch.Tensor:
+    """Elementwise BCE on probabilities, written out by hand.
+
+    F.binary_cross_entropy is banned under CUDA autocast (it raises even for
+    float32 inputs), and the callers already clamp p into (eps, 1 - eps).
+    """
+    return -(t * torch.log(p) + (1.0 - t) * torch.log1p(-p))
+
+
 def bias_loss_utterance(
     attn: torch.Tensor,
     targets: torch.Tensor,
@@ -120,7 +129,8 @@ def bias_loss_utterance(
         if not bool(frame_mask.any(dim=-1).all()):
             raise ValueError("every frame_mask row must have >=1 valid frame")
 
-    a = attn.masked_fill(~catalog_mask[:, None, :], 0.0)
+    # float32 throughout: in bf16, 1 - 1e-6 rounds to 1.0 and log(1 - p) = -inf.
+    a = attn.float().masked_fill(~catalog_mask[:, None, :], 0.0)
     if frame_mask is not None:
         fm = frame_mask[:, :, None]
         a_for_max = a.masked_fill(~fm, 0.0)       # 0 is the floor for a probability
@@ -134,7 +144,7 @@ def bias_loss_utterance(
     real = catalog_mask.clone()
     real[:, sentinel_index] = False
     pooled = a_for_max.max(dim=1).values.clamp(eps, 1.0 - eps)        # (B, K)
-    loss = F.binary_cross_entropy(pooled, tgt, reduction="none")
+    loss = _bce(pooled, tgt)
     if pos_weight is not None:
         loss = loss * torch.where(tgt > 0.5,
                                   torch.full_like(pooled, float(pos_weight)),
@@ -146,7 +156,7 @@ def bias_loss_utterance(
     # ---- sentinel: min-pool
     if supervise_sentinel:
         s_min = a_for_min[:, :, sentinel_index].min(dim=1).values.clamp(eps, 1.0 - eps)
-        s_loss = F.binary_cross_entropy(s_min, tgt[:, sentinel_index], reduction="none")
+        s_loss = _bce(s_min, tgt[:, sentinel_index])
         num = num + s_loss.sum()
         den = den + float(B)
 
