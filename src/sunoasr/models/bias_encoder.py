@@ -91,6 +91,11 @@ class G2P:
 
     def __init__(self) -> None:
         self._g2p = None
+        # Memoized: every training step encodes up to batch x 100 catalog
+        # entries, most of them out-of-dictionary drug names that g2p_en runs
+        # through its neural model (milliseconds each). The lexicon is finite,
+        # so after the first epoch every lookup is a dict hit.
+        self._cache: dict[tuple[str, int], list[int]] = {}
         try:
             from g2p_en import G2p          # type: ignore
             self._g2p = G2p()
@@ -102,6 +107,13 @@ class G2P:
         return self._g2p is not None
 
     def __call__(self, text: str, max_len: int = 48) -> list[int]:
+        key = (text, max_len)
+        hit = self._cache.get(key)
+        if hit is None:
+            hit = self._cache[key] = self._lookup(text, max_len)
+        return list(hit)
+
+    def _lookup(self, text: str, max_len: int) -> list[int]:
         text = text.lower().strip()
         if not text:
             return [UNK]

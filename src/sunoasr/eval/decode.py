@@ -22,7 +22,8 @@ Catalog sources
 ---------------
     --catalog-source oracle     drugs in the reference + distractors (ceiling)
     --catalog-source simulated  a synthetic record, then a staleness mode
-                                (this is what E3 reports)
+                                (this is what E3 reports). One record per
+                                encounter by default (--record-scope).
     --catalog-source none       empty catalog (the floor; equals b1)
 
 ALWAYS decode b1 on the same split in the same run order. The paired bootstrap
@@ -49,7 +50,11 @@ from ..models.biased_whisper import BiasedWhisper
 ARMS = ("b1", "b2", "b4", "adapter")
 
 
-def build_catalog(utt, args, matcher, index, rng_seed: int) -> list[str]:
+_RECORD_CACHE: dict[str, list[str]] = {}
+
+
+def build_catalog(utt, args, matcher, index, rng_seed: int,
+                  encounter_text: dict[str, str] | None = None) -> list[str]:
     if args.catalog_source == "none":
         return []
     if args.catalog_source == "oracle":
@@ -62,11 +67,26 @@ def build_catalog(utt, args, matcher, index, rng_seed: int) -> list[str]:
             matcher=matcher, index=index)
         return cat
     # simulated record -> staleness mode
+    import random
+    import zlib
     enc_date = dt.date.fromisoformat(args.visit_date)
+    if args.record_scope == "encounter":
+        # One record per patient visit, built from every drug spoken anywhere in
+        # the encounter, and the SAME catalog for every utterance in it -- which
+        # is what a deployed system sees. Utterances that name no drug still get
+        # the visit's drugs, so over-correction is measured where it happens.
+        if utt.encounter_id not in _RECORD_CACHE:
+            seed = args.seed * 10_000 + zlib.crc32(utt.encounter_id.encode())
+            text = (encounter_text or {}).get(utt.encounter_id, utt.text)
+            rec = simulated_record(text, encounter_date=enc_date, matcher=matcher,
+                                   index=index, seed=seed, patient_id=utt.encounter_id)
+            _RECORD_CACHE[utt.encounter_id] = staleness_variant(
+                rec, mode=args.staleness, encounter_date=enc_date,
+                rng=random.Random(seed), max_entries=args.catalog_size)
+        return list(_RECORD_CACHE[utt.encounter_id])
     rec = simulated_record(utt.text, encounter_date=enc_date, matcher=matcher,
                            index=index, seed=rng_seed,
                            patient_id=utt.encounter_id)
-    import random
     return staleness_variant(rec, mode=args.staleness, encounter_date=enc_date,
                              rng=random.Random(rng_seed),
                              max_entries=args.catalog_size)
@@ -94,6 +114,10 @@ def main() -> None:
                     choices=["fresh", "stale", "all_history", "dropped", "empty"])
     ap.add_argument("--visit-date", default="2024-06-01",
                     help="simulated source only; anchors the record's dates")
+    ap.add_argument("--record-scope", choices=["encounter", "utterance"],
+                    default="encounter",
+                    help="simulated source only: one record per visit (realistic, "
+                         "default) or per utterance (an easier, oracle-like setting)")
     # decoding
     ap.add_argument("--num-beams", type=int, default=1)
     ap.add_argument("--max-new-tokens", type=int, default=200)
@@ -132,13 +156,20 @@ def main() -> None:
     utts = load_split(a.manifest, a.splits, a.split)
     if a.limit:
         utts = utts[:a.limit]
+    encounter_text: dict[str, str] = {}
+    if a.catalog_source == "simulated" and a.record_scope == "encounter":
+        # Built from the FULL split, before --limit, so a smoke test sees the
+        # same records as the real run.
+        for u in load_split(a.manifest, a.splits, a.split):
+            encounter_text[u.encounter_id] = encounter_text.get(u.encounter_id, "") + " " + u.text
     print(f"decoding {len(utts)} utterances, arm={a.arm}, "
           f"catalog={a.catalog_source}/{a.staleness}, size={a.catalog_size}")
 
     a.out.parent.mkdir(parents=True, exist_ok=True)
     with open(a.out, "w", encoding="utf-8") as fh:
         for i, u in enumerate(utts):
-            catalog = build_catalog(u, a, matcher, index, rng_seed=a.seed * 10_000 + i)
+            catalog = build_catalog(u, a, matcher, index, rng_seed=a.seed * 10_000 + i,
+                                    encounter_text=encounter_text)
             rec: dict = {"uid": u.uid, "encounter_id": u.encounter_id,
                          "arm": a.arm, "catalog": catalog,
                          "catalog_size": len(catalog)}

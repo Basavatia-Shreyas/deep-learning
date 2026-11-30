@@ -151,6 +151,14 @@ class CatalogSpec:
             raise ValueError("confusable_fraction must be in [0, 1]")
 
 
+def _names(matcher: DrugMatcher) -> list[str]:
+    names = getattr(matcher, "_name_list", None)
+    if names is None:
+        names = [e.name for e in matcher.entries]
+        matcher._name_list = names
+    return names
+
+
 def oracle_catalog(
     reference_text: str,
     spec: CatalogSpec,
@@ -189,10 +197,14 @@ def oracle_catalog(
     rng.shuffle(pool_conf)
     catalog += pool_conf[:n_conf]
 
-    pool_rand = [e.name for e in matcher.entries
-                 if e.name not in catalog and e.name not in banned]
-    rng.shuffle(pool_rand)
-    catalog += pool_rand[:max(0, spec.size - len(catalog))]
+    # Random fill. Sample from the lexicon instead of shuffling all of it: the
+    # RxNorm list has 7.5k names and this runs once per training example.
+    need = max(0, spec.size - len(catalog))
+    if need:
+        names = _names(matcher)
+        excl = set(catalog) | banned
+        draw = rng.sample(names, min(len(names), need + len(excl)))
+        catalog += [n for n in draw if n not in excl][:need]
 
     catalog = catalog[:spec.size]
     rng.shuffle(catalog)                      # position must not encode the answer
