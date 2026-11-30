@@ -605,6 +605,13 @@ each, and you have written down `checkpoints/stage1_lora/best/metrics.json`'s
 
 This is the novel part. Everything up to here was scaffolding.
 
+**Notebook.** `notebooks/03_stage2.ipynb` runs this phase end to end: the torch
+tests, an EDA of the drugs and simulated records the adapter sees, the step-0
+smoke test, the λ sweep and test decodes as background jobs (one queue per
+GPU), and the results table and figures. Simulated test records are built per
+encounter (`decode --record-scope encounter`), so every utterance of a visit
+gets the same catalog.
+
 ### 6.0 · Run the torch tests first
 
 Before any of this: the PyTorch code in this repository has never been executed.
