@@ -31,6 +31,13 @@ Two design decisions carry the whole module.
    in the first sweep). With a zero value, delta is nonzero only where
    attention lands on a real catalog entry, so drug-free audio is untouched.
 
+   The sentinel also gets a learned logit offset, initialised to SENTINEL_INIT.
+   Without it attention starts uniform, so the sentinel holds only 1/K of the
+   mass and every frame attends mostly to (random) real entries -- the same
+   catalog-independent-shift shortcut through the entries' values. Starting
+   "closed" (sentinel ~0.8 at K=100, ~0.95 at K=20) means the adapter has to
+   learn to open on a drug instead of learning to close everywhere else.
+
 2. ZERO-INITIALIZED OUTPUT PROJECTION
    `self.out` starts at exactly zero, so `delta = 0` and the wrapped ASR model
    reproduces its unbiased output bit for bit at step 0.  Training then departs
@@ -61,6 +68,8 @@ class CatalogCrossAttention(nn.Module):
                                 for the utterance loss and for plotting.
     """
 
+    SENTINEL_INIT = 6.0     # logit head start for "no match"; see module docstring
+
     def __init__(self, query_dim: int, bias_dim: int, out_dim: int,
                  n_heads: int = 4, dropout: float = 0.0):
         super().__init__()
@@ -74,6 +83,7 @@ class CatalogCrossAttention(nn.Module):
         self.k = nn.Linear(bias_dim, bias_dim, bias=False)
         self.v = nn.Linear(bias_dim, bias_dim, bias=False)
         self.out = nn.Linear(bias_dim, out_dim, bias=False)   # no bias: see docstring
+        self.sentinel_logit = nn.Parameter(torch.tensor(self.SENTINEL_INIT))
         self.drop = nn.Dropout(dropout)
 
         # The whole point. Do not "improve" this to xavier_uniform_.
@@ -108,6 +118,9 @@ class CatalogCrossAttention(nn.Module):
         V = torch.cat([torch.zeros_like(V[:, :, :1]), V[:, :, 1:]], dim=2)
 
         scores = (Q @ K.transpose(-2, -1)) / self.head_dim ** 0.5   # (B,h,T,K)
+        offset = torch.zeros(scores.shape[-1], dtype=scores.dtype, device=scores.device)
+        offset[0] = 1.0
+        scores = scores + self.sentinel_logit.to(scores.dtype) * offset
         # Mask BEFORE softmax. Masking after renormalizes nothing and silently
         # trains the model to attend to padding slots.
         scores = scores.masked_fill(~catalog_mask[:, None, None, :], float("-inf"))

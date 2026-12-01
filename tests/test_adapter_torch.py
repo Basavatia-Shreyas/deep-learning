@@ -127,6 +127,15 @@ def test_sentinel_only_gives_zero_delta_even_after_training():
     assert xattn.out.bias is None
 
 
+def test_sentinel_starts_with_most_attention():
+    """At init the adapter should look at "no match", not spread over random drugs."""
+    xattn = CatalogCrossAttention(query_dim=Dq, bias_dim=Db, out_dim=Do, n_heads=H)
+    enc = BiasEncoder(d_bias=Db, use_phonemes=True)
+    ctx = enc([[f"drug{i}" for i in range(20)]])
+    _, _, attn = xattn(torch.randn(1, T, Dq), ctx.emb, ctx.mask)
+    assert attn[0, :, 0].min().item() > 0.8
+
+
 def test_attention_normalizes_and_masks(xattn, ctx):
     emb, mask = ctx
     _, _, attn = xattn(torch.randn(B, T, Dq), emb, mask)
