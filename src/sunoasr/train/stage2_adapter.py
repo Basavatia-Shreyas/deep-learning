@@ -89,6 +89,9 @@ def evaluate(model, loader, device, amp_dtype, lam, supervise_sentinel):
     model.eval()
     tot_asr = tot_bias = tot_sent = 0.0
     ntok = nb = 0
+    # Clip-level picks: a clip "picks" when, on some valid frame, less than
+    # half the attention is on the sentinel (the same min-pool the loss uses).
+    n_pos = n_neg = hit = correct = false_pick = 0
     for batch in loader:
         batch = batch.to(device)
         with torch.autocast(device_type=device.type, dtype=amp_dtype,
@@ -105,10 +108,29 @@ def evaluate(model, loader, device, amp_dtype, lam, supervise_sentinel):
         tot_bias += m["bias"]
         tot_sent += m["sentinel"]
         nb += 1
+        attn = model.last_attn.float()                                   # (B, T, K)
+        fm = batch.frame_mask
+        s_min = attn[:, :, 0].masked_fill(~fm, 1.0).min(dim=1).values    # (B,)
+        picked = s_min < 0.5
+        real = attn.masked_fill(~fm[:, :, None], 0.0).max(dim=1).values  # (B, K)
+        real[:, 0] = -1.0
+        real = real.masked_fill(~batch.catalog_mask, -1.0)
+        top = real.argmax(dim=1)
+        top_ok = batch.targets.gather(1, top[:, None]).squeeze(1) > 0.5
+        pos = batch.targets[:, 0] < 0.5          # a spoken drug is on the list
+        n_pos += int(pos.sum()); n_neg += int((~pos).sum())
+        hit += int((picked & pos).sum())
+        correct += int((picked & pos & top_ok).sum())
+        false_pick += int((picked & ~pos).sum())
     model.train()
     return {"val_asr": tot_asr / max(ntok, 1),
             "val_bias": tot_bias / max(nb, 1),
-            "val_sentinel": tot_sent / max(nb, 1)}
+            "val_sentinel": tot_sent / max(nb, 1),
+            # of clips whose list holds a spoken drug: share where it picked, and picked right
+            "val_hit": hit / max(n_pos, 1), "val_hit_correct": correct / max(n_pos, 1),
+            # of clips whose list holds NO spoken drug: share where it picked anyway
+            "val_false_pick": false_pick / max(n_neg, 1),
+            "val_n_pos": n_pos, "val_n_neg": n_neg}
 
 
 def main() -> None:
@@ -302,13 +324,21 @@ def main() -> None:
 
         # ---- Check 2: diagnose the sentinel before trusting the numbers.
         s = val["val_sentinel"]
-        if s > 0.98:
-            print("  WARNING sentinel ~1.0: the adapter is ignoring the "
-                  "catalog. Raise --lam or make catalogs easier.")
+        # The mean sentinel is ~1 on a drug-sparse val set even when the adapter
+        # works, so judge "ignoring the catalog" by the hit rate instead.
+        if epoch >= 1 and val["val_hit"] < 0.05:
+            print("  WARNING the adapter almost never picks a list entry, even when the "
+                  "spoken drug is on the list (val_hit < 5%). Raise --lam.")
         elif s < 0.02:
             print("  WARNING sentinel ~0.0: the adapter is forcing a match on "
                   "every frame. Lower --lam or raise --p-negative; expect a "
                   "bad over-correction rate.")
+
+        # ---- Check 3: the adapter must not make transcription worse overall.
+        rise = val["val_asr"] - zero["val_asr"]
+        if rise > 0.005:
+            print(f"  WARNING val_asr rose {rise:.4f} above step 0 ({zero['val_asr']:.4f}): the "
+                  "adapter is hurting transcription. Lower --lr or --lam.")
 
         score = val["val_asr"] + a.lam * val["val_bias"]
         if score < best:
