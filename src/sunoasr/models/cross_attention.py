@@ -21,6 +21,16 @@ Two design decisions carry the whole module.
    weight on the sentinel is also directly readable as a confidence signal, and
    it is what the bias loss supervises on negative catalogs.
 
+   The sentinel's VALUE is fixed at zero, and the output projection has no
+   bias. Attending to "nothing here" must contribute nothing. With a learned
+   sentinel value (or an output bias), frames that attend to the sentinel --
+   ~99% of all frames -- receive the same learned shift W_o v_sentinel + b_o.
+   That is a catalog-independent offset on every encoder state: an extra
+   fine-tune of the frozen backbone, trained on the Stage-2 mix. It ignores the
+   medication list and it overfit (val ASR loss rose from the Stage-1 baseline
+   in the first sweep). With a zero value, delta is nonzero only where
+   attention lands on a real catalog entry, so drug-free audio is untouched.
+
 2. ZERO-INITIALIZED OUTPUT PROJECTION
    `self.out` starts at exactly zero, so `delta = 0` and the wrapped ASR model
    reproduces its unbiased output bit for bit at step 0.  Training then departs
@@ -63,12 +73,11 @@ class CatalogCrossAttention(nn.Module):
         self.q = nn.Linear(query_dim, bias_dim, bias=False)
         self.k = nn.Linear(bias_dim, bias_dim, bias=False)
         self.v = nn.Linear(bias_dim, bias_dim, bias=False)
-        self.out = nn.Linear(bias_dim, out_dim)
+        self.out = nn.Linear(bias_dim, out_dim, bias=False)   # no bias: see docstring
         self.drop = nn.Dropout(dropout)
 
         # The whole point. Do not "improve" this to xavier_uniform_.
         nn.init.zeros_(self.out.weight)
-        nn.init.zeros_(self.out.bias)
 
     def forward(self, query: torch.Tensor, catalog_emb: torch.Tensor,
                 catalog_mask: torch.Tensor):
@@ -95,6 +104,8 @@ class CatalogCrossAttention(nn.Module):
         Q = self.q(query).view(B, T, self.h, self.head_dim).transpose(1, 2)
         K = self.k(catalog_emb).view(B, -1, self.h, self.head_dim).transpose(1, 2)
         V = self.v(catalog_emb).view(B, -1, self.h, self.head_dim).transpose(1, 2)
+        # Sentinel (index 0) carries a zero value: "no match" adds nothing.
+        V = torch.cat([torch.zeros_like(V[:, :, :1]), V[:, :, 1:]], dim=2)
 
         scores = (Q @ K.transpose(-2, -1)) / self.head_dim ** 0.5   # (B,h,T,K)
         # Mask BEFORE softmax. Masking after renormalizes nothing and silently
@@ -114,5 +125,4 @@ class CatalogCrossAttention(nn.Module):
     @torch.no_grad()
     def is_identity(self, tol: float = 0.0) -> bool:
         """True while the adapter is still an exact no-op. Assert this at step 0."""
-        return bool(self.out.weight.abs().max() <= tol
-                    and self.out.bias.abs().max() <= tol)
+        return bool(self.out.weight.abs().max() <= tol)

@@ -310,6 +310,12 @@ def main() -> None:
                   "every frame. Lower --lam or raise --p-negative; expect a "
                   "bad over-correction rate.")
 
+        # ---- Check 3: the adapter must not make transcription worse overall.
+        rise = val["val_asr"] - zero["val_asr"]
+        if rise > 0.005:
+            print(f"  WARNING val_asr rose {rise:.4f} above step 0 ({zero['val_asr']:.4f}): the "
+                  "adapter is hurting transcription. Lower --lr or --lam.")
+
         score = val["val_asr"] + a.lam * val["val_bias"]
         if score < best:
             best = score

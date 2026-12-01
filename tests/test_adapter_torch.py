@@ -113,6 +113,20 @@ def test_zero_init_is_exact_noop(xattn, ctx):
     assert scores.shape == attn.shape == (B, T, 5)
 
 
+def test_sentinel_only_gives_zero_delta_even_after_training():
+    """Attending to "no match" must add nothing, however the weights moved.
+    An empty catalog leaves only the sentinel, so all attention lands there."""
+    xattn = CatalogCrossAttention(query_dim=Dq, bias_dim=Db, out_dim=Do, n_heads=H)
+    for prm in xattn.parameters():
+        nn.init.normal_(prm, std=0.5)                  # far from the no-op init
+    enc = BiasEncoder(d_bias=Db, use_phonemes=True)
+    ctx = enc([[], []])
+    delta, _, attn = xattn(torch.randn(2, T, Dq), ctx.emb, ctx.mask)
+    assert torch.allclose(attn[:, :, 0], torch.ones(2, T))
+    assert delta.abs().max().item() == 0.0
+    assert xattn.out.bias is None
+
+
 def test_attention_normalizes_and_masks(xattn, ctx):
     emb, mask = ctx
     _, _, attn = xattn(torch.randn(B, T, Dq), emb, mask)

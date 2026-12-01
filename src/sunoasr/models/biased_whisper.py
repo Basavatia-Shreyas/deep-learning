@@ -197,6 +197,11 @@ class BiasedWhisper(nn.Module):
                            "inject_layer": self.inject_layer}}
 
     def load_adapter_state_dict(self, sd: dict) -> "BiasedWhisper":
+        if "out.bias" in sd["injector"]:
+            raise ValueError(
+                "this adapter was trained before the zero-value sentinel fix (it has an "
+                "output bias, so it shifted every frame regardless of the catalog). "
+                "Retrain it with the current code.")
         self.bias_encoder.load_state_dict(sd["bias_encoder"])
         self.injector.load_state_dict(sd["injector"])
         return self
