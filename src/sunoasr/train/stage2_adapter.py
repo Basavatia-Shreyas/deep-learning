@@ -154,6 +154,14 @@ def main() -> None:
     ap.add_argument("--pos-weight", type=float, default=None)
     # catalog sampling
     ap.add_argument("--p-negative", type=float, default=0.3)
+    ap.add_argument("--lexicon", type=Path, default=None,
+                    help="multi-category term lexicon (sunoasr.catalog.terms). "
+                         "Unset = the drug-only RxNorm pipeline, unchanged.")
+    ap.add_argument("--catalog-categories", default=None,
+                    help="with --lexicon: comma-separated categories a list may "
+                         "contain (default medication,condition,procedure,test)")
+    ap.add_argument("--no-aliases", action="store_true",
+                    help="with --lexicon: do not add alias names to the lists")
     ap.add_argument("--confusable-fraction", type=float, default=0.5)
     # optimization
     ap.add_argument("--drug-oversample", type=float, default=1.0,
@@ -199,19 +207,36 @@ def main() -> None:
     model.to(device)
     amp_dtype = torch.bfloat16 if a.bf16 else (torch.float16 if a.fp16 else None)
 
-    matcher = DrugMatcher(default_lexicon())
-    index = ConfusableIndex(matcher.entries)
-    sampler = CatalogSampler(
-        SamplerConfig(p_negative=a.p_negative,
-                      confusable_fraction=a.confusable_fraction,
-                      seed=a.seed), matcher, index)
+    if a.lexicon is None:
+        matcher = DrugMatcher(default_lexicon())
+        index = ConfusableIndex(matcher.entries)
+        sampler = CatalogSampler(
+            SamplerConfig(p_negative=a.p_negative,
+                          confusable_fraction=a.confusable_fraction,
+                          seed=a.seed), matcher, index)
+        list_categories = ("medication",)
+    else:
+        from ..catalog.lexicon import load_lexicon
+        from ..catalog.term_catalog import (TermCatalogSampler, TermIndex,
+                                            TermSamplerConfig, parse_categories)
+        list_categories = parse_categories(a.catalog_categories)
+        index = TermIndex(load_lexicon(a.lexicon), list_categories)
+        matcher = index.matcher()        # list-able terms only: what targets are made of
+        sampler = TermCatalogSampler(
+            TermSamplerConfig(p_negative=a.p_negative,
+                              confusable_fraction=a.confusable_fraction,
+                              aliases=not a.no_aliases, seed=a.seed), matcher, index)
+        print(f"term lists: {len(index.entries)} entries in {list_categories}, "
+              f"aliases={'off' if a.no_aliases else 'on'}")
 
     train_utts = load_split(a.manifest, a.splits, "train")
     val_utts = load_split(a.manifest, a.splits, "val")
     if a.limit_train:
         train_utts = train_utts[:a.limit_train]
 
-    phrases = matcher.phrases()
+    # Atomized reference text is metadata only (not used by the loss); with a
+    # term lexicon its thousands of phrases would just slow the data loader.
+    phrases = matcher.phrases() if a.lexicon is None else []
     ds_tr = ClinicalASRDataset(train_utts, processor, sampler=sampler,
                                drug_phrases=phrases)
     ds_va = ClinicalASRDataset(val_utts, processor, sampler=sampler,
@@ -251,7 +276,10 @@ def main() -> None:
             "seed": a.seed, "params": counts, "asr_budget": a.asr_budget,
             "g2p_available": model.bias_encoder.g2p.available,
             "n_train": len(ds_tr), "n_val": len(ds_va),
-            "drug_oversample": a.drug_oversample, "n_train_drug_clips": n_drug}
+            "drug_oversample": a.drug_oversample, "n_train_drug_clips": n_drug,
+            "lexicon": str(a.lexicon) if a.lexicon else None,
+            "catalog_categories": list(list_categories),
+            "aliases": a.lexicon is not None and not a.no_aliases}
     (a.out / "config.json").write_text(json.dumps(meta, indent=2))
     print(json.dumps(meta, indent=2))
     if not model.bias_encoder.g2p.available:

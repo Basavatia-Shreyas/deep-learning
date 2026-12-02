@@ -25,9 +25,17 @@ DEFAULT_LEXICON = Path(os.environ.get("SUNOASR_LEXICON")
 
 @dataclass(frozen=True)
 class DrugEntry:
+    """One lexicon entry. Despite the name it can be any medical term: the
+    optional `category` and `group` columns let the same matcher, confusable
+    index and sampler serve a multi-category term lexicon
+    (`sunoasr.catalog.terms`). Three-column drug lexicons load exactly as
+    before (category "medication", no alias group).
+    """
     name: str            # Level-1 normalized
-    rxcui: str | None
+    rxcui: str | None    # concept id (RxCUI for drugs, UMLS CUI for terms)
     drug_class: str | None
+    category: str = "medication"
+    group: str | None = None   # alias group: entries sharing it name the same concept
 
     @property
     def n_words(self) -> int:
@@ -53,10 +61,10 @@ def load_lexicon(path: str | Path = DEFAULT_LEXICON) -> list[DrugEntry]:
             if not name or name in seen:
                 continue
             seen.add(name)
+            col = lambda k: parts[k].strip() if len(parts) > k and parts[k].strip() else None
             entries.append(DrugEntry(
-                name=name,
-                rxcui=parts[1].strip() if len(parts) > 1 and parts[1].strip() else None,
-                drug_class=parts[2].strip() if len(parts) > 2 and parts[2].strip() else None,
+                name=name, rxcui=col(1), drug_class=col(2),
+                category=col(3) or "medication", group=col(4),
             ))
     if not entries:
         raise ValueError(f"lexicon at {path} produced no entries")

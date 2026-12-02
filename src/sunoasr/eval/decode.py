@@ -108,6 +108,13 @@ def main() -> None:
                     default="oracle")
     ap.add_argument("--catalog-size", type=int, default=20)
     ap.add_argument("--confusable-fraction", type=float, default=0.5)
+    ap.add_argument("--lexicon", type=Path, default=None,
+                    help="multi-category term lexicon (sunoasr.catalog.terms); "
+                         "unset = the drug-only lists, unchanged")
+    ap.add_argument("--catalog-categories", default=None,
+                    help="with --lexicon: categories a list may contain")
+    ap.add_argument("--no-aliases", action="store_true",
+                    help="with --lexicon: no alias names in the lists")
     ap.add_argument("--absent-drug", action="store_true",
                     help="oracle source, truth removed: the absent-drug subset")
     ap.add_argument("--staleness", default="fresh",
@@ -151,8 +158,16 @@ def main() -> None:
     else:
         base.eval().to(device)
 
-    matcher = DrugMatcher(default_lexicon())
-    index = ConfusableIndex(matcher.entries)
+    if a.lexicon is None:
+        matcher = DrugMatcher(default_lexicon())
+        index = ConfusableIndex(matcher.entries)
+        make_catalog = build_catalog
+    else:
+        from ..catalog.lexicon import load_lexicon
+        from ..catalog.term_catalog import TermIndex, build_term_catalog, parse_categories
+        index = TermIndex(load_lexicon(a.lexicon), parse_categories(a.catalog_categories))
+        matcher = index.matcher()
+        make_catalog = build_term_catalog
     utts = load_split(a.manifest, a.splits, a.split)
     if a.limit:
         utts = utts[:a.limit]
@@ -172,7 +187,7 @@ def main() -> None:
     part = a.out.with_name(a.out.name + ".part")
     with open(part, "w", encoding="utf-8") as fh:
         for i, u in enumerate(utts):
-            catalog = build_catalog(u, a, matcher, index, rng_seed=a.seed * 10_000 + i,
+            catalog = make_catalog(u, a, matcher, index, rng_seed=a.seed * 10_000 + i,
                                     encounter_text=encounter_text)
             rec: dict = {"uid": u.uid, "encounter_id": u.encounter_id,
                          "arm": a.arm, "catalog": catalog,
