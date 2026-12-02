@@ -48,7 +48,6 @@ from __future__ import annotations
 
 import argparse
 import json
-import math
 import time
 from pathlib import Path
 
@@ -171,6 +170,11 @@ def main() -> None:
     ap.add_argument("--fp16", action="store_true")
     ap.add_argument("--bf16", action="store_true")
     ap.add_argument("--limit-train", type=int, default=None)
+    ap.add_argument("--asr-budget", type=float, default=0.005,
+                    help="model selection: among epochs whose val_asr is at most "
+                         "this far above step 0, keep the one that finds the "
+                         "spoken drug most often (val_hit_correct - "
+                         "val_false_pick); ties go to the lower val_asr")
     ap.add_argument("--baseline-asr-loss", type=float, default=None,
                     help="Stage-1 val ASR loss. Supply it and the step-0 "
                          "no-op check becomes an assertion instead of a note.")
@@ -233,13 +237,18 @@ def main() -> None:
                        num_workers=a.num_workers, collate_fn=collate)
 
     a.out.mkdir(parents=True, exist_ok=True)
+    # A re-run into the same folder starts clean: no stale epoch adapters,
+    # best metrics or log lines from an earlier (possibly interrupted) run.
+    for old in [*a.out.glob("adapter_epoch*.pt"), a.out / "adapter_best.pt",
+                a.out / "best_metrics.json", a.out / "train_log.jsonl"]:
+        old.unlink(missing_ok=True)
     meta = {"stage1": str(a.stage1), "base_model": a.base_model,
             "lam": a.lam, "p_negative": a.p_negative,
             "d_bias": a.d_bias, "n_heads": a.n_heads,
             "use_phonemes": not a.no_phonemes,
             "supervise_sentinel": not a.no_sentinel_loss,
             "inject_layer": a.inject_layer, "lr": a.lr, "epochs": a.epochs,
-            "seed": a.seed, "params": counts,
+            "seed": a.seed, "params": counts, "asr_budget": a.asr_budget,
             "g2p_available": model.bias_encoder.g2p.available,
             "n_train": len(ds_tr), "n_val": len(ds_va),
             "drug_oversample": a.drug_oversample, "n_train_drug_clips": n_drug}
@@ -275,7 +284,7 @@ def main() -> None:
     with open(log_path, "a") as fh:
         fh.write(json.dumps({"epoch": -1, **zero}) + "\n")
 
-    best = math.inf
+    best_key = None
     step = 0
     model.train()
     for epoch in range(a.epochs):
@@ -340,15 +349,33 @@ def main() -> None:
             print(f"  WARNING val_asr rose {rise:.4f} above step 0 ({zero['val_asr']:.4f}): the "
                   "adapter is hurting transcription. Lower --lr or --lam.")
 
-        score = val["val_asr"] + a.lam * val["val_bias"]
-        if score < best:
-            best = score
-            torch.save(model.adapter_state_dict(), a.out / "adapter_best.pt")
-            (a.out / "best_metrics.json").write_text(
-                json.dumps({"epoch": epoch, "score": score, **val}, indent=2))
-            print(f"  saved adapter (score={score:.4f})", flush=True)
+        # Every epoch's adapter is kept (~5 MB each) so a different epoch can
+        # be decoded later without retraining.
+        sd = model.adapter_state_dict()
+        torch.save(sd, a.out / f"adapter_epoch{epoch}.pt")
 
-    print(f"\ndone. best combined score={best:.4f} -> {a.out/'adapter_best.pt'}")
+        # Selection. The combined loss is a poor criterion here: val_asr is
+        # averaged over ~3.8k clips of which ~1% contain a findable drug, so
+        # any small ASR drift outweighs large gains in finding the drug, and
+        # it always picks the first epoch. Instead: stay within an ASR budget
+        # of step 0, and inside it prefer the epoch that picks the right
+        # entry most often without picking on drug-free clips.
+        score = val["val_asr"] + a.lam * val["val_bias"]
+        within = rise <= a.asr_budget
+        key = ((1, val["val_hit_correct"] - val["val_false_pick"], -val["val_asr"])
+               if within else (0, -val["val_asr"], 0.0))
+        if best_key is None or key > best_key:
+            best_key = key
+            torch.save(sd, a.out / "adapter_best.pt")
+            (a.out / "best_metrics.json").write_text(json.dumps(
+                {"epoch": epoch, "score": score, "within_asr_budget": within,
+                 "asr_rise": rise, **val}, indent=2))
+            print(f"  saved adapter_best (epoch {epoch}: hit_correct="
+                  f"{val['val_hit_correct']:.3f}, false_pick={val['val_false_pick']:.4f}, "
+                  f"asr rise={rise:+.4f}{'' if within else ', OVER BUDGET'})", flush=True)
+
+    print(f"\ndone. best -> {a.out/'adapter_best.pt'} "
+          f"(per-epoch adapters: adapter_epoch*.pt)")
     print("Adapter only (~5 MB). Reload with BiasedWhisper(...)"
           ".load_adapter_state_dict(torch.load(path)) on the same Stage-1 base.")
 
