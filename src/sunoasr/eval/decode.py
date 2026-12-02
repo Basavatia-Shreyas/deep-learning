@@ -166,7 +166,11 @@ def main() -> None:
           f"catalog={a.catalog_source}/{a.staleness}, size={a.catalog_size}")
 
     a.out.parent.mkdir(parents=True, exist_ok=True)
-    with open(a.out, "w", encoding="utf-8") as fh:
+    # Write to a .part file and rename only when every utterance is done: a
+    # decode killed mid-way (session ended) must not leave a file that looks
+    # finished, or the notebook skips it and the results table scores a subset.
+    part = a.out.with_name(a.out.name + ".part")
+    with open(part, "w", encoding="utf-8") as fh:
         for i, u in enumerate(utts):
             catalog = build_catalog(u, a, matcher, index, rng_seed=a.seed * 10_000 + i,
                                     encounter_text=encounter_text)
@@ -214,6 +218,7 @@ def main() -> None:
             if (i + 1) % 50 == 0:
                 print(f"  {i+1}/{len(utts)}", flush=True)
 
+    part.replace(a.out)
     print(f"wrote {a.out}")
 
 
