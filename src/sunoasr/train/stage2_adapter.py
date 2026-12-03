@@ -59,7 +59,7 @@ from ..catalog.lexicon import DrugMatcher, default_lexicon, oversample_weights
 from ..catalog.sampler import CatalogSampler, SamplerConfig
 from ..data.dataset import ClinicalASRDataset, load_split
 from ..models.biased_whisper import BiasedWhisper
-from ..models.losses import IGNORE, combined_loss, weighted_token_ce
+from ..models.losses import IGNORE, combined_loss, consistency_kl, weighted_token_ce
 from .collate import Collator
 
 
@@ -84,7 +84,7 @@ def load_stage1(path: str, base_name: str):
 
 
 @torch.no_grad()
-def evaluate(model, loader, device, amp_dtype, lam, supervise_sentinel):
+def evaluate(model, loader, device, amp_dtype, lam, supervise_sentinel, consistency=False):
     model.eval()
     tot_asr = tot_bias = tot_sent = 0.0
     ntok = nb = 0
@@ -93,10 +93,15 @@ def evaluate(model, loader, device, amp_dtype, lam, supervise_sentinel):
     n_pos = n_neg = hit = correct = false_pick = 0
     term_ce = 0.0
     n_term = 0
+    kl_sum = kl_w = kl_off = n_off = 0.0
     for batch in loader:
         batch = batch.to(device)
         with torch.autocast(device_type=device.type, dtype=amp_dtype,
                             enabled=amp_dtype is not None):
+            if consistency and batch.kl_weights is not None:
+                with torch.no_grad():
+                    base_logits = model(batch.input_features, catalogs=None,
+                                        labels=batch.labels).logits
             out = model(batch.input_features, catalogs=batch.catalogs,
                         labels=batch.labels)
             _, m = combined_loss(out.loss, model.last_attn, batch.targets,
@@ -113,6 +118,16 @@ def evaluate(model, loader, device, amp_dtype, lam, supervise_sentinel):
                     ignore_index=IGNORE, reduction="none")
                 term_ce += float(ce[sel].sum())
                 n_term += int(sel.sum())
+        if consistency and batch.kl_weights is not None:
+            # how far the adapter moves the output where the list does not support it
+            valid = (batch.labels != IGNORE)
+            lp = torch.log_softmax(out.logits.float(), -1)
+            lq = torch.log_softmax(base_logits.float(), -1)
+            kl = (lq.exp() * (lq - lp)).sum(-1)
+            w = batch.kl_weights * valid
+            kl_sum += float((kl * w).sum()); kl_w += float(w.sum())
+            off = (batch.kl_weights > 1.0) & valid       # spoken terms NOT on the list
+            kl_off += float(kl[off].sum()); n_off += int(off.sum())
         k = int((batch.labels != -100).sum())
         tot_asr += m["asr"] * k
         ntok += k
@@ -143,7 +158,11 @@ def evaluate(model, loader, device, amp_dtype, lam, supervise_sentinel):
             "val_false_pick": false_pick / max(n_neg, 1),
             "val_n_pos": n_pos, "val_n_neg": n_neg,
             # only with --term-weight: mean loss on list-term tokens (lower = better)
-            **({"val_term_ce": term_ce / n_term, "val_n_term_tok": n_term} if n_term else {})}
+            **({"val_term_ce": term_ce / n_term, "val_n_term_tok": n_term} if n_term else {}),
+            # only with --consistency: KL(Stage 1 || adapter) where the list gives no support,
+            # and on the tokens of spoken terms that are NOT on the list (the shortcut)
+            **({"val_kl": kl_sum / max(kl_w, 1.0)} if kl_w else {}),
+            **({"val_kl_offlist": kl_off / n_off, "val_n_offlist_tok": int(n_off)} if n_off else {})}
 
 
 def main() -> None:
@@ -170,6 +189,11 @@ def main() -> None:
                     help="ASR-loss weight on tokens of a term that is spoken AND on "
                          "the clip's list (1 = the original unweighted loss). See "
                          "sunoasr.data.term_weights.")
+    ap.add_argument("--consistency", type=float, default=0.0,
+                    help="weight of the consistency loss: KL(Stage 1 || adapter) on every "
+                         "token the list does not support (0 = off). Tokens of spoken terms "
+                         "missing from the list count --term-weight times. Blocks the "
+                         "list-free shortcut; see sunoasr.data.term_weights.")
     # catalog sampling
     ap.add_argument("--p-negative", type=float, default=0.3)
     ap.add_argument("--lexicon", type=Path, default=None,
@@ -263,11 +287,13 @@ def main() -> None:
     # term lexicon its thousands of phrases would just slow the data loader.
     phrases = matcher.phrases() if a.lexicon is None else []
     ds_tr = ClinicalASRDataset(train_utts, processor, sampler=sampler,
-                               drug_phrases=phrases, term_weight=a.term_weight)
+                               drug_phrases=phrases, term_weight=a.term_weight,
+                               consistency=a.consistency > 0)
     # Val carries the same weights only to report val_term_ce; val_asr stays
     # the plain unweighted loss so the ASR budget means the same in every run.
     ds_va = ClinicalASRDataset(val_utts, processor, sampler=sampler,
-                               drug_phrases=phrases, term_weight=a.term_weight)
+                               drug_phrases=phrases, term_weight=a.term_weight,
+                               consistency=a.consistency > 0)
     collate = Collator(decoder_start_token_id=base.config.decoder_start_token_id)
     weights = oversample_weights((u.text for u in train_utts), matcher,
                                  a.drug_oversample)
@@ -307,7 +333,8 @@ def main() -> None:
             "lexicon": str(a.lexicon) if a.lexicon else None,
             "catalog_categories": list(list_categories),
             "aliases": a.lexicon is not None and not a.no_aliases,
-            "term_weight": a.term_weight, "select_by": a.select_by}
+            "term_weight": a.term_weight, "select_by": a.select_by,
+            "consistency": a.consistency}
     (a.out / "config.json").write_text(json.dumps(meta, indent=2))
     print(json.dumps(meta, indent=2))
     if not model.bias_encoder.g2p.available:
@@ -317,11 +344,14 @@ def main() -> None:
 
     # ---- Check 1: at step 0 the adapter must change nothing.
     sup = not a.no_sentinel_loss
-    zero = evaluate(model, dl_va, device, amp_dtype, a.lam, sup)
+    zero = evaluate(model, dl_va, device, amp_dtype, a.lam, sup, a.consistency > 0)
     print(f"step-0 val_asr (adapter is a no-op): {zero['val_asr']:.5f}")
     if "val_term_ce" in zero:
         print(f"step-0 val_term_ce (list-term tokens, {zero['val_n_term_tok']} of them): "
               f"{zero['val_term_ce']:.4f}")
+    if a.consistency > 0:
+        print(f"step-0 val_kl (must be ~0: no-op adapter): {zero.get('val_kl', float('nan')):.2e}"
+              f" | spoken-but-unlisted term tokens in val: {zero.get('val_n_offlist_tok', 0)}")
     if a.baseline_asr_loss is not None:
         drift = abs(zero["val_asr"] - a.baseline_asr_loss)
         assert drift < 1e-3, (
@@ -354,6 +384,12 @@ def main() -> None:
             batch = batch.to(device)
             with torch.autocast(device_type=device.type, dtype=amp_dtype,
                                 enabled=amp_dtype is not None):
+                if a.consistency > 0:
+                    # Stage 1's own output: the same model with no list (exact no-op).
+                    # Run first so model.last_attn below belongs to the biased pass.
+                    with torch.no_grad():
+                        base_logits = model(batch.input_features, catalogs=None,
+                                            labels=batch.labels).logits
                 out = model(batch.input_features, catalogs=batch.catalogs,
                             labels=batch.labels)
                 asr = (out.loss if batch.token_weights is None else
@@ -365,6 +401,10 @@ def main() -> None:
                     supervise_sentinel=sup, pos_weight=a.pos_weight)
                 if batch.token_weights is not None:
                     m["asr_unweighted"] = float(out.loss.detach())
+                if a.consistency > 0:
+                    kl = consistency_kl(out.logits, base_logits, batch.labels, batch.kl_weights)
+                    total = total + a.consistency * kl
+                    m["kl"] = float(kl.detach())
                 loss = total / a.grad_accum
             scaler.scale(loss).backward() if a.fp16 else loss.backward()
 
@@ -387,7 +427,7 @@ def main() -> None:
                     with open(log_path, "a") as fh:
                         fh.write(json.dumps(rec) + "\n")
 
-        val = evaluate(model, dl_va, device, amp_dtype, a.lam, sup)
+        val = evaluate(model, dl_va, device, amp_dtype, a.lam, sup, a.consistency > 0)
         rec = {"epoch": epoch, **{k: round(v, 4) for k, v in val.items()},
                "minutes": round((time.time() - t0) / 60, 1)}
         print(rec, flush=True)
@@ -426,7 +466,8 @@ def main() -> None:
         score = val["val_asr"] + a.lam * val["val_bias"]
         within = rise <= a.asr_budget
         if a.select_by == "term_ce" and "val_term_ce" in val:
-            inner = -val["val_term_ce"]
+            # with --consistency: the validation version of the training objective
+            inner = -val["val_term_ce"] - a.consistency * val.get("val_kl", 0.0)
         else:
             inner = val["val_hit_correct"] - val["val_false_pick"]
         key = (1, inner, -val["val_asr"]) if within else (0, -val["val_asr"], 0.0)

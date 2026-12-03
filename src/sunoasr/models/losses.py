@@ -181,6 +181,21 @@ def weighted_token_ce(logits: torch.Tensor, labels: torch.Tensor,
     return (ce * w).sum() / w.sum().clamp(min=1.0)
 
 
+def consistency_kl(logits: torch.Tensor, base_logits: torch.Tensor,
+                   labels: torch.Tensor, weights: torch.Tensor) -> torch.Tensor:
+    """Weighted mean over tokens of KL(Stage 1 || adapter).
+
+    `base_logits` come from the same model with no list (the adapter is then an
+    exact no-op), so this is 0 wherever the adapter changes nothing. Padding
+    (labels == IGNORE) is excluded.
+    """
+    lp = F.log_softmax(logits.float(), dim=-1)
+    lq = F.log_softmax(base_logits.float(), dim=-1)
+    kl = (lq.exp() * (lq - lp)).sum(-1)                         # (B, L)
+    w = weights.to(kl.dtype) * (labels != IGNORE).to(kl.dtype)
+    return (kl * w).sum() / w.sum().clamp(min=1.0)
+
+
 def frame_targets_from_mask(frame_targets: torch.Tensor,
                             frame_mask: torch.Tensor) -> torch.Tensor:
     """Set padded frames to IGNORE so the frame loss skips them."""

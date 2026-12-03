@@ -38,6 +38,7 @@ class Batch:
     texts: list[str]
     texts_norm: list[str]
     token_weights: torch.Tensor | None = None   # (B, L), 0 on padding
+    kl_weights: torch.Tensor | None = None      # (B, L), 0 on padding; consistency loss
 
     def to(self, device) -> "Batch":
         return Batch(
@@ -46,7 +47,8 @@ class Batch:
             self.frame_mask.to(device), self.catalogs,
             self.targets.to(device), self.catalog_mask.to(device),
             self.texts, self.texts_norm,
-            None if self.token_weights is None else self.token_weights.to(device))
+            None if self.token_weights is None else self.token_weights.to(device),
+            None if self.kl_weights is None else self.kl_weights.to(device))
 
 
 class Collator:
@@ -68,21 +70,27 @@ class Collator:
         feats = torch.stack([ex.input_features for ex in batch])
 
         weighted = any(ex.token_weights is not None for ex in batch)
-        label_list, weight_list = [], []
+        with_kl = any(ex.kl_weights is not None for ex in batch)
+        label_list, weight_list, kl_list = [], [], []
         for ex in batch:
             lab = ex.labels
             w = ex.token_weights if ex.token_weights is not None else torch.ones(lab.numel())
+            kw = ex.kl_weights if ex.kl_weights is not None else torch.ones(lab.numel())
             if self.bos is not None and lab.numel() and int(lab[0]) == self.bos:
-                lab, w = lab[1:], w[1:]          # weights stay aligned with labels
+                lab, w, kw = lab[1:], w[1:], kw[1:]      # weights stay aligned with labels
             label_list.append(lab)
             weight_list.append(w)
+            kl_list.append(kw)
         L = max(1, max(l.numel() for l in label_list))
         labels = torch.full((B, L), -100, dtype=torch.long)
         weights = torch.zeros(B, L, dtype=torch.float) if weighted else None
+        klw = torch.zeros(B, L, dtype=torch.float) if with_kl else None
         for i, l in enumerate(label_list):
             labels[i, :l.numel()] = l
             if weighted:
                 weights[i, :l.numel()] = weight_list[i]
+            if with_kl:
+                klw[i, :l.numel()] = kl_list[i]
 
         frame_mask = torch.zeros(B, self.T, dtype=torch.bool)
         for i, ex in enumerate(batch):
@@ -107,4 +115,4 @@ class Collator:
             catalogs=catalogs, targets=targets, catalog_mask=catalog_mask,
             texts=[ex.text for ex in batch],
             texts_norm=[ex.text_norm for ex in batch],
-            token_weights=weights)
+            token_weights=weights, kl_weights=klw)

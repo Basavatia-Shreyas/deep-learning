@@ -20,7 +20,7 @@ from torch.utils.data import Dataset
 from ..catalog.sampler import CatalogSampler, SamplerConfig
 from ..normalize import atomize, normalize_for_scoring
 from .segment import Utt, read_manifest
-from .term_weights import token_weights
+from .term_weights import consistency_weights, token_weights
 
 SR = 16_000
 WHISPER_WINDOW_S = 30.0
@@ -86,6 +86,7 @@ class Example:
     text: str                          # raw reference
     text_norm: str                     # normalized + atomized reference
     token_weights: torch.Tensor | None = None   # (L,) aligned with labels; None = unweighted
+    kl_weights: torch.Tensor | None = None      # (L,) consistency-loss weights; None = off
 
 
 class ClinicalASRDataset(Dataset):
@@ -116,7 +117,7 @@ class ClinicalASRDataset(Dataset):
                  max_label_len: int = 448,
                  allow_unaligned: bool = False,
                  drop_fillers: bool = False,
-                 term_weight: float = 1.0):
+                 term_weight: float = 1.0, consistency: bool = False):
         bad = [u for u in utts if "needs_alignment" in u.flags]
         if bad and not allow_unaligned:
             raise ValueError(
@@ -140,6 +141,7 @@ class ClinicalASRDataset(Dataset):
         self.max_label_len = max_label_len
         self.drop_fillers = drop_fillers
         self.term_weight = float(term_weight)
+        self.consistency = bool(consistency)
         tok = processor.tokenizer
         self._special = set(tok.all_special_ids)
         tok.set_prefix_tokens(language=language, task=task)
@@ -163,14 +165,22 @@ class ClinicalASRDataset(Dataset):
         if self.sampler is not None:
             c = self.sampler.sample(u.text, epoch=self.epoch, idx=i)
             catalog, targets, sent = c.entries, c.targets, c.sentinel_target
+            spoken = list(c.spoken)
         else:
-            catalog, targets, sent = [], [], 1
+            catalog, targets, sent, spoken = [], [], 1, []
 
         weights = None
         if self.term_weight != 1.0:
             on_list = [e for e, t in zip(catalog, targets) if t]
             weights = token_weights(labels.tolist(), self.processor.tokenizer, on_list,
                                     self.term_weight, self._special)
+
+        kl_w = None
+        if self.consistency:
+            on = [e for e, t in zip(catalog, targets) if t]
+            off = [x for x in spoken if x not in set(on)]
+            kl_w = consistency_weights(labels.tolist(), self.processor.tokenizer, on, off,
+                                       max(self.term_weight, 1.0), self._special)
 
         norm = normalize_for_scoring(u.text, drop_fillers=self.drop_fillers)
         return Example(
@@ -179,7 +189,7 @@ class ClinicalASRDataset(Dataset):
             n_frames=frames_for(audio.shape[0] / SR),
             catalog=catalog, targets=targets, sentinel_target=sent,
             text=u.text, text_norm=atomize(norm, self.drug_phrases),
-            token_weights=weights)
+            token_weights=weights, kl_weights=kl_w)
 
 
 def load_split(manifest: str | Path, splits_file: str | Path, split: str

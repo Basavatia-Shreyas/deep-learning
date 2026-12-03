@@ -82,3 +82,39 @@ def test_collator_keeps_weights_aligned_after_bos_strip():
     assert b.token_weights.tolist() == [[1., 30., 1.], [1., 0., 0.]]
     unweighted = Collator(decoder_start_token_id=0)([ex([0, 8], None)])
     assert unweighted.token_weights is None
+
+
+def test_consistency_weights_free_on_list_strong_off_list():
+    from sunoasr.data.term_weights import consistency_weights
+    tok = ChunkTokenizer()
+    ids = tok.encode("take paracetamol and ibuprofen now")
+    w = consistency_weights(ids, tok, ["paracetamol"], ["ibuprofen"], 30.0, tok.SPECIAL)
+    assert tok.decode([i for i, x in zip(ids, w) if x == 0.0]).strip() == "paracetamol"
+    assert tok.decode([i for i, x in zip(ids, w) if x == 30.0]).strip() == "ibuprofen"
+    assert all(x == 1.0 for i, x in zip(ids, w) if i in tok.SPECIAL)
+
+
+def test_consistency_kl_zero_when_equal_and_weighted():
+    from sunoasr.models.losses import consistency_kl
+    torch.manual_seed(0)
+    a = torch.randn(2, 4, 7)
+    labels = torch.tensor([[1, 2, 3, IGNORE], [4, 5, 6, 0]])
+    w = torch.ones(2, 4)
+    assert float(consistency_kl(a, a, labels, w)) < 1e-6
+    b = a.clone(); b[0, 3, 0] += 5.0               # change only a padding position
+    assert float(consistency_kl(b, a, labels, w)) < 1e-6
+    b = a.clone(); b[1, 1, 2] += 3.0
+    w0 = w.clone(); w0[1, 1] = 0.0               # an on-list term token: free to change
+    assert float(consistency_kl(b, a, labels, w0)) < 1e-6
+    assert float(consistency_kl(b, a, labels, w)) > 0
+
+
+def test_collator_aligns_kl_weights():
+    from sunoasr.data.dataset import Example
+    from sunoasr.train.collate import Collator
+    ex = Example(uid="u", encounter_id="e", input_features=torch.zeros(80, 3000),
+                 labels=torch.tensor([0, 5, 6, 7]), n_frames=10, catalog=["a"], targets=[1],
+                 sentinel_target=0, text="", text_norm="",
+                 kl_weights=torch.tensor([1., 0., 30., 1.]))
+    b = Collator(decoder_start_token_id=0)([ex])
+    assert b.kl_weights.tolist() == [[0., 30., 1.]] and b.token_weights is None

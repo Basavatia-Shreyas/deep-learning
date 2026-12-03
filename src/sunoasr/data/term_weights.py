@@ -17,6 +17,17 @@ a spoken drug that is NOT on the list (a negative catalog) would reward the
 adapter for fixing drugs without the list, which is a list-independent nudge
 -- the shortcut we are trying to remove, not the behaviour we want.
 
+Consistency weights (`consistency_weights`)
+-------------------------------------------
+The first term-weighted run showed the up-weighting alone is not enough: the
+reference always contains the spoken drug, so writing it from the audio is
+rewarded as much as copying it from the list, and the adapter learned the
+list-free route (oracle and absent lists gave identical output). The
+consistency loss closes that route: wherever the list does NOT support a
+change, the adapter's output must match Stage 1's (KL to the same model run
+with no list). Those weights are 0 on on-list term tokens, high on spoken
+off-list term tokens, and 1 elsewhere.
+
 How the tokens are found
 ------------------------
 Each content token's character span is recovered by decoding the token
@@ -48,13 +59,13 @@ def term_char_spans(text: str, names: Iterable[str]) -> list[tuple[int, int]]:
     return spans
 
 
-def token_weights(ids: Sequence[int], tokenizer, names: Sequence[str], weight: float,
-                  special_ids: Iterable[int] = ()) -> torch.Tensor:
-    """Weights aligned with `ids`: `weight` on tokens overlapping a mention of
-    one of `names`, 1.0 elsewhere (special tokens included)."""
-    w = torch.ones(len(ids), dtype=torch.float)
-    if not names or weight == 1.0:
-        return w
+def term_token_mask(ids: Sequence[int], tokenizer, names: Sequence[str],
+                    special_ids: Iterable[int] = ()) -> torch.Tensor:
+    """Bool mask aligned with `ids`: True on tokens overlapping a mention of
+    one of `names` (special tokens are never marked)."""
+    m = torch.zeros(len(ids), dtype=torch.bool)
+    if not names:
+        return m
     special = set(special_ids)
     pos = [i for i, t in enumerate(ids) if int(t) not in special]
     content = [int(ids[i]) for i in pos]
@@ -68,5 +79,33 @@ def token_weights(ids: Sequence[int], tokenizer, names: Sequence[str], weight: f
     spans = term_char_spans(prev, names)
     for (s, e), i in zip(bounds, pos):
         if e > s and any(s < te and e > ts for ts, te in spans):
-            w[i] = float(weight)
+            m[i] = True
+    return m
+
+
+def token_weights(ids: Sequence[int], tokenizer, names: Sequence[str], weight: float,
+                  special_ids: Iterable[int] = ()) -> torch.Tensor:
+    """Weights aligned with `ids`: `weight` on tokens overlapping a mention of
+    one of `names`, 1.0 elsewhere (special tokens included)."""
+    w = torch.ones(len(ids), dtype=torch.float)
+    if not names or weight == 1.0:
+        return w
+    w[term_token_mask(ids, tokenizer, names, special_ids)] = float(weight)
+    return w
+
+
+def consistency_weights(ids: Sequence[int], tokenizer, on_list: Sequence[str],
+                        off_list: Sequence[str], off_weight: float,
+                        special_ids: Iterable[int] = ()) -> torch.Tensor:
+    """Per-token weights for the consistency loss (stay equal to Stage 1).
+
+    0 on tokens of a spoken term that IS on the list (the adapter may change
+    those, that is its job); `off_weight` on tokens of a spoken term that is NOT
+    on the list (where the list-free shortcut lives); 1 everywhere else.
+    """
+    w = torch.ones(len(ids), dtype=torch.float)
+    if off_list:
+        w[term_token_mask(ids, tokenizer, off_list, special_ids)] = float(off_weight)
+    if on_list:
+        w[term_token_mask(ids, tokenizer, on_list, special_ids)] = 0.0
     return w
