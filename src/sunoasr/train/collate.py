@@ -37,6 +37,7 @@ class Batch:
     catalog_mask: torch.Tensor         # (B, K) bool
     texts: list[str]
     texts_norm: list[str]
+    token_weights: torch.Tensor | None = None   # (B, L), 0 on padding
 
     def to(self, device) -> "Batch":
         return Batch(
@@ -44,7 +45,8 @@ class Batch:
             self.input_features.to(device), self.labels.to(device),
             self.frame_mask.to(device), self.catalogs,
             self.targets.to(device), self.catalog_mask.to(device),
-            self.texts, self.texts_norm)
+            self.texts, self.texts_norm,
+            None if self.token_weights is None else self.token_weights.to(device))
 
 
 class Collator:
@@ -65,16 +67,22 @@ class Collator:
         B = len(batch)
         feats = torch.stack([ex.input_features for ex in batch])
 
-        label_list = []
+        weighted = any(ex.token_weights is not None for ex in batch)
+        label_list, weight_list = [], []
         for ex in batch:
             lab = ex.labels
+            w = ex.token_weights if ex.token_weights is not None else torch.ones(lab.numel())
             if self.bos is not None and lab.numel() and int(lab[0]) == self.bos:
-                lab = lab[1:]
+                lab, w = lab[1:], w[1:]          # weights stay aligned with labels
             label_list.append(lab)
+            weight_list.append(w)
         L = max(1, max(l.numel() for l in label_list))
         labels = torch.full((B, L), -100, dtype=torch.long)
+        weights = torch.zeros(B, L, dtype=torch.float) if weighted else None
         for i, l in enumerate(label_list):
             labels[i, :l.numel()] = l
+            if weighted:
+                weights[i, :l.numel()] = weight_list[i]
 
         frame_mask = torch.zeros(B, self.T, dtype=torch.bool)
         for i, ex in enumerate(batch):
@@ -98,4 +106,5 @@ class Collator:
             input_features=feats, labels=labels, frame_mask=frame_mask,
             catalogs=catalogs, targets=targets, catalog_mask=catalog_mask,
             texts=[ex.text for ex in batch],
-            texts_norm=[ex.text_norm for ex in batch])
+            texts_norm=[ex.text_norm for ex in batch],
+            token_weights=weights)

@@ -163,6 +163,24 @@ def bias_loss_utterance(
     return num / torch.as_tensor(den, dtype=num.dtype, device=num.device).clamp(min=1.0)
 
 
+def weighted_token_ce(logits: torch.Tensor, labels: torch.Tensor,
+                      weights: torch.Tensor) -> torch.Tensor:
+    """Token cross-entropy as a WEIGHTED mean: sum(w * ce) / sum(w).
+
+    logits (B, L, V) decoder logits (HF Whisper: logits[:, i] predicts labels[:, i])
+    labels (B, L) with IGNORE (-100) on padding
+    weights (B, L) per-token weights (see `data.term_weights`)
+
+    With every weight 1 this equals the HuggingFace ASR loss. Dividing by the
+    weight sum (not the token count) keeps the loss on the same scale, so the
+    learning rate and gradient clipping need no retuning.
+    """
+    ce = F.cross_entropy(logits.float().transpose(1, 2), labels,
+                         ignore_index=IGNORE, reduction="none")            # (B, L)
+    w = weights.to(ce.dtype) * (labels != IGNORE).to(ce.dtype)
+    return (ce * w).sum() / w.sum().clamp(min=1.0)
+
+
 def frame_targets_from_mask(frame_targets: torch.Tensor,
                             frame_mask: torch.Tensor) -> torch.Tensor:
     """Set padded frames to IGNORE so the frame loss skips them."""

@@ -20,6 +20,7 @@ from torch.utils.data import Dataset
 from ..catalog.sampler import CatalogSampler, SamplerConfig
 from ..normalize import atomize, normalize_for_scoring
 from .segment import Utt, read_manifest
+from .term_weights import token_weights
 
 SR = 16_000
 WHISPER_WINDOW_S = 30.0
@@ -84,6 +85,7 @@ class Example:
     sentinel_target: int
     text: str                          # raw reference
     text_norm: str                     # normalized + atomized reference
+    token_weights: torch.Tensor | None = None   # (L,) aligned with labels; None = unweighted
 
 
 class ClinicalASRDataset(Dataset):
@@ -96,6 +98,9 @@ class ClinicalASRDataset(Dataset):
             you want for Stage 1 (domain fine-tuning, no biasing).
         epoch: set it every epoch via `set_epoch` so catalogs vary but stay
             reproducible.
+        term_weight: loss weight for tokens spelling a term that is spoken in
+            the clip AND on its sampled list (see `data.term_weights`).
+            1.0 (default) = no weights, the original objective.
         allow_unaligned: Fareez records carry `needs_alignment` and are longer
             than Whisper's window. They are REFUSED by default: including them
             silently truncates the audio while keeping the full reference, and
@@ -110,7 +115,8 @@ class ClinicalASRDataset(Dataset):
                  task: str = "transcribe",
                  max_label_len: int = 448,
                  allow_unaligned: bool = False,
-                 drop_fillers: bool = False):
+                 drop_fillers: bool = False,
+                 term_weight: float = 1.0):
         bad = [u for u in utts if "needs_alignment" in u.flags]
         if bad and not allow_unaligned:
             raise ValueError(
@@ -133,7 +139,9 @@ class ClinicalASRDataset(Dataset):
         self.epoch = epoch
         self.max_label_len = max_label_len
         self.drop_fillers = drop_fillers
+        self.term_weight = float(term_weight)
         tok = processor.tokenizer
+        self._special = set(tok.all_special_ids)
         tok.set_prefix_tokens(language=language, task=task)
 
     def set_epoch(self, epoch: int) -> None:
@@ -158,13 +166,20 @@ class ClinicalASRDataset(Dataset):
         else:
             catalog, targets, sent = [], [], 1
 
+        weights = None
+        if self.term_weight != 1.0:
+            on_list = [e for e, t in zip(catalog, targets) if t]
+            weights = token_weights(labels.tolist(), self.processor.tokenizer, on_list,
+                                    self.term_weight, self._special)
+
         norm = normalize_for_scoring(u.text, drop_fillers=self.drop_fillers)
         return Example(
             uid=u.uid, encounter_id=u.encounter_id,
             input_features=feats, labels=labels,
             n_frames=frames_for(audio.shape[0] / SR),
             catalog=catalog, targets=targets, sentinel_target=sent,
-            text=u.text, text_norm=atomize(norm, self.drug_phrases))
+            text=u.text, text_norm=atomize(norm, self.drug_phrases),
+            token_weights=weights)
 
 
 def load_split(manifest: str | Path, splits_file: str | Path, split: str

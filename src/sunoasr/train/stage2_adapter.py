@@ -59,7 +59,7 @@ from ..catalog.lexicon import DrugMatcher, default_lexicon, oversample_weights
 from ..catalog.sampler import CatalogSampler, SamplerConfig
 from ..data.dataset import ClinicalASRDataset, load_split
 from ..models.biased_whisper import BiasedWhisper
-from ..models.losses import combined_loss
+from ..models.losses import IGNORE, combined_loss, weighted_token_ce
 from .collate import Collator
 
 
@@ -91,6 +91,8 @@ def evaluate(model, loader, device, amp_dtype, lam, supervise_sentinel):
     # Clip-level picks: a clip "picks" when, on some valid frame, less than
     # half the attention is on the sentinel (the same min-pool the loss uses).
     n_pos = n_neg = hit = correct = false_pick = 0
+    term_ce = 0.0
+    n_term = 0
     for batch in loader:
         batch = batch.to(device)
         with torch.autocast(device_type=device.type, dtype=amp_dtype,
@@ -101,6 +103,16 @@ def evaluate(model, loader, device, amp_dtype, lam, supervise_sentinel):
                                  batch.catalog_mask, lam=lam,
                                  frame_mask=batch.frame_mask,
                                  supervise_sentinel=supervise_sentinel)
+        if batch.token_weights is not None:
+            # loss on the tokens of spoken terms that are on the list: does the
+            # list make the model more confident in writing them?
+            sel = (batch.token_weights > 1.0) & (batch.labels != IGNORE)
+            if bool(sel.any()):
+                ce = torch.nn.functional.cross_entropy(
+                    out.logits.float().transpose(1, 2), batch.labels,
+                    ignore_index=IGNORE, reduction="none")
+                term_ce += float(ce[sel].sum())
+                n_term += int(sel.sum())
         k = int((batch.labels != -100).sum())
         tot_asr += m["asr"] * k
         ntok += k
@@ -129,7 +141,9 @@ def evaluate(model, loader, device, amp_dtype, lam, supervise_sentinel):
             "val_hit": hit / max(n_pos, 1), "val_hit_correct": correct / max(n_pos, 1),
             # of clips whose list holds NO spoken drug: share where it picked anyway
             "val_false_pick": false_pick / max(n_neg, 1),
-            "val_n_pos": n_pos, "val_n_neg": n_neg}
+            "val_n_pos": n_pos, "val_n_neg": n_neg,
+            # only with --term-weight: mean loss on list-term tokens (lower = better)
+            **({"val_term_ce": term_ce / n_term, "val_n_term_tok": n_term} if n_term else {})}
 
 
 def main() -> None:
@@ -152,6 +166,10 @@ def main() -> None:
     ap.add_argument("--no-sentinel-loss", action="store_true",
                     help="ablation: drop the explicit sentinel term")
     ap.add_argument("--pos-weight", type=float, default=None)
+    ap.add_argument("--term-weight", type=float, default=1.0,
+                    help="ASR-loss weight on tokens of a term that is spoken AND on "
+                         "the clip's list (1 = the original unweighted loss). See "
+                         "sunoasr.data.term_weights.")
     # catalog sampling
     ap.add_argument("--p-negative", type=float, default=0.3)
     ap.add_argument("--lexicon", type=Path, default=None,
@@ -183,10 +201,17 @@ def main() -> None:
                          "this far above step 0, keep the one that finds the "
                          "spoken drug most often (val_hit_correct - "
                          "val_false_pick); ties go to the lower val_asr")
+    ap.add_argument("--select-by", choices=("hit", "term_ce"), default="hit",
+                    help="model selection inside the ASR budget: 'hit' = attention "
+                         "finds the right entry (val_hit_correct - val_false_pick); "
+                         "'term_ce' = lowest loss on list-term tokens (needs "
+                         "--term-weight != 1), i.e. the list helps WRITE the term")
     ap.add_argument("--baseline-asr-loss", type=float, default=None,
                     help="Stage-1 val ASR loss. Supply it and the step-0 "
                          "no-op check becomes an assertion instead of a note.")
     a = ap.parse_args()
+    if a.select_by == "term_ce" and a.term_weight == 1.0:
+        ap.error("--select-by term_ce needs --term-weight != 1 (it is what marks the term tokens)")
 
     torch.manual_seed(a.seed)
     from transformers import WhisperProcessor
@@ -238,9 +263,11 @@ def main() -> None:
     # term lexicon its thousands of phrases would just slow the data loader.
     phrases = matcher.phrases() if a.lexicon is None else []
     ds_tr = ClinicalASRDataset(train_utts, processor, sampler=sampler,
-                               drug_phrases=phrases)
+                               drug_phrases=phrases, term_weight=a.term_weight)
+    # Val carries the same weights only to report val_term_ce; val_asr stays
+    # the plain unweighted loss so the ASR budget means the same in every run.
     ds_va = ClinicalASRDataset(val_utts, processor, sampler=sampler,
-                               drug_phrases=phrases)
+                               drug_phrases=phrases, term_weight=a.term_weight)
     collate = Collator(decoder_start_token_id=base.config.decoder_start_token_id)
     weights = oversample_weights((u.text for u in train_utts), matcher,
                                  a.drug_oversample)
@@ -279,7 +306,8 @@ def main() -> None:
             "drug_oversample": a.drug_oversample, "n_train_drug_clips": n_drug,
             "lexicon": str(a.lexicon) if a.lexicon else None,
             "catalog_categories": list(list_categories),
-            "aliases": a.lexicon is not None and not a.no_aliases}
+            "aliases": a.lexicon is not None and not a.no_aliases,
+            "term_weight": a.term_weight, "select_by": a.select_by}
     (a.out / "config.json").write_text(json.dumps(meta, indent=2))
     print(json.dumps(meta, indent=2))
     if not model.bias_encoder.g2p.available:
@@ -291,6 +319,9 @@ def main() -> None:
     sup = not a.no_sentinel_loss
     zero = evaluate(model, dl_va, device, amp_dtype, a.lam, sup)
     print(f"step-0 val_asr (adapter is a no-op): {zero['val_asr']:.5f}")
+    if "val_term_ce" in zero:
+        print(f"step-0 val_term_ce (list-term tokens, {zero['val_n_term_tok']} of them): "
+              f"{zero['val_term_ce']:.4f}")
     if a.baseline_asr_loss is not None:
         drift = abs(zero["val_asr"] - a.baseline_asr_loss)
         assert drift < 1e-3, (
@@ -325,11 +356,15 @@ def main() -> None:
                                 enabled=amp_dtype is not None):
                 out = model(batch.input_features, catalogs=batch.catalogs,
                             labels=batch.labels)
+                asr = (out.loss if batch.token_weights is None else
+                       weighted_token_ce(out.logits, batch.labels, batch.token_weights))
                 total, m = combined_loss(
-                    out.loss, model.last_attn, batch.targets,
+                    asr, model.last_attn, batch.targets,
                     batch.catalog_mask, lam=a.lam,
                     frame_mask=batch.frame_mask,
                     supervise_sentinel=sup, pos_weight=a.pos_weight)
+                if batch.token_weights is not None:
+                    m["asr_unweighted"] = float(out.loss.detach())
                 loss = total / a.grad_accum
             scaler.scale(loss).backward() if a.fp16 else loss.backward()
 
@@ -390,8 +425,11 @@ def main() -> None:
         # entry most often without picking on drug-free clips.
         score = val["val_asr"] + a.lam * val["val_bias"]
         within = rise <= a.asr_budget
-        key = ((1, val["val_hit_correct"] - val["val_false_pick"], -val["val_asr"])
-               if within else (0, -val["val_asr"], 0.0))
+        if a.select_by == "term_ce" and "val_term_ce" in val:
+            inner = -val["val_term_ce"]
+        else:
+            inner = val["val_hit_correct"] - val["val_false_pick"]
+        key = (1, inner, -val["val_asr"]) if within else (0, -val["val_asr"], 0.0)
         if best_key is None or key > best_key:
             best_key = key
             torch.save(sd, a.out / "adapter_best.pt")
