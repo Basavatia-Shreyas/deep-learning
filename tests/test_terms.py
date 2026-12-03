@@ -166,3 +166,23 @@ def test_score_terms_counts_by_category(lex):
     assert r["symptom_n"] == 1 and r["symptom_er"] == 0.0
     assert r["medical_term_n"] == 3                 # metformin, diabetes, headache
     assert r["over_correction_rate"] == 0.5         # b and c are negatives; c says "asthma"
+
+
+def test_curation_drops_everyday_words_and_negations(tmp_path):
+    from sunoasr.catalog.terms import curate_keep, curate_lexicon
+    assert curate_keep("hypertension", "condition") and curate_keep("acromegaly", "condition")
+    assert not curate_keep("no allergies", "condition")
+    assert not curate_keep("depressed", "condition")          # adjective, not a diagnosis
+    assert not curate_keep("dish", "condition")
+    assert curate_keep("colonoscopy", "test") and not curate_keep("labs", "test")
+    assert curate_keep("hysterectomy", "procedure") and not curate_keep("prescribed", "procedure")
+    assert curate_keep("metformin", "medication") and not curate_keep("coke", "medication")
+    assert not curate_keep("um sore throat", "condition")
+    assert curate_keep("headache", "symptom")                 # scored-only categories untouched
+    src = tmp_path / "v1.tsv"
+    src.write_text("# h1\n# h2\n# name\tid\tclass\tcategory\tgroup\n"
+                   "metformin\t1\t\tmedication\trx:metformin\nprescribed\t\t\tprocedure\t\n"
+                   "asthma\tC2\t\tcondition\tcui:C2\n")
+    st = curate_lexicon(src, tmp_path / "v2.tsv")
+    assert st["kept"] == 2 and st["dropped"] == {"procedure": 1}
+    assert {e.name for e in load_lexicon(tmp_path / "v2.tsv")} == {"metformin", "asthma"}

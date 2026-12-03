@@ -59,7 +59,7 @@ from ..normalize import normalize_for_scoring
 from .lexicon import RXNORM_LEXICON, DrugEntry, DrugMatcher, load_lexicon
 
 LEX_DIR = RXNORM_LEXICON.parent
-DEFAULT_OUT = LEX_DIR / "terms_v1.tsv"
+DEFAULT_OUT = LEX_DIR / "terms_v2.tsv"
 BRAND_MAP = LEX_DIR / "rxnorm_brand_map.tsv"
 
 # What a patient record (MyChart / Apple Health / typed list) actually lists.
@@ -79,6 +79,144 @@ GENERIC_TERMS = {
 }
 
 _NUMERIC = re.compile(r"^[\d\s.,/%-]+$")
+
+
+# ---------------------------------------------------------------------------
+# Curation (terms_v2). The tagger's precision filter keeps strings scispaCy
+# tags reliably, but many of those are everyday words that a record would never
+# list ("prescribed", "touch", "labs", "dish") or negations ("no allergies").
+# Harmless for scoring, harmful for training: a list entry the patient says in
+# every visit teaches the adapter to fix words WITHOUT needing the list, and
+# with the term-weighted loss those tokens would be up-weighted too.
+# Rules below, then a hand-reviewed list from reading every non-RxNorm entry of
+# terms_v1. Procedures and tests use an ALLOW list (most tagged ones were
+# generic verbs and nouns); conditions and lay medications use a BLOCK list.
+# ---------------------------------------------------------------------------
+_NEGATION = ("no ", "not ", "non ")
+_FILLER_WORDS = {"um", "uh", "i", "mm", "mmm", "mmmm", "er"}
+
+PROCEDURE_ALLOW = {
+    "anesthesia", "local anesthesia", "antiretroviral therapy", "bariatric surgery",
+    "barrier contraception", "birth control", "bone marrow aspiration", "bowel preparation",
+    "brain surgery", "c section", "c sections", "cancer chemotherapy", "cataract surgery",
+    "chemotherapy", "chest x rays", "cognitive behavioral therapy", "contraception",
+    "corneal transplant", "dental procedures", "emergency contraception", "gene therapy",
+    "gross total resection", "hip surgery", "hormone replacement therapy", "hospitalization",
+    "hospitalizations", "hysterectomy", "immunization", "immunizations", "immunotherapy",
+    "ketogenic diet", "kidney transplant", "knee replacement", "knee surgery", "lumbar puncture",
+    "lymph node dissection", "psychotherapy", "spinal tap", "steroid injections",
+    "vaccination", "vaccinations", "antibiotic therapy", "targeted therapy", "rehab",
+    "physical therapy", "dialysis", "radiotherapy", "radiation therapy",
+}
+TEST_ALLOW = {
+    "a1c", "biopsy", "biopsies", "blood test", "blood tests", "bmi", "body mass index",
+    "bone density", "cd4 count", "chest x ray", "cholesterol levels", "colonoscopy", "ct scan",
+    "echocardiogram", "ecg", "ekg", "esr", "flow cytometry", "fmri", "glucose levels",
+    "insulin levels", "iron levels", "lab tests", "monospot test", "mra", "mri", "neuroimaging",
+    "pet scans", "phlebotomies", "phosphate levels", "platelet counts", "pregnancy test",
+    "pulmonary function test", "pulmonary function tests", "refraction", "rpr", "serology",
+    "serum creatinine", "smear", "sputum culture", "ultrasound", "vdrl", "diagnostic tests",
+    "x ray", "x rays", "blood work", "urine test", "mammogram", "endoscopy",
+}
+CONDITION_BLOCK = {
+    # everyday words / events / non-diagnoses
+    "abs", "arc", "bends", "bite", "bites", "bullying", "burn", "burns", "collision",
+    "complications", "confusion", "consolidation", "cortex", "damage", "deficiencies",
+    "degeneration", "dish", "excess", "explosion", "exposures", "environmental exposures",
+    "eruptions", "flashing lights", "gps", "high grade", "low grade", "infiltrate", "leakage",
+    "lyse", "outgrowth", "pathogenesis", "personality", "plan", "plaque", "premature", "prick",
+    "progression", "rupture", "s atrophy", "sad", "scab", "scratch", "scratch marks",
+    "scratches", "secondary", "sensitivity", "side effect", "sprays", "squeeze", "strain",
+    "strains", "suffering", "mental suffering", "tag", "tension", "toxic", "toxic effects",
+    "verbal abuse", "violence", "wee", "wound", "worms", "anxious", "manic", "obese", "crampy",
+    "depression depression", "migrain", "surgical wounds red", "allergy medications",
+    "substance use", "sinus", "sinuses", "insulin sensitivity", "lower intraocular pressure",
+    "high insulin", "redness", "swelling", "tingling", "congestion", "metastasize", "trauma",
+    "traumas", "injury", "cyst", "nodule", "tumor growth", "stria", "drusen", "vesicles",
+    "consolidation", "effusion", "deformity", "deformities", "inflammation", "infections",
+    "bleeding", "bruise", "bruises", "bruising", "scarring", "fractures", "staph",
+    "high blood pressures", "cold symptoms", "chronic congestion", "hair falling",
+    "appetite loss", "loss of appetite", "memory loss", "low mood", "mood swings",
+    # generic umbrella phrases (not something a record lists as a diagnosis)
+    "allergic conditions", "autoimmune condition", "autoimmune conditions", "autoimmune diseases",
+    "chronic conditions", "chronic disease", "chronic illness", "chronic metabolic disease",
+    "chronic bone disease", "congenital diseases", "digestive disorders", "eye diseases",
+    "gastrointestinal disorders", "genetic condition", "genetic conditions", "genetic diseases",
+    "genetic disorders", "heart diseases", "immune disease", "immune dysfunction",
+    "infectious disease", "infectious diseases", "lung diseases", "malignancies", "malignancy",
+    "mental disorders", "mental illness", "mood disorders", "non communicable diseases",
+    "non infectious disease", "non infectious diseases", "psychiatric disorders",
+    "psychosomatic diseases", "psychotic disorders", "skin conditions", "skin disease",
+    "skin disorders", "blood disorders", "bleeding disorders", "viral illness",
+    "nutritional deficiencies", "vitamin deficiencies", "heart rhythm disorders",
+    "respiratory infections", "bacterial infection", "bacterial infections", "viral infection",
+    "viral infections", "fungal infections", "parasitic infections", "skin infections",
+    "infestations", "cancers", "tumors", "neoplasm", "neoplasms", "metastases", "metastasis",
+    "bacterial resistance", "respiratory depression", "cardiomyopathies", "channelopathies",
+}
+MEDICATION_BLOCK = {
+    # lay "medication" tags that are everyday words or slang
+    "abc", "ado", "bus", "centuries", "chat", "chip", "clot", "cold water", "comb", "correct",
+    "crm", "deliver", "duet", "halls", "junk", "metrics", "monolayer", "nct", "ocean", "overtime",
+    "pediatric", "prevent", "snow", "soothe", "speed", "stopping", "survive", "task", "tau",
+    "timeline", "tomorrow", "trip", "blow", "coke", "carbon", "silver", "gold", "fats", "sugars",
+    "starches", "compounds", "drug combinations", "drug trials", "pharmaceutical products",
+    "pharmaceuticals", "prescription medicine", "injectable", "hydrate", "hydrated",
+    "hydrochloride", "acetate", "fumarate", "ethanoate", "chlorate", "microcrystalline", "camp",
+    "atp", "igg", "igg antibodies", "antibodies", "antibody", "peptide", "peptides", "hemoglobin",
+    "ferritin", "cortisol", "catecholamines", "treatment resistant", "catalin", "biosimilar",
+    "anabolic", "pertussis", "over the counter cold", "over the counter pain", "arthritis pain",
+    "cough relief", "allergy relief", "flu medications", "cold medications", "cough medicines",
+    "combination medication", "combination medications", "chinese herbs", "psychedelic",
+    "psychedelics", "electrolyte", "dextrose", "glucose", "oxygen", "vitamin", "vitamins",
+    "amino acid", "amino acids", "antioxidant", "antioxidants", "estrogen", "estrogens",
+    # RxNorm brand names that are ordinary English words or first names
+    "indigo", "nikita", "kirsty", "sojourn", "vanquish", "pronto", "emend", "tabloid", "prolate",
+    "avar", "soma", "beano", "bran", "proline", "pumice", "mica", "perlite", "helium", "propane",
+    "butane", "lumify",
+}
+
+
+def curate_keep(name: str, category: str) -> bool:
+    """True if `name` (normalized) is plausible as an entry on a patient's record list.
+    Applied to every row of the term lexicon, RxNorm rows included (only the
+    everyday-word brands in MEDICATION_BLOCK are removed from those)."""
+    words = name.split()
+    if name.startswith(_NEGATION) or any(w in _FILLER_WORDS for w in words):
+        return False
+    if category == "procedure":
+        return name in PROCEDURE_ALLOW
+    if category == "test":
+        return name in TEST_ALLOW
+    if category == "condition":
+        if len(words) == 1 and re.search(r"(ly|ed|ing)$", name) and name not in {"acromegaly", "poisoning"}:
+            return False
+        return name not in CONDITION_BLOCK
+    if category == "medication":
+        return name not in MEDICATION_BLOCK
+    return True                      # symptom / anatomy / device / substance: scored only
+
+
+def curate_lexicon(src: Path, dst: Path) -> dict:
+    """Write `src` (a term lexicon TSV) to `dst` keeping only `curate_keep` rows."""
+    kept, dropped = [], Counter()
+    examples: dict[str, list[str]] = defaultdict(list)
+    lines = Path(src).read_text(encoding="utf-8").splitlines()
+    header = [l for l in lines if l.startswith("#")]
+    for line in lines:
+        if line.startswith("#") or not line.strip():
+            continue
+        cols = line.split("\t")
+        name, cat = cols[0], (cols[3] if len(cols) > 3 else "medication")
+        if curate_keep(name, cat):
+            kept.append(line)
+        else:
+            dropped[cat] += 1
+            if len(examples[cat]) < 20:
+                examples[cat].append(name)
+    Path(dst).write_text("\n".join(header[:2] + ["# curated with sunoasr.catalog.terms.curate_keep"]
+                                   + header[2:] + kept) + "\n", encoding="utf-8")
+    return {"kept": len(kept), "dropped": dict(dropped), "dropped_examples": dict(examples)}
 
 
 def load_brand_groups(path: Path = BRAND_MAP) -> dict[str, str]:
@@ -131,6 +269,7 @@ def build_term_lexicon(
     min_precision: float = 0.5,
     max_words: int = 4,
     allowed_uids: set[str] | None = None,
+    curate: bool = True,
 ) -> dict:
     """Write the combined lexicon to `out` and return summary statistics."""
     categories = set(categories)
@@ -182,6 +321,8 @@ def build_term_lexicon(
             dropped_precision.append((t, round(prec, 2), occ[t]))
             continue
         cat = cat_votes[t].most_common(1)[0][0]
+        if curate and not curate_keep(t, cat):
+            continue
         cui = cui_votes[t].most_common(1)[0][0] if cui_votes[t] else None
         kept[t] = (cui, cat, prec)
 
@@ -196,6 +337,8 @@ def build_term_lexicon(
                  f"min_precision={min_precision})\n"
                  "# name\tid\tclass\tcategory\tgroup\n")
         for d in drugs:
+            if curate and not curate_keep(d.name, "medication"):
+                continue
             grp = brand_groups.get(d.name, f"rx:{d.name}")
             fh.write(f"{d.name}\t{d.rxcui or ''}\t{d.drug_class or ''}\tmedication\t{grp}\n")
             n_by_cat["medication (rxnorm)"] += 1
