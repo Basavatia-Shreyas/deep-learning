@@ -1,0 +1,94 @@
+{
+ "patient_id": "pt_ae9f9635",
+ "visit_date": "2024-06-01",
+ "medications": [
+  {
+   "name": "multi vitamin",
+   "status": "active",
+   "authored_on": "2022-11-16"
+  },
+  {
+   "name": "penicillin",
+   "status": "active",
+   "authored_on": "2023-05-26"
+  },
+  {
+   "name": "rosuvastatin",
+   "status": "active",
+   "authored_on": "2022-03-01"
+  },
+  {
+   "name": "benzoyl peroxide",
+   "status": "active",
+   "authored_on": "2021-07-31"
+  },
+  {
+   "name": "cholecalciferol",
+   "status": "active",
+   "authored_on": "2023-12-02"
+  },
+  {
+   "name": "cetirizine",
+   "status": "active",
+   "authored_on": "2024-02-06"
+  }
+ ],
+ "conditions": [
+  {
+   "name": "hives",
+   "status": "active",
+   "date": "2023-06-01"
+  },
+  {
+   "name": "pre diabetic",
+   "status": "active",
+   "date": "2020-10-19"
+  },
+  {
+   "name": "impacted wisdom teeth",
+   "status": "resolved",
+   "date": "2015-02-06"
+  },
+  {
+   "name": "acne vulgaris",
+   "status": "active",
+   "date": "2017-05-14"
+  },
+  {
+   "name": "vitamin d deficiency",
+   "status": "active",
+   "date": "2022-03-05"
+  },
+  {
+   "name": "seasonal allergic rhinitis",
+   "status": "active",
+   "date": "2018-09-09"
+  }
+ ],
+ "procedures": [
+  {
+   "name": "wisdom tooth extraction",
+   "date": "2019-01-09"
+  }
+ ],
+ "tests": [
+  {
+   "name": "dental x ray",
+   "date": "2022-07-30"
+  },
+  {
+   "name": "vitamin d level",
+   "date": "2023-04-01"
+  },
+  {
+   "name": "allergy skin test",
+   "date": "2022-01-02"
+  }
+ ],
+ "allergies": [
+  {
+   "name": "codeine",
+   "date": "2015-03-10"
+  }
+ ]
+}

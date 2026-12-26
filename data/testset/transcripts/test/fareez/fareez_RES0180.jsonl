@@ -1,0 +1,81 @@
+{"speaker": "doctor", "text": "What brings you in?"}
+{"speaker": "patient", "text": "Hi I umm, so I started to have this cough that started like 2 days ago and also these last couple of days I've just had this headache and feeling really achy all over."}
+{"speaker": "doctor", "text": "OK, I'm sorry you said it started a day, two days ago?"}
+{"speaker": "patient", "text": "Yeah, it's more like one to two days. All of this is kind of started. I think the the cough started 1st and then the headache and achiness has come after. I felt a bit feverish as well. I haven't checked my temperature but I, I felt feverish."}
+{"speaker": "doctor", "text": "OK. The cough, is it dry, or are you bringing up any phlegm?"}
+{"speaker": "patient", "text": "It's pretty dry."}
+{"speaker": "doctor", "text": "Dry, OK, so no blood and no sputum?"}
+{"speaker": "patient", "text": "No blood or sputum."}
+{"speaker": "doctor", "text": "OK, do you feel short of breath?"}
+{"speaker": "patient", "text": "No thats I haven't been short of breath."}
+{"speaker": "doctor", "text": "OK, how about wheezing?"}
+{"speaker": "patient", "text": "No wheezing."}
+{"speaker": "doctor", "text": "OK. And any chest pain?"}
+{"speaker": "patient", "text": "No, I haven't had any chest pains."}
+{"speaker": "doctor", "text": "OK, alright. And the headache one to 10, 10 being the worst head, worst pain you've ever been in. How bad was it?"}
+{"speaker": "patient", "text": "I'd say a four. It's just been kind of there the whole, so it's really annoying. I've tried some Tylenol and it's taken a little bit off the the I mean the edge off a little bit, but it's just been kinda there still."}
+{"speaker": "doctor", "text": "OK. And is it a throbbing kind of pain or is it a dull, achy pain?"}
+{"speaker": "patient", "text": "It's a kind of a dull, achy pain."}
+{"speaker": "doctor", "text": "OK. Uhm, alright and where is it located?"}
+{"speaker": "patient", "text": "Uh kind of in the front of uh I have my over my head and on both sides as well."}
+{"speaker": "doctor", "text": "OK, OK. Any feelings of feeling like your heart's racing?"}
+{"speaker": "patient", "text": "No, I haven't felt like that."}
+{"speaker": "doctor", "text": "OK, any dizziness or fainting spells?"}
+{"speaker": "patient", "text": "No, I haven't had anything like that."}
+{"speaker": "doctor", "text": "Confusion or memory loss?"}
+{"speaker": "patient", "text": "No, nothing like that."}
+{"speaker": "doctor", "text": "OK, and any neck pain or stiffness?"}
+{"speaker": "patient", "text": "No, nothing like that."}
+{"speaker": "doctor", "text": "OK, running or stuffy nose?"}
+{"speaker": "patient", "text": "No, my, I haven't had anything like that."}
+{"speaker": "doctor", "text": "Sore throat?"}
+{"speaker": "patient", "text": "No."}
+{"speaker": "doctor", "text": "No, OK, how about that loss of smell or taste?"}
+{"speaker": "patient", "text": "Uh yeah I have actually. Yeah, I have."}
+{"speaker": "doctor", "text": "OK, both?"}
+{"speaker": "patient", "text": "Yeah, both it's uh, I've actually yeah, I notice that in the last day, it's kind of weird. I didn't even think of it until you until you asked there."}
+{"speaker": "doctor", "text": "OK."}
+{"speaker": "patient", "text": "But yeah, I have haven't really noticed being able to smell or taste."}
+{"speaker": "doctor", "text": "OK, any changes in your vision or hearing?"}
+{"speaker": "patient", "text": "No."}
+{"speaker": "doctor", "text": "OK. Weight loss?"}
+{"speaker": "patient", "text": "No weight loss, I've been, that's been stable. I wish."}
+{"speaker": "doctor", "text": "OK and you mentioned you might have had a fever so we'll check your temperature today as well. Any fatigue?"}
+{"speaker": "patient", "text": "Uh, not really. That's been OK, but been achey, so certainly doing less."}
+{"speaker": "doctor", "text": "OK. Any rashes?"}
+{"speaker": "patient", "text": "No rashes."}
+{"speaker": "doctor", "text": "OK, any changes to your bowel movements?"}
+{"speaker": "patient", "text": "No, that, everything has been normal there. I haven't had any diarrhea or no blood in the stool."}
+{"speaker": "doctor", "text": "OK. Any nausea or vomiting?"}
+{"speaker": "patient", "text": "No nausea or vomiting."}
+{"speaker": "doctor", "text": "OK. Changes to your appetite?"}
+{"speaker": "patient", "text": "Yeah, I've been, less interested in food for sure. I think I've been been, been, had a decreased appetite."}
+{"speaker": "doctor", "text": "OK. Changes in your urine?"}
+{"speaker": "patient", "text": "No, I haven't had any any pain or any anything changing to my urinary habits."}
+{"speaker": "doctor", "text": "OK. Are you otherwise healthy? Do you have any longstanding medical conditions?"}
+{"speaker": "patient", "text": "Uh, I I do have high blood pressure and high cholesterol and I take a statin as well as a what is it, an ACE inhibitor, I think, for the blood pressure, yeah."}
+{"speaker": "doctor", "text": "OK, and are you up to date with your immunizations?"}
+{"speaker": "patient", "text": "Uh, I am yes I think so."}
+{"speaker": "doctor", "text": "Yeah, OK. Alright, and are you allergic to anything?"}
+{"speaker": "patient", "text": "No, I don't think so."}
+{"speaker": "doctor", "text": "No, OK. Alright, and any family history of lung or heart conditions."}
+{"speaker": "patient", "text": "No, nothing like that."}
+{"speaker": "doctor", "text": "OK, umm, alright. Do you smoke?"}
+{"speaker": "patient", "text": "I don't, no."}
+{"speaker": "doctor", "text": "No, OK. Any other recreational drugs?"}
+{"speaker": "patient", "text": "Uh, no."}
+{"speaker": "doctor", "text": "OK. Do you drink alcohol?"}
+{"speaker": "patient", "text": "Yeah, sometimes I'll have a glass of wine on the weekend or something like that, but that will just be one or two, maybe with dinner."}
+{"speaker": "doctor", "text": "OK. And have you been in contact with anyone sick recently?"}
+{"speaker": "patient", "text": "No, I I don't think so. I mean, I've been working from well, some days I've had to go into the office for work, but I've been mostly just working from, from home."}
+{"speaker": "doctor", "text": "OK. OK. Uhm and where do you live right now?"}
+{"speaker": "patient", "text": "So I live in a house downtown in the city here and I live with my wife and our two sons."}
+{"speaker": "doctor", "text": "OK, any are they, they're ok, they're all healthy?"}
+{"speaker": "patient", "text": "Uhm, yeah they they, they uh, well my son actually had a cough and a sore throat I think like last week or something like that but it just went it went away."}
+{"speaker": "doctor", "text": "OK. Uhm, and do you have any old carpets? Asbestos, mold, anything like that in your home?"}
+{"speaker": "patient", "text": "Uh, no, nothing like that."}
+{"speaker": "doctor", "text": "No, OK. Uhm alright, I think those are all the questions that I had for you. Did you have any questions of your own for myself?"}
+{"speaker": "patient", "text": "I was just well worried about Covid and was just wondering what I should do."}
+{"speaker": "doctor", "text": "Yeah, for sure. So we are, you're a lot of your symptoms do overlap with those of Covid, so we are going to take a swab today and you should hear back in about 24 to 48 hours, but you should isolate for 14 days. And that includes from family family members if possible. Uhm, and basically just keep an eye on your symptoms. If they get worse, or you're having like neurological symptoms, you should seek help from the ER, but otherwise keep yourself hydrated, eat well. If you have a humidifier in the basement, use it, and for your fevers you can take antipyretics like Tylenol. And just it's it's just a lot of supportive care. How does that sound and obviously like if your symptoms aren't going away after like a few weeks, call us back and it could be something like bacterial, in which case we can give you some antibiotics."}
+{"speaker": "patient", "text": "OK yeah, that sounds great. Thank you."}
+{"speaker": "doctor", "text": "Yeah, no problem."}

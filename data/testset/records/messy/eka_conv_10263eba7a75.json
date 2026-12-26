@@ -1,0 +1,61 @@
+{
+ "patient_id": "pt_2fbd6ac2",
+ "visit_date": "2024-06-01",
+ "medications": [
+  {
+   "name": "OMEPRAZOLE",
+   "status": "stopped",
+   "authored_on": "2018-02-17",
+   "stopped_on": "2022-08-21",
+   "dose_text": "bid prn"
+  },
+  {
+   "name": "latanoprost",
+   "status": "active"
+  },
+  {
+   "name": "LATANOPROST",
+   "status": "active"
+  }
+ ],
+ "conditions": [
+  {
+   "name": "GLAUCOMA",
+   "status": "active",
+   "date": "2017-07-04"
+  },
+  {
+   "name": "gastrosophageal reflux disease",
+   "status": "resolved"
+  },
+  {
+   "name": "colon polyps",
+   "status": "resolved",
+   "date": "2018-08-09"
+  }
+ ],
+ "procedures": [
+  {
+   "name": "upper endoscopy"
+  },
+  {
+   "name": "colooscopy",
+   "date": "2022-05-10"
+  }
+ ],
+ "tests": [
+  {
+   "name": "TONOMETRY"
+  },
+  {
+   "name": "fecal occult blood test",
+   "date": "2024-01-12"
+  }
+ ],
+ "allergies": [
+  {
+   "name": "ibupofen",
+   "date": "2016-03-27"
+  }
+ ]
+}

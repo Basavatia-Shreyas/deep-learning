@@ -1,0 +1,84 @@
+{
+ "patient_id": "pt_3a5a21a1",
+ "visit_date": "2024-06-01",
+ "medications": [
+  {
+   "name": "hydrocortisone",
+   "status": "active",
+   "authored_on": "2023-04-25",
+   "dose_text": "take as directed"
+  },
+  {
+   "name": "hydrocortisone",
+   "status": "active",
+   "authored_on": "2023-04-25",
+   "dose_text": "take as directed"
+  },
+  {
+   "name": "cetirizine",
+   "status": "active",
+   "authored_on": "2024-02-05",
+   "dose_text": "1 po qhs"
+  },
+  {
+   "name": "CHOLECALCIFEROL",
+   "status": "active",
+   "dose_text": "take as directed"
+  }
+ ],
+ "conditions": [
+  {
+   "name": "wris fracture",
+   "status": "resolved",
+   "date": "2016-01-18"
+  },
+  {
+   "name": "seasonal alergic rhinitis",
+   "status": "active",
+   "date": "2017-05-07"
+  },
+  {
+   "name": "ECZEMA",
+   "status": "active",
+   "date": "2015-10-05"
+  },
+  {
+   "name": "VITAMIN D DEFICIENCY",
+   "status": "active"
+  },
+  {
+   "name": "anxiety",
+   "status": "active",
+   "date": "2021-10-28"
+  }
+ ],
+ "procedures": [
+  {
+   "name": "closed reduction",
+   "date": "2019-01-10"
+  }
+ ],
+ "tests": [
+  {
+   "name": "allergy skin test",
+   "date": "2022-04-16"
+  },
+  {
+   "name": "VITAMIN D LEVEL",
+   "date": "2023-04-28"
+  },
+  {
+   "name": "wrist x ray"
+  },
+  {
+   "name": "ALLERGY SKIN TEST",
+   "date": "2022-04-16"
+  }
+ ],
+ "allergies": [
+  {
+   "name": "cepalexin",
+   "date": "2013-12-23"
+  }
+ ]
+}

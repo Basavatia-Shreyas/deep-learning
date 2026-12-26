@@ -1,0 +1,67 @@
+{
+ "patient_id": "pt_b52ad7d2",
+ "visit_date": "2024-06-01",
+ "medications": [
+  {
+   "name": "cetirizine",
+   "status": "stopped",
+   "authored_on": "2019-01-23",
+   "stopped_on": "2023-11-27"
+  },
+  {
+   "name": "ferrous sulfate",
+   "status": "stopped",
+   "authored_on": "2021-05-25",
+   "stopped_on": "2023-02-18"
+  },
+  {
+   "name": "sumatriptan",
+   "status": "stopped",
+   "authored_on": "2021-06-25",
+   "stopped_on": "2024-02-16"
+  }
+ ],
+ "conditions": [
+  {
+   "name": "seasonal allergic rhinitis",
+   "status": "active",
+   "date": "2021-05-21"
+  },
+  {
+   "name": "iron deficiency anemia",
+   "status": "active",
+   "date": "2016-12-01"
+  },
+  {
+   "name": "migraine",
+   "status": "active",
+   "date": "2020-08-28"
+  },
+  {
+   "name": "appendicitis",
+   "status": "resolved",
+   "date": "2018-11-02"
+  }
+ ],
+ "procedures": [
+  {
+   "name": "appendectomy",
+   "date": "2020-05-27"
+  }
+ ],
+ "tests": [
+  {
+   "name": "allergy skin test",
+   "date": "2022-11-20"
+  },
+  {
+   "name": "ferritin",
+   "date": "2023-12-27"
+  },
+  {
+   "name": "abdominal ultrasound",
+   "date": "2022-12-06"
+  }
+ ],
+ "allergies": []
+}

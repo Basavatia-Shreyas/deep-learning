@@ -1,0 +1,74 @@
+{
+ "patient_id": "pt_a33cdeed",
+ "visit_date": "2024-06-01",
+ "medications": [
+  {
+   "name": "decara",
+   "status": "active"
+  },
+  {
+   "name": "cetirizine",
+   "status": "active"
+  }
+ ],
+ "conditions": [
+  {
+   "name": "WRIST FRACTURE",
+   "status": "resolved",
+   "date": "2020-10-22"
+  },
+  {
+   "name": "RECURRENT TONSILLITIS",
+   "status": "resolved",
+   "date": "2021-09-15"
+  },
+  {
+   "name": "vitamin d deficiency",
+   "status": "active",
+   "date": "2020-03-06"
+  },
+  {
+   "name": "deprssion",
+   "status": "active",
+   "date": "2021-12-23"
+  },
+  {
+   "name": "seasonal allergic rhinitis",
+   "status": "active"
+  }
+ ],
+ "procedures": [
+  {
+   "name": "TONSILLECTOMY"
+  },
+  {
+   "name": "closed reduction",
+   "date": "2022-05-06"
+  },
+  {
+   "name": "CLOSED REDUCTION",
+   "date": "2022-05-06"
+  }
+ ],
+ "tests": [
+  {
+   "name": "ALLERGY SKIN TEST",
+   "date": "2023-03-05"
+  },
+  {
+   "name": "WRIST X RAY"
+  },
+  {
+   "name": "vitamin d leel",
+   "date": "2022-11-09"
+  },
+  {
+   "name": "wrist x ray"
+  },
+  {
+   "name": "THROAT CULTURE",
+   "date": "2023-04-09"
+  }
+ ],
+ "allergies": []
+}

@@ -1,0 +1,50 @@
+{
+ "patient_id": "pt_722a2524",
+ "visit_date": "2024-06-01",
+ "medications": [
+  {
+   "name": "benzoyl peroxide",
+   "status": "active",
+   "authored_on": "2022-06-21"
+  },
+  {
+   "name": "cetirizine",
+   "status": "active",
+   "authored_on": "2022-07-28"
+  }
+ ],
+ "conditions": [
+  {
+   "name": "acne vulgaris",
+   "status": "active",
+   "date": "2021-07-10"
+  },
+  {
+   "name": "appendicitis",
+   "status": "resolved",
+   "date": "2019-12-31"
+  },
+  {
+   "name": "seasonal allergic rhinitis",
+   "status": "active",
+   "date": "2014-11-30"
+  }
+ ],
+ "procedures": [
+  {
+   "name": "appendectomy",
+   "date": "2019-02-06"
+  }
+ ],
+ "tests": [
+  {
+   "name": "abdominal ultrasound",
+   "date": "2023-12-09"
+  },
+  {
+   "name": "allergy skin test",
+   "date": "2023-03-18"
+  }
+ ],
+ "allergies": []
+}

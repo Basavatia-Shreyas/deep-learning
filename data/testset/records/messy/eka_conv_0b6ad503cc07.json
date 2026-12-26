@@ -1,0 +1,62 @@
+{
+ "patient_id": "pt_121553c2",
+ "visit_date": "2024-06-01",
+ "medications": [
+  {
+   "name": "dermacort",
+   "status": "active",
+   "authored_on": "2021-05-04"
+  },
+  {
+   "name": "hydrocortisone",
+   "status": "active",
+   "authored_on": "2021-05-04"
+  }
+ ],
+ "conditions": [
+  {
+   "name": "ECZEMA",
+   "status": "active",
+   "date": "2021-09-02"
+  },
+  {
+   "name": "recurrent tonsilitis",
+   "status": "resolved",
+   "date": "2015-01-10"
+  },
+  {
+   "name": "APPENDICITIS",
+   "status": "resolved",
+   "date": "2021-06-13"
+  }
+ ],
+ "procedures": [
+  {
+   "name": "appendectomy"
+  },
+  {
+   "name": "tonsillectomy",
+   "date": "2016-04-26"
+  }
+ ],
+ "tests": [
+  {
+   "name": "abdominal ultrasound",
+   "date": "2022-08-24"
+  },
+  {
+   "name": "ABDOMINAL ULTRASOUND",
+   "date": "2022-08-24"
+  },
+  {
+   "name": "throat clture",
+   "date": "2022-12-18"
+  }
+ ],
+ "allergies": [
+  {
+   "name": "codene",
+   "date": "2011-12-27"
+  }
+ ]
+}

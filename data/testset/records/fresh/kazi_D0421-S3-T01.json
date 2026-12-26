@@ -1,0 +1,68 @@
+{
+ "patient_id": "pt_b3b8e25b",
+ "visit_date": "2024-06-01",
+ "medications": [
+  {
+   "name": "ferrous sulfate",
+   "status": "active",
+   "authored_on": "2021-10-06"
+  },
+  {
+   "name": "hydrocortisone",
+   "status": "active",
+   "authored_on": "2023-10-04"
+  }
+ ],
+ "conditions": [
+  {
+   "name": "impacted wisdom teeth",
+   "status": "resolved",
+   "date": "2018-11-11"
+  },
+  {
+   "name": "iron deficiency anemia",
+   "status": "active",
+   "date": "2015-08-10"
+  },
+  {
+   "name": "eczema",
+   "status": "active",
+   "date": "2018-01-16"
+  },
+  {
+   "name": "recurrent tonsillitis",
+   "status": "resolved",
+   "date": "2021-10-21"
+  }
+ ],
+ "procedures": [
+  {
+   "name": "wisdom tooth extraction",
+   "date": "2018-08-27"
+  },
+  {
+   "name": "tonsillectomy",
+   "date": "2022-04-30"
+  }
+ ],
+ "tests": [
+  {
+   "name": "dental x ray",
+   "date": "2022-01-07"
+  },
+  {
+   "name": "ferritin",
+   "date": "2023-03-31"
+  },
+  {
+   "name": "throat culture",
+   "date": "2023-08-18"
+  }
+ ],
+ "allergies": [
+  {
+   "name": "sulfamethoxazole",
+   "date": "2018-08-18"
+  }
+ ]
+}

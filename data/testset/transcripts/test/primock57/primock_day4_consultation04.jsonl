@@ -1,0 +1,104 @@
+{"speaker": "doctor", "text": "Hi."}
+{"speaker": "patient", "text": "Hi."}
+{"speaker": "doctor", "text": "Hi. How are you?"}
+{"speaker": "patient", "text": "Uh,, yeah. I'm all right, thanks. Um, though, I'm actually feeling a bit wheezy."}
+{"speaker": "doctor", "text": "OK. My name is Doctor."}
+{"speaker": "patient", "text": "Like."}
+{"speaker": "doctor", "text": "I'm one of that work for Babylon."}
+{"speaker": "doctor", "text": "Can I confirm your name and date of birth, please?"}
+{"speaker": "patient", "text": "Uh, yeah."}
+{"speaker": "patient", "text": "My, my name is, um, uh, Tina Smith."}
+{"speaker": "patient", "text": "And, I'm forty years old."}
+{"speaker": "doctor", "text": "OK. And, are you in a space that's quiet and private?"}
+{"speaker": "patient", "text": "Uh, yeah, yeah, yeah. I'm just, I'm."}
+{"speaker": "doctor", "text": "OK. And, you mentioned that you are wheezy."}
+{"speaker": "patient", "text": "Mm-hmm."}
+{"speaker": "doctor", "text": "Can you tell me a little bit more about that?"}
+{"speaker": "patient", "text": "Yeah. So, um, it started, like, about two days ago."}
+{"speaker": "patient", "text": "Um, I don't know if it's because, you know, I was, like, cleaning the house. And, like, um, all this dust came out of the, the carpet. And, you know, I've always thought that maybe I've got, uh, an allergy to, like, dust. Um, I think so. So, if it was triggered by"}
+{"speaker": "patient", "text": "Um, you know, two days later. Still not gonna be better. So."}
+{"speaker": "patient", "text": "Um, just getting a little bit worried about it now."}
+{"speaker": "doctor", "text": "OK. So, you were cleaning the house two days ago. And, that's when it first started?"}
+{"speaker": "patient", "text": "Uh, yeah. That's right."}
+{"speaker": "doctor", "text": "Did the wheezing start suddenly, or was it gradual?"}
+{"speaker": "patient", "text": "Uh, so, it started after maybe, uh, an hour or so."}
+{"speaker": "doctor", "text": "And, has it got worse over the past two days?"}
+{"speaker": "patient", "text": "Yeah. So, it get's a bit worse, um, at night, I find."}
+{"speaker": "doctor", "text": "OK."}
+{"speaker": "doctor", "text": "And, have you taken anything for the wheeze?"}
+{"speaker": "patient", "text": "Uh, no. No, I haven't actually."}
+{"speaker": "doctor", "text": "OK. And so, and the wheeze has been getting worse. And, today you're particularly worried. Is it because you're finding it hard to breathe or finding it hard to talk?"}
+{"speaker": "patient", "text": "Yeah, yeah. A bit of both actually. So, um, I'm feeling like a little bit, uh, uh, short of breath."}
+{"speaker": "doctor", "text": "OK."}
+{"speaker": "patient", "text": "Um, and, actually, when I'm, you know, talking, um, to my friends, I start finding that, uh, sometimes, um, I'm unable to, complete my sentences."}
+{"speaker": "doctor", "text": "OK."}
+{"speaker": "patient", "text": "Um, it can, it can get really bad, yeah."}
+{"speaker": "doctor", "text": "And, when you can breathe, and you take a deep breath, do you notice any pain?"}
+{"speaker": "patient", "text": "Um."}
+{"speaker": "patient", "text": "Mmm, no, no. No pain."}
+{"speaker": "doctor", "text": "OK. And, have you noticed yourself feeling dizzy or the rooms spinning more than normal?"}
+{"speaker": "patient", "text": "Uh, no. No dizziness. Uh, none of that."}
+{"speaker": "doctor", "text": "OK. And, have you been eating and drinking OK, particularly water?"}
+{"speaker": "patient", "text": "Yeah, yeah. I think I'm having, like, you know, four or five glasses a day. Yeah."}
+{"speaker": "doctor", "text": "OK. And, are you normally fit and well? Or do you have any other medical problems?"}
+{"speaker": "patient", "text": "Um."}
+{"speaker": "patient", "text": "Well, actually, uh, I used to have, like, a bit of, um, asthma, uh, as a child."}
+{"speaker": "patient", "text": "Um, and, also in the summer I sometimes get, um, hay fever."}
+{"speaker": "doctor", "text": "And, when you get hay fever, do you take any medications for it?"}
+{"speaker": "patient", "text": "Uh."}
+{"speaker": "patient", "text": "Not really."}
+{"speaker": "doctor", "text": "OK."}
+{"speaker": "doctor", "text": "And, your asthma, did it resolve when you were a child?"}
+{"speaker": "patient", "text": "Uh, I think mostly, yeah. I mean, sometimes when I, um, run for, like, long periods, it can, it can start up a bit. But, um, I have, uh, I have, like, an asthma inhaler. I use that."}
+{"speaker": "doctor", "text": "OK. So, do you still have your inhalers?"}
+{"speaker": "patient", "text": "Um, I think I might have one from, like, a couple of months ago."}
+{"speaker": "doctor", "text": "OK."}
+{"speaker": "patient", "text": "Um."}
+{"speaker": "doctor", "text": "But, you don't see your doctor regularly for asthma?"}
+{"speaker": "patient", "text": "Uh, no, I don't."}
+{"speaker": "doctor", "text": "OK."}
+{"speaker": "doctor", "text": "And, apart from this, do you know if you're allergic to anything?"}
+{"speaker": "patient", "text": "Uh, not that I know of."}
+{"speaker": "doctor", "text": "OK. And, how far are you away from a doctor's surgery at the moment?"}
+{"speaker": "patient", "text": "Sorry, could you repeat that?"}
+{"speaker": "doctor", "text": "How far are you away from a doctor's surgery at the moment?"}
+{"speaker": "patient", "text": "Uh, they may be minutes' drive away."}
+{"speaker": "doctor", "text": "OK, good."}
+{"speaker": "doctor", "text": "So, given that you've had a history of asthma when you were a child,"}
+{"speaker": "doctor", "text": "And, you get hay fever sometimes in the summer."}
+{"speaker": "doctor", "text": "Your shortness of breath."}
+{"speaker": "doctor", "text": "Hi. I've lost, um, video signal. Can you still hear me?"}
+{"speaker": "patient", "text": "Um, yeah. We just turned off."}
+{"speaker": "doctor", "text": ""}
+{"speaker": "doctor", "text": "So, given you've got a history of asthma and"}
+{"speaker": "doctor", "text": "hay fever. This could be one of two things."}
+{"speaker": "doctor", "text": "But, we want to rule out asthma or an allergy first."}
+{"speaker": "doctor", "text": "So, what you'll need is visit one of our clinics, so we can do some more tests."}
+{"speaker": "patient", "text": "OK."}
+{"speaker": "doctor", "text": "Such as check your."}
+{"speaker": "patient", "text": "OK. Well what sort?"}
+{"speaker": "doctor", "text": "So, the first thing we would do, is use a small device on your finger, to check the amount of oxygen in your blood."}
+{"speaker": "patient", "text": "OK."}
+{"speaker": "doctor", "text": "And, from that we can tell if it's asthma or something else."}
+{"speaker": "patient", "text": "Right, OK."}
+{"speaker": "doctor", "text": "Before this happens, if you've got something, like an antihistamine, which you normally take for hay fever at home, I would take one, just in case it is an allergy you've had from the dust."}
+{"speaker": "patient", "text": "OK. Uh, yeah. I don't have any antihistamines at home, unfortunately."}
+{"speaker": "doctor", "text": "You might be able to get one on your way to the doctor's surgery. If not, they can prescribe you one."}
+{"speaker": "patient", "text": "OK, OK. So, I can just get it over the counter then?"}
+{"speaker": "doctor", "text": "Yes. And it, they're normally about four to six pounds."}
+{"speaker": "patient", "text": "Great."}
+{"speaker": "doctor", "text": "Is there anything else that you're particularly worried about, you want to ask me?"}
+{"speaker": "patient", "text": "Um, um, not really. I mean."}
+{"speaker": "patient", "text": "I have, before, taken steroids for asthma. Um, I don't know if that's relevant."}
+{"speaker": "doctor", "text": "Yes, that is. And, you may need to take some steroids now. But, we cannot, we, we won't be able to know until we've done those tests first."}
+{"speaker": "patient", "text": "OK, OK."}
+{"speaker": "doctor", "text": "Cool. So, I'm gonna write a letter for your GP, just to let him know what's happened. And, the consultation with the GP in person shouldn't take too long."}
+{"speaker": "patient", "text": "All right. How long do you think it will take?"}
+{"speaker": "doctor", "text": "Probably ten minutes."}
+{"speaker": "patient", "text": "OK, that's great."}
+{"speaker": "doctor", "text": "Cool. Um, you should get the letter over the app. And then, we can, you can take yourself to the GP."}
+{"speaker": "patient", "text": "All right. Thank you very much."}
+{"speaker": "doctor", "text": "Cool."}
+{"speaker": "doctor", "text": "OK, bye."}
+{"speaker": "patient", "text": "OK. Thank you. Bye bye."}
+{"speaker": "doctor", "text": ""}

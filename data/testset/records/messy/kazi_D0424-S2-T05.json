@@ -1,0 +1,91 @@
+{
+ "patient_id": "pt_c1550196",
+ "visit_date": "2024-06-01",
+ "medications": [
+  {
+   "name": "cetirizine",
+   "status": "active",
+   "authored_on": "2022-03-30"
+  },
+  {
+   "name": "suatriptan",
+   "status": "active",
+   "authored_on": "2023-03-14",
+   "dose_text": "1 po qhs"
+  }
+ ],
+ "conditions": [
+  {
+   "name": "APPENDICITIS",
+   "status": "resolved",
+   "date": "2017-01-03"
+  },
+  {
+   "name": "recurrent tonsillitis",
+   "status": "resolved",
+   "date": "2019-10-23"
+  },
+  {
+   "name": "migraines NOS",
+   "status": "active",
+   "date": "2017-09-30"
+  },
+  {
+   "name": "SEASONAL ALLERGIC RHINITIS",
+   "status": "active",
+   "date": "2018-10-03"
+  },
+  {
+   "name": "IMPACTED WISDOM TEETH",
+   "status": "resolved",
+   "date": "2014-12-16"
+  },
+  {
+   "name": "seasonal allergic rhinitis",
+   "status": "active",
+   "date": "2018-10-03"
+  },
+  {
+   "name": "appendicitis",
+   "status": "resolved",
+   "date": "2017-01-03"
+  }
+ ],
+ "procedures": [
+  {
+   "name": "wisdom tooth extraction",
+   "date": "2021-03-28"
+  },
+  {
+   "name": "TONSILLECTOMY",
+   "date": "2016-06-22"
+  },
+  {
+   "name": "appendectomy",
+   "date": "2018-10-30"
+  },
+  {
+   "name": "APPENDECTOMY",
+   "date": "2018-10-30"
+  }
+ ],
+ "tests": [
+  {
+   "name": "ALLERGY SKIN TEST",
+   "date": "2022-06-10"
+  },
+  {
+   "name": "dental x ray",
+   "date": "2022-07-25"
+  },
+  {
+   "name": "THROAT CULTURE",
+   "date": "2023-10-27"
+  },
+  {
+   "name": "ABDOMINAL ULTRASOUND",
+   "date": "2022-11-18"
+  }
+ ],
+ "allergies": []
+}

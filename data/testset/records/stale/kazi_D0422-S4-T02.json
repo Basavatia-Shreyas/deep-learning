@@ -1,0 +1,61 @@
+{
+ "patient_id": "pt_161e6812",
+ "visit_date": "2024-06-01",
+ "medications": [
+  {
+   "name": "wellbutrin",
+   "status": "active",
+   "authored_on": "2022-04-30"
+  },
+  {
+   "name": "ferrous sulfate",
+   "status": "stopped",
+   "authored_on": "2020-04-23",
+   "stopped_on": "2023-01-13"
+  },
+  {
+   "name": "cetirizine",
+   "status": "stopped",
+   "authored_on": "2021-05-04",
+   "stopped_on": "2022-01-24"
+  }
+ ],
+ "conditions": [
+  {
+   "name": "wrist fracture",
+   "status": "resolved",
+   "date": "2018-04-17"
+  },
+  {
+   "name": "iron deficiency anemia",
+   "status": "active",
+   "date": "2020-12-26"
+  },
+  {
+   "name": "seasonal allergic rhinitis",
+   "status": "active",
+   "date": "2016-06-20"
+  }
+ ],
+ "procedures": [
+  {
+   "name": "closed reduction",
+   "date": "2022-04-19"
+  }
+ ],
+ "tests": [
+  {
+   "name": "wrist x ray",
+   "date": "2022-10-15"
+  },
+  {
+   "name": "ferritin",
+   "date": "2023-04-28"
+  },
+  {
+   "name": "allergy skin test",
+   "date": "2022-04-30"
+  }
+ ],
+ "allergies": []
+}

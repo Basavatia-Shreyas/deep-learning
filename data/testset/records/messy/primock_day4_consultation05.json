@@ -1,0 +1,74 @@
+{
+ "patient_id": "pt_5c4972e7",
+ "visit_date": "2024-06-01",
+ "medications": [
+  {
+   "name": "anucort hc",
+   "status": "active",
+   "authored_on": "2020-10-16"
+  },
+  {
+   "name": "cetirizine",
+   "status": "active",
+   "authored_on": "2022-05-19",
+   "dose_text": "bid prn"
+  }
+ ],
+ "conditions": [
+  {
+   "name": "ECZEMA",
+   "status": "active",
+   "date": "2017-09-08"
+  },
+  {
+   "name": "SEASONAL ALLERGIC RHINITIS",
+   "status": "active",
+   "date": "2019-02-19"
+  },
+  {
+   "name": "wrist fracture",
+   "status": "resolved",
+   "date": "2015-11-24"
+  },
+  {
+   "name": "anxety",
+   "status": "active",
+   "date": "2017-09-27"
+  },
+  {
+   "name": "appendicitis",
+   "status": "resolved",
+   "date": "2016-05-02"
+  }
+ ],
+ "procedures": [
+  {
+   "name": "APPENDECTOMY",
+   "date": "2019-07-29"
+  },
+  {
+   "name": "closed reduction",
+   "date": "2017-09-18"
+  }
+ ],
+ "tests": [
+  {
+   "name": "ALLERGY SKIN TEST",
+   "date": "2023-06-19"
+  },
+  {
+   "name": "WRIST X RAY",
+   "date": "2022-10-09"
+  },
+  {
+   "name": "ABDOMINAL ULTRASOUND",
+   "date": "2021-12-21"
+  }
+ ],
+ "allergies": [
+  {
+   "name": "IBUPROFEN",
+   "date": "2019-06-30"
+  }
+ ]
+}

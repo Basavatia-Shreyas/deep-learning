@@ -1,0 +1,36 @@
+{
+ "patient_id": "pt_6a4e7030",
+ "visit_date": "2024-06-01",
+ "medications": [
+  {
+   "name": "benzoyl peroxide",
+   "status": "active",
+   "authored_on": "2022-01-01"
+  }
+ ],
+ "conditions": [
+  {
+   "name": "eczema",
+   "status": "active",
+   "date": "2020-03-04"
+  },
+  {
+   "name": "vitamin d deficiency",
+   "status": "active",
+   "date": "2015-04-13"
+  },
+  {
+   "name": "seasonal allergic rhinitis",
+   "status": "active",
+   "date": "2017-07-22"
+  },
+  {
+   "name": "acne vulgaris",
+   "status": "active",
+   "date": "2015-08-29"
+  }
+ ],
+ "procedures": [],
+ "tests": [],
+ "allergies": []
+}

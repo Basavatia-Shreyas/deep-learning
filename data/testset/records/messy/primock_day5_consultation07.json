@@ -1,0 +1,91 @@
+{
+ "patient_id": "pt_1c2f825a",
+ "visit_date": "2024-06-01",
+ "medications": [
+  {
+   "name": "CHOLECALCIFEROL",
+   "status": "stopped",
+   "authored_on": "2020-12-21",
+   "stopped_on": "2023-03-12",
+   "dose_text": "take as directed"
+  },
+  {
+   "name": "hemmorex",
+   "status": "stopped",
+   "authored_on": "2021-05-16",
+   "stopped_on": "2023-12-24"
+  }
+ ],
+ "conditions": [
+  {
+   "name": "vitamin d deficiency",
+   "status": "active"
+  },
+  {
+   "name": "HTN",
+   "status": "active",
+   "date": "2020-01-14"
+  },
+  {
+   "name": "VITAMIN D DEFICIENCY",
+   "status": "active"
+  },
+  {
+   "name": "wrist fracture",
+   "status": "resolved"
+  },
+  {
+   "name": "DM",
+   "status": "active",
+   "date": "2023-12-22"
+  },
+  {
+   "name": "eczema",
+   "status": "active",
+   "date": "2016-12-07"
+  },
+  {
+   "name": "appendcitis",
+   "status": "resolved",
+   "date": "2015-07-02"
+  },
+  {
+   "name": "eczema",
+   "status": "active",
+   "date": "2016-12-07"
+  },
+  {
+   "name": "wrist fracture",
+   "status": "resolved"
+  }
+ ],
+ "procedures": [
+  {
+   "name": "cloed reduction",
+   "date": "2017-05-14"
+  },
+  {
+   "name": "APPENDECTOMY",
+   "date": "2018-09-09"
+  }
+ ],
+ "tests": [
+  {
+   "name": "abdominalultrasound",
+   "date": "2023-07-05"
+  },
+  {
+   "name": "vitamin d leel",
+   "date": "2023-07-27"
+  },
+  {
+   "name": "WRIST X RAY",
+   "date": "2023-02-23"
+  },
+  {
+   "name": "abdominal ultrasound",
+   "date": "2023-07-05"
+  }
+ ],
+ "allergies": []
+}

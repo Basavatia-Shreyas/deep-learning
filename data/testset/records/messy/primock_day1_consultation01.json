@@ -1,0 +1,98 @@
+{
+ "patient_id": "pt_217d6be8",
+ "visit_date": "2024-06-01",
+ "medications": [
+  {
+   "name": "fer in sol",
+   "status": "stopped",
+   "authored_on": "2018-03-25",
+   "stopped_on": "2021-12-29"
+  },
+  {
+   "name": "imitrex",
+   "status": "stopped",
+   "authored_on": "2017-07-30",
+   "stopped_on": "2022-08-12"
+  }
+ ],
+ "conditions": [
+  {
+   "name": "IMPACTED WISDOM TEETH",
+   "status": "resolved",
+   "date": "2019-06-05"
+  },
+  {
+   "name": "IRON DEFICIENCY ANEMIA",
+   "status": "active",
+   "date": "2016-03-06"
+  },
+  {
+   "name": "RECURRENT TONSILLITIS",
+   "status": "resolved",
+   "date": "2022-02-27"
+  },
+  {
+   "name": "apendicitis",
+   "status": "resolved"
+  },
+  {
+   "name": "recurrent tonsillitis",
+   "status": "resolved",
+   "date": "2022-02-27"
+  },
+  {
+   "name": "migraines NOS",
+   "status": "active",
+   "date": "2021-01-21"
+  },
+  {
+   "name": "migraine",
+   "status": "active",
+   "date": "2021-01-21"
+  }
+ ],
+ "procedures": [
+  {
+   "name": "WISDOM TOOTH EXTRACTION",
+   "date": "2019-10-14"
+  },
+  {
+   "name": "TONSILLECTOMY"
+  },
+  {
+   "name": "wisdom tooth extraction",
+   "date": "2019-10-14"
+  },
+  {
+   "name": "appendectomy",
+   "date": "2019-07-21"
+  },
+  {
+   "name": "appendectomy",
+   "date": "2019-07-21"
+  }
+ ],
+ "tests": [
+  {
+   "name": "THROAT CULTURE",
+   "date": "2023-04-11"
+  },
+  {
+   "name": "ABDOMINAL ULTRASOUND",
+   "date": "2023-07-12"
+  },
+  {
+   "name": "dental x ray",
+   "date": "2022-06-12"
+  },
+  {
+   "name": "ferritin",
+   "date": "2024-01-08"
+  },
+  {
+   "name": "dental x ray",
+   "date": "2022-06-12"
+  }
+ ],
+ "allergies": []
+}

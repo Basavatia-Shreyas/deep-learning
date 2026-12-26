@@ -1,0 +1,60 @@
+{
+ "patient_id": "pt_28c2a561",
+ "visit_date": "2024-06-01",
+ "medications": [
+  {
+   "name": "hydrocortisone",
+   "status": "active",
+   "authored_on": "2023-03-18"
+  },
+  {
+   "name": "cholecalciferol",
+   "status": "active",
+   "authored_on": "2023-01-09"
+  }
+ ],
+ "conditions": [
+  {
+   "name": "appendicitis",
+   "status": "resolved",
+   "date": "2019-11-25"
+  },
+  {
+   "name": "migraine",
+   "status": "active",
+   "date": "2016-01-13"
+  },
+  {
+   "name": "wrist fracture",
+   "status": "resolved",
+   "date": "2021-11-15"
+  },
+  {
+   "name": "eczema",
+   "status": "active",
+   "date": "2020-07-30"
+  },
+  {
+   "name": "vitamin d deficiency",
+   "status": "active",
+   "date": "2019-08-29"
+  }
+ ],
+ "procedures": [
+  {
+   "name": "appendectomy",
+   "date": "2022-03-01"
+  },
+  {
+   "name": "closed reduction",
+   "date": "2020-09-22"
+  }
+ ],
+ "tests": [
+  {
+   "name": "abdominal ultrasound",
+   "date": "2021-12-16"
+  }
+ ],
+ "allergies": []
+}

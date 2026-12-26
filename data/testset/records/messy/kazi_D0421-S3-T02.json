@@ -1,0 +1,67 @@
+{
+ "patient_id": "pt_2ab1b3e1",
+ "visit_date": "2024-06-01",
+ "medications": [
+  {
+   "name": "onzetra",
+   "status": "active",
+   "authored_on": "2021-05-04",
+   "dose_text": "1 po qhs"
+  },
+  {
+   "name": "BENZOYL PEROXIDE",
+   "status": "active",
+   "authored_on": "2023-01-06"
+  },
+  {
+   "name": "ferrous sulfate",
+   "status": "active",
+   "authored_on": "2024-02-02"
+  },
+  {
+   "name": "hydrocrtisone",
+   "status": "active",
+   "authored_on": "2020-09-25",
+   "dose_text": "bid prn"
+  }
+ ],
+ "conditions": [
+  {
+   "name": "migraines NOS",
+   "status": "active",
+   "date": "2019-01-13"
+  },
+  {
+   "name": "ECZEMA",
+   "status": "active",
+   "date": "2016-06-18"
+  },
+  {
+   "name": "iron deficiency anemia",
+   "status": "active",
+   "date": "2021-12-26"
+  },
+  {
+   "name": "eczema",
+   "status": "active",
+   "date": "2016-06-18"
+  },
+  {
+   "name": "ACNE VULGARIS",
+   "status": "active",
+   "date": "2017-03-07"
+  },
+  {
+   "name": "IRON DEFICIENCY ANEMIA",
+   "status": "active",
+   "date": "2021-12-26"
+  }
+ ],
+ "procedures": [],
+ "tests": [
+  {
+   "name": "feritin"
+  }
+ ],
+ "allergies": []
+}

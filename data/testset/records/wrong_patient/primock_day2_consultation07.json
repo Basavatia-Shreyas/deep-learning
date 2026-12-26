@@ -1,0 +1,59 @@
+{
+ "patient_id": "pt_0fd81b03",
+ "visit_date": "2024-06-01",
+ "medications": [
+  {
+   "name": "cetirizine",
+   "status": "active",
+   "authored_on": "2020-11-11"
+  },
+  {
+   "name": "ferrous sulfate",
+   "status": "active",
+   "authored_on": "2020-12-23"
+  }
+ ],
+ "conditions": [
+  {
+   "name": "seasonal allergic rhinitis",
+   "status": "active",
+   "date": "2020-04-05"
+  },
+  {
+   "name": "impacted wisdom teeth",
+   "status": "resolved",
+   "date": "2019-04-30"
+  },
+  {
+   "name": "iron deficiency anemia",
+   "status": "active",
+   "date": "2021-08-23"
+  }
+ ],
+ "procedures": [
+  {
+   "name": "wisdom tooth extraction",
+   "date": "2020-04-30"
+  }
+ ],
+ "tests": [
+  {
+   "name": "allergy skin test",
+   "date": "2023-06-28"
+  },
+  {
+   "name": "dental x ray",
+   "date": "2022-09-01"
+  },
+  {
+   "name": "ferritin",
+   "date": "2022-06-06"
+  }
+ ],
+ "allergies": [
+  {
+   "name": "penicillin",
+   "date": "2014-02-04"
+  }
+ ]
+}

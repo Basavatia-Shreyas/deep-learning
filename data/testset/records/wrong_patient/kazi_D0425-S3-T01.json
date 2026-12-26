@@ -1,0 +1,79 @@
+{
+ "patient_id": "pt_4d5d1137",
+ "visit_date": "2024-06-01",
+ "medications": [
+  {
+   "name": "adderall",
+   "status": "active",
+   "authored_on": "2022-05-20"
+  },
+  {
+   "name": "ferrous sulfate",
+   "status": "active",
+   "authored_on": "2020-12-14"
+  },
+  {
+   "name": "cholecalciferol",
+   "status": "active",
+   "authored_on": "2020-05-20"
+  },
+  {
+   "name": "benzoyl peroxide",
+   "status": "active",
+   "authored_on": "2022-02-05"
+  }
+ ],
+ "conditions": [
+  {
+   "name": "anxiety",
+   "status": "active",
+   "date": "2021-02-13"
+  },
+  {
+   "name": "recurrent tonsillitis",
+   "status": "resolved",
+   "date": "2018-08-10"
+  },
+  {
+   "name": "iron deficiency anemia",
+   "status": "active",
+   "date": "2015-04-15"
+  },
+  {
+   "name": "vitamin d deficiency",
+   "status": "active",
+   "date": "2019-12-31"
+  },
+  {
+   "name": "acne vulgaris",
+   "status": "active",
+   "date": "2018-06-20"
+  }
+ ],
+ "procedures": [
+  {
+   "name": "tonsillectomy",
+   "date": "2020-11-07"
+  }
+ ],
+ "tests": [
+  {
+   "name": "throat culture",
+   "date": "2022-10-13"
+  },
+  {
+   "name": "ferritin",
+   "date": "2023-07-11"
+  },
+  {
+   "name": "vitamin d level",
+   "date": "2021-12-22"
+  }
+ ],
+ "allergies": [
+  {
+   "name": "penicillin",
+   "date": "2018-05-06"
+  }
+ ]
+}

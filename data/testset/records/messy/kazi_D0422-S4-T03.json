@@ -1,0 +1,89 @@
+{
+ "patient_id": "pt_61195884",
+ "visit_date": "2024-06-01",
+ "medications": [
+  {
+   "name": "benzoyl peroxide",
+   "status": "active",
+   "authored_on": "2023-05-05",
+   "dose_text": "1 tab po qd"
+  },
+  {
+   "name": "imitrex",
+   "status": "active",
+   "authored_on": "2023-09-29",
+   "dose_text": "take as directed"
+  },
+  {
+   "name": "hydrocotisone",
+   "status": "active",
+   "authored_on": "2022-07-14"
+  },
+  {
+   "name": "feosol",
+   "status": "active",
+   "dose_text": "1 po qhs"
+  }
+ ],
+ "conditions": [
+  {
+   "name": "migraine",
+   "status": "active"
+  },
+  {
+   "name": "iron deficincy anemia",
+   "status": "active",
+   "date": "2021-11-03"
+  },
+  {
+   "name": "acne vulgris",
+   "status": "active",
+   "date": "2017-10-05"
+  },
+  {
+   "name": "acne vulgaris",
+   "status": "active",
+   "date": "2017-10-05"
+  },
+  {
+   "name": "appendicitis",
+   "status": "resolved",
+   "date": "2020-11-18"
+  },
+  {
+   "name": "ECZEMA",
+   "status": "active",
+   "date": "2015-07-13"
+  },
+  {
+   "name": "APPENDICITIS",
+   "status": "resolved",
+   "date": "2020-11-18"
+  }
+ ],
+ "procedures": [
+  {
+   "name": "appendetomy"
+  }
+ ],
+ "tests": [
+  {
+   "name": "abdominal ultrasound",
+   "date": "2022-03-05"
+  },
+  {
+   "name": "ferritin",
+   "date": "2023-03-05"
+  }
+ ],
+ "allergies": [
+  {
+   "name": "sulfamethoxazole",
+   "date": "2014-04-20"
+  },
+  {
+   "name": "sulfamethoxazole",
+   "date": "2014-04-20"
+  }
+ ]
+}

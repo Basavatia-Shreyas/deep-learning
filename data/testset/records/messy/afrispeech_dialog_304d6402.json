@@ -1,0 +1,65 @@
+{
+ "patient_id": "pt_0c4aadf8",
+ "visit_date": "2024-06-01",
+ "medications": [
+  {
+   "name": "decara",
+   "status": "active"
+  },
+  {
+   "name": "wal zyr",
+   "status": "active",
+   "authored_on": "2020-07-11",
+   "dose_text": "bid prn"
+  }
+ ],
+ "conditions": [
+  {
+   "name": "vitamin d deficiency",
+   "status": "active",
+   "date": "2021-10-17"
+  },
+  {
+   "name": "wrst fracture",
+   "status": "resolved"
+  },
+  {
+   "name": "APPENDICITIS",
+   "status": "resolved",
+   "date": "2020-08-18"
+  },
+  {
+   "name": "SEASONAL ALLERGIC RHINITIS",
+   "status": "active",
+   "date": "2020-10-21"
+  },
+  {
+   "name": "RECURRENT TONSILLITIS",
+   "status": "resolved",
+   "date": "2019-04-13"
+  }
+ ],
+ "procedures": [],
+ "tests": [
+  {
+   "name": "WRIST X RAY",
+   "date": "2023-01-31"
+  },
+  {
+   "name": "allergy skin test"
+  },
+  {
+   "name": "ABDOMINAL ULTRASOUND",
+   "date": "2023-08-17"
+  },
+  {
+   "name": "throat culture",
+   "date": "2022-06-10"
+  },
+  {
+   "name": "VITAMIN D LEVEL",
+   "date": "2022-07-19"
+  }
+ ],
+ "allergies": []
+}

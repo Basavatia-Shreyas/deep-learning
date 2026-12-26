@@ -1,0 +1,54 @@
+row	start	end	speaker	priority	checked	text	google_differs
+0	1.50	7.94	doctor	medium		Hi. I'm one of the psychiatrists who work here in the department of psychological medicine. And you are?	psychiatrists > psychiatrist
+1	8.30	11.38	patient	medium		Elizabeth, but every Everyone calls me Liz.	but > by
+2	11.82	22.00	doctor	medium		I have spoken with your physician, doctor Green, and have read his reports and know some of the things about why you are here today. However, I would like to hear from you and why you have come to see me today.	have > ve
+3	22.57	31.98	patient	medium		I am having trouble with fear of germs and fear of intruders coming to attack my family. I feel that if I don't do certain things each day, that bad things will happen.	am > m
+4	32.53	49.27	doctor	medium		Would you like to tell me about your troubles with cleaning, checking and counting, and what you feel will happen if you don't do these? If you have questions or don't understand something at any point during this interview, please feel free to ask for clarification. Are you comfortable telling me about your trouble specifically?	
+5	50.00	59.99	patient	low		Yes. I would like to get your help because I can't seem to get through the day without these rituals taking so much time out of my life. They are getting worse.	
+6	60.20	69.52	doctor	low		Are you a person who is careful about safety? Is there anything in the house that you have checked on frequently? Do you have to do the same thing over and over again or in a certain way?	
+7	70.11	93.16	patient	medium		Yes. I feel the need to wash my hands constantly. I am afraid of getting germs from things that other people touch. I feel I need to wash them three times every time I touch something that someone else may have touched, such as doorknob, light switch, or a faucet handle. I usually use a paper towel to open things so I don't have to touch anything directly.	doorknob > door knob | or > for
+8	93.28	113.97	patient	medium	y	If I touch something and I don't wash three times, then I am afraid that I will get get germs that could cause me to get sick. I have fears that I forget to lock the door or turn off the lights. So I will go and turn the lock three times and then need to wash my hands three times. I find this happening so much that I am late for my job.	or > - | and then > in the
+9	114.43	126.39	patient	medium		In the morning on my way to work, I have Had to turn around and drive home to see if I remembered to turn off the coffee pot. This is embarrassing because I know I What I am doing, but I can't stop it.	i > - | but > -
+10	127.11	130.91	doctor	medium		What do you feel will happen if you do not do these things over and over?	will happen > what happens
+11	131.57	157.89	patient	medium		I'm afraid that I will get some bad germs that will get into my body. And if I don't lock the lock the door, then someone will come and attack me and my family. If I don't check the doors and the windows and lock everything three times, I just feel that something bad will happen. Then I am afraid that I forgot to lock the doors and the windows. So I'm repeatedly checking on them. Then I must wash my hands three times because of germs.	and > in | am > m | and > in
+12	158.29	162.65	doctor	medium		How any time How many times do you wash your hands a day?	any > many
+13	164.25	171.78	patient	low	y	Probably sixty times. I have contact dermatitis on my hands because they are irritated from the constant washing.	
+14	171.75	174.82	doctor	low		Do you find that you need to change your clothes more than once a day?	
+15	175.34	187.81	patient	medium		Yes. I change after I come in from work or being out in public. I have separate laundry hampers for my clothes depending on where I wore them. Work is different than the grocery store.	change > changed
+16	187.76	190.84	doctor	medium		How many times are you checking the locks on your doors and windows?	and > -
+17	191.37	204.15	patient	medium		I check everything before I leave work. When I come home from work and before bed and waking up in the morning. If I check three times, then it feels right. I feel relief if I check and count three times.	check > checked | and count > in town
+18	204.83	208.23	doctor	low		How about your sleeping habits? Have you had any trouble with sleep?	
+19	208.69	225.95	patient	medium		I wake up anxious during the night and sometimes must check things in the house, like the windows, doors, coffee pot, and lights in the garage and closets. Then I try to go back to sleep, and sometimes I lay awake for hours. So, yes, my sleep is interrupted by the checking.	closets > closet
+20	225.93	232.52	doctor	low		Do these actions seem reasonable to you or more than you should be doing? Do you spend more time on these than you would like to?	
+21	233.19	261.20	patient	medium		I feel that I must do everything three times. The washing, counting, and checking takes up so much time, and I know it is not normal. I want to stop. I want to feel normal again. I have always been particular about things, but this is really taking over my life. I want to stop. But if I don't do the counting, checking, and washing, then it doesn't feel right. I feel relief when I do these things. It's only temporary belief, but really	counting > county | do > get
+22	261.16	262.96	patient	medium		Relief, but relief nonetheless.	relief but > really spot
+23	263.71	268.71	doctor	low		How do these things affect your life? Your job, relationships with your husband, kids, friends?	
+24	269.49	297.15	patient	medium		It's terrible. My husband is so understanding but worried and wants me to get help because it is disrupted in our household. The kids wonder why I must do everything three times and why I can't touch certain things in the house because of the fear of germs. I don't want them to learn these things from me. I work in as account As an an accountant, so I have to I have my own office and don't have to interact a	household > house hold | i > - | i > - | - > the | from > for | as > his | an accountant > egg and accounting
+25	297.11	318.97	patient	high	y	a lot with the public. I just wipe my phone down with bleached wipes every time I come into my office. I also wipe the doorknob or avoid it. I don't know if anyone at work knows the extent of my compulsions. I think my secretary knows because she has worked for me for the past ten years since I started.	a > - | public > republic | bleached > bleach | wipe > wiped | knows > that was | for > in
+26	319.34	321.62	doctor	low	y	How many kids do you have, and what are their ages?	
+27	322.19	337.92	patient	medium		We have three kids. The oldest is eight, the middle is six, and the youngest is four. The four four year old is just starting to mimic how I used a paper towel to open things. I don't want this to affect them. I don't want them to get where Get what I have.	is > of | - > and | - > for the full | the 8 > - | used > use | where > work
+28	338.08	342.68	doctor	low		How much control do you feel you have over these actions? Do you resist them or yield to them?	
+29	343.08	349.12	patient	medium		I yield because I can't resist, and the feeling that something bad will happen just overwhelms me.	i yield > are you | and > in
+30	349.09	353.62	doctor	low		Are you currently taking any medications, either prescription or over the counter?	
+31	354.04	359.53	patient	low	y	I take a multivitamin and Tylenol or Advil for headaches, which isn't often.	
+32	359.83	363.55	doctor	medium		How about any alcohol or illicit drug use ever in the past?	
+33	364.08	367.00	patient	low		I drank a bit in college, never smoked.	
+34	367.12	369.73	doctor	medium		Do you recall when you first had these compulsions?	these > his
+35	370.24	389.33	patient	medium		I'm thirty six, and I was about twelve or thirteen when these things started for sure. I started to really avoid anything that I That had contact with others, hands mainly. I always worried about being attacked or mugged by some criminal. I have always been a clean and neat person from childhood.	- > and | when > 1 of | i > -
+36	389.62	393.34	doctor	medium		Is there anyone in your family who had these same tendencies that you can recall?	these > the
+37	393.91	411.92	patient	medium		My mother was a very neat and kept person. She was very particular about how she kept the house and her personal appearance. My dad was a salesman and was well kept, but not more than other people, I guess. My siblings, a brother and sister are messier than I am, most definitely.	a > are
+38	412.78	417.14	doctor	medium		Are there any forms of abuse in your past as a child or in your current life as an adult?	as > is
+39	417.66	420.74	patient	low		No. No physical or sexual abuse at all.	
+40	420.63	423.39	doctor	medium		Have you experienced any major losses or grieving?	or > are
+41	423.90	441.64	patient	medium		Well, my mother died right after we were married about eleven years ago or maybe ten. It was right before I started my position with the accounting firm. My father passed just before we were married while I was still in college. My siblings are both living and healthy.	
+42	442.90	447.11	doctor	medium		Do you think the counting and washing increased before you started your job?	increased > increase
+43	447.48	449.28	patient	low		Well, yes, it did.	
+44	449.70	451.10	doctor	low		Before your mother passed?	
+45	451.72	459.17	patient	low		No. It was just after her funeral. That's when I felt the need to count and wash more often. I felt so low.	
+46	459.48	462.08	doctor	low		Have you ever had ideas of suicide or homicide?	
+47	462.40	478.52	patient	medium		I wanted to die right after my mother passed. I was depressed and felt so low, but I didn't attempt suicide. I don't have ideas of some home Homicide. Quite the opposite. I am worried about keeping my family safe. I am worried about being attacked.	homicide > on the side | am > m | am > m
+48	478.95	485.55	doctor	low	y	Were you treated for depression or any other mental issues in the past, such as after your mother's passing?	
+49	486.09	490.94	patient	low		No. I just recently went to Doctor Green because this is becoming too much.	
+50	491.36	499.41	doctor	medium	y	Would you be willing to try medication, cognitive behavioral therapy, and exposure and responsive prevention therapy to begin changing these behaviors?	responsive > response
+51	500.03	504.55	patient	medium		Yes. If it will help me stop this and be able to have my life back.	if it > -
+52	505.33	514.73	doctor	high	y	According to Doctor Green's records, an MRI shows negative and blood work looks normal. So we will begin today, and I will follow-up with you in one week.	doctor > dr | an > and | and > in

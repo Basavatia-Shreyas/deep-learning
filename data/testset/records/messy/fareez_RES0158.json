@@ -1,0 +1,88 @@
+{
+ "patient_id": "pt_8aab27f3",
+ "visit_date": "2024-06-01",
+ "medications": [
+  {
+   "name": "sumatriptan",
+   "status": "stopped",
+   "authored_on": "2018-06-09",
+   "stopped_on": "2022-06-18"
+  },
+  {
+   "name": "zyrtec",
+   "status": "stopped",
+   "authored_on": "2021-01-07",
+   "stopped_on": "2022-01-20"
+  },
+  {
+   "name": "benzol peroxide",
+   "status": "stopped",
+   "authored_on": "2019-07-06",
+   "stopped_on": "2022-05-03",
+   "dose_text": "1 po qhs"
+  },
+  {
+   "name": "benzoyl peroxide",
+   "status": "stopped",
+   "authored_on": "2019-07-06",
+   "stopped_on": "2022-05-03",
+   "dose_text": "1 po qhs"
+  }
+ ],
+ "conditions": [
+  {
+   "name": "SEASONAL ALLERGIC RHINITIS",
+   "status": "resolved",
+   "date": "2016-08-08"
+  },
+  {
+   "name": "impacted wisdom teeth",
+   "status": "resolved",
+   "date": "2021-08-01"
+  },
+  {
+   "name": "migraines NOS",
+   "status": "resolved",
+   "date": "2015-02-01"
+  },
+  {
+   "name": "ACNE VULGARIS",
+   "status": "resolved",
+   "date": "2017-05-30"
+  },
+  {
+   "name": "recurren tonsillitis",
+   "status": "resolved",
+   "date": "2015-01-17"
+  }
+ ],
+ "procedures": [
+  {
+   "name": "wisdom tooth extraction",
+   "date": "2022-03-21"
+  },
+  {
+   "name": "TONSILLECTOMY",
+   "date": "2016-07-05"
+  }
+ ],
+ "tests": [
+  {
+   "name": "throat culture",
+   "date": "2022-07-20"
+  },
+  {
+   "name": "DENTAL X RAY"
+  },
+  {
+   "name": "ALLERGY SKIN TEST",
+   "date": "2022-10-25"
+  }
+ ],
+ "allergies": [
+  {
+   "name": "penicillin",
+   "date": "2020-11-17"
+  }
+ ]
+}

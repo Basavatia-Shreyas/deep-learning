@@ -1,0 +1,59 @@
+{
+ "patient_id": "pt_0fd061de",
+ "visit_date": "2024-06-01",
+ "medications": [
+  {
+   "name": "hydrocortisone",
+   "status": "active",
+   "authored_on": "2022-11-26"
+  },
+  {
+   "name": "cetirizine",
+   "status": "active",
+   "authored_on": "2021-05-10"
+  }
+ ],
+ "conditions": [
+  {
+   "name": "recurrent tonsillitis",
+   "status": "resolved",
+   "date": "2018-07-27"
+  },
+  {
+   "name": "appendicitis",
+   "status": "resolved",
+   "date": "2019-01-27"
+  },
+  {
+   "name": "eczema",
+   "status": "active",
+   "date": "2018-06-07"
+  },
+  {
+   "name": "seasonal allergic rhinitis",
+   "status": "active",
+   "date": "2015-06-26"
+  }
+ ],
+ "procedures": [
+  {
+   "name": "tonsillectomy",
+   "date": "2021-11-27"
+  },
+  {
+   "name": "appendectomy",
+   "date": "2017-06-25"
+  }
+ ],
+ "tests": [
+  {
+   "name": "abdominal ultrasound",
+   "date": "2023-01-01"
+  },
+  {
+   "name": "allergy skin test",
+   "date": "2022-05-20"
+  }
+ ],
+ "allergies": []
+}

@@ -1,0 +1,79 @@
+{
+ "patient_id": "pt_51df04d5",
+ "visit_date": "2024-06-01",
+ "medications": [
+  {
+   "name": "feosol",
+   "status": "active",
+   "authored_on": "2020-11-22",
+   "dose_text": "take as directed"
+  },
+  {
+   "name": "cholecalcierol",
+   "status": "active"
+  }
+ ],
+ "conditions": [
+  {
+   "name": "abronhial asthma",
+   "status": "active",
+   "date": "2018-01-13"
+  },
+  {
+   "name": "IRON DEFICIENCY ANEMIA",
+   "status": "active",
+   "date": "2019-06-30"
+  },
+  {
+   "name": "vitamin d deficiency",
+   "status": "active"
+  },
+  {
+   "name": "impacted wisdom teeth",
+   "status": "resolved",
+   "date": "2018-09-22"
+  },
+  {
+   "name": "wris fracture",
+   "status": "resolved",
+   "date": "2015-08-30"
+  },
+  {
+   "name": "abronchial asthma",
+   "status": "active",
+   "date": "2018-01-13"
+  }
+ ],
+ "procedures": [
+  {
+   "name": "WISDOM TOOTH EXTRACTION",
+   "date": "2017-03-09"
+  },
+  {
+   "name": "CLOSED REDUCTION",
+   "date": "2020-10-08"
+  }
+ ],
+ "tests": [
+  {
+   "name": "ferritin"
+  },
+  {
+   "name": "VITAMIN D LEVEL",
+   "date": "2023-05-05"
+  },
+  {
+   "name": "WRIST X RAY",
+   "date": "2022-02-06"
+  },
+  {
+   "name": "wrist x ray",
+   "date": "2022-02-06"
+  },
+  {
+   "name": "dentl x ray",
+   "date": "2022-07-29"
+  }
+ ],
+ "allergies": []
+}

@@ -1,0 +1,75 @@
+{"speaker": "doctor", "text": "Alright welcome to the clinic today. So what brought you to the hospital today?"}
+{"speaker": "patient", "text": "Fatigue and my skin and eye have been getting yellow for the past two weeks"}
+{"speaker": "doctor", "text": "Alright. This fatigue you were persistently getting tired right? Yes."}
+{"speaker": "patient", "text": "Yes"}
+{"speaker": "doctor", "text": "How long had it been?"}
+{"speaker": "patient", "text": "For two weeks"}
+{"speaker": "doctor", "text": "Ok. Did it happen? Did it started suddenly or you were noticing it starting gradually?"}
+{"speaker": "patient", "text": "It was gradual"}
+{"speaker": "doctor", "text": "Ok. So is it present at all time of the day? Is it constant?"}
+{"speaker": "patient", "text": "Yes. It is"}
+{"speaker": "doctor", "text": "Ok. Have you notice that maybe it gets better when you rest or take a nap? Or something?"}
+{"speaker": "patient", "text": "No, not at all"}
+{"speaker": "doctor", "text": "Ok. Then the yellow of your skin and eye is. Where it noticed by you first? Or it was noticed by others?"}
+{"speaker": "patient", "text": "I was told by others"}
+{"speaker": "doctor", "text": "Ok. Has it been coming and going? Or you noticed it is constant?"}
+{"speaker": "patient", "text": "It has always been constant"}
+{"speaker": "doctor", "text": "Ok. Have you noticed any change in your appetite so far?"}
+{"speaker": "patient", "text": "No"}
+{"speaker": "doctor", "text": "You didn't notice any change in your appetite?"}
+{"speaker": "patient", "text": "Ok. Yeah, i do. I have noticed"}
+{"speaker": "doctor", "text": "What change?"}
+{"speaker": "patient", "text": "Fever"}
+{"speaker": "doctor", "text": "Have you had any loss of appetite? That's what i mean"}
+{"speaker": "patient", "text": "Ok. Yes"}
+{"speaker": "doctor", "text": "How about any weight loss? or"}
+{"speaker": "patient", "text": "Yes"}
+{"speaker": "doctor", "text": "You have noticed weight loss?"}
+{"speaker": "patient", "text": "Yes"}
+{"speaker": "doctor", "text": "Ok. Have you? You said you noticed fever or you had fever? No fever?"}
+{"speaker": "patient", "text": "No fever"}
+{"speaker": "doctor", "text": "How about cough?"}
+{"speaker": "patient", "text": "No"}
+{"speaker": "doctor", "text": "Have you had? Have you been vomiting?"}
+{"speaker": "patient", "text": "No"}
+{"speaker": "doctor", "text": "No chest pain?"}
+{"speaker": "patient", "text": "No"}
+{"speaker": "doctor", "text": "Abdominal pain?"}
+{"speaker": "patient", "text": "No"}
+{"speaker": "doctor", "text": "Have there been any change in your stool? Have you noticed any change in your stool? The frequency or the color of your stool?"}
+{"speaker": "patient", "text": "No. I didn't notice any change"}
+{"speaker": "doctor", "text": "How about your urine?"}
+{"speaker": "patient", "text": "No also"}
+{"speaker": "doctor", "text": "Have you had any blood transfusion recently?"}
+{"speaker": "patient", "text": "No. I have not"}
+{"speaker": "doctor", "text": "Or have you used any intravenous drugs? Any drugs that was administered via your veins?"}
+{"speaker": "patient", "text": "No"}
+{"speaker": "doctor", "text": "Ok. Have you had? Have you come in contact with anyone that has this type of symptoms? Like yellow of the eye and been persistently fatigue?"}
+{"speaker": "patient", "text": "No. I have not"}
+{"speaker": "doctor", "text": "Ok. So have you been admitted in the past before?"}
+{"speaker": "patient", "text": "I have not"}
+{"speaker": "doctor", "text": "Have you had any surgeries before?"}
+{"speaker": "patient", "text": "No."}
+{"speaker": "doctor", "text": "You haven't, Ok. So do you have hypertension? Do you have epilepsy, Asthma, Diabetes?"}
+{"speaker": "patient", "text": "No doctor"}
+{"speaker": "doctor", "text": "Sickle cell or peptic ulcer disease?"}
+{"speaker": "patient", "text": "I don't"}
+{"speaker": "doctor", "text": "Have you had any surgeries in the past?"}
+{"speaker": "patient", "text": "I have not had any surgeries in the past at all"}
+{"speaker": "doctor", "text": "Ok. How about in your family, these diseases i mentioned. Is there anyone in your family that has them?"}
+{"speaker": "patient", "text": "No. But father has liver disease"}
+{"speaker": "doctor", "text": "Ok. So do you drink alcohol?"}
+{"speaker": "patient", "text": "Yes. I drink alcohol in a regular days like 5-6 beers everyday for like 20 years now"}
+{"speaker": "doctor", "text": "Ok. You take 5-6 bottles?"}
+{"speaker": "patient", "text": "Yes. But i did not smoke"}
+{"speaker": "doctor", "text": "I have not even gotten to that. But Ok that's fine. You don't smoke, alright . Are you on any drugs currently that you have to take regularly? Like everyday? That was prescribed by the doctor"}
+{"speaker": "patient", "text": "No. I am not on any drugs"}
+{"speaker": "doctor", "text": "Ok. So is there any drug that you use to take that you noticed you have an adverse reaction to the drug?"}
+{"speaker": "patient", "text": "No"}
+{"speaker": "doctor", "text": "Ok. what about any food that you take and then you have adverse reaction?"}
+{"speaker": "patient", "text": "There's not any food"}
+{"speaker": "doctor", "text": "Ok. So basically you are telling me you don't have any allergies to whatsoever?"}
+{"speaker": "patient", "text": "No. I do not"}
+{"speaker": "doctor", "text": "Alright. So no problem. Is a good thing to come to the hospital. So haven't taken your history would examine you and then after that we are going to run some investigations that will guide us in our diagnosis and then we will know what to do from there"}
+{"speaker": "patient", "text": "Ok doctor. Thank you"}
+{"speaker": "doctor", "text": "Alright. Thank you"}

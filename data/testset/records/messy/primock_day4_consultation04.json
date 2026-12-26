@@ -1,0 +1,87 @@
+{
+ "patient_id": "pt_2b4e4271",
+ "visit_date": "2024-06-01",
+ "medications": [
+  {
+   "name": "thera d",
+   "status": "active",
+   "dose_text": "take as directed"
+  },
+  {
+   "name": "cetirizne",
+   "status": "active",
+   "authored_on": "2022-07-09"
+  },
+  {
+   "name": "persa gel",
+   "status": "active",
+   "authored_on": "2022-04-29"
+  },
+  {
+   "name": "feosol",
+   "status": "active",
+   "authored_on": "2022-11-02"
+  }
+ ],
+ "conditions": [
+  {
+   "name": "acne vulgaris",
+   "status": "active"
+  },
+  {
+   "name": "HAY FEVER",
+   "status": "active",
+   "date": "2022-11-14"
+  },
+  {
+   "name": "RECURRENT TONSILLITIS",
+   "status": "resolved"
+  },
+  {
+   "name": "IRON DEFICIENCY ANEMIA",
+   "status": "active"
+  },
+  {
+   "name": "SEASONAL ALLERGIC RHINITIS",
+   "status": "active",
+   "date": "2021-11-07"
+  },
+  {
+   "name": "acne vugaris",
+   "status": "active"
+  },
+  {
+   "name": "VITAMIN D DEFICIENCY",
+   "status": "active",
+   "date": "2021-11-27"
+  }
+ ],
+ "procedures": [
+  {
+   "name": "tonsllectomy",
+   "date": "2022-02-12"
+  }
+ ],
+ "tests": [
+  {
+   "name": "FERRITIN",
+   "date": "2022-08-05"
+  },
+  {
+   "name": "THROAT CULTURE",
+   "date": "2022-07-05"
+  },
+  {
+   "name": "vitamin d level",
+   "date": "2022-01-17"
+  },
+  {
+   "name": "ALLERGY SKIN TEST"
+  }
+ ],
+ "allergies": [
+  {
+   "name": "latex"
+  }
+ ]
+}

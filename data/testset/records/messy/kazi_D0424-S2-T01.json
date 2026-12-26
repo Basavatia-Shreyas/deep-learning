@@ -1,0 +1,77 @@
+{
+ "patient_id": "pt_c638c58f",
+ "visit_date": "2024-06-01",
+ "medications": [
+  {
+   "name": "cetirizne",
+   "status": "active"
+  },
+  {
+   "name": "zembrace",
+   "status": "active",
+   "authored_on": "2024-01-04",
+   "dose_text": "take as directed"
+  }
+ ],
+ "conditions": [
+  {
+   "name": "SEASONAL ALLERGIC RHINITIS",
+   "status": "active",
+   "date": "2021-10-08"
+  },
+  {
+   "name": "impacted isdom teeth",
+   "status": "resolved"
+  },
+  {
+   "name": "migraines NOS",
+   "status": "active",
+   "date": "2015-04-05"
+  },
+  {
+   "name": "WRIST FRACTURE",
+   "status": "resolved",
+   "date": "2019-08-19"
+  },
+  {
+   "name": "APPENDICITIS",
+   "status": "resolved",
+   "date": "2015-11-11"
+  }
+ ],
+ "procedures": [
+  {
+   "name": "WISDOM TOOTH EXTRACTION"
+  },
+  {
+   "name": "CLOSED REDUCTION",
+   "date": "2018-12-22"
+  },
+  {
+   "name": "appendectomy",
+   "date": "2018-10-04"
+  },
+  {
+   "name": "APPENDECTOMY",
+   "date": "2018-10-04"
+  }
+ ],
+ "tests": [
+  {
+   "name": "DENTAL X RAY",
+   "date": "2022-05-08"
+  },
+  {
+   "name": "ABDOMINAL ULTRASOUND",
+   "date": "2022-06-04"
+  },
+  {
+   "name": "allergy skin test",
+   "date": "2023-04-19"
+  },
+  {
+   "name": "WRIST X RAY"
+  }
+ ],
+ "allergies": []
+}

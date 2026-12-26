@@ -1,0 +1,89 @@
+{
+ "patient_id": "pt_b1ccb177",
+ "visit_date": "2024-06-01",
+ "medications": [
+  {
+   "name": "ferroussulfate",
+   "status": "active",
+   "dose_text": "take as directed"
+  },
+  {
+   "name": "locoid",
+   "status": "active",
+   "dose_text": "1 po qhs"
+  },
+  {
+   "name": "amoxicilin",
+   "status": "stopped",
+   "authored_on": "2021-07-08",
+   "stopped_on": "2024-02-22",
+   "dose_text": "take as directed"
+  }
+ ],
+ "conditions": [
+  {
+   "name": "iron deficiency anemia",
+   "status": "active",
+   "date": "2018-02-26"
+  },
+  {
+   "name": "otitis media",
+   "status": "resolved",
+   "date": "2021-04-21"
+  },
+  {
+   "name": "OTITIS MEDIA",
+   "status": "resolved",
+   "date": "2021-04-21"
+  },
+  {
+   "name": "IRON DEFICIENCY ANEMIA",
+   "status": "active",
+   "date": "2018-02-26"
+  },
+  {
+   "name": "ECZEMA",
+   "status": "active",
+   "date": "2018-10-08"
+  },
+  {
+   "name": "RECURRENT TONSILLITIS",
+   "status": "resolved",
+   "date": "2018-06-14"
+  }
+ ],
+ "procedures": [
+  {
+   "name": "tonsillectomy",
+   "date": "2018-07-27"
+  },
+  {
+   "name": "TYMPANOSTOMY TUBES",
+   "date": "2019-12-13"
+  }
+ ],
+ "tests": [
+  {
+   "name": "FERRITIN",
+   "date": "2022-01-22"
+  },
+  {
+   "name": "THROAT CULTURE",
+   "date": "2022-09-14"
+  },
+  {
+   "name": "audiogram",
+   "date": "2023-05-13"
+  },
+  {
+   "name": "audiogram",
+   "date": "2023-05-13"
+  }
+ ],
+ "allergies": [
+  {
+   "name": "PENICILLIN",
+   "date": "2021-02-23"
+  }
+ ]
+}

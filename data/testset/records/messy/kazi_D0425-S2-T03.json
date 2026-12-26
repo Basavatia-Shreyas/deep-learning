@@ -1,0 +1,75 @@
+{
+ "patient_id": "pt_e49ca43d",
+ "visit_date": "2024-06-01",
+ "medications": [
+  {
+   "name": "decara",
+   "status": "active",
+   "authored_on": "2022-09-13",
+   "dose_text": "take as directed"
+  },
+  {
+   "name": "proctosol",
+   "status": "active"
+  },
+  {
+   "name": "hydrocortisone",
+   "status": "active"
+  }
+ ],
+ "conditions": [
+  {
+   "name": "vitamin d deficiency",
+   "status": "active",
+   "date": "2017-10-08"
+  },
+  {
+   "name": "wrist fracture",
+   "status": "resolved",
+   "date": "2019-08-13"
+  },
+  {
+   "name": "eczema",
+   "status": "active"
+  },
+  {
+   "name": "ptsd",
+   "status": "active",
+   "date": "2021-04-26"
+  },
+  {
+   "name": "APPENDICITIS",
+   "status": "resolved",
+   "date": "2017-12-27"
+  },
+  {
+   "name": "eczema",
+   "status": "active"
+  }
+ ],
+ "procedures": [
+  {
+   "name": "CLOSED REDUCTION",
+   "date": "2021-03-19"
+  },
+  {
+   "name": "APPENDECTOMY",
+   "date": "2021-01-11"
+  }
+ ],
+ "tests": [
+  {
+   "name": "VITAMIN D LEVEL",
+   "date": "2023-11-05"
+  },
+  {
+   "name": "wristx ray",
+   "date": "2024-01-11"
+  },
+  {
+   "name": "ABDOMINAL ULTRASOUND",
+   "date": "2022-01-07"
+  }
+ ],
+ "allergies": []
+}

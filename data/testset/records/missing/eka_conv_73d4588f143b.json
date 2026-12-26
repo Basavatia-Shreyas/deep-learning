@@ -1,0 +1,72 @@
+{
+ "patient_id": "pt_86b9b30f",
+ "visit_date": "2024-06-01",
+ "medications": [
+  {
+   "name": "ferrous sulfate",
+   "status": "active",
+   "authored_on": "2021-10-07"
+  },
+  {
+   "name": "cetirizine",
+   "status": "active",
+   "authored_on": "2020-12-28"
+  }
+ ],
+ "conditions": [
+  {
+   "name": "iron deficiency anemia",
+   "status": "active",
+   "date": "2019-11-18"
+  },
+  {
+   "name": "appendicitis",
+   "status": "resolved",
+   "date": "2016-09-15"
+  },
+  {
+   "name": "impacted wisdom teeth",
+   "status": "resolved",
+   "date": "2020-02-10"
+  },
+  {
+   "name": "seasonal allergic rhinitis",
+   "status": "active",
+   "date": "2017-10-04"
+  }
+ ],
+ "procedures": [
+  {
+   "name": "appendectomy",
+   "date": "2020-07-17"
+  },
+  {
+   "name": "wisdom tooth extraction",
+   "date": "2017-02-02"
+  }
+ ],
+ "tests": [
+  {
+   "name": "ferritin",
+   "date": "2023-03-05"
+  },
+  {
+   "name": "abdominal ultrasound",
+   "date": "2021-12-22"
+  },
+  {
+   "name": "dental x ray",
+   "date": "2024-01-08"
+  },
+  {
+   "name": "allergy skin test",
+   "date": "2023-02-27"
+  }
+ ],
+ "allergies": [
+  {
+   "name": "codeine",
+   "date": "2012-06-02"
+  }
+ ]
+}

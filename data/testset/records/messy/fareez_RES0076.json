@@ -1,0 +1,88 @@
+{
+ "patient_id": "pt_5ee70241",
+ "visit_date": "2024-06-01",
+ "medications": [
+  {
+   "name": "cholecalciferol",
+   "status": "active",
+   "authored_on": "2021-06-09"
+  },
+  {
+   "name": "ferrous sulfate",
+   "status": "active",
+   "authored_on": "2021-04-03"
+  },
+  {
+   "name": "MULTI VITAMIN",
+   "status": "active",
+   "dose_text": "bid prn"
+  },
+  {
+   "name": "FERROUS SULFATE",
+   "status": "active",
+   "authored_on": "2021-04-03"
+  },
+  {
+   "name": "BENZOYL PEROXIDE",
+   "status": "active",
+   "authored_on": "2024-03-22",
+   "dose_text": "1 po qhs"
+  }
+ ],
+ "conditions": [
+  {
+   "name": "wrist fracture",
+   "status": "resolved",
+   "date": "2021-11-19"
+  },
+  {
+   "name": "vitamin d deficiency",
+   "status": "active",
+   "date": "2015-12-12"
+  },
+  {
+   "name": "wrist fracture",
+   "status": "resolved",
+   "date": "2021-11-19"
+  },
+  {
+   "name": "vitamin d deficiency",
+   "status": "active",
+   "date": "2015-12-12"
+  },
+  {
+   "name": "IRON DEFICIENCY ANEMIA",
+   "status": "active",
+   "date": "2016-04-30"
+  },
+  {
+   "name": "acne vulgaris",
+   "status": "active",
+   "date": "2018-02-16"
+  }
+ ],
+ "procedures": [
+  {
+   "name": "CLOSED REDUCTION",
+   "date": "2017-02-08"
+  },
+  {
+   "name": "cataract surgery",
+   "date": "2023-07-29"
+  }
+ ],
+ "tests": [
+  {
+   "name": "WRIST X RAY",
+   "date": "2023-08-24"
+  },
+  {
+   "name": "VITAMIN D LEVEL",
+   "date": "2022-09-28"
+  },
+  {
+   "name": "ferritin"
+  }
+ ],
+ "allergies": []
+}

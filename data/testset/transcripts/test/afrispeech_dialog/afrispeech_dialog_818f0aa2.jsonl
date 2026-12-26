@@ -1,0 +1,67 @@
+{"speaker": "patient", "text": "I'm 45 years old."}
+{"speaker": "doctor", "text": "Male or Female?"}
+{"speaker": "patient", "text": "Female."}
+{"speaker": "doctor", "text": "Okay. Please what brings you here today?"}
+{"speaker": "patient", "text": "Okay, so overtime I notice I urinate more frequent than usual, and I get more thirsty often."}
+{"speaker": "doctor", "text": "Okay. so if I heard you correct, you experience frequent urination and excessive thirst."}
+{"speaker": "patient", "text": "Yes."}
+{"speaker": "doctor", "text": "Okay. so how long has this being going on for?"}
+{"speaker": "patient", "text": "For about 2 weeks now."}
+{"speaker": "doctor", "text": "Two weeks. Okay, is there a time of the day when this urination is more frequent or does it just happen throughout the day?"}
+{"speaker": "patient", "text": "From what I've observed, I think it's more frequent at night."}
+{"speaker": "doctor", "text": "At night, okay."}
+{"speaker": "patient", "text": "Like, at night I can urinate like maybe 5 times or 6 before I wake up."}
+{"speaker": "doctor", "text": "Okay. Tell me more, do you experience any pain or burning sensation while urinating."}
+{"speaker": "patient", "text": "No, I do not experience any pain."}
+{"speaker": "doctor", "text": "Okay. And do you feel tired, Unusually tired?"}
+{"speaker": "patient", "text": "Yeah, yeah"}
+{"speaker": "doctor", "text": "And this happened within this 2 weeks of frequent urination?"}
+{"speaker": "patient", "text": "Yes"}
+{"speaker": "doctor", "text": "Okay. Have you lost weight recently"}
+{"speaker": "patient", "text": "Yes, I've lost about 2kg, from my observation."}
+{"speaker": "doctor", "text": "Without trying? you are not dieting?"}
+{"speaker": "patient", "text": "Without trying. I'm not trying to loose weight, I'm not dieting. Just..."}
+{"speaker": "doctor", "text": "Within the past 2 weeks how has your vision been?"}
+{"speaker": "patient", "text": "There has been no change in my vision actually, my vision is."}
+{"speaker": "doctor", "text": "It's not blurred?"}
+{"speaker": "patient", "text": "No, my vision is fine."}
+{"speaker": "doctor", "text": "Okay. do you feel any sensation in your hands or your feet?"}
+{"speaker": "patient", "text": "Not at all."}
+{"speaker": "doctor", "text": "Okay. And have you noticed your injury take longer to heal?"}
+{"speaker": "patient", "text": "No, I haven't had an injury during that, like within that time frame, so."}
+{"speaker": "doctor", "text": "Okay, so you can't say. Have you had any skin infection? Have you noticed any skin infection?"}
+{"speaker": "patient", "text": "No."}
+{"speaker": "doctor", "text": "And this frequent urination and excessive thirst has it been persistent?"}
+{"speaker": "patient", "text": "Yes, it has been persistent."}
+{"speaker": "doctor", "text": "Have you taken any measures to relieve it?"}
+{"speaker": "patient", "text": "I have not taken any measure to relieve it, because initially I felt maybe it's just, it's nothing serious, over time it would, you know it would stop but. Oh! Except for like, I tried it for like 2 days, where I would drink a lot of water to see if I wouldn't get thirsty quick, and it was just like, there was no difference."}
+{"speaker": "doctor", "text": "Okay. So even while you increased your intake of water, you still had, you still felt excessively thirsty?"}
+{"speaker": "patient", "text": "Yes."}
+{"speaker": "doctor", "text": "Okay. so have you had any previous history of such symptoms."}
+{"speaker": "patient", "text": "No."}
+{"speaker": "doctor", "text": "Any previous surgery? Have you undergone any surgery before?"}
+{"speaker": "patient", "text": "No, None."}
+{"speaker": "doctor", "text": "Okay. If I may ask, do any of your family members have history of diabetes?"}
+{"speaker": "patient", "text": "Oh, my mum had type 2 diabetes."}
+{"speaker": "doctor", "text": "Type 2 diabetes?"}
+{"speaker": "patient", "text": "Yes."}
+{"speaker": "doctor", "text": "Okay, I'll take down that."}
+{"speaker": "doctor", "text": "So, what's your lifestyle like? What do you do for a living?"}
+{"speaker": "patient", "text": "I am an accountant, so I'm always like behind the computer, so I don't really do much. I'm not really into exercise and."}
+{"speaker": "doctor", "text": "So from what you say, is it safe to say you spend most of your time sitting down?"}
+{"speaker": "patient", "text": "Yes I would say that."}
+{"speaker": "doctor", "text": "Okay. So what's your diet like?"}
+{"speaker": "patient", "text": "I don't cook much, so most times I eat like fast food or snacks. Yeah that's what I eat most times."}
+{"speaker": "doctor", "text": "Okay, do you smoke?"}
+{"speaker": "patient", "text": "No, I do not smoke."}
+{"speaker": "doctor", "text": "Do you take alcohol?"}
+{"speaker": "patient", "text": "Not at all. Okay except, except, except on occasions like special occasions, maybe weddings or something like that. Yeah."}
+{"speaker": "doctor", "text": "And during the occasions you take alcohol, how much do you consume?"}
+{"speaker": "patient", "text": "Not much, just little. A glass or 2."}
+{"speaker": "doctor", "text": "Okay. Are you currently on any prescription drugs?"}
+{"speaker": "patient", "text": "No, I'm not on any one."}
+{"speaker": "doctor", "text": "And within this 2 weeks that you've being experiencing frequent urination, were you on any drug?"}
+{"speaker": "patient", "text": "No."}
+{"speaker": "doctor", "text": "Any Allergy?"}
+{"speaker": "patient", "text": "None that I know about."}
+{"speaker": "doctor", "text": "Okay, Thank you very much for your time. The patient, a 45 year old female complains of frequent urination and excessive thirst which has lasted for 2 weeks, and this frequent urination occurs mostly at night. And the patient complains, says there is no burning sensation or associated pain during urination. My diagnosis is, I suspect the patient has diabetes mellitus specifically type 2 diabetes. The symptoms of frequent urination, excessive thirst, fatigue and unintentional weight loss are classic signs of diabetes. For further diagnosis, I will request a fasting plasma glucose test and a oral glucose tolerance test."}

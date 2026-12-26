@@ -1,0 +1,83 @@
+{
+ "patient_id": "pt_a16f0b13",
+ "visit_date": "2024-06-01",
+ "medications": [
+  {
+   "name": "cetirizine",
+   "status": "active",
+   "authored_on": "2023-11-12"
+  },
+  {
+   "name": "benzoyl peroxide",
+   "status": "active",
+   "authored_on": "2023-03-06"
+  },
+  {
+   "name": "hydrocortisone",
+   "status": "active",
+   "authored_on": "2023-09-11"
+  }
+ ],
+ "conditions": [
+  {
+   "name": "abronchial asthma",
+   "status": "active",
+   "date": "2019-02-09"
+  },
+  {
+   "name": "recurrent tonsillitis",
+   "status": "resolved",
+   "date": "2017-06-01"
+  },
+  {
+   "name": "wrist fracture",
+   "status": "resolved",
+   "date": "2016-02-28"
+  },
+  {
+   "name": "seasonal allergic rhinitis",
+   "status": "active",
+   "date": "2019-01-02"
+  },
+  {
+   "name": "acne vulgaris",
+   "status": "active",
+   "date": "2016-05-03"
+  },
+  {
+   "name": "eczema",
+   "status": "active",
+   "date": "2018-08-11"
+  }
+ ],
+ "procedures": [
+  {
+   "name": "tonsillectomy",
+   "date": "2018-04-08"
+  },
+  {
+   "name": "closed reduction",
+   "date": "2017-03-12"
+  }
+ ],
+ "tests": [
+  {
+   "name": "throat culture",
+   "date": "2022-03-22"
+  },
+  {
+   "name": "wrist x ray",
+   "date": "2022-08-19"
+  },
+  {
+   "name": "allergy skin test",
+   "date": "2023-12-26"
+  }
+ ],
+ "allergies": [
+  {
+   "name": "cephalexin",
+   "date": "2013-06-04"
+  }
+ ]
+}

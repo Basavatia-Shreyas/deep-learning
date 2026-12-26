@@ -1,0 +1,100 @@
+{
+ "patient_id": "pt_8c8b69b4",
+ "visit_date": "2024-06-01",
+ "medications": [
+  {
+   "name": "FERROUS SULFATE",
+   "status": "stopped",
+   "authored_on": "2020-06-26",
+   "stopped_on": "2022-01-12"
+  },
+  {
+   "name": "ADVIL",
+   "status": "active",
+   "authored_on": "2023-08-27",
+   "dose_text": "1 po qhs"
+  },
+  {
+   "name": "benzoyl peroxide",
+   "status": "stopped",
+   "authored_on": "2018-06-26",
+   "stopped_on": "2022-06-04"
+  },
+  {
+   "name": "cholecalciferol",
+   "status": "stopped",
+   "authored_on": "2017-12-07",
+   "stopped_on": "2023-05-23"
+  }
+ ],
+ "conditions": [
+  {
+   "name": "acne vulgaris",
+   "status": "active"
+  },
+  {
+   "name": "vitamin d deficiency",
+   "status": "active"
+  },
+  {
+   "name": "IMPACTED WISDOM TEETH",
+   "status": "resolved",
+   "date": "2016-07-12"
+  },
+  {
+   "name": "wrist fracture",
+   "status": "resolved",
+   "date": "2019-07-01"
+  },
+  {
+   "name": "iron deficiency anemia",
+   "status": "active",
+   "date": "2017-07-06"
+  },
+  {
+   "name": "IRON DEFICIENCY ANEMIA",
+   "status": "active",
+   "date": "2017-07-06"
+  },
+  {
+   "name": "acne vulgaris",
+   "status": "active"
+  }
+ ],
+ "procedures": [
+  {
+   "name": "CLOSED REDUCTION",
+   "date": "2017-02-09"
+  },
+  {
+   "name": "WISDOM TOOTH EXTRACTION",
+   "date": "2016-06-01"
+  }
+ ],
+ "tests": [
+  {
+   "name": "WRIST X RAY",
+   "date": "2024-02-07"
+  },
+  {
+   "name": "wrist x ray",
+   "date": "2024-02-07"
+  },
+  {
+   "name": "DENTAL X RAY",
+   "date": "2022-11-16"
+  },
+  {
+   "name": "VITAMIN D LEVEL"
+  },
+  {
+   "name": "dental x ray",
+   "date": "2022-11-16"
+  },
+  {
+   "name": "ferritin",
+   "date": "2024-04-01"
+  }
+ ],
+ "allergies": []
+}

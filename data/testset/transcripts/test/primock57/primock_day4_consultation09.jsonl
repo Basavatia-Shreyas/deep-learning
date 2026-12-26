@@ -1,0 +1,124 @@
+{"speaker": "patient", "text": "Hello."}
+{"speaker": "doctor", "text": "Ohh hello. Hi, how you doing? Uh, my name's Joe. I'm one of the doctors here at Babylon. Can I just confirm your name please?"}
+{"speaker": "patient", "text": "Hi."}
+{"speaker": "doctor", "text": "Yes. Brian."}
+{"speaker": "patient", "text": "Yeah, sure. My name's Daniel."}
+{"speaker": "doctor", "text": "Hi Daniel. And your date of birth?."}
+{"speaker": "patient", "text": "Yeah. May."}
+{"speaker": "patient", "text": "Nineteen ninety two."}
+{"speaker": "doctor", "text": "Ninety two. OK, Daniel. And uh, are you in a, a comfortable and confidential place to talk?"}
+{"speaker": "patient", "text": "Yeah. Totally."}
+{"speaker": "doctor", "text": ", happy to go ahead. Great. How can I help?"}
+{"speaker": "patient", "text": "Um, yeah, I just, my chest has been feeling really tight."}
+{"speaker": "doctor", "text": "OK. And how long has this been going on for Daniel?"}
+{"speaker": "patient", "text": "Uh, for about."}
+{"speaker": "patient", "text": "Three hours now."}
+{"speaker": "doctor", "text": "OK. And, so, tight chest, three hours. Um, and, so you're born in ninety two, so that makes you twenty six?"}
+{"speaker": "doctor", "text": "Um, and, you are, uh. Any shortness of breath at all, with that?"}
+{"speaker": "patient", "text": "Twenty six, yeah."}
+{"speaker": "patient", "text": "Yeah, like a little bit, um. Yeah, a little bit short of breath, not too bad."}
+{"speaker": "doctor", "text": "Uh, any cough? Wheeze?"}
+{"speaker": "patient", "text": "Yeah, I'm feeling a bit wheezy, as well. Kind of cough, coughing, yeah."}
+{"speaker": "doctor", "text": "Slight cough, yeah., sore throat? Runny nose? Sore ears?"}
+{"speaker": "patient", "text": "Yeah."}
+{"speaker": "patient", "text": "You know I had a cold last week, and, it's not as bad as it was, but yeah, I had a sore throat, I had a runny nose. Uh, just feeling under the weather."}
+{"speaker": "doctor", "text": "Mm-hmm. Are you feeling better now, other than the tight chest?"}
+{"speaker": "patient", "text": "I mean I feel worse, but the runny nose isn't as bad any more.."}
+{"speaker": "doctor", "text": "Right. OK, OK, but you now, now you've got this, this um. So you've still got, still got uh, symptoms of a cold, essentially?"}
+{"speaker": "patient", "text": "Yeah, but the cough's kind of stuck around."}
+{"speaker": "doctor", "text": "Uh, ooh, yeah, OK."}
+{"speaker": "doctor", "text": "And are you coughing up anything?"}
+{"speaker": "patient", "text": "Uh, no."}
+{"speaker": "doctor", "text": "And, um, do you have any other medical problems, like asthma?"}
+{"speaker": "patient", "text": "Yeah, yeah, I have asthma, I've had it for a while now, um."}
+{"speaker": "patient", "text": "And then I have like, a hayfever, you know, and some allergies just to dust, stuff like that."}
+{"speaker": "doctor", "text": ", OK."}
+{"speaker": "doctor", "text": "You have any, inhalers? Or any, any medications?"}
+{"speaker": "patient", "text": "Um, yeah, so, uh, you know the um, uh, Ventolin. It's called uh, Salbutamol."}
+{"speaker": "doctor", "text": "Yeah."}
+{"speaker": "patient", "text": "I got that one, and then I have a steroid, a Clenil, Clenil inhaler."}
+{"speaker": "doctor", "text": "Clenil, Clenil Modulite, yeah, OK."}
+{"speaker": "patient", "text": "Yeah, yeah."}
+{"speaker": "doctor", "text": "And um, uh, have you been using Clenil and the Ventolin? And how often have you been using them?"}
+{"speaker": "patient", "text": "Um, well to be honest, I was away at uni last week, and I forgot to bring it with me, so I haven't really in the past week. Uh."}
+{"speaker": "doctor", "text": "Both of them?"}
+{"speaker": "patient", "text": "Because, because um, sorry, they ran out and I, I forgot to, go and grab the next one."}
+{"speaker": "doctor", "text": "Yeah, sure."}
+{"speaker": "patient", "text": "About a week ago. Yeah."}
+{"speaker": "doctor", "text": "OK. All right, all right. So, so, so you've, you haven't got any Clenil, or any Ventolin at the moment?"}
+{"speaker": "patient", "text": "Not with me right now, no, I ran out."}
+{"speaker": "doctor", "text": "OK. All right. Um, and, any drug allergies, that you know of?"}
+{"speaker": "patient", "text": "No, no, not allergic to anything. Just like, just the, dust and stuff, but nothing, no drugs."}
+{"speaker": "doctor", "text": "OK, great. Now, uh, do you, anyone in your family have any medical problems, that you know of?"}
+{"speaker": "patient", "text": "Um, yeah, my mum has eczema, and my dad has asthma., ohh, when I was young, I also had eczema."}
+{"speaker": "patient", "text": "And I had a milk protein allergy, when I was young too."}
+{"speaker": "doctor", "text": "Hmm. OK. Um."}
+{"speaker": "doctor", "text": "Right. So, just uh,, do you have any other, sort of concerns? Or ideas about what might be going on? Or, um, hopes for this consultation?"}
+{"speaker": "patient", "text": "Um."}
+{"speaker": "patient", "text": "Not really, like I feel like asthma's probably a part of it, and, probably getting my, inhalers would be helpful"}
+{"speaker": "patient", "text": "Um. It's just kinda scary, 'cause I haven't had, a time like this where I've been so, tight, uh, in a long time."}
+{"speaker": "doctor", "text": "Yeah, absolutely, I can, I can imagine."}
+{"speaker": "doctor", "text": "Um, well, it certainly sounds like uh, you've, you've had this cold, so you've got wheezy with a cough. Um, and it's non-productive cough, and you're short of breath. Uh, is the cough worse at night-time?"}
+{"speaker": "patient", "text": "I mean, it gets a little bit worse at night but, basically, just pretty consistent, and it hasn't gone away."}
+{"speaker": "doctor", "text": "Yeah."}
+{"speaker": "doctor", "text": "OK. And you've got this tight, tight chest. But you, you wouldn't say you've got chest pains? It's more of a tight chest, is it?"}
+{"speaker": "patient", "text": "No, not really pain, it's more like, tight."}
+{"speaker": "patient", "text": "It just feels like sometimes, I can't get a full breath in, you know."}
+{"speaker": "doctor", "text": "Yeah, sure. Um, OK. Well, I, I would quite like to, uh, certainly get you some, uh, Ventolin, Clenil Modulite. Have you had asthma exacerbations in the past?"}
+{"speaker": "patient", "text": "Not in a long time. When I was young, a little bit, more like, back in high school. Um, but, I've been pretty good at taking my, my inhalers, so, not, not so much any more."}
+{"speaker": "doctor", "text": "Yeah."}
+{"speaker": "doctor", "text": "Have you ever been to hospital, uh, as an inpatient? As in, you know, stayed in there overnight, for asthma?"}
+{"speaker": "patient", "text": "Yeah, when I was in high school, I had to have a tube put down my throat."}
+{"speaker": "doctor", "text": "Ohh, OK. So you, so, so you, uh, you, you went to hospital, and had a, a,. So you stayed in hospital for a few days did you, with an asthma exacerbation?"}
+{"speaker": "patient", "text": "Yeah I did, yeah."}
+{"speaker": "doctor", "text": "OK, but currently you're just on Ventolin and Clenil? And you haven't got any of those steroids, uh, those inhalers at the moment?"}
+{"speaker": "patient", "text": "Yeah, I'm doing pretty good, I'm doing pretty good, just on the Clenil, and the Salbutamol."}
+{"speaker": "doctor", "text": "OK. When, sorry, how old were you when you had that severe asthma exacerbation?"}
+{"speaker": "patient", "text": "Uh, I think I was like seventeen."}
+{"speaker": "patient", "text": "Sixteen maybe."}
+{"speaker": "doctor", "text": "Sure. OK. Um."}
+{"speaker": "doctor", "text": "Just to quantify how short of breath you are, um, I don't suppose you've got a peak flow with you? No, you won't have will you."}
+{"speaker": "patient", "text": "No, no."}
+{"speaker": "doctor", "text": "Um, are you able to, uh, like walk up, flights of stairs OK? Walk on the flat OK, without getting to short of breath? Or um, are you short of breath at rest?"}
+{"speaker": "patient", "text": "Uh, I'm definitely not short of breath at rest, like, except for that feeling I was describing."}
+{"speaker": "patient", "text": "It does when I'm walking up stairs, I do feel like, I have a little bit, more short of breath than I would normally be."}
+{"speaker": "doctor", "text": "Sure. Yeah. OK, but you're not short of breath at rest at the moment?"}
+{"speaker": "patient", "text": "No, no, no I'm not."}
+{"speaker": "doctor", "text": "OK, fine. So, what, what I think, um, and just to, just to go over,. Is there anything you had hoped about getting other than the uh, a, prescription for your inhalers? Was there anything else you'd hoped about getting from this?"}
+{"speaker": "patient", "text": "Well I just wanna know that I'm OK, to just like keep. I just don't wanna have to get, um, that, that intubation again."}
+{"speaker": "doctor", "text": "Sure, yeah, no, absolutely. Well, I'm really glad you have talked to me today. I think what we can do is, is give you a prescription for, uh, some more of the inhalers. We can get that to you, within the hour, I would hope."}
+{"speaker": "patient", "text": "Uh,."}
+{"speaker": "doctor", "text": "Um, and, uh, I think, what, the other thing I'd like to do is just give you a, dose of steroids. So this is, these are tablets which, um, you can take for five days. Uh, two tablets in the morning."}
+{"speaker": "doctor", "text": "And, uh, that should just dampen down your asthmatic response, OK."}
+{"speaker": "patient", "text": "OK."}
+{"speaker": "doctor", "text": "Um, now there are some side effects to the steroids. Which I should really tell you about, but please read the label, that's associated with. Don't be too worried about the side effects."}
+{"speaker": "doctor", "text": "They're, most, you know, most of the time the steroids are, very well tolerated. And, uh, you. Have you had them in the past, do you know of?"}
+{"speaker": "patient", "text": "Sorry, sorry, you were cutting in and out a little bit there. What were you saying?"}
+{"speaker": "doctor", "text": ". Have you had steroids in the past?"}
+{"speaker": "patient", "text": "Um, I can't remember, probably. I think so."}
+{"speaker": "doctor", "text": "Probably, yeah I would too. So, um, they, they can come, they can make you, your mood change, can be slightly low or too, slightly high."}
+{"speaker": "doctor", "text": "Can give you, a high blood sugar, um, and, uh, their. Uh,, they can also cause rash, nausea, um, headaches, but, mostly is well-tolerated, and it should help your asthma an awful lot."}
+{"speaker": "doctor", "text": "Um, uh, what I'd like to do is, is send you these, the, some prescriptions for your, uh, inhalers,, ongoing. So you, um, you can, once you get better from this asthma attack, you can, you can, use the Clenil Modulite in the morning, with Ventolin as a PRN., so, a Ventolin when you need to, um, when you're getting wheezy."}
+{"speaker": "patient", "text": "OK."}
+{"speaker": "patient", "text": "OK."}
+{"speaker": "doctor", "text": "If you should start to use the Ventolin more than, uh, every three hours."}
+{"speaker": "doctor", "text": "Uh, at, at anytime, it's a good idea to seek medical attention. So, um, see a doctor, um, in some capacity."}
+{"speaker": "patient", "text": "Yeah."}
+{"speaker": "doctor", "text": "Uh, and, the other thing I'd like to send you is a spacer, which would allow the medication to actually, go into your lungs better. Have you, do you know what a spacer is? Have you used one before?"}
+{"speaker": "patient", "text": "Yeah, yeah, I, somebody told me how to use one a while ago. I don't, I don't really use it, to be honest, but."}
+{"speaker": "doctor", "text": "Have you got one?"}
+{"speaker": "patient", "text": "I think I do, I have one somewhere."}
+{"speaker": "doctor", "text": "OK. All right. Well, um, I'll send you another one, and it has some instructions about how to use it, but essentially, uh, couple of puffs to prime it, inside, breathing in and out, um, uh, for five or, five or ten breaths."}
+{"speaker": "patient", "text": "OK."}
+{"speaker": "doctor", "text": "Uh, yeah. So."}
+{"speaker": "doctor", "text": "Uh, was there anything else that was on your mind? Or you're concerned about at this stage?"}
+{"speaker": "patient", "text": ", I think you got me covered."}
+{"speaker": "doctor", "text": "OK, and, and uh, I might give you some time off work as well. You can self-certify first seven days, but uh, I think I would advise you just to, rest a little bit until you're feeling a bit better, if you're OK with that. All right?"}
+{"speaker": "patient", "text": "OK,."}
+{"speaker": "patient", "text": "All righty. Well, thank you very much."}
+{"speaker": "doctor", "text": "OK. No worries. Any deterioration in your symptoms, like worsening shortness of breath. Um, or just generally concerning symptoms, uh, pain in your chest tightness, uh, feeling light-headed."}
+{"speaker": "doctor", "text": "Uh, then, seek further medical attention anytime please. OK?"}
+{"speaker": "patient", "text": "All right, sounds good."}
+{"speaker": "doctor", "text": "OK. Thank you."}
+{"speaker": "patient", "text": "OK, thank you. Bye bye."}
+{"speaker": "doctor", "text": "Bye bye."}

@@ -1,0 +1,146 @@
+row	start	end	speaker	priority	checked	text	google_differs
+0	3.02	8.26	doctor	low		Yeah. They're doing some painting. Probably the next time, it'll be the new furniture.	
+1	8.38	9.22	patient	low		Oh, wow.	
+2	9.74	12.66	doctor	medium		Yeah. So painting, furniture, and	yeah > yes
+3	13.36	15.63	patient	low		So I defended my dissertation.	
+4	14.10	15.09	doctor	low		rugs.	
+5	17.21	18.78	doctor	low		Oh, congratulations.	
+6	19.35	20.36	patient	low		Thank you.	
+7	20.73	21.82	doctor	low		How did it go?	
+8	22.39	38.02	patient	medium		It went fine. It was not the best presentation I've ever given, but it was good enough. So I got the dissertation done early Friday morning, flew to Ohio on Sunday, made my slides, and I finished those Tuesday morning, and then gave the talk an hour later. So not the way I would recommend doing it to anyone, but it got done.	flew to > food | on > and | finished > finish | gave > give | talk > fuck
+9	38.52	39.77	doctor	low		That's a milestone.	
+10	40.23	66.75	patient	medium		Yeah. It's a big milestone. Yeah. We talked some last week about why it was it Why I didn't finish it on Tuesday when it was due. We talked about trusting the system and kind of other things like that. I think there's pieces of that involved that I think one important piece is that I was trying to do something that was at the edges of what was possible. In terms of, like, two weeks before that, I had nothing formatted for the dissertation and my papers separately.	i > - | due > do | formatted > - | the > my | papers > paper
+11	67.52	93.37	patient	medium		So I essentially put everything into the dissertation and wrote half of it entirely in the two week period or two and a half week period because it took me a little longer. So I wouldn't really recommend that either, but that was what I did. And I feel like there's an important question in why did I do that there? And some of that is related to the deadlines and so forth. But part of it is I have a difficult time estimating how long something's going to take. Sometimes I do things like this where	essentially > simply | wrote > ruin | week period > way | in > and | deadlines and > deadline | it is > his | s > is
+12	93.65	113.40	patient	medium		that should not have been possible, but it I did it. So that makes it harder to estimate the next time how long is that task going to actually take. I have no idea how long that task should have taken now. All I can say is that it took a whole lot of work, and I did it in that. So there's that piece. There's also, I didn't wanna reschedule it. I didn't want to because	it > - | so > - | estimate > ask me | task > has | now > out | did it in that > didn t not | that > a | wanna > want to
+13	113.76	141.96	patient	medium		that's a little less clear why I really, really didn't want to reschedule it. Part of it was, like, there's a hassle to rescheduling to get all the right people in the same room at the same time. Most of it, I think, was I think I felt like rescheduling it would be admitting defeat of some kind, despite the not really That not really being true in any meaningful sense. And I felt like my circle of close friends has had a lot of negative incidents in the last year. You know, Tanya has been hospitalized multiple times and left her program.	part of > - | hassle to > household | of some kind > us on | that > -
+14	141.92	161.52	patient	medium		Franco almost died Almost applied for faculty jobs and then had to not because it was driving him crazy. I felt like, in substance, the people around me needed success, and I needed a success for me. And so I thought you might find that interesting, so I shared that with you. But you don't have to find that interesting. That's okay.	franco > frank | applied > to apply | jobs > job
+15	162.44	171.77	doctor	low	c	Well, I was going to say you thought it was important. You're thinking it's important to talk about it is different than my finding it interesting.	
+16	173.25	177.04	doctor	low		I mean, there's a relationship, but	
+17	175.86	180.06	patient	medium		I feel like there's probably some overlap in the topics, but maybe not.	topics > tropics
+18	180.10	186.30	doctor	low		well, one is about me, and the other would be more about you and what you need.	
+19	186.90	206.08	patient	medium		And one of the ways those two things overlap is that you suggested you were trying to help me figure out what I need. So I feel like that description at least bears on that. Whether or not it actually is about whether I need to talk about it, I feel like what I just said described some piece of me in a way that might be helpful in that task for you. That might have sidestepped entirely what you were trying to get at.	and > in | - > is | described > describe | have > ve | at right so > up rights
+20	206.56	216.51	doctor	low		No. The other thoughts are related because one of it is about me figuring out what's important, and the other is your feeling that something is important.	
+21	216.84	237.19	patient	medium		Right. So that felt like an important thing to say here. Other than that, I'm not really sure. And there's a sense in which, like, me recognizing that's what's going on is important, but then I don't really need to tell you. But I feel like it's more helpful if I do tell you when I notice things like that or feel like that's how things are going in an information gathering sense, I think, but I'm not sure.	that s what s > us is | if i > they
+22	238.64	242.91	doctor	medium		Is it a matter of how much of your experience you feel should be private or not?	- > do
+23	243.93	251.97	patient	low		That's really interesting. I don't know. I tend to feel like less of my experience should be private here than I often maintain elsewhere.	
+24	252.57	253.49	doctor	medium		Mhmm.	mhmm > -
+25	253.45	258.85	patient	medium		But I hadn't really thought of it in terms of of privacy. You're looking at me very intently.	of > -
+26	259.53	268.59	doctor	medium		Yeah. I'm just trying to parse it out. It seems like a lot's coming up so far in the session, so I'm just trying to sort of parse it out.	parse > pursue | lot s > lots
+27	268.88	272.53	patient	low		Okay. You're allowed to look at me intently. I don't mind.	
+28	272.46	273.95	doctor	low		But it's noticeable.	
+29	273.92	274.61	patient	low		Yeah.	
+30	275.42	276.03	doctor	low		Okay.	
+31	278.95	294.65	patient	medium		So the following week has been a little bit strange. So, yeah, a whole lot of people have been excited for me and congratulatory and all of that. It took me most of Wednesday to fly back most of Wednesday to fly back last week because when I booked the flights, I was a lot of travel.	travel > traffic
+32	295.08	322.55	patient	high	c	I had sort of thought that I would be very pleased afterwards. And certainly, after I finished the dissertation and sent it off, I had very, like, intensely peaceful feelings. That was really nice. It lasted about ten hours. So I slept for four of those. And then after about six hours of being awake, I felt like I really had to start making travel plans for how I was getting in to Ohio, and then what slides was I going to present. So mostly after I defended, I felt tired because I hadn't slept very much the last couple of days making the slides.	finished > finish | like > lake | feelings > feeling | i was > is | slides > size | present so mostly > prevent the most | hadn > haven | the > - | making the slides > -
+33	324.73	353.14	patient	medium		So on Wednesday, I was more rested. And mostly, I felt something closer to, like, I guess, there were kind of two separate things. One was, like, loss of purpose. It's like it's been a very intense and focused experience, and that's clarifying in some way. That's nice. And so there was sort of some sense of loss in that going away. It's so clear what I need to do next, but there's no urgency to it, even if the urgency was entirely artificial and mostly self imposed. The other thing was sort of, like, a dread of coming back.	mostly > also | loss of > lost | that s > - | in that > and not
+34	353.73	373.41	patient	medium		Even when Tanya is well these days, she's still very depressed, and that's hard to be around all the time. It just is a It's a hard thing. So, you know, I might say something like, I don't wanna live that way for the rest of my life. But I also recognize that I do have a tendency to despair about some situations. And so I'm trying to find the realistic balance between this	is > as | wanna > want to | so > - | the > a
+35	376.09	377.01	patient	medium		those things.	those things so > black between the wings
+36	377.85	378.38	doctor	medium		Mhmm.	mhmm > -
+37	379.59	382.36	patient	medium		So that was sort of the end of that set of thoughts.	set of thoughts > little spot
+38	382.70	385.22	doctor	medium		Right. You felt despairing in that way.	you felt despairing > -
+39	385.59	386.52	patient	low		Yeah. Yeah.	
+40	387.34	393.94	doctor	medium		And when you say this way for the rest of my life, can you be more kind of flesh that out a bit?	say > stay | flesh > flush | a bit > of it
+41	394.41	419.53	patient	high	c	Sure. As Tanya's depression drags on for more years, it feels like more like it's a drain on me emotionally and time wise. And there is there's not much else in the relationship for me besides that. That's a particularly bleak picture of it, if not totally accurate, but it's like the most important feature of a relationship is not doing things together, caring about each other, or taking care of each other in, like, a normal way. It's service to her depression or something.	tanya s > long as | drags > drugs | for > 4 | time wise > timewise | the > a | or > - | a > - | service to > serviced
+42	420.80	432.61	doctor	medium	c	Do you feel that in addition to there not being more than Tanya's depression in your marriage, do you feel that's true for Tanya as a person too? That that much of her life right now.	there > their | do > - | too > to
+43	433.15	442.72	patient	low		Yeah. Yeah. I feel like she has worked hard in the last, I don't know, eight months to make that less true, but something can be less true and still very true. So	
+44	444.53	472.31	patient	medium		one thing I haven't really said anything about to anyone else, but in the last week, a number of people, particularly her friends, but a number of people have sort of, like, been congratulatory and said things like, I'm so happy for both of you, things like that. And while in general, since I sort of appreciate the sentiment, I think I find it irritating because I don't feel like this is a thing we did. This is a thing that I did in spite of circumstances, some of which were Tanya. So I mostly wanted to say that. So now I have, and that's better. Thank you.	to > - | sort of > started | things like that and > think i got it | a > the
+45	473.25	475.22	doctor	low		Do you feel trapped in any way?	
+46	476.07	503.75	patient	medium		Absolutely. Yeah. No. But I think we've talked about that some before. I felt trapped in a lot of ways. And one of the things that I do when I feel trapped is I try to find a way to, like, get out of it. And so one of the things that I've gotten out of is by finishing my dissertation. So I feel less trapped in a My adviser's still paying me, and I'm still doing, like, some revisions and writing up papers, but I'm not trapped in that relationship that's in this weird place where I'm halfway across the country. We meet by video conference when I'm Biomechanics	yeah no > ya know | some > sound | and > - | that i ve gotten > back on | is > this | less trapped in a > west rockton on | adviser s > boys are | we meet > -
+47	503.62	513.54	patient	medium		should be in a laboratory. Like, so that's gone, if that makes sense. And so that has dramatically lessened my feeling of being trapped, I think, at least for now.	lessened > less in | trapped i think > -
+48	514.99	520.46	doctor	medium		Do you know We've talked about this a little bit before, but do you know what you'd like to do next?	ve > -
+49	521.75	542.25	patient	medium		Not in I In ideal sense. I don't know what the ideal thing would be to do, but I also know that I wanna eat, and I would like to do biomechanics, I think. So I think that I will apply for a postdoc with a couple of people that it seems like I would be relatively happy to work with. There are a few other people I could apply for a postdoc with, but I don't think I will.	in i > tonight | sense > since | wanna > want to | biomechanics > by mechanics | it > - | would > ll | could > can
+50	543.07	545.19	doctor	low		Do you and Tanya talk about this?	
+51	545.66	574.63	patient	medium		Yeah. Yeah. Yeah. Mostly in the context of where, who it would be. I think I told you that I fixed that chapter of my dissertation that was falling apart. Did I mention that? Okay. So that's that part's now perhaps my favorite section of the dissertation, both because I fixed it and because it's So my adviser, Kevin, really likes chemistry that changed the way he thinks about the world in some way. And so the answer to that puzzle, which he'd had in front of him for five or six years now, is relatively simple.	fixed > fix | part s > parts | fixed > fix | adviser > advisor | that changed > the change | in some way > and somewhere | d > -
+52	574.60	598.53	patient	medium		But it requires considering an element that normally we don't consider or a piece that we normally don't consider. And so there's a sense in which that has changed the way he thinks about the electron structure of these compounds, and that's so it's nice because it's, like, one of my One of the things that I really hope that I could do is do chemistry that he would find, like, in that class of things that really change the way you think about something. And so,	a > -
+53	599.01	617.79	patient	medium		you know, I guess I'm proud of having done that. And so that changed my general feelings about getting it done, I think. Put me in a place where I feel less like Put me in a place where I feel more like it would be a very reasonable choice for someone to hire me. So I feel less trapped in that regard also. And that's sort of unrelated to the question you just asked, kind of in the same thing.	and > in | done > - | think > - | less > - | s > -
+54	618.48	622.12	doctor	low		What would make you feel less trapped in your marriage with Tanya?	
+55	624.55	651.50	patient	medium		That is a fantastic question. I don't know how to answer it. I mean, I think it's really the right question in some way, but I don't even know how to begin tackling it. My first response is is to say, well, why do I feel trapped? Because if I can identify that, then in theory, I could alleviate some of those things. And I think we've just talked about that in some sense. She's unhappy most of the time and that And I guess I feel like I don't really trust her to Or, like, same extent at all.	is > - | ve > - | that > not | like > the
+56	651.62	657.10	patient	medium		Like, I just I meant to say more there, but then that seemed like the appropriate place for a period.	that seemed > seems | a period > it
+57	658.20	664.24	doctor	medium		But that's not ultimately what makes you feel trapped because you're trapped by your sense of obligation.	ultimately > what mately
+58	664.44	665.52	patient	low		Right. Right.	
+59	666.28	677.50	doctor	medium		I mean, if what was going on, if Tanya didn't have the problems she's having, the question wouldn't even come up, and so you wouldn't feel trapped. But given that this is a situation	what > it | wouldn t > would
+60	678.87	694.65	patient	medium		Yeah. So I feel trapped, I think, because I can't leave or I can't leave without breaking a vow, which is a thing I don't wanna do. And I can't make her better. And it's I don't know. I'm not sure how to say it other than, like, it's emotionally draining to be in a relationship with someone who's, like, who's depressed.	a vow > about | a > the | wanna > want to
+61	695.82	704.59	doctor	medium		And the draining part, is it that you get little of what you need, or is it that being around that sort of mood or atmosphere brings you down?	draining > training
+62	706.41	734.11	patient	medium		Yeah. I mean, I think those are related things. Yeah. I think it's not strictly fair to say I get little of what I need. I think maybe it's better to say I cannot predict when I will get anything that I need or when it will be like, no. Having needs is totally unacceptable or intolerable or something. So that does one thing. And then, like, feeling like it's a burden to ask for anything is another thing. Yeah. If I don't distance myself from her at least internally, then, yeah, it is. It is.	is > a | distance > just as
+63	734.39	753.65	patient	medium		Does impact my mood for her mood to be low. But then if I distance from her internally, then we're distant in some sense. And that itself is, like, not necessarily what I want in a relationship. And I'm not saying, like, I want our moods to be tightly coupled at all times, but, like, isn't that a feature of relationships, like shared experience or something like that? That was actually meant to be a question.	does impact > doesn t hack | distant > just | want our moods > wanted was | isn t that > is not
+64	754.32	755.24	doctor	low		Really?	
+65	755.34	756.18	patient	low		Yeah.	
+66	756.79	765.10	doctor	medium		Well, what's So if the So that means there's more than one answer to the question. So what are the different answers?	so if the > -
+67	765.98	772.11	patient	medium		Yes and no. Or that's not the right way to think about it or something.	and > or
+68	772.79	777.32	doctor	low		Well, it's something that you want in a relationship, so it seems like that's a good	
+69	778.00	785.27	patient	low		Right. But I feel like sometimes we want things in relationships that we should not want or that, like, that reflects a problem in itself.	
+70	786.17	796.29	doctor	medium		And do you feel like that's part of the concern, that some of the things that you might be looking for aren't sort of realistic? Or	do > -
+71	795.39	824.35	patient	medium		Yeah. I think there's an element of that. But that more rises from, like, not having a clear sense of what does a kid need or want or something like that than as a, like, intrinsic question to me or someone. Sort of like, well, it seems like I can't have these things. Is it even okay to want them or something like that? A way in which it's draining is I like to be around people who are excited about something, you know, about Particularly about what they're doing or what they're reading or thinking about or something. It's just But	think there s an > understand | than as a > and i was | to > - | a way > away | it s > is
+72	825.41	828.34	doctor	low		And you felt like that's not present in Tanya?	
+73	833.33	834.82	patient	low		not very often anymore.	
+74	836.47	838.75	doctor	low		Does she have future plans for herself?	
+75	839.21	853.49	patient	medium		So she's talking about wanting to be a priest. And so she's a little bit excited about that and a little bit terrified about that. And those are I understand both of those, and that's fine. I feel like wanting to be a priest is mostly a response to feeling like she can't be	s > - | those are > knows our
+76	855.48	863.44	patient	medium		academic Academician and feeling that's the closest thing, given the type of schooling that she's done.	- > a cat | academician > academic session
+77	865.62	877.47	doctor	medium		I have a couple of different kinds of thoughts. My first thought was getting back to something that you said early in the session where you said, I thought this would be interesting to you. And I was thinking about	
+78	879.18	886.20	doctor	medium		being tilt to orientation. It is toward another person. In this case, me,	being tilt to > 15 till 2
+79	888.00	903.35	doctor	medium		and not about I really want to talk about this. Sort of like almost and I understand there's they're not completely untied, but it's not about you and what you want and what you need in your session and what you're going to talk about today.	s > is
+80	903.89	905.37	patient	low		Yeah. That's interesting.	
+81	906.35	910.95	doctor	medium		It's like you being here for me rather than me being here for you.	me being > meeting
+82	913.52	918.85	patient	low		I certainly don't think of the session that way. So	
+83	916.93	930.22	doctor	medium		Yeah. I understand that. I certainly don't experience the totality of our sessions like that, but there's something in you that feels that way. And I imagine it's related to Tanya. I imagine it's related to a lot of things.	imagine it s > am actually | - > and | imagine it s related to > can get you
+84	930.85	938.25	patient	low		Yeah. I mean, I don't know whether it's related to Tanya or whether they're, like, both related to the same thing. I think it's more like that.	
+85	938.41	941.81	doctor	low		Right. Right. Yeah. Right. I meant it that way.	
+86	942.28	970.87	patient	medium		Yeah. I guess you probably did mean that. Yeah. So that's kind of a big, probably a deep feature of how I like to exist in relationships. I don't want the relationship to all be about me. And so it's We've talked many times about this being a strange relationship for me because, like, I come and tell you my problems, and that's what we talk about. So, yeah, I definitely feel like I also try to alter that narrative, at least internally somewhat, in order to feel better about it or something. But also in the real world, like, I actually want to talk about things that are interesting to you.	deep > d | how i like > highlight | exist in > existing | ve > - | talk > talked | i > -
+87	971.14	974.87	patient	medium		Maybe I wanna be interesting to you, which is	wanna > want to | which is > wishes
+88	974.58	977.66	doctor	medium		That's a funny thought. I'm sorry. What were you?	a funny > what i
+89	978.33	982.53	patient	medium		I didn't have a follow-up to that. Or I thought that there was more, but that was	to > -
+90	983.55	996.28	doctor	low		Well, the thought I had, which certainly, you know, can relate to Tanya, although not necessarily produced by the situation, is, like, sort of what makes people want other people to stick around.	
+91	997.68	1004.52	doctor	medium		The idea of your saying things that interests me is maybe a way I would want you to stay around.	interests > interest
+92	1006.21	1018.56	patient	medium		Seems reasonable. Yeah. That one's complicated. I assume you don't have anyone that comes in here and tries to alienate you. Like, if they're so above, they're going to thrown on I don't know.	that 1 s > most | thrown > throne
+93	1019.63	1027.83	doctor	low		People who try to alienate people in their life in general for complicated motivations will probably come and try to alienate me too.	
+94	1027.94	1029.18	patient	low		Fair enough.	
+95	1029.47	1031.43	doctor	low		It's probably hard for you to imagine.	
+96	1032.50	1037.90	patient	medium		I mean, I guess I have had the experience of people who seem like they're trying to alienate everyone around them.	the > -
+97	1038.52	1039.43	doctor	medium		Mhmm.	mhmm mhmm > -
+98	1039.46	1043.09	patient	medium		But that's a mindset that I have a really hard time, like, grabbing.	but > -
+99	1043.08	1044.63	doctor	low		Mhmm. I would imagine.	
+100	1044.82	1045.42	patient	medium		Mhmm.	mhmm > -
+101	1046.26	1051.18	doctor	medium		But you were That was on route to you're saying something else.	on > en | you re > your
+102	1051.87	1067.51	patient	medium		Well, so that Yeah. That was mostly just saying, like, that seems like one limiting end of it. I wouldn't expect anyone to come in and do that, although, obviously, people do. So But in saying, obviously, people do, I think that actually resolves some of what I was trying to resolve because	limiting > lemon the | in saying > insane | - > are | resolves > resolve
+103	1057.00	1073.19	doctor	low		Well	
+104	1068.16	1069.63	patient	medium		go ahead. No. Go ahead.	no > now
+105	1070.05	1084.41	doctor	medium		well, there's Right. So there's the counterpoint to wanting to interest me, which is alienate me. But then there's also the It's just not a It's not a concern, so it doesn't come up.	- > a | wanting > wanted
+106	1085.10	1088.90	patient	low		Yeah. There is that, like, don't care about you as a person.	
+107	1089.67	1094.66	doctor	low		No. It's that it's not a concern. It's felt like to be a given.	
+108	1096.06	1103.12	doctor	low		So that it wouldn't be something that you would need to sort of have on your mind and work towards.	
+109	1103.12	1103.95	patient	low		I see.	
+110	1104.60	1106.08	doctor	low		It would be a given.	
+111	1107.13	1109.09	patient	low		Yeah. That's not a given.	
+112	1109.16	1109.76	doctor	low		Yeah.	
+113	1110.25	1110.85	patient	medium		Mhmm.	mhmm > -
+114	1111.66	1119.69	doctor	low		And then the question is, which I think which is, I think, a big question, but, you know, why not?	
+115	1120.27	1131.58	patient	medium		Yeah. So that's one of those, like, really deep questions that I have a hard time grabbing. Because it's sort of like, well, how is that even a question? Do you walk into a room and expect everyone to be interested in you and what you have to say?	and > -
+116	1135.37	1143.56	doctor	medium		This Yeah. We I'm realizing we need to stop, and we definitely have to come back to this, I think, because it's so important.	yeah we > week | - > it s
+117	1143.53	1144.21	patient	low		Okay.	
+118	1144.57	1148.12	doctor	medium		We def So the next few Wednesdays are holidays.	we def > -
+119	1148.49	1149.40	patient	low		Right.	
+120	1149.40	1156.08	doctor	medium		Are you away for I'm here, so I'm happy to reschedule if you were here or else	away > awake
+121	1156.49	1158.76	patient	low		Yeah. So I'm not here next Wednesday,	
+122	1159.16	1159.76	doctor	low		Right.	
+123	1160.26	1162.94	patient	medium		but the following Wednesday is January first.	first > 1st
+124	1162.86	1164.57	doctor	low		Right. So I'm not	
+125	1164.58	1167.74	patient	medium		I will be here, but I assume you are not working on January first.	first > 1st
+126	1167.89	1172.57	doctor	low		Right. So I'm not here on those Wednesdays, but I am here the other days.	
+127	1172.76	1173.67	patient	low		Okay.	
+128	1173.74	1175.94	doctor	low		So I'm happy to reschedule.	
+129	1176.12	1180.95	patient	low		Okay. So I guess I could do any other time in that first week of January. I can't do next week.	
+130	1181.18	1182.10	doctor	medium		Mhmm.	mhmm > -
+131	1182.12	1184.39	patient	medium		Well, I think we're getting back Monday or Tuesday.	monday or > what are
+132	1185.26	1187.94	doctor	medium		I have time on Thursday, the second.	second let s > 2nd but
+133	1188.19	1189.59	patient	low		That would be great.	
+134	1190.00	1194.35	doctor	low		Let's see. I have a I could do twelve forty five.	
+135	1194.27	1195.51	patient	low		That's fine.	
+136	1195.36	1196.75	doctor	low		You want to do that?	
+137	1196.75	1197.43	patient	low		Sure.	
+138	1198.24	1206.13	doctor	medium		So let's see. So not next week. And then the following week, rather than the first, I'll see you on the second at twelve forty five.	so > do | second > 2nd
+139	1206.28	1207.67	patient	low		That sounds great.	
+140	1207.69	1209.89	doctor	low		And then we'll go back to Wednesdays.	
+141	1209.72	1210.32	patient	low		Okay.	
+142	1210.81	1215.25	doctor	low		Okay. Great. Okay. Take care. Have a good Christmas. Okay?	
+143	1215.81	1217.05	patient	low		Thank you. You too.	
+144	1217.32	1218.56	doctor	low		Okay. Take care.	

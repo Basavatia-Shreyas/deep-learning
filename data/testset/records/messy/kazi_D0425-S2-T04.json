@@ -1,0 +1,90 @@
+{
+ "patient_id": "pt_7af8319e",
+ "visit_date": "2024-06-01",
+ "medications": [
+  {
+   "name": "scalacort",
+   "status": "active",
+   "authored_on": "2022-06-01",
+   "dose_text": "1 tab po qd"
+  },
+  {
+   "name": "fer in sol",
+   "status": "active",
+   "dose_text": "take as directed"
+  },
+  {
+   "name": "BENZOYL PEROXIDE",
+   "status": "active"
+  },
+  {
+   "name": "hydrocortisone",
+   "status": "active",
+   "authored_on": "2022-06-01",
+   "dose_text": "1 tab po qd"
+  },
+  {
+   "name": "benzoyl peroxide",
+   "status": "active"
+  },
+  {
+   "name": "cetirizine",
+   "status": "active"
+  }
+ ],
+ "conditions": [
+  {
+   "name": "eczema",
+   "status": "active",
+   "date": "2015-10-31"
+  },
+  {
+   "name": "SEASONAL ALLERGIC RHINITIS",
+   "status": "active",
+   "date": "2016-12-30"
+  },
+  {
+   "name": "APPENDICITIS",
+   "status": "resolved",
+   "date": "2016-09-15"
+  },
+  {
+   "name": "iron deficiency anemia",
+   "status": "active",
+   "date": "2017-01-19"
+  },
+  {
+   "name": "ECZEMA",
+   "status": "active",
+   "date": "2015-10-31"
+  },
+  {
+   "name": "acnevulgaris",
+   "status": "active",
+   "date": "2021-11-27"
+  }
+ ],
+ "procedures": [
+  {
+   "name": "appendectomy",
+   "date": "2019-02-04"
+  }
+ ],
+ "tests": [
+  {
+   "name": "abdominal ultrasound",
+   "date": "2022-11-26"
+  },
+  {
+   "name": "allergy skin test"
+  },
+  {
+   "name": "ferritin",
+   "date": "2023-02-20"
+  },
+  {
+   "name": "ALLERGY SKIN TEST"
+  }
+ ],
+ "allergies": []
+}

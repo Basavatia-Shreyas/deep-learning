@@ -1,0 +1,60 @@
+{
+ "patient_id": "pt_8b72cf1f",
+ "visit_date": "2024-06-01",
+ "medications": [
+  {
+   "name": "cholecalciferol",
+   "status": "active",
+   "authored_on": "2020-05-20"
+  },
+  {
+   "name": "ferrous sulfate",
+   "status": "active",
+   "authored_on": "2020-07-10"
+  },
+  {
+   "name": "benzoyl peroxide",
+   "status": "active",
+   "authored_on": "2020-08-04"
+  }
+ ],
+ "conditions": [
+  {
+   "name": "appendicitis",
+   "status": "resolved",
+   "date": "2018-05-19"
+  },
+  {
+   "name": "vitamin d deficiency",
+   "status": "active",
+   "date": "2017-09-16"
+  },
+  {
+   "name": "iron deficiency anemia",
+   "status": "active",
+   "date": "2018-05-11"
+  },
+  {
+   "name": "acne vulgaris",
+   "status": "active",
+   "date": "2017-05-24"
+  }
+ ],
+ "procedures": [
+  {
+   "name": "appendectomy",
+   "date": "2018-09-13"
+  }
+ ],
+ "tests": [
+  {
+   "name": "vitamin d level",
+   "date": "2023-05-13"
+  },
+  {
+   "name": "ferritin",
+   "date": "2022-04-12"
+  }
+ ],
+ "allergies": []
+}

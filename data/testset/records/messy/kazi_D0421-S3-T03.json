@@ -1,0 +1,107 @@
+{
+ "patient_id": "pt_5db68377",
+ "visit_date": "2024-06-01",
+ "medications": [
+  {
+   "name": "aller tec",
+   "status": "active",
+   "authored_on": "2023-12-03",
+   "dose_text": "1 tab po qd"
+  },
+  {
+   "name": "fer in sol",
+   "status": "active",
+   "dose_text": "1 tab po qd"
+  },
+  {
+   "name": "scalacort",
+   "status": "active",
+   "authored_on": "2020-06-08",
+   "dose_text": "take as directed"
+  },
+  {
+   "name": "cetirizine",
+   "status": "active",
+   "authored_on": "2023-12-03",
+   "dose_text": "1 tab po qd"
+  }
+ ],
+ "conditions": [
+  {
+   "name": "iron deficiency anemia",
+   "status": "active",
+   "date": "2017-12-30"
+  },
+  {
+   "name": "APPENDICITIS",
+   "status": "resolved",
+   "date": "2019-02-10"
+  },
+  {
+   "name": "recurrent tonillitis",
+   "status": "resolved",
+   "date": "2018-05-13"
+  },
+  {
+   "name": "appendicitis",
+   "status": "resolved",
+   "date": "2019-02-10"
+  },
+  {
+   "name": "seasonal alergic rhinitis",
+   "status": "active"
+  },
+  {
+   "name": "eczema",
+   "status": "active"
+  },
+  {
+   "name": "recurrent tonsillitis",
+   "status": "resolved",
+   "date": "2018-05-13"
+  },
+  {
+   "name": "eczema",
+   "status": "active"
+  }
+ ],
+ "procedures": [
+  {
+   "name": "appendectomy",
+   "date": "2016-05-25"
+  },
+  {
+   "name": "APPENDECTOMY",
+   "date": "2016-05-25"
+  },
+  {
+   "name": "tonsillectomy",
+   "date": "2019-05-15"
+  },
+  {
+   "name": "tonsillectomy",
+   "date": "2019-05-15"
+  }
+ ],
+ "tests": [
+  {
+   "name": "abdominal ultrasound",
+   "date": "2021-12-18"
+  },
+  {
+   "name": "ALLERGY SKIN TEST",
+   "date": "2022-07-28"
+  },
+  {
+   "name": "FERRITIN"
+  },
+  {
+   "name": "THROAT CULTURE"
+  },
+  {
+   "name": "abdominal ultrasound",
+   "date": "2021-12-18"
+  }
+ ],
+ "allergies": []
+}

@@ -1,0 +1,57 @@
+{
+ "patient_id": "pt_8b694dc4",
+ "visit_date": "2024-06-01",
+ "medications": [
+  {
+   "name": "fer in sol",
+   "status": "active",
+   "authored_on": "2021-12-09",
+   "dose_text": "take as directed"
+  },
+  {
+   "name": "zyrtec",
+   "status": "active",
+   "authored_on": "2022-11-19"
+  }
+ ],
+ "conditions": [
+  {
+   "name": "iron deficiency anemia",
+   "status": "active"
+  },
+  {
+   "name": "seasonal allergic rhinitis",
+   "status": "active",
+   "date": "2020-09-08"
+  },
+  {
+   "name": "APPENDICITIS",
+   "status": "resolved"
+  },
+  {
+   "name": "iron deficiency anemia",
+   "status": "active"
+  }
+ ],
+ "procedures": [
+  {
+   "name": "APPENDECTOMY",
+   "date": "2022-05-26"
+  }
+ ],
+ "tests": [
+  {
+   "name": "ferritin",
+   "date": "2022-03-16"
+  },
+  {
+   "name": "abdominal ultrasound",
+   "date": "2022-03-17"
+  },
+  {
+   "name": "ALLERGY SKIN TEST",
+   "date": "2023-05-14"
+  }
+ ],
+ "allergies": []
+}

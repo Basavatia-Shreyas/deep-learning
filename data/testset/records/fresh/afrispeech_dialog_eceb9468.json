@@ -1,0 +1,63 @@
+{
+ "patient_id": "pt_2b40d4af",
+ "visit_date": "2024-06-01",
+ "medications": [
+  {
+   "name": "meclizine",
+   "status": "active",
+   "authored_on": "2020-07-09"
+  },
+  {
+   "name": "amlodipine",
+   "status": "active",
+   "authored_on": "2023-09-01"
+  },
+  {
+   "name": "latanoprost",
+   "status": "active",
+   "authored_on": "2022-07-16"
+  }
+ ],
+ "conditions": [
+  {
+   "name": "benign paroxysmal positional vertigo",
+   "status": "active",
+   "date": "2020-06-09"
+  },
+  {
+   "name": "hypertension",
+   "status": "active",
+   "date": "2015-06-04"
+  },
+  {
+   "name": "glaucoma",
+   "status": "active",
+   "date": "2017-04-30"
+  },
+  {
+   "name": "gallstones",
+   "status": "resolved",
+   "date": "2016-08-03"
+  }
+ ],
+ "procedures": [],
+ "tests": [
+  {
+   "name": "audiogram",
+   "date": "2023-09-05"
+  },
+  {
+   "name": "blood pressure monitoring",
+   "date": "2023-03-08"
+  },
+  {
+   "name": "tonometry",
+   "date": "2023-09-22"
+  },
+  {
+   "name": "abdominal ultrasound",
+   "date": "2023-09-23"
+  }
+ ],
+ "allergies": []
+}

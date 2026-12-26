@@ -1,0 +1,71 @@
+{
+ "patient_id": "pt_9434dd83",
+ "visit_date": "2024-06-01",
+ "medications": [
+  {
+   "name": "benzoyl peroxide",
+   "status": "stopped",
+   "stopped_on": "2023-02-06",
+   "dose_text": "take as directed"
+  },
+  {
+   "name": "epsolay",
+   "status": "stopped",
+   "stopped_on": "2023-02-06",
+   "dose_text": "take as directed"
+  },
+  {
+   "name": "ferrous sulfate",
+   "status": "stopped",
+   "authored_on": "2021-02-10",
+   "stopped_on": "2022-03-24",
+   "dose_text": "take as directed"
+  },
+  {
+   "name": "decara",
+   "status": "stopped",
+   "authored_on": "2017-10-13",
+   "stopped_on": "2023-04-04",
+   "dose_text": "1 po qhs"
+  }
+ ],
+ "conditions": [
+  {
+   "name": "IRON DEFICIENCY ANEMIA",
+   "status": "active"
+  },
+  {
+   "name": "recurrent tonsillitis",
+   "status": "resolved",
+   "date": "2017-06-14"
+  },
+  {
+   "name": "VITAMIN D DEFICIENCY",
+   "status": "active"
+  },
+  {
+   "name": "ACNE VULGARIS",
+   "status": "active",
+   "date": "2021-12-04"
+  },
+  {
+   "name": "vitamin d deficiency",
+   "status": "active"
+  }
+ ],
+ "procedures": [],
+ "tests": [
+  {
+   "name": "THROAT CULTURE",
+   "date": "2024-01-30"
+  },
+  {
+   "name": "vitami d level"
+  },
+  {
+   "name": "ferritin",
+   "date": "2022-12-28"
+  }
+ ],
+ "allergies": []
+}

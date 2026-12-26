@@ -1,0 +1,121 @@
+{"speaker": "doctor", "text": "Hi."}
+{"speaker": "patient", "text": "Hey."}
+{"speaker": "doctor", "text": "Hi. Can you hear me?"}
+{"speaker": "patient", "text": "Yeah. I can hear you."}
+{"speaker": "doctor", "text": "Good. Um, my name is Doctor Gohil. I'm one of the physicians that works here at Babylon."}
+{"speaker": "patient", "text": "OK."}
+{"speaker": "doctor", "text": "May I confirm your name and date of birth, please?"}
+{"speaker": "patient", "text": "Uh, uh, my name is Sarah Smith. And, my date of birth is the twentieth of April nineteen eighty."}
+{"speaker": "doctor", "text": ""}
+{"speaker": "patient", "text": "Great."}
+{"speaker": "doctor", "text": "Nineteen eighty three. And, are you in a space that's private and quiet, and you can talk?"}
+{"speaker": "patient", "text": "Yeah."}
+{"speaker": "patient", "text": ""}
+{"speaker": "patient", "text": "Yeah."}
+{"speaker": "doctor", "text": "Good. So, it says, erm, I've got a note to say, it says you're feeling short of breath. Is that correct?"}
+{"speaker": "patient", "text": "Yeah, yeah."}
+{"speaker": "doctor", "text": "OK. Are you able to tell me a little bit more about that?"}
+{"speaker": "patient", "text": "Yeah. I was watching TV and, um, just like over the last hour, I've started to feel, like, a bit short of breath."}
+{"speaker": "doctor", "text": "That is, while you're sitting watching TV?"}
+{"speaker": "patient", "text": "Yeah."}
+{"speaker": "doctor", "text": "OK. And, have you noticed anything like this before?"}
+{"speaker": "patient", "text": "Um, no."}
+{"speaker": "doctor", "text": "OK. And, apart from the shortness of breath, have you noticed anything else?"}
+{"speaker": "patient", "text": "Um, so, I, I started with a cough yesterday."}
+{"speaker": "doctor", "text": "OK."}
+{"speaker": "patient", "text": "Um."}
+{"speaker": "patient", "text": "Yeah. I, I don't know if it's, um, relevant, but I had a C-section a few weeks ago."}
+{"speaker": "doctor", "text": "OK. And, how long ago was that? Just a few weeks?"}
+{"speaker": "patient", "text": "Yeah, four weeks."}
+{"speaker": "doctor", "text": "OK. And, are you with baby at the moment?"}
+{"speaker": "patient", "text": "Yes, I am."}
+{"speaker": "doctor", "text": "And, how is baby doing?"}
+{"speaker": "patient", "text": "Yeah.."}
+{"speaker": "doctor", "text": "OK. Any coughs or colds with, uh, them?"}
+{"speaker": "patient", "text": "No, no. He's fine."}
+{"speaker": "doctor", "text": "OK. So, you've noticed shortness of breath for just an hour, while sitting and watching TV?"}
+{"speaker": "patient", "text": "Yep."}
+{"speaker": "patient", "text": "Mm-hmm."}
+{"speaker": "doctor", "text": "And, you had your C-section a couple of weeks ago?"}
+{"speaker": "patient", "text": "Yeah."}
+{"speaker": "doctor", "text": "And, yesterday you noticed a cough?"}
+{"speaker": "patient", "text": "Yeah."}
+{"speaker": "doctor", "text": "So, talk to me about the cough. Have you bought anything up?"}
+{"speaker": "patient", "text": "Uh, no, I haven't, no."}
+{"speaker": "doctor", "text": "And, when was the last time you were ill with the flu, or symptoms like this?"}
+{"speaker": "patient", "text": "Um, you know, I get coughs and colds quite a lot, but probably."}
+{"speaker": "patient", "text": "Good few months ago."}
+{"speaker": "doctor", "text": "OK. And, this shortness of breath you're having, is it getting worse?"}
+{"speaker": "patient", "text": "Um."}
+{"speaker": "patient", "text": "No. I mean, I don't know. I feel like I'm getting really stressed out because, like, my heart, it's really going."}
+{"speaker": "doctor", "text": "OK. So, you're feeling your heart more than normal?"}
+{"speaker": "patient", "text": "Yeah."}
+{"speaker": "doctor", "text": "And, the shortness of breath, does it cause any pain in your chest?"}
+{"speaker": "patient", "text": "Um, no."}
+{"speaker": "doctor", "text": "How about when you take a very deep breath in?"}
+{"speaker": "patient", "text": "Um, I mean, yeah. My chest feels sore, but so does my C-section scar. You know, it's, it's all tender."}
+{"speaker": "doctor", "text": "OK."}
+{"speaker": "doctor", "text": "And, since your C-section, did you have to take any medications?"}
+{"speaker": "patient", "text": "Um, no. Just some painkillers."}
+{"speaker": "doctor", "text": "All right. And, can you remember what the name of those were?"}
+{"speaker": "patient", "text": "Uh, they gave me some, uh, Codeine."}
+{"speaker": "doctor", "text": "And, have you had to use that regularly?"}
+{"speaker": "patient", "text": "Uh, yeah. I, I've been taking that fairly, fairly regularly. But, probably haven't taken it for a week."}
+{"speaker": "doctor", "text": "OK. And, apart from the C-section and the shortness of breath, have you got any other medical problems I should know about?"}
+{"speaker": "patient", "text": "Yeah."}
+{"speaker": "patient", "text": "Um, no."}
+{"speaker": "doctor", "text": "And, you were."}
+{"speaker": "patient", "text": "tell you, I'm allergic to Ibuprofen, though."}
+{"speaker": "doctor", "text": "OK."}
+{"speaker": "doctor", "text": "And, what happens when you take Ibuprofen?"}
+{"speaker": "patient", "text": "Um."}
+{"speaker": "patient", "text": "I don't know. Sorry."}
+{"speaker": "doctor", "text": ""}
+{"speaker": "doctor", "text": "So, I need you to do something for me. Have you measured the rate of your heart before?"}
+{"speaker": "patient", "text": "Uh, yes."}
+{"speaker": "doctor", "text": "Have you measured it recently, either with an iWatch or something similar?"}
+{"speaker": "patient", "text": "No, I haven't, no."}
+{"speaker": "doctor", "text": "OK. We might need to do that over the phone. So, are you able to put your right hand on your left wrist, just underneath your thumb? And, see if you can feel your heartbeat."}
+{"speaker": "patient", "text": "Yep."}
+{"speaker": "patient", "text": "Yep."}
+{"speaker": "doctor", "text": "So, uh, what I need you to do is, when I count to three, count down from three, just count the number of beats you've noticed. And, I'll tell you when to stop. Is that OK?"}
+{"speaker": "patient", "text": "Mm-hmm."}
+{"speaker": "patient", "text": "Yep."}
+{"speaker": "doctor", "text": "So, we'll start in three, two, one. Go."}
+{"speaker": "doctor", "text": "Great. That should be enough. How many did you count?"}
+{"speaker": "patient", "text": "Uh, I counted thirty."}
+{"speaker": "doctor", "text": "Good."}
+{"speaker": "doctor", "text": "So, your heart is running slightly fast at the moment, which is probably because of the shortness of breath and some of the pain that you're under."}
+{"speaker": "patient", "text": "Mm-hmm."}
+{"speaker": "patient", "text": "OK."}
+{"speaker": "doctor", "text": "Given that you've had a C-section, and you're short of breath, which has come on quite recently and quite quickly"}
+{"speaker": "doctor", "text": "It might be worth you going into the hospital to get checked out the bit further."}
+{"speaker": "patient", "text": "OK."}
+{"speaker": "doctor", "text": "So, there's two ways of us doing this. The first is, I can call an ambulance. Or, you can take yourself to the hospital with baby."}
+{"speaker": "patient", "text": "Mm-hmm."}
+{"speaker": "doctor", "text": "Which one would you prefer?"}
+{"speaker": "patient", "text": "Uh, it feels a bit dramatic to call an ambulance. Um, I, I will, I will go. I will, I will take myself."}
+{"speaker": "doctor", "text": "Sure. And, what I would suggest is, go fairly quickly and take some bits for baby at the same time."}
+{"speaker": "patient", "text": "OK."}
+{"speaker": "doctor", "text": "And, if you're taking any medications like Codeine, don't, don't take them for the time being."}
+{"speaker": "patient", "text": "Mm-hmm, OK."}
+{"speaker": "doctor", "text": "Is anyone else with you at home?"}
+{"speaker": "patient", "text": "Uh, no. My partner's at work."}
+{"speaker": "doctor", "text": "OK."}
+{"speaker": "doctor", "text": "So, I think that's the best thing to do, for the time being."}
+{"speaker": "patient", "text": "Mm-hmm."}
+{"speaker": "doctor", "text": "So, what I'm worried about at the moment is, given that you've had a C-section"}
+{"speaker": "doctor", "text": "Some people can suffer with clots. And, those can either be found in the legs or your chest, so in your lungs."}
+{"speaker": "patient", "text": "Yeah."}
+{"speaker": "doctor", "text": "It's quite a common thing to happen. And, it's not something to worry about. But, needs to be checked out in the hospital first."}
+{"speaker": "patient", "text": "OK."}
+{"speaker": "doctor", "text": "And, if it, if that does become the case, they can give you something to reduce the clot."}
+{"speaker": "patient", "text": "All right, OK. That makes sense."}
+{"speaker": "doctor", "text": "Fairly quick process."}
+{"speaker": "patient", "text": "OK. Yeah. I mean, my mum's had, uh, clots in her legs before. So, I guess, you know."}
+{"speaker": "patient", "text": "Yeah, that makes sense. I know, I know what they are."}
+{"speaker": "doctor", "text": "Good. Are you, uh, are you particularly worried about anything, or do you want to ask me anything, before we go?"}
+{"speaker": "patient", "text": "No, no. I'm fine. I'll, uh, I'll just take myself to the hospital."}
+{"speaker": "doctor", "text": "Great. Thank you so much."}
+{"speaker": "patient", "text": "All right. Thank you. Bye."}
+{"speaker": "doctor", "text": ""}

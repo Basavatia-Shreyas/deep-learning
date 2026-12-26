@@ -1,0 +1,53 @@
+{
+ "patient_id": "pt_3538b729",
+ "visit_date": "2024-06-01",
+ "medications": [
+  {
+   "name": "implanon",
+   "status": "active",
+   "authored_on": "2022-03-14"
+  }
+ ],
+ "conditions": [
+  {
+   "name": "impacted wisdom teeth",
+   "status": "resolved",
+   "date": "2018-03-04"
+  },
+  {
+   "name": "wrist fracture",
+   "status": "resolved",
+   "date": "2021-01-09"
+  },
+  {
+   "name": "recurrent tonsillitis",
+   "status": "resolved",
+   "date": "2017-02-17"
+  }
+ ],
+ "procedures": [
+  {
+   "name": "wisdom tooth extraction",
+   "date": "2021-12-02"
+  },
+  {
+   "name": "closed reduction",
+   "date": "2021-03-28"
+  },
+  {
+   "name": "tonsillectomy",
+   "date": "2017-12-05"
+  }
+ ],
+ "tests": [
+  {
+   "name": "wrist x ray",
+   "date": "2022-10-29"
+  },
+  {
+   "name": "throat culture",
+   "date": "2021-12-26"
+  }
+ ],
+ "allergies": []
+}

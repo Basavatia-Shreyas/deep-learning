@@ -1,0 +1,65 @@
+{
+ "patient_id": "pt_2f40b1af",
+ "visit_date": "2024-06-01",
+ "medications": [
+  {
+   "name": "ferrous sulfate",
+   "status": "active",
+   "authored_on": "2021-10-14"
+  },
+  {
+   "name": "sumatriptan",
+   "status": "active",
+   "authored_on": "2021-06-13"
+  }
+ ],
+ "conditions": [
+  {
+   "name": "eczema",
+   "status": "active",
+   "date": "2017-07-30"
+  },
+  {
+   "name": "wrist fracture",
+   "status": "resolved",
+   "date": "2017-09-25"
+  },
+  {
+   "name": "iron deficiency anemia",
+   "status": "active",
+   "date": "2018-11-07"
+  },
+  {
+   "name": "recurrent tonsillitis",
+   "status": "resolved",
+   "date": "2020-05-18"
+  },
+  {
+   "name": "migraine",
+   "status": "active",
+   "date": "2016-03-04"
+  }
+ ],
+ "procedures": [
+  {
+   "name": "closed reduction",
+   "date": "2020-07-28"
+  },
+  {
+   "name": "tonsillectomy",
+   "date": "2019-10-02"
+  }
+ ],
+ "tests": [
+  {
+   "name": "ferritin",
+   "date": "2022-01-09"
+  }
+ ],
+ "allergies": [
+  {
+   "name": "codeine",
+   "date": "2010-12-17"
+  }
+ ]
+}

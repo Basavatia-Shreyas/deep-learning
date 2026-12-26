@@ -1,0 +1,75 @@
+{
+ "patient_id": "pt_43adad9c",
+ "visit_date": "2024-06-01",
+ "medications": [
+  {
+   "name": "thera d",
+   "status": "active",
+   "authored_on": "2023-10-22"
+  },
+  {
+   "name": "atorvaliq",
+   "status": "active",
+   "authored_on": "2022-10-22"
+  },
+  {
+   "name": "latanoprost",
+   "status": "active",
+   "authored_on": "2021-01-19",
+   "dose_text": "1 po qhs"
+  },
+  {
+   "name": "cholecalciferol",
+   "status": "active",
+   "authored_on": "2023-10-22"
+  },
+  {
+   "name": "LATANOPROST",
+   "status": "active",
+   "authored_on": "2021-01-19",
+   "dose_text": "1 po qhs"
+  }
+ ],
+ "conditions": [
+  {
+   "name": "hyperlipidemia",
+   "status": "active",
+   "date": "2021-01-12"
+  },
+  {
+   "name": "OSTEOPENIA",
+   "status": "active",
+   "date": "2018-10-22"
+  },
+  {
+   "name": "osteopenia",
+   "status": "active",
+   "date": "2018-10-22"
+  },
+  {
+   "name": "glaucoma",
+   "status": "active",
+   "date": "2019-05-04"
+  }
+ ],
+ "procedures": [],
+ "tests": [
+  {
+   "name": "LIPID PANEL",
+   "date": "2023-12-28"
+  },
+  {
+   "name": "bone density san",
+   "date": "2023-04-21"
+  },
+  {
+   "name": "tonoetry"
+  }
+ ],
+ "allergies": [
+  {
+   "name": "SULFAMETHOXAZOLE",
+   "date": "2014-04-24"
+  }
+ ]
+}

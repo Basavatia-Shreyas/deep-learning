@@ -1,0 +1,46 @@
+{
+ "patient_id": "pt_fb97af5d",
+ "visit_date": "2024-06-01",
+ "medications": [
+  {
+   "name": "hydrocortisone",
+   "status": "active",
+   "authored_on": "2022-11-18"
+  },
+  {
+   "name": "sumatriptan",
+   "status": "active",
+   "authored_on": "2022-01-02"
+  }
+ ],
+ "conditions": [
+  {
+   "name": "wrist fracture",
+   "status": "resolved",
+   "date": "2020-04-24"
+  },
+  {
+   "name": "eczema",
+   "status": "active",
+   "date": "2021-06-10"
+  },
+  {
+   "name": "migraine",
+   "status": "active",
+   "date": "2018-12-04"
+  }
+ ],
+ "procedures": [
+  {
+   "name": "closed reduction",
+   "date": "2021-03-02"
+  }
+ ],
+ "tests": [
+  {
+   "name": "wrist x ray",
+   "date": "2022-05-18"
+  }
+ ],
+ "allergies": []
+}

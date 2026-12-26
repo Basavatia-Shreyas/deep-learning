@@ -1,0 +1,75 @@
+{
+ "patient_id": "pt_78d75148",
+ "visit_date": "2024-06-01",
+ "medications": [
+  {
+   "name": "texacort",
+   "status": "stopped",
+   "authored_on": "2018-07-03",
+   "stopped_on": "2023-06-02",
+   "dose_text": "1 po qhs"
+  },
+  {
+   "name": "cetirizine",
+   "status": "stopped",
+   "authored_on": "2018-04-25",
+   "stopped_on": "2023-09-02"
+  },
+  {
+   "name": "cetirizine",
+   "status": "stopped",
+   "authored_on": "2018-04-25",
+   "stopped_on": "2023-09-02"
+  }
+ ],
+ "conditions": [
+  {
+   "name": "SEASONAL ALLERGIC RHINITIS",
+   "status": "active",
+   "date": "2021-03-28"
+  },
+  {
+   "name": "eczema",
+   "status": "active",
+   "date": "2016-09-15"
+  },
+  {
+   "name": "eczema",
+   "status": "active",
+   "date": "2016-09-15"
+  },
+  {
+   "name": "seasonal allergic rhinitis",
+   "status": "active",
+   "date": "2021-03-28"
+  },
+  {
+   "name": "IMPACTED WISDOM TEETH",
+   "status": "resolved",
+   "date": "2020-02-16"
+  },
+  {
+   "name": "impacted wisdom teeth",
+   "status": "resolved",
+   "date": "2020-02-16"
+  }
+ ],
+ "procedures": [
+  {
+   "name": "wisdom tooth extraction"
+  },
+  {
+   "name": "WISDOM TOOTH EXTRACTION"
+  }
+ ],
+ "tests": [
+  {
+   "name": "DENTAL X RAY"
+  },
+  {
+   "name": "allergy skin test",
+   "date": "2022-11-21"
+  }
+ ],
+ "allergies": []
+}

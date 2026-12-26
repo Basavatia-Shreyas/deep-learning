@@ -1,0 +1,92 @@
+{
+ "patient_id": "pt_c3d216d4",
+ "visit_date": "2024-06-01",
+ "medications": [
+  {
+   "name": "zembrace",
+   "status": "active",
+   "authored_on": "2022-04-10",
+   "dose_text": "1 tab po qd"
+  },
+  {
+   "name": "CETIRIZINE",
+   "status": "active",
+   "authored_on": "2023-01-10"
+  }
+ ],
+ "conditions": [
+  {
+   "name": "migraine",
+   "status": "active",
+   "date": "2018-11-09"
+  },
+  {
+   "name": "WRIST FRACTURE",
+   "status": "resolved",
+   "date": "2016-10-07"
+  },
+  {
+   "name": "SEASONAL ALLERGIC RHINITIS",
+   "status": "active",
+   "date": "2016-01-22"
+  },
+  {
+   "name": "impacted wisdom teeth",
+   "status": "resolved",
+   "date": "2018-10-23"
+  },
+  {
+   "name": "appendiciis",
+   "status": "resolved",
+   "date": "2018-08-23"
+  }
+ ],
+ "procedures": [
+  {
+   "name": "CLOSED REDUCTION",
+   "date": "2018-09-29"
+  },
+  {
+   "name": "APPENDECTOMY",
+   "date": "2021-09-12"
+  },
+  {
+   "name": "wisdom tooth extraction",
+   "date": "2018-12-29"
+  },
+  {
+   "name": "appendectomy",
+   "date": "2021-09-12"
+  },
+  {
+   "name": "closed reduction",
+   "date": "2018-09-29"
+  }
+ ],
+ "tests": [
+  {
+   "name": "dental x ray",
+   "date": "2023-08-16"
+  },
+  {
+   "name": "DENTAL X RAY",
+   "date": "2023-08-16"
+  },
+  {
+   "name": "ABDOMINAL ULTRASOUND"
+  },
+  {
+   "name": "allergy skin test"
+  },
+  {
+   "name": "abdominal ultrasound"
+  },
+  {
+   "name": "wrist x ray"
+  },
+  {
+   "name": "allergy skin test"
+  }
+ ],
+ "allergies": []
+}

@@ -1,0 +1,67 @@
+{
+ "patient_id": "pt_364f50b8",
+ "visit_date": "2024-06-01",
+ "medications": [
+  {
+   "name": "cetrizine",
+   "status": "active",
+   "dose_text": "bid prn"
+  },
+  {
+   "name": "procto pak",
+   "status": "active",
+   "authored_on": "2022-03-15",
+   "dose_text": "1 po qhs"
+  },
+  {
+   "name": "cetirizine",
+   "status": "active",
+   "dose_text": "bid prn"
+  }
+ ],
+ "conditions": [
+  {
+   "name": "recurren tonsillitis",
+   "status": "resolved",
+   "date": "2020-09-24"
+  },
+  {
+   "name": "eczema",
+   "status": "active"
+  },
+  {
+   "name": "eczema",
+   "status": "active"
+  },
+  {
+   "name": "SEASONAL ALLERGIC RHINITIS",
+   "status": "active",
+   "date": "2018-03-11"
+  },
+  {
+   "name": "impacted widom teeth",
+   "status": "resolved",
+   "date": "2018-07-08"
+  }
+ ],
+ "procedures": [],
+ "tests": [
+  {
+   "name": "dental x ray",
+   "date": "2022-01-19"
+  },
+  {
+   "name": "DENTAL X RAY",
+   "date": "2022-01-19"
+  },
+  {
+   "name": "ALLERGY SKIN TEST",
+   "date": "2023-04-07"
+  },
+  {
+   "name": "throat culture",
+   "date": "2022-02-12"
+  }
+ ],
+ "allergies": []
+}

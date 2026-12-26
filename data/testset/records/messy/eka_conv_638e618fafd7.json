@@ -1,0 +1,56 @@
+{
+ "patient_id": "pt_8ac41537",
+ "visit_date": "2024-06-01",
+ "medications": [
+  {
+   "name": "proctocort",
+   "status": "active"
+  }
+ ],
+ "conditions": [
+  {
+   "name": "eczema",
+   "status": "active",
+   "date": "2017-10-08"
+  },
+  {
+   "name": "eczema",
+   "status": "active",
+   "date": "2017-10-08"
+  },
+  {
+   "name": "impacted wisdom teeth",
+   "status": "resolved",
+   "date": "2016-01-05"
+  },
+  {
+   "name": "RECURRENT TONSILLITIS",
+   "status": "resolved"
+  },
+  {
+   "name": "recurrent tonsillitis",
+   "status": "resolved"
+  }
+ ],
+ "procedures": [
+  {
+   "name": "wisdom tooth extraction",
+   "date": "2016-07-01"
+  },
+  {
+   "name": "tonsillectomy",
+   "date": "2021-09-05"
+  }
+ ],
+ "tests": [
+  {
+   "name": "DENTAL X RAY",
+   "date": "2023-08-14"
+  },
+  {
+   "name": "throat culture",
+   "date": "2023-11-22"
+  }
+ ],
+ "allergies": []
+}

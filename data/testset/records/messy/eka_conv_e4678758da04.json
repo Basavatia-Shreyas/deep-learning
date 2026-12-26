@@ -1,0 +1,78 @@
+{
+ "patient_id": "pt_92dfbb2a",
+ "visit_date": "2024-06-01",
+ "medications": [
+  {
+   "name": "fer in sol",
+   "status": "active",
+   "authored_on": "2023-02-02",
+   "dose_text": "1 tab po qd"
+  },
+  {
+   "name": "benzepro",
+   "status": "active"
+  },
+  {
+   "name": "cetirizine",
+   "status": "active",
+   "dose_text": "bid prn"
+  },
+  {
+   "name": "zerviate",
+   "status": "active",
+   "dose_text": "bid prn"
+  },
+  {
+   "name": "benzoyl peroxide",
+   "status": "active"
+  }
+ ],
+ "conditions": [
+  {
+   "name": "IRON DEFICIENCY ANEMIA",
+   "status": "active",
+   "date": "2015-11-10"
+  },
+  {
+   "name": "SEASONAL ALLERGIC RHINITIS",
+   "status": "active",
+   "date": "2019-06-16"
+  },
+  {
+   "name": "impactedwisdom teeth",
+   "status": "resolved",
+   "date": "2021-01-27"
+  },
+  {
+   "name": "ACNE VULGARIS",
+   "status": "active",
+   "date": "2021-12-17"
+  },
+  {
+   "name": "acne vulgaris",
+   "status": "active",
+   "date": "2021-12-17"
+  }
+ ],
+ "procedures": [
+  {
+   "name": "wisdom tooth extraction"
+  },
+  {
+   "name": "WISDOM TOOTH EXTRACTION"
+  }
+ ],
+ "tests": [
+  {
+   "name": "DENTAL X RAY"
+  },
+  {
+   "name": "FERRITIN"
+  },
+  {
+   "name": "ALLERGY SKIN TEST",
+   "date": "2023-04-29"
+  }
+ ],
+ "allergies": []
+}

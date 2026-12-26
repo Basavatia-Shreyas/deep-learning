@@ -1,0 +1,108 @@
+{
+ "patient_id": "pt_8250e186",
+ "visit_date": "2024-06-01",
+ "medications": [
+  {
+   "name": "VITAMIN D",
+   "status": "active",
+   "authored_on": "2022-09-26",
+   "dose_text": "bid prn"
+  },
+  {
+   "name": "anti inflammatories",
+   "status": "active",
+   "dose_text": "1 tab po qd"
+  },
+  {
+   "name": "cetirizine",
+   "status": "active",
+   "authored_on": "2022-06-25",
+   "dose_text": "bid prn"
+  },
+  {
+   "name": "cetirizine",
+   "status": "active",
+   "authored_on": "2022-06-25",
+   "dose_text": "bid prn"
+  },
+  {
+   "name": "vitamin d",
+   "status": "active",
+   "authored_on": "2022-09-26",
+   "dose_text": "bid prn"
+  },
+  {
+   "name": "hydrocortisone",
+   "status": "active",
+   "authored_on": "2021-11-09",
+   "dose_text": "1 tab po qd"
+  }
+ ],
+ "conditions": [
+  {
+   "name": "ECZEMA",
+   "status": "active",
+   "date": "2019-03-09"
+  },
+  {
+   "name": "recurrent tonsillitis",
+   "status": "resolved"
+  },
+  {
+   "name": "SEASONAL ALLERGIC RHINITIS",
+   "status": "active",
+   "date": "2018-10-12"
+  },
+  {
+   "name": "IMPACTED WISDOM TEETH",
+   "status": "resolved"
+  },
+  {
+   "name": "appendicitis",
+   "status": "resolved",
+   "date": "2014-11-25"
+  },
+  {
+   "name": "APPENDICITIS",
+   "status": "resolved",
+   "date": "2014-11-25"
+  }
+ ],
+ "procedures": [
+  {
+   "name": "tonsillectomy",
+   "date": "2017-11-21"
+  },
+  {
+   "name": "wisdom tooth extraction",
+   "date": "2017-08-28"
+  },
+  {
+   "name": "APPENDECTOMY"
+  }
+ ],
+ "tests": [
+  {
+   "name": "throat culture",
+   "date": "2024-03-25"
+  },
+  {
+   "name": "ABDOMINAL ULTRASOUND",
+   "date": "2022-07-14"
+  },
+  {
+   "name": "ALLERGY SKIN TEST",
+   "date": "2024-02-05"
+  },
+  {
+   "name": "DENTAL X RAY",
+   "date": "2022-12-15"
+  }
+ ],
+ "allergies": [
+  {
+   "name": "latex",
+   "date": "2017-05-15"
+  }
+ ]
+}

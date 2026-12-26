@@ -1,0 +1,89 @@
+{
+ "patient_id": "pt_c8c14f5c",
+ "visit_date": "2024-06-01",
+ "medications": [
+  {
+   "name": "lexapro",
+   "status": "active",
+   "dose_text": "bid prn"
+  },
+  {
+   "name": "HYDROCORTISONE",
+   "status": "active",
+   "authored_on": "2022-04-14"
+  },
+  {
+   "name": "hydrocortisone",
+   "status": "active",
+   "authored_on": "2022-04-14"
+  },
+  {
+   "name": "sumatriptan",
+   "status": "active",
+   "authored_on": "2022-10-31",
+   "dose_text": "1 tab po qd"
+  },
+  {
+   "name": "sumatriptan",
+   "status": "active",
+   "authored_on": "2022-10-31",
+   "dose_text": "1 tab po qd"
+  },
+  {
+   "name": "escitalopram",
+   "status": "active",
+   "dose_text": "bid prn"
+  },
+  {
+   "name": "persa gel",
+   "status": "active",
+   "authored_on": "2021-08-15",
+   "dose_text": "1 tab po qd"
+  }
+ ],
+ "conditions": [
+  {
+   "name": "migaine",
+   "status": "active",
+   "date": "2021-08-17"
+  },
+  {
+   "name": "acne vulgaris",
+   "status": "active"
+  },
+  {
+   "name": "recurrent onsillitis",
+   "status": "resolved"
+  },
+  {
+   "name": "asthma",
+   "status": "active",
+   "date": "2022-12-09"
+  },
+  {
+   "name": "eczema",
+   "status": "active"
+  },
+  {
+   "name": "ECZEMA",
+   "status": "active"
+  }
+ ],
+ "procedures": [
+  {
+   "name": "TONSILLECTOMY",
+   "date": "2018-07-03"
+  },
+  {
+   "name": "tonsillectomy",
+   "date": "2018-07-03"
+  }
+ ],
+ "tests": [
+  {
+   "name": "THROAT CULTURE",
+   "date": "2023-08-15"
+  }
+ ],
+ "allergies": []
+}

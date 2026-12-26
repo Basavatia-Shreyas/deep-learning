@@ -1,0 +1,66 @@
+{
+ "patient_id": "pt_e89afdf9",
+ "visit_date": "2024-06-01",
+ "medications": [
+  {
+   "name": "benzoyl peroxide",
+   "status": "stopped",
+   "authored_on": "2020-07-20",
+   "stopped_on": "2022-12-11",
+   "dose_text": "bid prn"
+  },
+  {
+   "name": "sumatritan",
+   "status": "stopped",
+   "stopped_on": "2023-07-21",
+   "dose_text": "1 po qhs"
+  },
+  {
+   "name": "FERROUS SULFATE",
+   "status": "stopped",
+   "authored_on": "2018-11-15",
+   "stopped_on": "2022-01-02",
+   "dose_text": "1 po qhs"
+  },
+  {
+   "name": "ferrous sulfate",
+   "status": "stopped",
+   "authored_on": "2018-11-15",
+   "stopped_on": "2022-01-02",
+   "dose_text": "1 po qhs"
+  }
+ ],
+ "conditions": [
+  {
+   "name": "iron deficiencyanemia",
+   "status": "resolved",
+   "date": "2016-05-12"
+  },
+  {
+   "name": "ACNE VULGARIS",
+   "status": "resolved",
+   "date": "2017-09-02"
+  },
+  {
+   "name": "migraine",
+   "status": "resolved",
+   "date": "2020-12-07"
+  },
+  {
+   "name": "recurrent tonsillitis",
+   "status": "resolved",
+   "date": "2019-08-11"
+  }
+ ],
+ "procedures": [],
+ "tests": [
+  {
+   "name": "THROAT CULTURE",
+   "date": "2022-04-21"
+  },
+  {
+   "name": "ferritin"
+  }
+ ],
+ "allergies": []
+}

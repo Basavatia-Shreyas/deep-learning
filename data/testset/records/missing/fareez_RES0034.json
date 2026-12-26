@@ -1,0 +1,77 @@
+{
+ "patient_id": "pt_d485a669",
+ "visit_date": "2024-06-01",
+ "medications": [
+  {
+   "name": "amoxicillin",
+   "status": "stopped",
+   "authored_on": "2017-10-03",
+   "stopped_on": "2023-02-06"
+  },
+  {
+   "name": "hydrocortisone",
+   "status": "stopped",
+   "authored_on": "2021-08-03",
+   "stopped_on": "2023-07-08"
+  },
+  {
+   "name": "ferrous sulfate",
+   "status": "stopped",
+   "authored_on": "2019-06-18",
+   "stopped_on": "2022-05-26"
+  },
+  {
+   "name": "cetirizine",
+   "status": "stopped",
+   "authored_on": "2018-02-18",
+   "stopped_on": "2023-01-03"
+  }
+ ],
+ "conditions": [
+  {
+   "name": "otitis media",
+   "status": "resolved",
+   "date": "2021-12-24"
+  },
+  {
+   "name": "eczema",
+   "status": "active",
+   "date": "2018-11-18"
+  },
+  {
+   "name": "iron deficiency anemia",
+   "status": "active",
+   "date": "2015-11-28"
+  },
+  {
+   "name": "recurrent tonsillitis",
+   "status": "resolved",
+   "date": "2019-06-11"
+  },
+  {
+   "name": "seasonal allergic rhinitis",
+   "status": "active",
+   "date": "2019-11-17"
+  }
+ ],
+ "procedures": [],
+ "tests": [
+  {
+   "name": "audiogram",
+   "date": "2022-10-20"
+  },
+  {
+   "name": "ferritin",
+   "date": "2023-11-14"
+  },
+  {
+   "name": "throat culture",
+   "date": "2023-08-25"
+  },
+  {
+   "name": "allergy skin test",
+   "date": "2021-12-21"
+  }
+ ],
+ "allergies": []
+}

@@ -1,0 +1,1 @@
+{"speaker": "other", "text": "if i am recording a audio, it's the same processing happening. it is 20 millisecond coming, it is storing that 20 millisecond, measuring activity, when there is an optimal amount, it chops and it stores in s3"}

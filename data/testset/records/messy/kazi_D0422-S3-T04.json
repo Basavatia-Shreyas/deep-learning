@@ -1,0 +1,95 @@
+{
+ "patient_id": "pt_4d5d1137",
+ "visit_date": "2024-06-01",
+ "medications": [
+  {
+   "name": "thera d",
+   "status": "active",
+   "dose_text": "1 tab po qd"
+  },
+  {
+   "name": "ferrous sulate",
+   "status": "active",
+   "authored_on": "2020-12-14"
+  },
+  {
+   "name": "clearplex",
+   "status": "active",
+   "authored_on": "2022-02-05"
+  },
+  {
+   "name": "adderll",
+   "status": "active",
+   "authored_on": "2022-05-20"
+  }
+ ],
+ "conditions": [
+  {
+   "name": "iron deficiency anemia",
+   "status": "active"
+  },
+  {
+   "name": "ACNE VULGARIS",
+   "status": "active",
+   "date": "2018-06-20"
+  },
+  {
+   "name": "RECURRENT TONSILLITIS",
+   "status": "resolved",
+   "date": "2018-08-10"
+  },
+  {
+   "name": "aniety",
+   "status": "active",
+   "date": "2021-02-13"
+  },
+  {
+   "name": "anxiety",
+   "status": "active",
+   "date": "2021-02-13"
+  },
+  {
+   "name": "VITAMIN D DEFICIENCY",
+   "status": "active",
+   "date": "2019-12-31"
+  },
+  {
+   "name": "IRON DEFICIENCY ANEMIA",
+   "status": "active"
+  }
+ ],
+ "procedures": [
+  {
+   "name": "tonsillectomy",
+   "date": "2020-11-07"
+  }
+ ],
+ "tests": [
+  {
+   "name": "ferrtin",
+   "date": "2023-07-11"
+  },
+  {
+   "name": "vitamin d level",
+   "date": "2021-12-22"
+  },
+  {
+   "name": "THROAT CULTURE",
+   "date": "2022-10-13"
+  },
+  {
+   "name": "vitamin d level",
+   "date": "2021-12-22"
+  }
+ ],
+ "allergies": [
+  {
+   "name": "penicillin",
+   "date": "2018-05-06"
+  },
+  {
+   "name": "pencillin",
+   "date": "2018-05-06"
+  }
+ ]
+}

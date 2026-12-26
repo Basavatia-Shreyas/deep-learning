@@ -1,0 +1,52 @@
+{
+ "patient_id": "pt_96d14ab9",
+ "visit_date": "2024-06-01",
+ "medications": [
+  {
+   "name": "cetirizine",
+   "status": "stopped",
+   "authored_on": "2020-02-03",
+   "stopped_on": "2022-11-13"
+  },
+  {
+   "name": "benzoyl peroxide",
+   "status": "stopped",
+   "authored_on": "2018-04-21",
+   "stopped_on": "2023-01-12"
+  }
+ ],
+ "conditions": [
+  {
+   "name": "seasonal allergic rhinitis",
+   "status": "active",
+   "date": "2021-08-22"
+  },
+  {
+   "name": "acne vulgaris",
+   "status": "active",
+   "date": "2020-10-24"
+  },
+  {
+   "name": "recurrent tonsillitis",
+   "status": "resolved",
+   "date": "2019-10-10"
+  }
+ ],
+ "procedures": [
+  {
+   "name": "tonsillectomy",
+   "date": "2021-10-21"
+  }
+ ],
+ "tests": [
+  {
+   "name": "allergy skin test",
+   "date": "2024-03-21"
+  },
+  {
+   "name": "throat culture",
+   "date": "2023-08-08"
+  }
+ ],
+ "allergies": []
+}

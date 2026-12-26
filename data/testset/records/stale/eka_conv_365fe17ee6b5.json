@@ -1,0 +1,65 @@
+{
+ "patient_id": "pt_99963a7d",
+ "visit_date": "2024-06-01",
+ "medications": [
+  {
+   "name": "sumatriptan",
+   "status": "active",
+   "authored_on": "2022-08-09"
+  },
+  {
+   "name": "ferrous sulfate",
+   "status": "active",
+   "authored_on": "2022-10-25"
+  },
+  {
+   "name": "hydrocortisone",
+   "status": "active",
+   "authored_on": "2022-07-08"
+  }
+ ],
+ "conditions": [
+  {
+   "name": "migraine",
+   "status": "active",
+   "date": "2017-05-07"
+  },
+  {
+   "name": "iron deficiency anemia",
+   "status": "active",
+   "date": "2017-05-20"
+  },
+  {
+   "name": "wrist fracture",
+   "status": "resolved",
+   "date": "2015-03-06"
+  },
+  {
+   "name": "impacted wisdom teeth",
+   "status": "resolved",
+   "date": "2020-10-03"
+  },
+  {
+   "name": "eczema",
+   "status": "active",
+   "date": "2021-06-13"
+  }
+ ],
+ "procedures": [
+  {
+   "name": "closed reduction",
+   "date": "2020-09-29"
+  },
+  {
+   "name": "wisdom tooth extraction",
+   "date": "2019-09-20"
+  }
+ ],
+ "tests": [],
+ "allergies": [
+  {
+   "name": "cephalexin",
+   "date": "2018-06-07"
+  }
+ ]
+}

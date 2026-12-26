@@ -1,0 +1,79 @@
+{
+ "patient_id": "pt_585c502c",
+ "visit_date": "2024-06-01",
+ "medications": [
+  {
+   "name": "cholecaciferol",
+   "status": "stopped",
+   "authored_on": "2018-09-11",
+   "stopped_on": "2024-03-26"
+  },
+  {
+   "name": "benzoyl peroxide",
+   "status": "stopped",
+   "authored_on": "2018-11-28",
+   "stopped_on": "2024-02-27",
+   "dose_text": "take as directed"
+  },
+  {
+   "name": "benzoy peroxide",
+   "status": "stopped",
+   "authored_on": "2018-11-28",
+   "stopped_on": "2024-02-27",
+   "dose_text": "take as directed"
+  },
+  {
+   "name": "forfivo",
+   "status": "active",
+   "dose_text": "1 tab po qd"
+  },
+  {
+   "name": "hemril",
+   "status": "stopped",
+   "stopped_on": "2022-03-25",
+   "dose_text": "1 po qhs"
+  },
+  {
+   "name": "lexpro",
+   "status": "stopped",
+   "stopped_on": "2023-11-09"
+  }
+ ],
+ "conditions": [
+  {
+   "name": "acne vulgaris",
+   "status": "active"
+  },
+  {
+   "name": "acne vulgaris",
+   "status": "active"
+  },
+  {
+   "name": "eczema",
+   "status": "active",
+   "date": "2019-08-12"
+  },
+  {
+   "name": "eczema",
+   "status": "active",
+   "date": "2019-08-12"
+  },
+  {
+   "name": "VITAMIN D DEFICIENCY",
+   "status": "active",
+   "date": "2017-03-21"
+  }
+ ],
+ "procedures": [],
+ "tests": [
+  {
+   "name": "vitamn d level",
+   "date": "2023-05-23"
+  },
+  {
+   "name": "vitamin d level",
+   "date": "2023-05-23"
+  }
+ ],
+ "allergies": []
+}

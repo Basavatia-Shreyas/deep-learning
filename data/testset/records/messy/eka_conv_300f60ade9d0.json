@@ -1,0 +1,61 @@
+{
+ "patient_id": "pt_200f1285",
+ "visit_date": "2024-06-01",
+ "medications": [
+  {
+   "name": "ferrous sulfate",
+   "status": "active",
+   "authored_on": "2020-09-24"
+  }
+ ],
+ "conditions": [
+  {
+   "name": "iron deficiency anemia",
+   "status": "active"
+  },
+  {
+   "name": "WRIST FRACTURE",
+   "status": "resolved",
+   "date": "2015-01-04"
+  },
+  {
+   "name": "appendicitis",
+   "status": "resolved",
+   "date": "2015-05-12"
+  },
+  {
+   "name": "appendiitis",
+   "status": "resolved",
+   "date": "2015-05-12"
+  }
+ ],
+ "procedures": [
+  {
+   "name": "apendectomy",
+   "date": "2021-12-06"
+  },
+  {
+   "name": "closed reduction",
+   "date": "2017-09-15"
+  }
+ ],
+ "tests": [
+  {
+   "name": "ABDOMINAL ULTRASOUND",
+   "date": "2021-12-28"
+  },
+  {
+   "name": "WRIST X RAY",
+   "date": "2023-11-28"
+  },
+  {
+   "name": "FERRITIN",
+   "date": "2023-03-18"
+  },
+  {
+   "name": "abdominal ultrasound",
+   "date": "2021-12-28"
+  }
+ ],
+ "allergies": []
+}

@@ -1,0 +1,141 @@
+{"speaker": "doctor", "text": "Hi there. Good morning. I'm Doctor from GP at Hand. Nice to see you."}
+{"speaker": "patient", "text": "Hi."}
+{"speaker": "doctor", "text": "OK. So, um, before we start your appointment. Could I confirm your full name and date of birth please?"}
+{"speaker": "patient", "text": "Yeah, it's John Smith, and I am thirty two years old."}
+{"speaker": "doctor", "text": "Sorry, I didn't catch your date of birth."}
+{"speaker": "patient", "text": "I'm thirty two years old."}
+{"speaker": "doctor", "text": "Thirty two years old, OK. Could you tell me the first line of your address, and your postcode please?"}
+{"speaker": "patient", "text": "It's four Park Avenue, and it's AB one CB two."}
+{"speaker": "doctor", "text": "That's great, thank you so much for that. Are you in a private place where you're OK to speak at the moment?"}
+{"speaker": "patient", "text": "Yes."}
+{"speaker": "doctor", "text": "OK. So how can I help you today? You've been having some problems with your asthma. Is that right?"}
+{"speaker": "patient", "text": "Sorry, say that."}
+{"speaker": "doctor", "text": "How can I help you today?"}
+{"speaker": "patient", "text": "So, um, I've been experiencing very weird symptoms, over the past month or so."}
+{"speaker": "patient", "text": "And I don't know what's causing them. I have googled it and, um, nothing's coming up, so I thought I'd come and speak to you about it."}
+{"speaker": "doctor", "text": "OK."}
+{"speaker": "doctor", "text": "OK. So, tell me a bit more about these weird symptoms you've been having."}
+{"speaker": "patient", "text": "So, it started with, feeling very tired, but for a couple of days, and then I get back to normal."}
+{"speaker": "doctor", "text": ""}
+{"speaker": "patient", "text": "And then I started losing feeling, in my hands and arms. I get a weird sensation like, uh, I guess, pins and needles."}
+{"speaker": "doctor", "text": "Right again, the connection's not so great. You've been getting pins and needles in the hand. Is that right?"}
+{"speaker": "patient", "text": "And."}
+{"speaker": "patient", "text": "Yeah, that's correct."}
+{"speaker": "doctor", "text": "OK. Is that the right or left hand?"}
+{"speaker": "patient", "text": "My right hand."}
+{"speaker": "doctor", "text": "Is it always the right?"}
+{"speaker": "patient", "text": "Yes."}
+{"speaker": "doctor", "text": "OK. Um, we've lost video now, maybe is there a, a, a button you can press?"}
+{"speaker": "doctor", "text": "OK."}
+{"speaker": "doctor", "text": "Are you happy for us to carry on without the video? I can't see you at the moment."}
+{"speaker": "patient", "text": "Yes, that's fine."}
+{"speaker": "doctor", "text": "All right. Um, so, you've been having these pins and needles, and episodes of numbness, in the right hand. Is it just the hand, or does it go up the arm as well?"}
+{"speaker": "patient", "text": "Uh, the pins and needles are in the hand, but I feel like my arm is getting weaker, but it only lasts few days and then goes back to normal. So, it's very weird."}
+{"speaker": "doctor", "text": "Right, OK. Um, is there any involvement of your leg at all?"}
+{"speaker": "patient", "text": "Uh, my, colleague said, I'm walking slightly differently to normal."}
+{"speaker": "patient", "text": "And again, it's only for three days, or three or four days."}
+{"speaker": "doctor", "text": "OK. You, you said you've been having weird symptoms for about a month."}
+{"speaker": "patient", "text": "Yes."}
+{"speaker": "doctor", "text": ", so, what has been happening from the beginning of the month? What else has been happening?"}
+{"speaker": "patient", "text": "Um, I generally feel tired, and weak."}
+{"speaker": "patient", "text": "And, sometimes I feel nauseous, and I don't feel like I want to do anything."}
+{"speaker": "doctor", "text": "Right, OK."}
+{"speaker": "doctor", "text": "Um, and, um."}
+{"speaker": "doctor", "text": "You know,, your colleague said you've, you've not been walking normally."}
+{"speaker": "patient", "text": "Yes."}
+{"speaker": "doctor", "text": "Do you feel anything different, on either side, in terms of your legs? Can, have you noticed anything different?"}
+{"speaker": "patient", "text": "Yeah, so, at the same time I get my arm symptoms, my leg feels weaker."}
+{"speaker": "doctor", "text": "Right, OK."}
+{"speaker": "doctor", "text": "And."}
+{"speaker": "doctor", "text": "You know you, the abnormal gait. Has that been present, outside of these episodes?"}
+{"speaker": "patient", "text": "No, it has not. So normally, I'm, fit and well actually."}
+{"speaker": "doctor", "text": "Right,."}
+{"speaker": "doctor", "text": "All right, OK. Um, and, these, these episodes. How often have they been happening?"}
+{"speaker": "patient", "text": "They have been getting more regular. So at the start, it would be maybe once a week, uh, to every once, once a month, but now it's getting uh, uh, a couple of times a day."}
+{"speaker": "doctor", "text": "Right, OK. And, how long have these episodes been going on for? When, when did it all start? Was it a month ago?"}
+{"speaker": "patient", "text": ", probably a month and a half, maybe two months."}
+{"speaker": "doctor", "text": "Right, OK."}
+{"speaker": "doctor", "text": "OK. And, along with these symptoms, of the weakness and numbness. Do you have any other symptoms at the same time? Like swallowing, or difficulty speaking, or vision problems?"}
+{"speaker": "patient", "text": "So, recently I've noticed, I can't hold my cup of coffee."}
+{"speaker": "patient", "text": "And when I, do drink coffee, it's slightly harder to drink."}
+{"speaker": "patient", "text": "And that's only been in the last couple of days, I guess."}
+{"speaker": "doctor", "text": "Right. Is that during these episodes, or outside of these episodes?"}
+{"speaker": "patient", "text": "Only during the episodes."}
+{"speaker": "doctor", "text": "OK."}
+{"speaker": "doctor", "text": "Do you have any difficulty swallowing at all?"}
+{"speaker": "patient", "text": "Not currently, no."}
+{"speaker": "doctor", "text": ". During the episodes, do you have any difficulty swallowing?"}
+{"speaker": "patient", "text": "I, I, I feel like there's something in my throat."}
+{"speaker": "doctor", "text": "OK. What about, um, difficulty speaking during these episodes? Any, any issues with that at all?"}
+{"speaker": "patient", "text": "No, I can speak fine."}
+{"speaker": "doctor", "text": "OK. And any visual problems during these episodes?"}
+{"speaker": "patient", "text": "I, I don't think so, but I wear glasses."}
+{"speaker": "doctor", "text": "OK, all right. Now um, can I just ask?, has, uh, is there any history of stroke, or mini-strokes in your family?"}
+{"speaker": "patient", "text": "Uh, yes. My, father has had a, operation to the side of his neck, to reduce the risk of stroke."}
+{"speaker": "doctor", "text": "Right, OK."}
+{"speaker": "doctor", "text": "Um, and, uh, how about yourself? Have you had any history of, mini-strokes or anything like that, along those lines? I know you're quite young."}
+{"speaker": "patient", "text": "No, so after my, dad had his operation, I was required to be checked, and my cholesterol, was fine."}
+{"speaker": "doctor", "text": "Good, excellent. So you had a, a blood test done. And did they check for diabetes as well?"}
+{"speaker": "patient", "text": "Yeah."}
+{"speaker": "patient", "text": "They checked my diabetes, my blood pressure and my, cholesterol, and the doctor said it was all OK."}
+{"speaker": "doctor", "text": "Fantastic, OK. Now, do you have any other illnesses at all?"}
+{"speaker": "patient", "text": "No."}
+{"speaker": "doctor", "text": "No. Are you on any medication?"}
+{"speaker": "patient", "text": "I take an aspirin, seventy five milligrams, once a day, but that's, because of something I read on the internet."}
+{"speaker": "doctor", "text": "OK. So, so, why is that? Why do you take that?"}
+{"speaker": "patient", "text": "I think it's, meant to reduce your risk of stroke and heart attack."}
+{"speaker": "doctor", "text": "OK. Do, have you ever told a doctor before, your GP, that you're on Aspirin?"}
+{"speaker": "patient", "text": "Yes I took, I started to, taking it after my, father had his operation, but that wasn't the doctor telling me."}
+{"speaker": "doctor", "text": "OK. Uh, and, has any GP ever spoken to you about, the risks of Aspirin, and whether you should be on it? Or have you not, told the, the GP in the past?"}
+{"speaker": "patient", "text": "No, I haven't."}
+{"speaker": "doctor", "text": "You haven't, OK. Um, all right. Um. Now, um, in terms of your uh, your kind of social situation. Um, are you working at the moment?"}
+{"speaker": "patient", "text": "Yes, I am."}
+{"speaker": "doctor", "text": ", what do you work as?"}
+{"speaker": "patient", "text": "Uh, I'm, uh, I'm actually a doctor."}
+{"speaker": "doctor", "text": "You're a, a, a medical doctor?"}
+{"speaker": "patient", "text": "Yes."}
+{"speaker": "doctor", "text": "OK. Uh, which, specialty are you in?"}
+{"speaker": "patient", "text": "I work in, uh, plastic surgery."}
+{"speaker": "doctor", "text": "Plastic surgery, OK, great. And, um, do you, have any, um, allergies to any medication at all?"}
+{"speaker": "patient", "text": "I'm allergic to penicillin only."}
+{"speaker": "doctor", "text": "OK. And, um, are you, um, living alone?"}
+{"speaker": "patient", "text": "No, I live with my wife."}
+{"speaker": "doctor", "text": "Right, OK. Um, fantastic. Uh, do you smoke at all?"}
+{"speaker": "patient", "text": "No, I don't."}
+{"speaker": "doctor", "text": "Right, OK. Um, that's fine. Now, obviously you're a, you're a medic yourself. Did you have any thoughts as to what might be going on?"}
+{"speaker": "patient", "text": "Uh, I've actually, got no idea."}
+{"speaker": "doctor", "text": "Right, OK. Um, well the, the way you're describing these episodes. They make me concerned about, mini-strokes or TIAs,, transient ischemic attacks. Um."}
+{"speaker": "patient", "text": "OK."}
+{"speaker": "doctor", "text": "And so, that's something quite urgent. And given that you've got a family history of um, stroke."}
+{"speaker": "doctor", "text": "Um, even though you're quite young, I think um, it's something that we need to exclude. So, what I'm probably going to do, uh, in fact what I am going to do, is I'm going to, refer you to a stroke, a TIA clinic."}
+{"speaker": "doctor", "text": "Um, now just to double-check. Do you have the symptoms right now?"}
+{"speaker": "patient", "text": "No, I'm perfectly fine at the moment."}
+{"speaker": "doctor", "text": "OK. So, so, what I'm gonna do, is I'm uh, I'm gonna refer you to a, a mini-stroke clinic, or a TIA clinic."}
+{"speaker": "doctor", "text": "Um, I send that referral off now, and then you can attend them, they, they'll usually, call you in within the next one to two days, OK."}
+{"speaker": "doctor", "text": "Because it's something relatively urgent. Now, today it's Wednesday, so we've got a few days, before the weekend. So, um, uh, basically the deadline should be, Thursday, Friday."}
+{"speaker": "doctor", "text": "We're expecting you to be seen by the time, that's the kind of turnaround we're, we're looking at."}
+{"speaker": "doctor", "text": "And in that clinic, they'll be doing a number of things. Um, they'll be checking, they'll be doing a ultrasound of the, carotid arteries, like your, your father had. Um, and, they'll be doing a, maybe a, they might do a scan of your brain as well, to check if there's any signs of a bleed there."}
+{"speaker": "doctor", "text": "But, um, they'll be doing a range of tests in a short time frame, in order to exclude whether, you have um, any illness. OK, whether you have got any kind of stroke or, mini-stroke."}
+{"speaker": "patient", "text": "Sure."}
+{"speaker": "doctor", "text": "Now, if your symptoms return and they persist, they're prolonged. Then um, you may need to attend A and E."}
+{"speaker": "doctor", "text": "OK, because um, our presumptive, working diagnosis is, mini-stroke or TIA, OK."}
+{"speaker": "doctor", "text": "And if, a mini-stroke is prolonged then uh, then we end up thinking that this might be a stroke and in that case, that becomes even more of an emergency. So, we're not talking about waiting one or two days, we want you to go to hospital in that instance, as soon as possible, OK."}
+{"speaker": "patient", "text": "Sure."}
+{"speaker": "doctor", "text": "Now if, things happen again, feel free to contact us, we can assess you over the phone, we can give you direction and guidance over the phone. That's, that's, that's not a problem, you know, you, you've got easy access to us."}
+{"speaker": "doctor", "text": "OK. So, um, this is the plan going forward. Um, I'm going to, um, do that referral."}
+{"speaker": "doctor", "text": "You should hear back from the hospital, relatively soon."}
+{"speaker": "doctor", "text": "The hospital, you can actually ring them, on um, uh, the PALS number, and then there's also the TIA clinic number."}
+{"speaker": "doctor", "text": "I'm going to leave that number in the notes for this consultation, OK. So you'll have all the information you need, to chase this appointment."}
+{"speaker": "patient", "text": "OK."}
+{"speaker": "doctor", "text": "And um, if you want, you can ring them, either today or tomorrow morning."}
+{"speaker": "doctor", "text": ", today in the afternoon, wait uh, one or two hours. Or tomorrow morning just to find out when they got time to slot you in. And, just to make sure they've got you in the system, that they've got in the books, and they're going to be calling you in, OK."}
+{"speaker": "patient", "text": ""}
+{"speaker": "doctor", "text": ", this isn't, a, an immediate emergency that you need to rush down to A and E. But it's something quite urgent we need to, deal with in a short space of time, OK."}
+{"speaker": "doctor", "text": "So if there's, if there's any delay that, transpires for example, you can't make the appointment or, you know, they, you don't get called., you, you get, get in contact back, back with us, OK."}
+{"speaker": "patient", "text": ""}
+{"speaker": "doctor", "text": "All right. Did you have any questions at all?"}
+{"speaker": "patient", "text": "No, I think that covers, most of it."}
+{"speaker": "doctor", "text": "OK, great. So just bear with me a few minutes, and then I'll send that uh, all through and then you should, um, you should be able to help, you should have the information at your hands to, in order to take things further, OK."}
+{"speaker": "patient", "text": ", thank you."}
+{"speaker": "doctor", "text": "All the best. Take care now. Bye bye."}
+{"speaker": "patient", "text": ""}

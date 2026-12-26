@@ -1,0 +1,77 @@
+{
+ "patient_id": "pt_fe6a9f9d",
+ "visit_date": "2024-06-01",
+ "medications": [
+  {
+   "name": "vitamin d",
+   "status": "active",
+   "authored_on": "2023-01-30"
+  },
+  {
+   "name": "multivitamin",
+   "status": "active",
+   "authored_on": "2022-04-19"
+  },
+  {
+   "name": "aspirin",
+   "status": "active",
+   "authored_on": "2022-02-21"
+  },
+  {
+   "name": "empagliflozin",
+   "status": "active",
+   "authored_on": "2022-03-05"
+  },
+  {
+   "name": "insulin",
+   "status": "active",
+   "authored_on": "2022-10-07"
+  },
+  {
+   "name": "cholecalciferol",
+   "status": "active",
+   "authored_on": "2019-02-05"
+  },
+  {
+   "name": "benzoyl peroxide",
+   "status": "stopped",
+   "authored_on": "2020-04-18",
+   "stopped_on": "2022-05-15"
+  }
+ ],
+ "conditions": [
+  {
+   "name": "gerd",
+   "status": "active",
+   "date": "2019-08-29"
+  },
+  {
+   "name": "wrist fracture",
+   "status": "resolved",
+   "date": "2017-10-02"
+  },
+  {
+   "name": "vitamin d deficiency",
+   "status": "active",
+   "date": "2021-04-09"
+  },
+  {
+   "name": "impacted wisdom teeth",
+   "status": "resolved",
+   "date": "2021-06-30"
+  },
+  {
+   "name": "acne vulgaris",
+   "status": "active",
+   "date": "2018-09-03"
+  }
+ ],
+ "procedures": [],
+ "tests": [
+  {
+   "name": "wrist x ray",
+   "date": "2021-12-22"
+  }
+ ],
+ "allergies": []
+}

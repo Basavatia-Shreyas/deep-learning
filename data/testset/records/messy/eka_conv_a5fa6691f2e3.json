@@ -1,0 +1,62 @@
+{
+ "patient_id": "pt_bc7f3e7d",
+ "visit_date": "2024-06-01",
+ "medications": [
+  {
+   "name": "hydrocortisone",
+   "status": "active",
+   "authored_on": "2022-06-19",
+   "dose_text": "1 tab po qd"
+  }
+ ],
+ "conditions": [
+  {
+   "name": "ECZEMA",
+   "status": "active",
+   "date": "2020-10-28"
+  },
+  {
+   "name": "impacted wisdom teth",
+   "status": "resolved",
+   "date": "2017-10-23"
+  },
+  {
+   "name": "APPENDICITIS",
+   "status": "resolved",
+   "date": "2019-07-08"
+  },
+  {
+   "name": "RECURRENT TONSILLITIS",
+   "status": "resolved",
+   "date": "2019-02-03"
+  }
+ ],
+ "procedures": [
+  {
+   "name": "TONSILLECTOMY"
+  },
+  {
+   "name": "appendectomy"
+  },
+  {
+   "name": "WISDOM TOOTH EXTRACTION",
+   "date": "2018-07-11"
+  },
+  {
+   "name": "APPENDECTOMY"
+  }
+ ],
+ "tests": [
+  {
+   "name": "abdominal ultrasound"
+  },
+  {
+   "name": "denta x ray",
+   "date": "2022-03-18"
+  },
+  {
+   "name": "THROAT CULTURE"
+  }
+ ],
+ "allergies": []
+}

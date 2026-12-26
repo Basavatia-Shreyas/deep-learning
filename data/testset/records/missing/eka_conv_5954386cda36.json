@@ -1,0 +1,69 @@
+{
+ "patient_id": "pt_10dcf9c3",
+ "visit_date": "2024-06-01",
+ "medications": [
+  {
+   "name": "ferrous sulfate",
+   "status": "active",
+   "authored_on": "2023-05-12"
+  },
+  {
+   "name": "cholecalciferol",
+   "status": "active",
+   "authored_on": "2023-11-28"
+  },
+  {
+   "name": "hydrocortisone",
+   "status": "active",
+   "authored_on": "2024-02-08"
+  }
+ ],
+ "conditions": [
+  {
+   "name": "iron deficiency anemia",
+   "status": "active",
+   "date": "2016-09-30"
+  },
+  {
+   "name": "impacted wisdom teeth",
+   "status": "resolved",
+   "date": "2015-03-03"
+  },
+  {
+   "name": "vitamin d deficiency",
+   "status": "active",
+   "date": "2020-04-27"
+  },
+  {
+   "name": "eczema",
+   "status": "active",
+   "date": "2021-07-12"
+  }
+ ],
+ "procedures": [
+  {
+   "name": "wisdom tooth extraction",
+   "date": "2016-11-17"
+  }
+ ],
+ "tests": [
+  {
+   "name": "ferritin",
+   "date": "2023-05-23"
+  },
+  {
+   "name": "dental x ray",
+   "date": "2022-08-24"
+  },
+  {
+   "name": "vitamin d level",
+   "date": "2022-07-05"
+  }
+ ],
+ "allergies": [
+  {
+   "name": "cephalexin",
+   "date": "2010-11-07"
+  }
+ ]
+}

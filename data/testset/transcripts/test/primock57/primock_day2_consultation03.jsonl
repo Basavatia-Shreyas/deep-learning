@@ -1,0 +1,111 @@
+{"speaker": "patient", "text": "Hello?"}
+{"speaker": "doctor", "text": "Hi there. Good morning!"}
+{"speaker": "patient", "text": "Hi.. Nice to meet you. Hello."}
+{"speaker": "doctor", "text": "Hello. I, I'm Doctor. Nice to see you."}
+{"speaker": "doctor", "text": "Hi. Um, so, before we start your appointment, could I confirm your full name and date of birth, if that's OK?"}
+{"speaker": "patient", "text": "Uh, yeah. Uh, Mary Richards. Uh, and my, I'm forty years old. So."}
+{"speaker": "doctor", "text": "You're OK, fine. So, you're you're forty years old, you said, yeah?"}
+{"speaker": "patient", "text": ""}
+{"speaker": "doctor", "text": "Perfect, OK. Um, are you in a private place where you're OK to speak at the moment?"}
+{"speaker": "patient", "text": "Yep."}
+{"speaker": "doctor", "text": "OK, great. Um, so how can I help you today?"}
+{"speaker": "patient", "text": "Um, so, just been having some, um, problems with my hearing, I can't really hear very well, and my, noticed that my face has been feeling a bit numb recently."}
+{"speaker": "doctor", "text": "Right, OK. OK. And how long has this been going on for?"}
+{"speaker": "patient", "text": "Um, it's been, it's been a few weeks now. Um, been about three weeks or something."}
+{"speaker": "doctor", "text": "Right, OK. And, is this just on one side, or both sides?"}
+{"speaker": "patient", "text": "Just one side, just on my left side, I've noticed that the hearing's kind of gone down a bit."}
+{"speaker": "doctor", "text": "Right, OK. And your face feeling numb, where exactly is that? Which part of your face? Can you, can you show me with your finger?"}
+{"speaker": "patient", "text": ""}
+{"speaker": "patient", "text": "Yeah, so again it's the left side, it's kind of like around my left ear, and kind of, along here. So like, my jawline's just all feeling a bit numb round here."}
+{"speaker": "doctor", "text": "Right, OK. OK. Um, has anything else happened, um, in this time? Any other symptoms you have at all?"}
+{"speaker": "patient", "text": "Not that I, not that I've noticed,."}
+{"speaker": "doctor", "text": ""}
+{"speaker": "doctor", "text": ""}
+{"speaker": "patient", "text": "I think, occasionally noticed a, ringing in my ear. Um."}
+{"speaker": "doctor", "text": "Some, some ringing in your ear. OK."}
+{"speaker": "patient", "text": ", yeah it's."}
+{"speaker": "doctor", "text": "Sure, OK. Um, and um, have you had any weakness or numbness, down the, in the rest of the body at all?"}
+{"speaker": "patient", "text": "No, no, no, no, nothing like that."}
+{"speaker": "doctor", "text": "OK. Have you had any difficulty swallowing?"}
+{"speaker": "patient", "text": "No."}
+{"speaker": "doctor", "text": "And, have you had any difficulty speaking?"}
+{"speaker": "patient", "text": "No, no."}
+{"speaker": "doctor", "text": "Have you noticed any problems with your vision, at all?"}
+{"speaker": "patient", "text": "No, that's all good."}
+{"speaker": "doctor", "text": "OK. Uh, and do you have the numbness present right now?"}
+{"speaker": "patient", "text": "Uh, yeah. It kind of, kind of, there quite often, so, all the time. So yeah, right now it feels very, doesn't feel like when I touch this side of my face."}
+{"speaker": "doctor", "text": "Sure. Sure, OK. Alright, um, just going back to the kind of feeling in, in the ear, um, do you have any discharge coming from that ear at all?"}
+{"speaker": "patient", "text": "No, nothing, nothing coming out."}
+{"speaker": "doctor", "text": "K. Any pain in the ear, or from the ear?"}
+{"speaker": "patient", "text": "Uh, no, don't think so."}
+{"speaker": "doctor", "text": "Right, OK. And um, have you had any fever at all?"}
+{"speaker": "patient", "text": "No, nothing like that."}
+{"speaker": "doctor", "text": "And, do you, um, have any itchiness in the ear?"}
+{"speaker": "patient", "text": ""}
+{"speaker": "doctor", "text": ""}
+{"speaker": "doctor", "text": "Do you use cotton buds to kind of clean your ears out?"}
+{"speaker": "patient", "text": "Pardon? Ohh, no, no, no, don't use cottons buds, like that."}
+{"speaker": "doctor", "text": "No. Alright. OK. Alright. Um, need to, need to ask a few other general questions. Um, do you have any other illnesses at all?"}
+{"speaker": "patient", "text": "Um, I've, well I've got kind of, been told I have polyps in my nose in the past and, occasionally get them kind of."}
+{"speaker": "patient", "text": "Um, that, that's all fine and, you know I take a Rennie's if I need to, and if my nose polyps are playing up I've got a spray. Um."}
+{"speaker": "doctor", "text": ""}
+{"speaker": "patient", "text": "Other than that I think they said, ages ago, I had something called, can't quite remember but, labyrinthitis, something like that, but again, nothing, nothing ongoing."}
+{"speaker": "doctor", "text": ""}
+{"speaker": "doctor", "text": "Sure. Sure, OK. So, are you on any regular medication? You mentioned the spray for your nose."}
+{"speaker": "patient", "text": "Yeah, so, no, uh, I only take the, spray for my nose when I need it for, and um, sometimes take like Rennies, but I just get that from the chemist."}
+{"speaker": "doctor", "text": "Sure. and, and the spray for your nose, where do you get that from? Is that from a doctor?"}
+{"speaker": "patient", "text": "Uh, yeah, they gave me a prescription ages ago."}
+{"speaker": "doctor", "text": "Yeah. Do you remember the name of the spray, at all?"}
+{"speaker": "patient", "text": "Unfortunately I don't, sorry."}
+{"speaker": "doctor", "text": "that's alright. That's alright. Uh, and you're not on any other medication at all?"}
+{"speaker": "patient", "text": "No."}
+{"speaker": "doctor", "text": "No, OK. Do you have any, any allergies to any medication?"}
+{"speaker": "patient", "text": "Uh, no just Latex."}
+{"speaker": "doctor", "text": "Latex, OK. Alright, that's good to know. Um, and um, in terms of your family, are there any kind of illnesses within your family at all?"}
+{"speaker": "patient", "text": "My brother had, Neurofibromatosis, I think it is. Um, other than that everyone else is OK."}
+{"speaker": "doctor", "text": "Right, OK."}
+{"speaker": "doctor", "text": "OK, good. That's good. Um, and in, in terms of your own kind of background now, are you, are you working at the moment?"}
+{"speaker": "patient", "text": "Yeah, so I'm a, I'm a jockey, um, but, because of all the kind of, these symptoms I've been getting, especially sometimes when I get a ringing, I can feel a bit dizzy. Ohh, I've just had to do far less training."}
+{"speaker": "patient", "text": "So, kind of beginning to, yeah, impacting work, um, a little bit now."}
+{"speaker": "doctor", "text": "OK. So you have to excuse my ignorance, you mean, jockey like with horses? Is that what you're talking about? Yeah. Alright, OK. Fine. Um, great. Um, uh, and, uh, do you live alone?"}
+{"speaker": "patient", "text": "Yeah, yeah."}
+{"speaker": "patient", "text": "Um, I, uh, live with my partner."}
+{"speaker": "doctor", "text": "Uh, OK. Right, um, do you have any pets at all at home?"}
+{"speaker": "patient", "text": "No, no pets."}
+{"speaker": "doctor", "text": "OK, fine. OK so, alright. Um, Is there anything else that you wanted to tell me about what's been going on, recently?"}
+{"speaker": "patient", "text": "Uh, no, just like, like I said, like the ringing um, occasionally and, when I get that I can sometimes feel a bit dizzy but, the main thing is really the, lack of hearing, and the numbness that's got me like, yeah, no idea what's going on there."}
+{"speaker": "doctor", "text": ""}
+{"speaker": "doctor", "text": "OK, fine. Alright. Um,"}
+{"speaker": "doctor", "text": "So,, what I think, go on."}
+{"speaker": "patient", "text": "I mean, there was just like, there was one thing I think just, 'cause I can panic and you can look online, get a bit, frantic."}
+{"speaker": "doctor", "text": ""}
+{"speaker": "patient", "text": ", I guess what I'm trying to think is, you know, is there something particularly serious that, you know, will need to be sorted and."}
+{"speaker": "patient", "text": "Obviously, really, anything can just make you really frantic. Hopefully nothing, so serious I will die from it, I don't know I just, I think got myself in a pickle."}
+{"speaker": "doctor", "text": ""}
+{"speaker": "doctor", "text": "OK. so um, uh, obviously we're limited in terms of assessment via the video, uh, portal."}
+{"speaker": "patient", "text": "Mmm."}
+{"speaker": "doctor", "text": "um, from what you've told me, this doesn't seem to be you know, anything um, that you're gonna die from. However, I would like you to be assessed in a clinic today."}
+{"speaker": "patient", "text": "OK."}
+{"speaker": "doctor", "text": "OK? I,would like you to come to one of my clinics. I would like a GP to assess you. what you're, what you're describing might be something called Bell's Palsy. OK? Um,"}
+{"speaker": "patient", "text": "OK."}
+{"speaker": "patient", "text": "Yeah."}
+{"speaker": "doctor", "text": "We can go into that, explaining what that is, if um, if that's confirmed on, on physical examination. But um, that's not usually a life-threatening problem."}
+{"speaker": "patient", "text": "OK."}
+{"speaker": "doctor", "text": "But, um, part of the reason why I'd like you to come in, it's just that we can do a, a what we call a, a neurological examination just to make sure there's nothing else going on, and confirm that might be the diagnosis. Have a look, have a look inside the ear, see if there's any,, anything to see within the ear."}
+{"speaker": "patient", "text": "OK."}
+{"speaker": "patient", "text": ""}
+{"speaker": "doctor", "text": "So, um, um, so, in answer to your question. No, I don't think that you need to worry about that, I, think you know, preliminarily I can, I can reassure you."}
+{"speaker": "patient", "text": "OK."}
+{"speaker": "doctor", "text": "However,, in order to definitively reassure you, I, I think you need a physical examination today, OK., so what I wanna do, is I'm gonna send a message to our admin team, I'll ask them, to book you in for a face-to-face appointment in one of our clinics."}
+{"speaker": "patient", "text": "Mm-hmm."}
+{"speaker": "patient", "text": "Yeah, that's fine."}
+{"speaker": "patient", "text": "OK."}
+{"speaker": "doctor", "text": "Um, within Central London. OK, and then you can ring the, the support team number, I'll leave that number in your notes. And you can ring them after five minutes, and then they'll slot you in to a place that's convenient for you, OK."}
+{"speaker": "patient", "text": "OK."}
+{"speaker": "patient", "text": "Yeah."}
+{"speaker": "patient", "text": ", that's fine."}
+{"speaker": "doctor", "text": "All right. So, someone will see you, and hopefully you will be able to reassure further but, please make sure the appointment gets done today."}
+{"speaker": "patient", "text": "OK, yep, I will do, that's fine. Thank you very much."}
+{"speaker": "doctor", "text": "All right then. OK. Nice to see you. Take care."}
+{"speaker": "patient", "text": "Bye bye."}
+{"speaker": "doctor", "text": "Bye."}

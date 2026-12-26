@@ -1,0 +1,67 @@
+{
+ "patient_id": "pt_2b40d4af",
+ "visit_date": "2024-06-01",
+ "medications": [
+  {
+   "name": "amlodipine",
+   "status": "active"
+  },
+  {
+   "name": "LATANOPROST",
+   "status": "active",
+   "authored_on": "2022-07-16"
+  },
+  {
+   "name": "antivert",
+   "status": "active",
+   "dose_text": "1 tab po qd"
+  }
+ ],
+ "conditions": [
+  {
+   "name": "GLAUCOMA",
+   "status": "active",
+   "date": "2017-04-30"
+  },
+  {
+   "name": "gallstones",
+   "status": "resolved",
+   "date": "2016-08-03"
+  },
+  {
+   "name": "GALLSTONES",
+   "status": "resolved",
+   "date": "2016-08-03"
+  },
+  {
+   "name": "benign paroxysmal positional vertigo",
+   "status": "active"
+  },
+  {
+   "name": "hyprtension",
+   "status": "active"
+  }
+ ],
+ "procedures": [],
+ "tests": [
+  {
+   "name": "tonometry",
+   "date": "2023-09-22"
+  },
+  {
+   "name": "BLOOD PRESSURE MONITORING"
+  },
+  {
+   "name": "AUDIOGRAM",
+   "date": "2023-09-05"
+  },
+  {
+   "name": "ABDOMINAL ULTRASOUND"
+  },
+  {
+   "name": "tonometry",
+   "date": "2023-09-22"
+  }
+ ],
+ "allergies": []
+}

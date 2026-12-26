@@ -1,0 +1,114 @@
+{"speaker": "patient", "text": "Hello."}
+{"speaker": "doctor", "text": "Hello, hi, I'm Doctor Jacob and welcome to Babylon. Hello."}
+{"speaker": "patient", "text": "Nice to meet you."}
+{"speaker": "doctor", "text": "Nice to meet you too. So just before we start, is it all right if you could confirm your name for me please?"}
+{"speaker": "patient", "text": "Michael John."}
+{"speaker": "doctor", "text": "And your date of birth?"}
+{"speaker": "patient", "text": "Oh nine two nine eighty-three."}
+{"speaker": "doctor", "text": "OK, and your address for me please."}
+{"speaker": "patient", "text": "Two three one, Leonard, London street uh, sorry, London."}
+{"speaker": "doctor", "text": "OK and that's correct, and just to confirm that you're in a secure location and we can have a confidential conversation."}
+{"speaker": "patient", "text": "Yes."}
+{"speaker": "doctor", "text": "OK, uh, you've mentioned on our notes that you're suffering from bad diarrhea. I'm sorry to hear about it. So if you tell me a bit more about it, please."}
+{"speaker": "patient", "text": "Uh, it's been happening for about, three days now? Um, yeah it, started off uh, was, I don't know it's just something that I thought would go away pretty quickly."}
+{"speaker": "doctor", "text": "OK."}
+{"speaker": "doctor", "text": ""}
+{"speaker": "patient", "text": "I've had that from time to time after eating certain types of food or going on certain travels, but, uh nothing funky in my diet and no travels recently, um and it just kinda kept up. I'm a bit confused as to what to do."}
+{"speaker": "doctor", "text": "Mmm."}
+{"speaker": "doctor", "text": "Mm-hmm."}
+{"speaker": "doctor", "text": "So you haven't had anything from outside? Nothing dodgy anything? No."}
+{"speaker": "patient", "text": "No, no no no, just a little bit, yeah I I don't know I mean it's pretty standard diarrhoea, where it's was like a little bit of abdominal pain. I threw up once, that was a little worrying, uh."}
+{"speaker": "doctor", "text": ""}
+{"speaker": "doctor", "text": "Mm-hmm."}
+{"speaker": "doctor", "text": "Repeat that please, that wasn't clear. What did you say?"}
+{"speaker": "patient", "text": "I threw up once, yeah."}
+{"speaker": "doctor", "text": "After that we'd said something."}
+{"speaker": "patient", "text": "Uh, nothing else was worrisome."}
+{"speaker": "doctor", "text": "OK, right, and with the diarrhea, how many times a day are you going to the toilet?"}
+{"speaker": "patient", "text": "Uh, four to five."}
+{"speaker": "doctor", "text": "Four to five times, yeah. And is there any? And it's like water? Is it like water or is it just loose?"}
+{"speaker": "patient", "text": "Uh, what do you mean?"}
+{"speaker": "doctor", "text": "Are you going like water? Or is it just, you know bit, bit of solid stools, bit loose kind of thing?"}
+{"speaker": "patient", "text": "It probably depends on the time of day to be honest,."}
+{"speaker": "doctor", "text": "Sure OK. Bit of both and is there any blood or mucus?"}
+{"speaker": "patient", "text": "No blood. What do you mean mucus?"}
+{"speaker": "doctor", "text": "It's like the snotty stuff."}
+{"speaker": "patient", "text": "In the stool?"}
+{"speaker": "doctor", "text": "Yeah, it looks like snot."}
+{"speaker": "patient", "text": "No."}
+{"speaker": "doctor", "text": "No, so no mucus, OK. Any fever at all?"}
+{"speaker": "patient", "text": "Uh, maybe a little bit, but."}
+{"speaker": "doctor", "text": "Mm-hmm."}
+{"speaker": "patient", "text": "It hasn't been, that in particular hasn't been too worrying."}
+{"speaker": "doctor", "text": "Are you still able to eat, and drink?"}
+{"speaker": "patient", "text": "Uh, a little bit of."}
+{"speaker": "patient", "text": "Appetite loss I guess worse than normal, but also not something I've, like I, if that was alone I wouldn't have, reached out."}
+{"speaker": "doctor", "text": "OK."}
+{"speaker": "doctor", "text": "Sure. So but you're you're still able to drink quite a bit yeah? You're drinking plenty."}
+{"speaker": "patient", "text": "Yeah yeah yeah."}
+{"speaker": "doctor", "text": "OK. Excellent."}
+{"speaker": "patient", "text": "Mostly it's been dry and red."}
+{"speaker": "doctor", "text": "OK, and, um, what have you take, have you taken anything so far for the diarrhea?"}
+{"speaker": "patient", "text": "Nothing yet."}
+{"speaker": "doctor", "text": "Nothing yet, OK. Anything for the abdominal pain?"}
+{"speaker": "patient", "text": "Uh, nothing yet."}
+{"speaker": "doctor", "text": "OK. Right, and any unfortunately we don't have any of your past medical history, is there anything you'd like to say?"}
+{"speaker": "patient", "text": "Uh, I."}
+{"speaker": "patient", "text": "Probably I I had asthma."}
+{"speaker": "doctor", "text": "Mm-hmm."}
+{"speaker": "patient", "text": "Um or, or I don't know I guess I still have it."}
+{"speaker": "doctor", "text": "OK and uh, are you, any, uh, anything else other than asthma?"}
+{"speaker": "patient", "text": "Uh, my dad had hypertension."}
+{"speaker": "doctor", "text": "OK."}
+{"speaker": "patient", "text": "Has hypertension. Had hypertension. Yeah he died of bowel cancer ten years ago."}
+{"speaker": "doctor", "text": "Yeah."}
+{"speaker": "doctor", "text": "Ohh dear, OK. Bowel cancer. Ten years ago. And how old was he when he died?"}
+{"speaker": "patient", "text": "Uh, sixty-two."}
+{"speaker": "doctor", "text": "K, and um, you mentioned you had asthma, are you using any inhalers at all?"}
+{"speaker": "patient", "text": "Yes."}
+{"speaker": "doctor", "text": "Which ones?"}
+{"speaker": "patient", "text": "Lexapro."}
+{"speaker": "doctor", "text": "Sorry?"}
+{"speaker": "patient", "text": "Lexapro."}
+{"speaker": "doctor", "text": "Laxepro."}
+{"speaker": "patient", "text": "Yes."}
+{"speaker": "doctor", "text": "OK, not heard of it may. Is it like Salbutamol? Is it like a blue colour?"}
+{"speaker": "patient", "text": "Yellow."}
+{"speaker": "doctor", "text": "Yellow, OK. I'll have to check that one, not sure. Laxepro."}
+{"speaker": "doctor", "text": "OK. Um, that's fine. Any other medication that you're using?"}
+{"speaker": "doctor", "text": "Over the counter, anything at all?"}
+{"speaker": "doctor", "text": "OK. Right. Any allergies?"}
+{"speaker": "patient", "text": "No."}
+{"speaker": "patient", "text": "Nothing, yeah, nothing."}
+{"speaker": "doctor", "text": "No allergies at all, righty. Fine so, obviously, you know you just have diarrhea it's about four to five times a day. Um, you're still drinking plenty and you look like you're not dehydrated which is a good sign, OK? Um, when we start worrying about diarrhea is if you're going more than eight times a day."}
+{"speaker": "doctor", "text": "That means probably you are, you know, whatever you're eating is going straight through, OK? You still need to drink plenty of water because you're losing a lot of fluids."}
+{"speaker": "patient", "text": "Mmm."}
+{"speaker": "doctor", "text": "OK, when you go to the toilet. Um, things that one would advise is a soft diet. So avoid dairy, fish, meat, eggs, while you're having the diarrhea. Go, sorry?"}
+{"speaker": "patient", "text": "Soft."}
+{"speaker": "patient", "text": "What is a soft diet? What does that? Like, outside of, not those things, what do you mean by soft?"}
+{"speaker": "doctor", "text": "OK, so that will be like crackers, toast, jam, those kind of things that's easily digested. Like what we are good give babies yeah. When they start eating you give, simple food for babies. You don't give eggs or meat the first time they start feeding. So that's the kind of soft diet we're talking about, yeah? Once you are able to, you know keep most of it in, you can start off with some just boiled vegetables and mash."}
+{"speaker": "doctor", "text": "Once you're OK with that for about forty-eight hours then you can start having meat. So just don't have meat once you feel like you're slightly better, because you might go back to square one again, all right?"}
+{"speaker": "patient", "text": ""}
+{"speaker": "patient", "text": "What do you mean OK with that diet, like once?"}
+{"speaker": "doctor", "text": "Forty-eight hours you're not having any diarrhea, you're fine then you can go and start having meat, egg, fish and all. So that."}
+{"speaker": "patient", "text": "OK, if if the diarrhoea is getting better but isn't getting, or do you want it to go away completely at that point, or if it's like trending upwards?"}
+{"speaker": "doctor", "text": "No, no, no preferably just don't because, what why do we say this? It's because it takes much more time for meat to get digested. So because your gut flora, you know, the, the, the bacteria in your gut is not you know as it should be, it takes a bit more effort for one to digest these food."}
+{"speaker": "doctor", "text": "While it doesn't take that much of an effort to, you know digest mash and vegetables. Does that make sense?"}
+{"speaker": "patient", "text": "Yes."}
+{"speaker": "doctor", "text": "Yeah? So, um, at the same time you could have some, although you can't milk is not a good idea, yoghurts are a good idea because they are probiotics, it help to build up the normal, um gut, gut bacteria back."}
+{"speaker": "doctor", "text": "OK."}
+{"speaker": "patient", "text": "OK."}
+{"speaker": "doctor", "text": "So those kinda, now, things to look out for, if your diarrhoea doesn't go away in a week's time, or if you're passing blood, we need a stool sample, because that means you you may have, um, some particular bugs that might need treatment with antibiotics."}
+{"speaker": "patient", "text": "OK."}
+{"speaker": "doctor", "text": "OK. If you're again, as I've mentioned previously if you're going about six to eight times a day, that means there's a high chance that, uh, you are, having dehydration and you might need to go into hospital at that point in time. If that happens you get in touch with us again, all right?"}
+{"speaker": "patient", "text": "OK."}
+{"speaker": "doctor", "text": "Any questions? You look a bit confused."}
+{"speaker": "patient", "text": "No, that's it."}
+{"speaker": "doctor", "text": "Yeah? OK and also you could get something called Dioralyte over the counter. So, it helps to uh, replenish your, the salts that you've been, that's lost through going to the toilet."}
+{"speaker": "patient", "text": "OK."}
+{"speaker": "doctor", "text": "OK? If you're a bit confused you know you can actually, uh, all this is all recorded in your app. So you can go back. I'll put that all in detail so if, you know I know sometimes it's a bit difficult to process everything, you can go back and read, read the notes."}
+{"speaker": "patient", "text": "Perfect, that's great."}
+{"speaker": "doctor", "text": "Is that OK?"}
+{"speaker": "doctor", "text": "All right then, you take care."}
+{"speaker": "patient", "text": "Bye."}
+{"speaker": "doctor", "text": "Bye now, bye bye."}

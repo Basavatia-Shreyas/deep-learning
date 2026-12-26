@@ -1,0 +1,84 @@
+{
+ "patient_id": "pt_d3398494",
+ "visit_date": "2024-06-01",
+ "medications": [
+  {
+   "name": "sumatriptan",
+   "status": "active",
+   "authored_on": "2022-05-08",
+   "dose_text": "take as directed"
+  },
+  {
+   "name": "cetiizine",
+   "status": "active",
+   "dose_text": "bid prn"
+  },
+  {
+   "name": "citalopram",
+   "status": "active",
+   "authored_on": "2022-12-10"
+  }
+ ],
+ "conditions": [
+  {
+   "name": "imacted wisdom teeth",
+   "status": "resolved"
+  },
+  {
+   "name": "migraines NOS",
+   "status": "active",
+   "date": "2017-03-04"
+  },
+  {
+   "name": "impacted wisdom teeth",
+   "status": "resolved"
+  },
+  {
+   "name": "APPENDICITIS",
+   "status": "resolved"
+  },
+  {
+   "name": "SEASONAL ALLERGIC RHINITIS",
+   "status": "active",
+   "date": "2021-04-09"
+  },
+  {
+   "name": "RECURRENT TONSILLITIS",
+   "status": "resolved",
+   "date": "2018-09-01"
+  }
+ ],
+ "procedures": [
+  {
+   "name": "TONSILLECTOMY"
+  },
+  {
+   "name": "WISDOM TOOTH EXTRACTION",
+   "date": "2016-12-01"
+  },
+  {
+   "name": "appendecomy",
+   "date": "2017-09-02"
+  }
+ ],
+ "tests": [
+  {
+   "name": "THROAT CULTURE",
+   "date": "2023-11-22"
+  },
+  {
+   "name": "ALLERGY SKIN TEST",
+   "date": "2023-09-27"
+  },
+  {
+   "name": "ABDOMINAL ULTRASOUND"
+  },
+  {
+   "name": "dental x ray"
+  },
+  {
+   "name": "dental x ray"
+  }
+ ],
+ "allergies": []
+}

@@ -1,0 +1,89 @@
+{
+ "patient_id": "pt_04c58e88",
+ "visit_date": "2024-06-01",
+ "medications": [
+  {
+   "name": "ferrous sulfate",
+   "status": "active",
+   "authored_on": "2023-12-21"
+  },
+  {
+   "name": "SUMATRIPTAN",
+   "status": "active",
+   "dose_text": "bid prn"
+  },
+  {
+   "name": "CHOLECALCIFEROL",
+   "status": "active",
+   "dose_text": "bid prn"
+  },
+  {
+   "name": "ferrous sulfate",
+   "status": "active",
+   "authored_on": "2023-12-21"
+  }
+ ],
+ "conditions": [
+  {
+   "name": "migraines NOS",
+   "status": "active"
+  },
+  {
+   "name": "IRON DEFICIENCY ANEMIA",
+   "status": "active",
+   "date": "2019-01-22"
+  },
+  {
+   "name": "VITAMIN D DEFICIENCY",
+   "status": "active",
+   "date": "2020-04-21"
+  },
+  {
+   "name": "appendicitis",
+   "status": "resolved"
+  },
+  {
+   "name": "migraine",
+   "status": "active"
+  },
+  {
+   "name": "WRIST FRACTURE",
+   "status": "resolved"
+  }
+ ],
+ "procedures": [
+  {
+   "name": "APPENDECTOMY"
+  },
+  {
+   "name": "CLOSED REDUCTION",
+   "date": "2016-04-08"
+  }
+ ],
+ "tests": [
+  {
+   "name": "abdominal ultrasound"
+  },
+  {
+   "name": "VITAMIN D LEVEL",
+   "date": "2022-06-10"
+  },
+  {
+   "name": "abdominal ultrasound"
+  },
+  {
+   "name": "wrist x ray",
+   "date": "2022-08-22"
+  },
+  {
+   "name": "FERRITIN",
+   "date": "2023-11-19"
+  }
+ ],
+ "allergies": [
+  {
+   "name": "ibuprofen",
+   "date": "2011-07-22"
+  }
+ ]
+}

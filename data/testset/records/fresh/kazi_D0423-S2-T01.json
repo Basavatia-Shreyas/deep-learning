@@ -1,0 +1,68 @@
+{
+ "patient_id": "pt_ccfdcc96",
+ "visit_date": "2024-06-01",
+ "medications": [
+  {
+   "name": "cetirizine",
+   "status": "active",
+   "authored_on": "2022-03-25"
+  },
+  {
+   "name": "benzoyl peroxide",
+   "status": "active",
+   "authored_on": "2022-05-09"
+  }
+ ],
+ "conditions": [
+  {
+   "name": "seasonal allergic rhinitis",
+   "status": "active",
+   "date": "2016-09-16"
+  },
+  {
+   "name": "wrist fracture",
+   "status": "resolved",
+   "date": "2022-03-18"
+  },
+  {
+   "name": "acne vulgaris",
+   "status": "active",
+   "date": "2015-08-08"
+  },
+  {
+   "name": "impacted wisdom teeth",
+   "status": "resolved",
+   "date": "2017-01-07"
+  }
+ ],
+ "procedures": [
+  {
+   "name": "closed reduction",
+   "date": "2020-03-18"
+  },
+  {
+   "name": "wisdom tooth extraction",
+   "date": "2020-07-27"
+  }
+ ],
+ "tests": [
+  {
+   "name": "allergy skin test",
+   "date": "2023-12-24"
+  },
+  {
+   "name": "wrist x ray",
+   "date": "2023-07-05"
+  },
+  {
+   "name": "dental x ray",
+   "date": "2024-01-15"
+  }
+ ],
+ "allergies": [
+  {
+   "name": "codeine",
+   "date": "2012-06-20"
+  }
+ ]
+}

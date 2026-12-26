@@ -1,0 +1,80 @@
+{
+ "patient_id": "pt_df01f62f",
+ "visit_date": "2024-06-01",
+ "medications": [
+  {
+   "name": "ferrous sulfate",
+   "status": "stopped",
+   "authored_on": "2017-09-24",
+   "stopped_on": "2023-12-19"
+  },
+  {
+   "name": "benzoyl peroxide",
+   "status": "stopped",
+   "authored_on": "2020-03-11",
+   "stopped_on": "2022-05-12"
+  },
+  {
+   "name": "cetirizine",
+   "status": "stopped",
+   "authored_on": "2019-05-23",
+   "stopped_on": "2022-09-03"
+  }
+ ],
+ "conditions": [
+  {
+   "name": "recurrent tonsillitis",
+   "status": "resolved",
+   "date": "2018-08-30"
+  },
+  {
+   "name": "appendicitis",
+   "status": "resolved",
+   "date": "2015-01-08"
+  },
+  {
+   "name": "iron deficiency anemia",
+   "status": "active",
+   "date": "2016-08-29"
+  },
+  {
+   "name": "acne vulgaris",
+   "status": "active",
+   "date": "2016-10-31"
+  },
+  {
+   "name": "seasonal allergic rhinitis",
+   "status": "active",
+   "date": "2019-08-05"
+  }
+ ],
+ "procedures": [
+  {
+   "name": "tonsillectomy",
+   "date": "2016-09-20"
+  },
+  {
+   "name": "appendectomy",
+   "date": "2020-01-25"
+  }
+ ],
+ "tests": [
+  {
+   "name": "throat culture",
+   "date": "2023-05-18"
+  },
+  {
+   "name": "abdominal ultrasound",
+   "date": "2022-02-08"
+  },
+  {
+   "name": "ferritin",
+   "date": "2023-04-08"
+  },
+  {
+   "name": "allergy skin test",
+   "date": "2023-12-28"
+  }
+ ],
+ "allergies": []
+}

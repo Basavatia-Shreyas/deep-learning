@@ -1,0 +1,85 @@
+{
+ "patient_id": "pt_3654adb8",
+ "visit_date": "2024-06-01",
+ "medications": [
+  {
+   "name": "hemmorex",
+   "status": "stopped",
+   "authored_on": "2017-09-04",
+   "stopped_on": "2021-12-24"
+  },
+  {
+   "name": "ferroussulfate",
+   "status": "stopped",
+   "authored_on": "2017-10-30",
+   "stopped_on": "2022-11-22",
+   "dose_text": "1 tab po qd"
+  },
+  {
+   "name": "benzoyl peroxide",
+   "status": "stopped",
+   "authored_on": "2021-04-07",
+   "stopped_on": "2024-01-03"
+  },
+  {
+   "name": "wal zyr",
+   "status": "stopped",
+   "authored_on": "2019-11-19",
+   "stopped_on": "2022-04-12"
+  }
+ ],
+ "conditions": [
+  {
+   "name": "IRON DEFICIENCY ANEMIA",
+   "status": "resolved"
+  },
+  {
+   "name": "seasonal allergic rhinitis",
+   "status": "resolved",
+   "date": "2019-04-20"
+  },
+  {
+   "name": "heart disase",
+   "status": "active",
+   "date": "2021-06-16"
+  },
+  {
+   "name": "impacted wisdom teeth",
+   "status": "resolved",
+   "date": "2019-07-01"
+  },
+  {
+   "name": "eczema",
+   "status": "resolved"
+  },
+  {
+   "name": "acne vulgaris",
+   "status": "resolved",
+   "date": "2020-10-18"
+  }
+ ],
+ "procedures": [],
+ "tests": [
+  {
+   "name": "dental x ray",
+   "date": "2024-04-07"
+  },
+  {
+   "name": "FERRITIN",
+   "date": "2023-11-16"
+  },
+  {
+   "name": "ferritin",
+   "date": "2023-11-16"
+  },
+  {
+   "name": "allergy skin test",
+   "date": "2022-10-12"
+  },
+  {
+   "name": "dental x ray",
+   "date": "2024-04-07"
+  }
+ ],
+ "allergies": []
+}

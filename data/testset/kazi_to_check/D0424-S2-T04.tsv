@@ -1,0 +1,237 @@
+row	start	end	speaker	priority	checked	text	google_differs
+0	1.10	2.66	doctor	low		Here's the tally.	
+1	2.94	5.38	patient	medium		Okay. Thanks. This is a hundred dollars.	a > - | dollars > -
+2	5.34	6.34	doctor	low		Okay.	
+3	6.86	8.34	patient	low		So at least two.	
+4	8.30	9.30	doctor	low		Great.	
+5	9.42	10.42	patient	low		How's it going?	
+6	10.62	11.22	doctor	low		Good.	
+7	12.16	25.00	patient	medium	c	So last week was weird. Last week was very weird. I was sleeping the whole week. I don't know what the fuck was going on, but I was sleeping every day until, like, two, one. I don't know. Like, I was exhausted. It was really weird.	was > is | was > is
+8	25.33	26.49	doctor	low		I wonder why.	
+9	28.20	50.34	patient	medium		I don't know. And it happens to me sometimes, so it's hard not to, like, get a little hypo. Not hypochondriac. I don't know if it's that I'm snoring at night and I'm not resting. So, like, I'm not going into a deep sleep. I don't know what the fuck it is, but the weird thing last week	sometimes > sometime | like > - | not hypochondriac > now hypochondria chondriac
+10	51.27	69.46	patient	medium	c	was it was all week. I mean, it was all fucking week. When I left here on Monday, usually, I go to Starbucks or just kind of Or just try to get stuff done. I got all the way to Starbucks, and there was something in me. I could just feel it. I was absolutely exhausted.	here > her | and there was > in or | it > like
+11	74.25	76.36	patient	low		I don't know. But then	
+12	78.00	106.33	patient	medium		with all that shit with the fire department and the It was already an exhausting week. You know what I mean? Like, it was a weird week. I was already feeling that way. And then with all that shit, I don't know. But here's the weird thing. Friday evening, I think, or late afternoon, and I saw this video of this army vet who went from not being able to walk that well to to, like, losing tons of weight. And, I mean, he was on disability. He was all messed up.	of > - | vet > but | to > -
+13	106.45	135.06	patient	medium		So there's this amazing video of this guy who decided to learn yoga, and he went to all these yoga teachers and told and told them his story. And they were like, it's really hard for you. You can barely walk. So it's going to be very difficult to do these poses. One yoga teacher kind of took him in, and the guy lost a shitload of weight. And now he, like, runs. He's completely changed his life. The thing is the thing about it is I was sobbing. I was like, maybe this is emotional.	he > you | - > him | were > re | you > - | the guy > look i | shitload of > little | the thing > nothing | the > -
+14	136.69	155.79	patient	medium		Is it somehow emotionally fucked up all week? Because I was, like, sobbing, and that's not It's very Anyone that doesn't get emotional watching this video is an idiot, but to, like, be sobbing like that. I don't know. I just need to have a really good cry and then suddenly	fucked > backed | because > cuz | that > it
+15	157.00	174.45	doctor	medium		That would make a lot of sense if there's something emotionally you start feeling stuck and broken inside. Is it something about the video, the story, I would guess? It's not just a generic good cry, but something about the story let you let you get in touch with something.	that would > don t
+16	174.40	175.96	patient	low		No. Yeah.	
+17	176.17	178.93	doctor	medium		It sounds like you were feeling all weak.	weak > week
+18	179.20	180.52	patient	low		Yeah. I guess so.	
+19	181.13	183.33	doctor	medium		Wonder what about this story.	this > the
+20	184.85	204.16	patient	high	c	He seems like such a nice guy, you know, and I'm pretty skeptical skeptical. So it was also like the way the video was made with music. It just It's just made in a way that it touches all those buttons. But just the story itself, the guy, I mean, he was a fat.	it > at | it s > is
+21	204.52	226.03	patient	medium	c	He had to walk with those two things, like crutches or whatever, massive leg braces and stuff. He was on Iraq vet, and they show him trying all the poses. He keeps falling. I mean, it's just It doesn't get better than someone who seems so sweet or so committed. You know what it you know what it is? Like, I can't explain part of it.	on > in | falling > following | seems > seemed | or > the | - > is | - > it
+22	226.84	228.24	doctor	medium		What were you going to say?	
+23	228.76	251.00	patient	medium		No. I mean, it's just, like, puts you to shame a little bit. I wasn't crying because of that because But for someone to be able to overcome something like that and some one who seems so Who seems to deserve such a sweet person. It just I don't know. I was sobbing. It was really weird.	no > well | puts > cuz | because > cuz | that > bad | - > s | it > -
+24	251.49	252.81	doctor	medium		Put you to shame.	
+25	254.10	282.68	patient	medium		Well, it's like, I can't go to the gym for fifteen minutes, see a little bit exercise. This poor guy is, like, seriously overweight, disabled. You know? It gives you perspective. That's not why I was crying, but that's one of those things I took away, which is which I think is what you should take away from it. That the message of the video, don't ever think you can't do something. I think that's what it was. The video was telling me something no one else had ever told me, you know,	- > you in | i > that
+26	283.89	289.69	patient	medium		that you can do anything. And the fact that someone believed in him, you know, didn't give up on him.	and > in
+27	290.01	291.50	doctor	low		That's a lot of feeling.	
+28	292.77	304.36	patient	low	c	Then I was trying to remember the other times when I felt so exhausted. Is this what happens? Something makes me cry, and suddenly, I feel better. I think it might be sometimes. You know? Yeah.	
+29	305.07	314.96	doctor	low	c	You remember you were here Wednesday of last week. You didn't allude to feeling exhausted at all that day. You didn't seem it. A lot of stuff came up on Wednesday.	
+30	316.58	318.22	patient	medium		It did. I don't know anymore.	it > i
+31	318.83	324.72	doctor	low		I mean, all different aspects of getting into	
+32	323.63	330.16	patient	medium		Was Wednesday the day I was saying the weird shit my mom said or something?	the day > today
+33	330.23	330.83	doctor	medium		Mhmm.	mhmm > -
+34	334.03	343.27	patient	medium	y	Yeah. I often don't say that I feel so tired because it happens kind of somewhat often. But, yeah, I probably should have mentioned it.	some > so
+35	343.52	348.53	doctor	low		So you remember having that you have been feeling that way?	
+36	349.39	375.22	patient	medium		Oh, no. No. No. I was really feeling really off all week, really off. I mean, yeah, that day, that's all I did. I came here. And even that day, I woke up right before I had come here. And then back home, I got in bed and kind And just kind of took a, like, a long nap, got up, kind of ate something, and got back in bed. Like, I was just	off all > awful | had > head | a > away | in bed > into
+37	375.68	376.44	doctor	low		Depressed.	
+38	377.55	404.82	patient	medium		Yeah. Yeah. Like, it was to the point to where I I didn't mention it to my mom. I was feeling like, so what the fuck is going on here? I couldn't even hide it. Like, in the evenings, I was just like, yeah. I was just like, totally, like, remember I was saying I was kind of going down there and not being talkative. Just there must have been I don't know. Maybe that's just going to happen sometimes.	i > - | like > -
+39	405.83	414.92	patient	medium		Like, doing this to my mom tends to have so many. I'm trying to do so many things. Maybe sometimes it's just exhausting.	mom > mind
+40	418.04	437.51	patient	medium	y	I don't know. Or it gets to the point where it's like a bottleneck. These things are kind of flowing. But then maybe there are times when it suddenly It just gets kind of plugged up. So until I have a really good cry or something kind of nudges me over the that bump, I just, like, feel drained or something.	to > - | dodges > judges | bump > -
+41	439.34	447.55	doctor	low		When was it was it that your mother You showed her the photo of Kelly to your mom? Do you remember when that was?	
+42	448.16	452.28	patient	low		Was it the weekend or something, like, last weekend? Because I told you either	
+43	452.18	453.58	doctor	low		You told me Wednesday.	
+44	454.08	460.20	patient	low		Wednesday. So, yeah, it was sometimes it was sometimes between the weekend and Monday.	
+45	461.00	467.20	doctor	medium		Because I have to wonder if that what you told me about Wednesday was not with you as a piece of what?	
+46	467.77	474.39	patient	low		Yeah. Like, I was handling it kind of, but in a different way. I was kind of, you know	
+47	475.17	492.60	doctor	medium	c	It was so much, Brian. I mean, I was floored by in here and now, things you were relaying she had said to you that weekend. And I don't know how that wouldn't have been, like, a punch in the stomach and you were handling it. But how could you not But how could but	brian > ryan | relaying > real and | wouldn t > would | but > i
+48	492.88	506.46	doctor	medium	c	how could there not be? You have different sets of eyes now and ears to hear and think about how what she's saying to you that makes it now. It's just a heavy weight when this actually happens now.	s > - | heavy weight > heavyweight
+49	506.96	518.38	patient	medium		Yeah. I know. Maybe that's what it is. Maybe, like, I just don't don't know what to do with that now. I'm not going to run away from my hometown just because of You know what I mean?	don t > - | i m > and | because > cuz
+50	520.17	521.34	patient	low		It's like,	
+51	524.74	534.56	patient	low		how how do people And I know I'm not the only one. How do people handle these things when they're still kind of around their families in one way or the other?	
+52	537.48	539.60	doctor	medium		What do you do with those feelings?	
+53	542.77	571.51	patient	medium		Yeah. I mean, you got to do something. You know? And, also, you know what it was in retrospect because the other thing I thought after I had that good cry, I thought maybe, like, over the weekend at some point. I mean, she shows Cecilia the kind of love she never gave me. Like, how weird is that? It's just unconditional. She just melts. Like, I thought of that. And then there was one point where my uncle was over right around the fire department. I had gone upstairs to fix the garbage.	- > i ll | because > cuz | shows cecilia the > show celia to | she > you | she just melts > shoes melt | had gone > got
+54	572.57	599.96	patient	high	c	Like, I got a lot of shit done, a lot of logistical, fix some stuff around the house, the garbage disposal. Just that day before I replaced some of the fire some of the fire alarms, smoke detectors. And that day, my uncle was there. He didn't do anything, but he just Because he was there, it kind of helped me to get some. I was like, oh, uncle, can you I'm trying to fix this drawer. He he looked at me. He didn't really do anything, but	like > - | i replaced > replace | that day > i did | it > at | helped > help | this drawer he > the store that
+55	600.38	619.06	patient	high	c	just another pair of eyes helped me to be a little more motivated. You know? It helps. It's not like my mom wasn't grateful to me, but I felt like she was more grateful too. She made it sound like he did something. She was just a jerk about it. She doesn't get it. You know?	pair of > prayer | helped > help | it > what | too > to
+56	619.13	620.12	doctor	medium		Ouch.	ouch > couch
+57	620.78	621.94	patient	low		What's that?	
+58	621.92	622.69	doctor	low		Ouch.	
+59	623.74	637.96	patient	medium		Yeah. Stuff like that. Or even or, like, even yesterday, I tried calling her all day because if I don't hear from her for long stretches, I get a little worried. Like, my grandmother or her in the snow or whatever,	yeah > yes | i tried > try calling | because > cuz
+60	638.07	655.72	patient	medium		her cell phone won't buzz or she doesn't hear it, whatever. It's like, if I don't answer my phone after a couple of times, she is kind of aggravated. I don't say anything. I'm genuinely concerned. I'm not annoyed. I don't give a shit if you're not answering. I just wanna make sure everything's okay. It's just I don't know. She's just a difficult person.	if > - | of times > time | m genuinely > ve generally | wanna > want to | s > -
+61	658.30	685.62	patient	high	c	That's just a lot there is to it. Like I said, it's not just with her, kind of with the whole family. I just don't. I'm just finding things more in a weird way, more exhausting when they actually happen. When things happen, they really annoy me. And maybe because now I just know what's what, and I know there's not really	that s just > nauseous | don t > shown | because > cuz
+62	686.87	698.59	patient	medium		much to say. I mean, it would be ridiculous to have some kind of blowout. So it's almost like this crazy, like, this very deflating kind of feeling, I guess.	to > just | would > will
+63	699.94	708.11	doctor	low		Well, it's a very good question what you do with all these feelings you're starting to have as things happen and you see them for what they are now.	
+64	710.56	736.71	patient	medium		I mean, I don't think there's much more that I could do. I don't You know? I mean, even if I go down there, I general Generally don't speak Don't spend that much time. At the most, maybe an hour. I'll just visit for, like, maybe an hour, but rarely. It's usually just a few minutes. I don't know what else. You know? I don't think it would even be really that different	i general > are you generally | visit > dessert | it s > is | be > -
+65	737.07	765.72	patient	medium		if I lived across town. You know what I mean? You're in the same You're here. Your memories are here. My And I don't want to run away. I don't put myself in this. You know? I'm kind of looking toward my future now. That's my house, and I don't want to give someone else a grand or two grand, whatever it is, for some shitty apartment when I have a home that I'm comfortable in. So it's a balancing act of I love it here. I don't want to live in another town.	lived > live | you re > your | you know > tino | toward > for | that s > but | shitty > shity | in > and | act of > active
+66	765.76	767.88	patient	medium		I love it here. So,	love > loved | here > -
+67	769.20	790.42	patient	medium		I mean, I think that's I think it is what it is in some ways. So it's You know, maybe that's one of the reasons why I've been feeling better. I have a much more Like, I'm just taking care of myself. You know? They're not going to change. They're not It is what it is. So I have to try to You know?	so it > that | they re > their
+68	793.25	797.93	doctor	low		Can you say more about what the feelings are, though? What do you feel?	
+69	797.98	799.22	patient	low		Feelings about what?	
+70	799.57	806.86	doctor	medium		When she compliments or thanks you is is appreciated Appreciative of your uncle and not now.	or > our
+71	807.38	810.14	patient	medium		I just feel, like, hurt and angry. You know?	hurt and > hurting
+72	810.02	810.94	doctor	low		Angry at	
+73	812.50	841.39	patient	medium		I mean, you know? Like, the thing is when I think about it, it's again the problem with all this shit is old feelings because that day when I first At the end of the day, it seemed like she was thanking him more, but you could argue it's because he was leaving in a way. She's also a smart lady. She wants to let her brother know she's giving him a little extra to let him feel like she really cares	a > - | her > a
+74	843.62	869.39	patient	medium		that he comes around. And it's She kinda She's kind of a sending him a signal. Do you know what I mean? But earlier, when I first got home, she hugged me. Oh, my son's here. He's doing so much today. And a Syrian an Assyrian, she said very nice things. She gave me a hug. So it's one of those things where if I had to if I had made a stink about it,	that > but | she kinda > kind of | oh > all | son s here > sons hear | - > steering in a | an assyrian > - | if > -
+75	869.77	876.61	patient	medium		I would have just felt stupid right after I If I had a blowout, I would have felt like, oh, that was	would have > was | if > - | a > another
+76	877.93	906.70	patient	medium		So what I felt in the moment had not Nothing to really to really do with that moment. It's just years and years and years of just feeling like she doesn't appreciate or she It all goes back to it doesn't feel unconditional. It doesn't feel You know? She's a fickle kind of person who sometimes is very blunt and kind of oddly callous when she's she's usually not like, this is weird. It's	what > when | felt > sell | not > - | it > - | fickle > sickle | is > it s | blunt > polite | callous > - | s > is | - > it s | is > -
+77	907.46	909.10	patient	medium		very my grandfather.	very > bury
+78	910.11	924.05	doctor	medium		And what were you talking about last week was the photo and all the exchange around the photo. It wasn't just about the past. Do you know what I mean? She's actually saying things in the present that are very, very critical.	was the > with a
+79	925.34	934.50	patient	medium		Yeah. But I guess when I say the past, what I mean is that if everything else had been difficult, your mom or your dad says something wacky in the present, you deal with it differently.	what > but | had > has | in the > to
+80	934.57	935.17	doctor	low		Yeah.	
+81	937.56	961.54	patient	medium		It'd be much more than a little glitch. Like, come on, mom. There'd be more of a lightness about it. That's what I mean. I think I mean, everybody I mean, maybe not everybody's, but from what I've seen around me, I feel like a lot of parents say some odd things that they maybe don't intend to say, but that can be kind of hurtful and frustrating.	come on > mon | s > is | - > we | say > stay | hurtful > purple
+82	963.12	966.60	patient	low		Whatever. But when it's coming after years of all this shit.	
+83	967.11	969.87	doctor	low		If it's a rare comment that comes from something.	
+84	970.79	978.60	patient	medium		I mean, it's pretty It is pretty rare. She doesn't really say that stuff. I don't know. I'm not trying to defend her. It's shitty.	shitty > shity
+85	979.24	986.96	doctor	low		Yeah. What about this is hard to stay with how I felt? Wanting to defend her and protect her?	
+86	987.81	992.49	patient	medium		What? No. No. It it helps shitty. There's no way around it. It's awful.	helps shitty > took shity
+87	994.37	1001.28	patient	medium		I don't even know what to say about it. I guess I'm so focused on the absurdity of it. Maybe that helps me.	absurdity > absurd | it maybe > the other day and you do
+88	1001.33	1004.02	doctor	low		When you're with me, you are	
+89	1003.56	1004.17	patient	low		What?	
+90	1004.72	1007.32	doctor	medium		focused on the absurdity.	focused > focus | absurdity > absurd serenity
+91	1007.18	1008.82	patient	low		Yeah. Yeah.	
+92	1008.96	1011.08	doctor	low		When you're by yourself, you complain.	
+93	1014.22	1025.51	patient	medium		No. Yeah. I don't think I'm focused on I mean, I think I tell myself that to try to feel a little better, but	to > could
+94	1026.02	1029.81	doctor	medium		It's hard to feel what you felt watching this movie when you're here.	it s hard to > how do i
+95	1030.19	1031.19	patient	low		Oh, yeah.	
+96	1031.34	1032.50	doctor	low		I wonder why.	
+97	1035.17	1042.73	patient	medium		I've always been like that. Right? I don't really cry in here that much. You know? It's just very private, I guess.	in here > and her
+98	1043.04	1044.83	doctor	low		What if it would help?	
+99	1045.01	1045.85	patient	low		What's that?	
+100	1045.92	1047.23	doctor	medium		What if it would help?	would > will
+101	1047.48	1059.83	patient	medium		To cry? I'm not against it. It just I mean, I have I have But it has to feel It has to come. It has to Can't force yourself.	to cry > why | have > asked | it > - | it has > at house
+102	1061.13	1063.41	doctor	low		Another place where the couch can help?	
+103	1064.15	1066.83	patient	low		What's that? Oh, well, maybe. Yeah.	
+104	1067.95	1076.38	doctor	low		Again, it's just a tool, but that's also one of the things sometimes it can do. You can find feelings in here without someone staring at you.	
+105	1078.01	1103.20	patient	medium		Right. Right. Maybe that's what I need to try. I mean, what I like about the way I'm handling all this stuff is I think there's a lot to be said. We're having a kind of, like, is what it is attitude and not in a bad way, but in a I don't know. I think it feels kind of healthy to be like, you know what? Sometimes this is going to happen. Sometimes I'm going to feel whatever I felt last week or whatever.	- > s | healthy > help me | i felt > and sell
+106	1104.33	1107.97	patient	low		You know what? She's old, and she's not going to be around forever.	
+107	1109.54	1111.41	patient	low		That doesn't excuse	
+108	1113.22	1123.05	patient	medium		shit, but it helps me to just, I don't know, like, in tandem with this because it is so, like, vulnerable and three days a week. It's awesome. I look forward to it.	shit but it > shepherd that
+109	1124.37	1137.02	patient	low		But I think the balance of this is it feels kind of good to be tough in a way, like, without ignoring how she is or whatever, but just be like, you know what?	
+110	1138.59	1155.64	patient	medium		That way you know how to handle it. You handle it by giving a talk at the Assyrian library. You handle it by doing your work. My art, not the job, but you know what I mean? I got invited to do a poetry reading, whatever. The biggest kind of creativity writing association	my art not > i already got | writing > riding
+111	1158.00	1160.76	patient	medium		is having, um, their conference here.	here > year
+112	1161.19	1164.75	doctor	low		Wow. So not just a locally based thing you're saying?	
+113	1165.63	1171.11	patient	medium		No. It's a national thing. It's like the MLA. My friend who runs this workshop,	a > - | thing > saying
+114	1172.44	1178.77	patient	medium		whatever the fucking thing. They're doing a reading, and she's like, do you want to be the featured reader?	do > -
+115	1178.55	1179.63	doctor	low		Wow.	
+116	1180.25	1187.41	patient	low		I haven't said yes, but I'm going to. You know? It's really not a big deal, but these are the ways.	
+117	1187.91	1190.19	doctor	low		Are you considering not saying yes?	
+118	1191.82	1212.38	patient	medium		Yeah. Kind of. I kind of don't care, but I'm going to say yes. I think these are the ways. There's no other way. My mom's not going to stop saying this is our shit. There's got to be a day today. You know? I think And I think that's the way.	- > i | this is our shit there s got to be > those are shifters got2b
+119	1214.58	1239.97	patient	high	c	That was the thing about the video, and I think also part of the crying was, again, it's that mourning. I think part of the crying was I'm finally kind of getting this now at a gut level instead of up here. And I'm like, no. I wanna finish my novel, and I want to do this reading. I want to have a talk at the museum and finish my record. That's the only way.	i think > and then | at a gut > what i got | wanna > want to | and > in
+120	1240.87	1251.78	doctor	medium		I think that's a piece of what's changed so much, Brian, in the last number of years and rapidly in the last Since we've started this is your capacity to do that.	in > - | ve > -
+121	1252.59	1253.19	patient	low		Yeah.	
+122	1253.43	1259.31	doctor	medium		To channel it now into ways that are healthy for you instead of self destructive most of the time.	into > in 2
+123	1259.72	1261.04	patient	low		Right. Right.	
+124	1261.11	1263.71	doctor	medium		It's enormous capacity to just grow.	- > an
+125	1265.40	1274.05	patient	medium		Yeah. I was thinking about it. Other than feeling shitty about missing our appointments once in a while, like, things are steady. Do you know what I mean?	shitty > shity | a while > awhile | steady > city
+126	1273.85	1274.37	doctor	low		Yes.	
+127	1274.42	1300.08	patient	medium		I'm not some programmed where I'm not doing my homework. I'm living my life, and I don't feel so guilty about the PhD or whatever. I think it's going to get it done one way or the other at some point, but I'm not sweating it. That's not my I'm not a fucking scholar, and I don't give a shit about it. I wanna finish it for me.	where > - | m > am | that > but it | and > - | wanna > want to
+128	1301.01	1305.12	patient	low		So, like, I think that's the kind of stuff that does make me feel a lot better.	
+129	1306.53	1317.36	patient	medium		I pulled up my manuscript for the new book, and I was like, shit, man. Some of these poems are really fucking good. I hadn't looked at them in months. There's really no other way. There's no other way.	hadn t > had
+130	1319.16	1338.35	patient	medium		Also with Kelly. But by not letting any of that affect, we had a fucking amazing weekend. We had such Like, she's awesome. I was going to tell you this. This is the first relationship I've had where the sex has gotten better with the more open we've been.	- > a | - > if
+131	1340.43	1342.23	patient	low		Even the littlest thing.	
+132	1344.43	1362.42	patient	medium		This past weekend was the first time I really felt like we were really making out. Is that weird? Like, really making out in the sex. I don't know. She's amazing. So that feels good. Like, I'm not bringing any of that shit. Oh, she's a little overweight. She's I don't give a fuck. She's fucking beautiful and awesome.	sex > stacks | - > if | fucking > freaking
+133	1363.85	1377.40	doctor	medium		And, actually, to find it when you're able to be honest with each other about some times when difficult things, getting your first fight, work it out, that the relationship, even the physical side side of things actually grows.	some times > sometimes | the > s a | side > - | grows > gross
+134	1378.56	1382.68	patient	medium		Well, and that was the thing. It was awesome that it wasn't even a fight.	well and > - | the thing it > something that
+135	1382.92	1383.92	doctor	low		Right.	
+136	1384.78	1387.05	patient	low		You know what I mean? Miscommunication.	
+137	1387.08	1390.80	doctor	low		First issue that you have to explore explore each other.	
+138	1391.42	1393.86	patient	low		That's amazing. We didn't even have any words.	
+139	1394.11	1395.82	doctor	low		No yelling, screaming.	
+140	1397.99	1415.50	patient	medium		Yeah. And she's like, hey. We haven't talked in a couple of days. She came over and was like And that was it. I already see, like, Friday. I thought we were just going to get together Saturday. She's like, do you wanna get together Friday too?	and > - | - > you | i > - | wanna > want to | too > to
+141	1417.62	1428.89	patient	medium		I can tell she's after that little whatever that was, we both talked. We were both scared. She's very It's different. It's different.	little > but all | - > is
+142	1429.91	1432.35	doctor	low		I wonder if Wednesday was too much.	
+143	1432.45	1434.89	patient	low		I mean, the whole week was too much, but maybe.	
+144	1435.59	1445.23	doctor	low		Maybe you're just like And we laughed about saying mental health break or taking mental health days. Maybe you needed a break from here on Thursday?	
+145	1445.69	1447.96	patient	low		Maybe the whole week felt like that.	
+146	1448.88	1472.22	doctor	medium		You know, I think I may have said this before. Could have been years ago. There's a psychoanalyst, psychiatrist who's well known around town, died a number of years ago, but remained a legend in the area who described the process of therapy basically as acknowledging, bearing, and putting it into spec In to perspective as a three stage process.	who s > whose | described > describe | in to > into
+147	1472.43	1473.50	patient	low		That makes sense.	
+148	1474.03	1499.64	doctor	medium	c	I bring it up right now because I think that what used to happen for you is you would acknowledge and it would just fly you into a panic, and it would be totally deregulating what you would start to get to know about. And you've been increasingly finding a way on the outside, even if even if just finding perspective around it. And I think that's	is > if | you > -
+149	1499.53	1522.76	doctor	medium	x	what you're describing feels so important to you that you can say, it is what it it is what it is. In some ways, that's telling oneself to put it in perspective. The only thing I'm bringing up is that in here, I think sometimes you also want to jump over the acknowledgment, jump over bearing, and into putting it in perspective. That the bargaining part is hard.	feels > feel | it > - | acknowledgment > acknowledgement | over bearing > overbearing
+150	1523.97	1524.81	patient	low		Oh, yeah.	
+151	1525.11	1526.02	doctor	low		Right?	
+152	1526.56	1527.24	patient	low		Of course.	
+153	1527.99	1538.34	doctor	medium		And if we only land in perspective without ever having gone through how bad it feels, what you have come to know, it's a shaky container.	and > -
+154	1538.74	1543.17	patient	medium		Right. Of course. Because some days, that perspective works. Some days, it doesn't.	works > work
+155	1543.61	1563.44	doctor	medium	x	Well, if you're never really mourned and grieved and gotten angry or so that you know it know it in your bones and effectively, it's a different kind of knowing. It's more like a muscling through the perspective, which is so adaptive that I think works for you a lot of the times out there.	know it > snowed | adaptive > adapted
+156	1564.23	1566.42	patient	low		Yeah. I mean, I don't disagree.	
+157	1566.62	1567.70	doctor	medium		Where are you at?	are > -
+158	1568.62	1581.15	patient	low		Well, I just think what happens is, like, part of that side of me that just says, well, I mean, there's kind of no time limit on mourning. So it's just that	
+159	1582.47	1609.50	patient	medium		that makes me scared. But it just makes me feel like the acknowledging part is definitely covered that. You know? I feel like the bearing is like, that's kind of what I've been doing in a way. I know what you're saying, but I kind of feel like I mean, maybe the way I feel about it is, like, this is really helpful because	in a way > away
+160	1609.38	1615.18	patient	medium		when I'm alone, I can sob and not the minute. You know what I mean?	sob > stop
+161	1615.07	1615.59	doctor	medium		Mhmm.	mhmm > -
+162	1616.74	1621.02	patient	low		To me, that's what works. It's a very private thing to me. I don't know.	
+163	1622.88	1628.99	patient	medium		But when it happens, now I don't feel weird. I don't feel bad. It I kind of welcome it. You know?	i > s my | it > mat
+164	1629.63	1634.71	doctor	low		And you're saying it actually could be helpful. This time, it unstuck something?	
+165	1635.14	1636.62	patient	low		It always does.	
+166	1636.60	1638.63	doctor	low		Like, for you to find the feeling.	
+167	1639.38	1641.98	patient	low		No. It always does. It always does.	
+168	1641.78	1642.78	doctor	low		Yeah.	
+169	1643.54	1649.02	patient	medium		The last time it felt very disturbing was the time I told you when I first got to London.	it > i
+170	1649.38	1650.06	doctor	low		Yes.	
+171	1650.00	1676.02	patient	medium		That felt really unsettling, and that was only because I just felt really alone. I felt like there wasn't anybody I could call or hang out with. I just felt really weird and alone and just unsettled. Ever since then, every time I had a sob like that, I always understood the clear reason more or less, and I've always felt better.	that > i | sob > job
+172	1676.45	1680.33	doctor	medium		Yeah. So you're doing work in Bering now?	bering > berry
+173	1681.98	1682.89	patient	low		Yeah.	
+174	1682.99	1683.98	doctor	low		By yourself?	
+175	1684.38	1708.67	patient	medium		Yeah. Yeah. I feel like the stuff at home was almost like the homework. Like, that's the stuff you got to. You know? And I do wish it would happen in here more. I mean, it makes me a little uncomfortable, but I've been doing this long enough. I'm fine with it. That's just not It's got to just happen naturally. You can't	t > -
+176	1709.74	1715.62	doctor	medium		There are times in here where it looks like it's going to, but then you stop. It's like you're clamping down.	there are times in > their time than
+177	1717.19	1721.23	doctor	medium		And you'll say, ah, but whatever. Dismiss away from it.	- > it
+178	1721.23	1722.63	patient	low		Yeah. Maybe.	
+179	1722.79	1727.79	doctor	low		Does it mean something? I wonder what it means just to have the feelings in there.	
+180	1728.27	1734.06	patient	medium		I mean, I had the feeling the actual crying thing is hard for me to do. Not hard. It's just	the > that | hard it s > her is
+181	1736.43	1763.60	patient	medium		it just doesn't happen in front of people. I That I just And I'm fine with that. I'm not trying to hold anything back. Some people But I do know what you're saying. Forgetting the crying thing, but, I mean, it's hard to, you know, because I kind of don't know what to say about it. I feel I feel it. I don't know. It's shit. It makes me feel like shit.	i > - | forgetting > for getting | kind of > tyler s | it > what
+182	1764.44	1785.66	patient	high	c	I just don't Do you know what I mean? Like, literally, I don't know what the other ways to say it To say that it makes me feel shitty or something. Maybe you're right. Maybe that's a way to not sit with it or whatever. Remember when I told you that last week I had lined up some dates on okay, stupid?	ways to > will eyes | to > - | shitty > shity | had > ve
+183	1786.35	1786.94	doctor	medium		Mhmm.	mhmm > -
+184	1789.03	1817.94	patient	medium		Well, I didn't go on any of them. There's this one girl who, when we started talking, we we realized that we were already Facebook friends. So it is I feel guilty now, but I'm going to tell her and send her an email. Like, look. Full disclosure. I had a situation that was a little complicated. It's no longer It's kind of gone to the next level. Is it bad enough? Like, she's like a musician. We have kind of the same circle. She's a musician and studies, like, trauma and therapy.	- > and | realized > we realize | i had a > added | and > in
+185	1818.44	1827.36	patient	medium		So it is There is no reason to feel guilty, right, if I just hang out to make a friend, have coffee with her or something? Yeah.	yeah well > oh
+186	1827.24	1832.72	doctor	low		You're looking for, like, permission to absolve your guilt or something?	
+187	1833.40	1839.20	patient	low		Well, yeah, because I feel like I'm being a little overly sensitive, but I have no intention of anything.	
+188	1839.62	1841.41	doctor	low		And you've communicated that?	
+189	1841.72	1853.05	patient	medium		Well, I'm going to We had made plans, but I'm going to send her an email and be like, full disclosure, this is what's going on. You seem cool. We have a lot in common. We know a lot of the same people. Could we just grab a coffee?	and be > me | - > and | a lot of > all
+190	1853.55	1855.11	doctor	low		Why would you feel guilty?	
+191	1855.57	1872.32	patient	medium		I think it's because I care so much. I just You know how I get. Things are going so well with Kelly. I feel like I just want things to keep going well. I don't want any weirdness, which is why That's why I'm saying I feel like I'm overthinking and being overly You know?	overly > really
+192	1873.34	1881.94	doctor	low		Although if she heard you heard you when you met someone new who you met on, you get caught in the context.	
+193	1882.86	1903.12	patient	medium		Of course. That's a gray area. But my feelings is obviously the part That part doesn't need to come up. She's somebody She's someone that I'm Facebook friends with only. She's a musician. I have a feeling at some point, our circles will overlap anyway, and you know how I am. And I'm kind of good at networking, and I just feel like you never know. It's good to	i > - | at > that | our > are
+194	1903.72	1908.80	doctor	medium		So your motivation than meeting her sounds like it would be more like in networking.	than > then
+195	1909.73	1935.11	patient	medium		Networking, and it's also nice too. I don't know a lot of people that are so interested in, like, trauma and who are musicians just to remember what I was saying about my friendships. And, like, I think I At this point, they're like Donnie, Mike, Matthew, three or three or four people at this point who I regularly I don't know. I just think it's important to start branching out.	too > to | i > are
+196	1936.92	1963.80	patient	medium		You know what it is. Deep down, no matter what, I'm still not quite over the feeling of being totally alone. You know? I think that's in terms of, like, really feeling, that's the feeling. I'm just I'm still not quite. It's way, way better. When I'm with, like, Donnie, like, I don't feel alone. I feel very connected. But because all of this All of	deep > you | no > of | it s > its | with > voice
+197	1964.36	1974.24	patient	medium		that is all Is relatively new, it feels like it could just go away or whatever. So I realized how deep that feeling is, you know, that I just feel kind of	that > i
+198	1974.87	1976.11	doctor	low		Even here?	
+199	1976.38	1976.97	patient	low		Yeah.	
+200	1977.67	1990.12	doctor	medium		You can feel fragile, uncertain. You could feel alone even when you're here. That's why I asked you about actually crying and the fact that it only happens in the most vulnerable way alone,	and > in | alone not with comp > nautilus
+201	1990.39	1991.31	patient	low		Yeah.	
+202	1991.29	1993.56	doctor	low		not with comp Not with company.	
+203	1995.11	1997.39	patient	medium		Right. Well, Cecilia is here.	right well > brightwell | is > s
+204	1997.96	1999.36	doctor	low		That's a start.	
+205	1999.75	2001.07	patient	low		It really is, I think.	
+206	2001.64	2016.61	doctor	medium		I wanted to mention to you a time change, possibly if you wanted if you wanted. Although it would require a date change, and I don't know how do you feel about that. So if you think If so, if you need to think about it,	require > have required | date > - | if you think > few things
+207	2016.72	2018.20	patient	low		I'll take it.	
+208	2018.33	2020.93	doctor	medium		I have one o'clock on Wednesday opening up.	o clock > -
+209	2021.36	2022.44	patient	low		I'll take it.	
+210	2022.77	2027.93	doctor	medium		We do Wednesday, Thursday, Friday. So it would be three in a three in a row.	3 in a 3 > 6
+211	2028.26	2029.09	patient	low		Perfect.	
+212	2028.93	2030.25	doctor	low		Would that work?	
+213	2030.10	2031.09	patient	medium		Yep.	yep > skip
+214	2031.81	2035.85	doctor	low		Okay. Okay. So starting next week, do you want to do that?	
+215	2037.38	2040.38	patient	low		So next week is when I'm going out of town with Kelly.	
+216	2040.68	2041.67	doctor	low		Okay.	
+217	2042.18	2044.14	patient	low		So I won't be here Monday.	
+218	2044.28	2044.88	doctor	low		Okay.	
+219	2046.10	2050.22	patient	low		So And I think I won't be back in time Wednesday.	
+220	2050.32	2051.64	doctor	low		For Wednesday?	
+221	2051.62	2057.59	patient	medium		So maybe next week, we can So almost Monday, but we can keep Thursday, Friday.	almost > i ll miss
+222	2057.44	2058.92	doctor	low		Okay. Absolutely.	
+223	2060.11	2062.55	patient	low		And then the week after Yeah. Totally.	
+224	2063.16	2066.80	doctor	medium		Okay. So the week after starting Wednesday, the twentieth.	twentieth > 20th
+225	2067.00	2069.44	patient	low		Yeah. Do Wednesday, Thursday, Friday.	
+226	2069.39	2071.43	doctor	low		Great. Okay. That works.	
+227	2071.88	2075.68	patient	medium		That's awesome. So it'll be one, twelve fifty, and eleven.	13 61 > 1 12 50 and 11
+228	2076.02	2078.86	doctor	medium		One, twelve fifty, and eleven thirty.	13 61 > 11250 and 11
+229	2078.78	2080.09	patient	low		Eleven thirty.	
+230	2080.02	2088.78	doctor	medium		Yes. And soon, the eleven thirty is going to change to three ten. Lots of changes. I know that this is getting confusing with the schedule.	to 13 > that 3 10
+231	2089.02	2090.57	patient	low		No. No. No. It's awesome.	
+232	2090.83	2096.70	doctor	low		Okay. So we'll stick to Thursday, Friday this week, and then start the new one next week.	
+233	2097.96	2100.40	patient	medium		That's awesome. Cool. Thanks, Tricia.	tricia > for sure
+234	2100.76	2101.36	doctor	low		Yeah.	
+235	2102.28	2104.40	patient	low		Have a good rest of the day. See you.	

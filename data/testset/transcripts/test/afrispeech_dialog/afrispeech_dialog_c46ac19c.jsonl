@@ -1,0 +1,61 @@
+{"speaker": "doctor", "text": "May I address you as miss or mrs?"}
+{"speaker": "patient", "text": "Mrs"}
+{"speaker": "doctor", "text": "How old are you?"}
+{"speaker": "patient", "text": "I am 45 years old doctor"}
+{"speaker": "doctor", "text": "So ma, what brought you here today?"}
+{"speaker": "patient", "text": "I have been having this pain in my abdominal two days ago. Suddenly two days ago"}
+{"speaker": "doctor", "text": "So can you tell me more about it?"}
+{"speaker": "patient", "text": "Yes. The pain started suddenly, like and it was a very sharp pain and its. How should i explain it? Is located at my abdominal at the right side, the top side of my abdomen. And the pain it moves from my back. Like it moves around my back and my right shoulder"}
+{"speaker": "doctor", "text": "Ok. I will just ask you few questions about that. You said the pain is located at your right side of your abdomen?"}
+{"speaker": "patient", "text": "Yes doctor"}
+{"speaker": "doctor", "text": "And the pain is sharp right?"}
+{"speaker": "patient", "text": "Yes doctor"}
+{"speaker": "doctor", "text": "Is there anything that makes the pain worse?"}
+{"speaker": "patient", "text": "Yes. The pain becomes worse like whenever i eat, after eating the pain becomes worst and it's always happen when i take a food that has plenty fats"}
+{"speaker": "doctor", "text": "Ok. What about anything that makes you feel relieved?"}
+{"speaker": "patient", "text": "I have not really noticed any"}
+{"speaker": "doctor", "text": "Ok. Are they other symptoms associated with the pain?"}
+{"speaker": "patient", "text": "Yes. Since this pain started i have been having nausea i have been vomiting. You get? If una i have been having fever and if you look at me now you'll see that i have jaundice"}
+{"speaker": "doctor", "text": "Ok. Is there any other symptoms like change in bowel movement? Or change in urine color?"}
+{"speaker": "patient", "text": "No. No. No"}
+{"speaker": "doctor", "text": "What about weight loss?"}
+{"speaker": "patient", "text": "No. No. No doctor"}
+{"speaker": "doctor", "text": "Do you think you're losing weight?"}
+{"speaker": "patient", "text": "No, i am not losing weight. You look at me now, i am not losing weight"}
+{"speaker": "doctor", "text": "Do you eat at all? Or do you have a loss of appetite?"}
+{"speaker": "patient", "text": "I don't have loss of appetite. I eat very well. Just after eating the food and the pain will start"}
+{"speaker": "doctor", "text": "Have you gone through any trauma?"}
+{"speaker": "patient", "text": "No doctor"}
+{"speaker": "doctor", "text": "Have you had any surgery done recently?"}
+{"speaker": "patient", "text": "No. No. No"}
+{"speaker": "doctor", "text": "Ok. On a scale of 1-10 can you describe how severe the pain is?"}
+{"speaker": "patient", "text": "I will rate it 9. I will say 9 cos it's very very severe. The pain is very very bad so i will say 9"}
+{"speaker": "doctor", "text": "Ok. What do you think will be causing this?"}
+{"speaker": "patient", "text": "Doctor i don't know. I don't know"}
+{"speaker": "doctor", "text": "Are you worried about it?"}
+{"speaker": "patient", "text": "I'm very worried about it because the pain is just too much"}
+{"speaker": "doctor", "text": "Do you have any medical history?"}
+{"speaker": "patient", "text": "Yes, I do. Yes, I do"}
+{"speaker": "doctor", "text": "What is it? If i may ask"}
+{"speaker": "patient", "text": "I am hypertensive and i was diagnosed on hypertension that was five years ago and i have been on medication"}
+{"speaker": "doctor", "text": "Do you have any family medical history?"}
+{"speaker": "patient", "text": "Yes,Yes. My mother. Yes, I do. My mother had gallstones"}
+{"speaker": "doctor", "text": "Ok. I am going to ask you few more questions about yourself if you don't mind"}
+{"speaker": "patient", "text": "Ok. Go ahead"}
+{"speaker": "doctor", "text": "Do you smoke?"}
+{"speaker": "patient", "text": "No. No. I don't"}
+{"speaker": "doctor", "text": "Good. Do you drink alcohol?"}
+{"speaker": "patient", "text": "Yes, I do"}
+{"speaker": "doctor", "text": "Ok. Like how many drinks you take when you drink?"}
+{"speaker": "patient", "text": "I take few drinks. I don't take much"}
+{"speaker": "doctor", "text": "Ok. How frequent is that?"}
+{"speaker": "patient", "text": "It is not frequent. It is just once in a blue moon. Occasionally"}
+{"speaker": "doctor", "text": "Ok. Do you take any recreational drug?"}
+{"speaker": "patient", "text": "No. No. No. I don't"}
+{"speaker": "doctor", "text": "Are you on any routine or prescribe medication?"}
+{"speaker": "patient", "text": "Yes. I am. I am on antihypertension drugs. Antihypertension medication i have been on it for five years now"}
+{"speaker": "doctor", "text": "Do you have any drug or food allergies?"}
+{"speaker": "patient", "text": "No. No. No. None that i know of"}
+{"speaker": "doctor", "text": "Do you have any question for me?"}
+{"speaker": "patient", "text": "No doctor, i don't"}
+{"speaker": "doctor", "text": "Ok. That will be all for the consultation. Thanks for talking with me today. From my findings mrs Ogechukwu 45 is having a severe abdominal pain which started two days ago. The pain is located at the right upper quadrant of her abdominal and it radiates to the back and her right shoulder. According to her, the pain becomes worst after eating especially when she eats fatty food. The pain is associated with nausea and vomiting. Fever and jaundice. She doesn't have any history of change in bowel movement or urine color, weight loss or loss of appetite. She doesn't also have any history of trauma or haven't under gone any surgery. According to her medical history she was diagnosed of hypertension five years ago. And has been on medication. The only family medical history she has is her mother where had gastrings. She doesn't smoke nor take any recreational drugs but drinks alcohol occasionally. She is also on anti-hypertensive medication. She doesn't have any known drugs or food allergy. She also rated the pain to 9 on a scale of 1-10"}

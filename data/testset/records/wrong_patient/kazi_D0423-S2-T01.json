@@ -1,0 +1,65 @@
+{
+ "patient_id": "pt_c978b13b",
+ "visit_date": "2024-06-01",
+ "medications": [
+  {
+   "name": "wellbutrin",
+   "status": "stopped",
+   "authored_on": "2022-01-24",
+   "stopped_on": "2023-07-23"
+  },
+  {
+   "name": "seroquel",
+   "status": "active",
+   "authored_on": "2023-01-20"
+  },
+  {
+   "name": "benzoyl peroxide",
+   "status": "active",
+   "authored_on": "2022-08-30"
+  }
+ ],
+ "conditions": [
+  {
+   "name": "acne vulgaris",
+   "status": "active",
+   "date": "2022-01-25"
+  },
+  {
+   "name": "wrist fracture",
+   "status": "resolved",
+   "date": "2020-12-29"
+  },
+  {
+   "name": "recurrent tonsillitis",
+   "status": "resolved",
+   "date": "2019-12-08"
+  }
+ ],
+ "procedures": [
+  {
+   "name": "closed reduction",
+   "date": "2020-09-25"
+  },
+  {
+   "name": "tonsillectomy",
+   "date": "2022-05-04"
+  }
+ ],
+ "tests": [
+  {
+   "name": "wrist x ray",
+   "date": "2023-02-23"
+  },
+  {
+   "name": "throat culture",
+   "date": "2023-04-02"
+  }
+ ],
+ "allergies": [
+  {
+   "name": "cephalexin",
+   "date": "2010-10-29"
+  }
+ ]
+}

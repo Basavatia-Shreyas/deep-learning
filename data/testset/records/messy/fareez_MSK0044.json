@@ -1,0 +1,65 @@
+{
+ "patient_id": "pt_8f4de14c",
+ "visit_date": "2024-06-01",
+ "medications": [
+  {
+   "name": "cetirizine",
+   "status": "stopped",
+   "authored_on": "2020-07-17",
+   "stopped_on": "2022-12-21"
+  },
+  {
+   "name": "cetiizine",
+   "status": "stopped",
+   "authored_on": "2020-07-17",
+   "stopped_on": "2022-12-21"
+  }
+ ],
+ "conditions": [
+  {
+   "name": "seasonal allergic rhinitis",
+   "status": "resolved",
+   "date": "2021-03-19"
+  },
+  {
+   "name": "appendicitis",
+   "status": "resolved",
+   "date": "2016-08-06"
+  },
+  {
+   "name": "IMPACTED WISDOM TEETH",
+   "status": "resolved",
+   "date": "2018-07-01"
+  },
+  {
+   "name": "APPENDICITIS",
+   "status": "resolved",
+   "date": "2016-08-06"
+  },
+  {
+   "name": "WRIST FRACTURE",
+   "status": "resolved",
+   "date": "2018-11-15"
+  }
+ ],
+ "procedures": [],
+ "tests": [
+  {
+   "name": "ABDOMINAL ULTRASOUND",
+   "date": "2022-05-01"
+  },
+  {
+   "name": "dental x ray",
+   "date": "2024-02-02"
+  },
+  {
+   "name": "ALLERGY SKIN TEST",
+   "date": "2022-04-15"
+  },
+  {
+   "name": "wrist x ray",
+   "date": "2022-03-11"
+  }
+ ],
+ "allergies": []
+}

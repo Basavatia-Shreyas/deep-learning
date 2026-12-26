@@ -1,0 +1,74 @@
+{
+ "patient_id": "pt_0057cc08",
+ "visit_date": "2024-06-01",
+ "medications": [
+  {
+   "name": "benzoyl peroxide",
+   "status": "active",
+   "authored_on": "2020-09-28"
+  },
+  {
+   "name": "sumatriptan",
+   "status": "active",
+   "authored_on": "2020-06-15"
+  }
+ ],
+ "conditions": [
+  {
+   "name": "depressions",
+   "status": "active",
+   "date": "2021-04-05"
+  },
+  {
+   "name": "appendicitis",
+   "status": "resolved",
+   "date": "2018-09-14"
+  },
+  {
+   "name": "wrist fracture",
+   "status": "resolved",
+   "date": "2022-03-03"
+  },
+  {
+   "name": "acne vulgaris",
+   "status": "active",
+   "date": "2020-01-02"
+  },
+  {
+   "name": "migraine",
+   "status": "active",
+   "date": "2019-09-27"
+  },
+  {
+   "name": "recurrent tonsillitis",
+   "status": "resolved",
+   "date": "2021-03-26"
+  }
+ ],
+ "procedures": [
+  {
+   "name": "appendectomy",
+   "date": "2018-08-01"
+  },
+  {
+   "name": "closed reduction",
+   "date": "2016-04-20"
+  },
+  {
+   "name": "tonsillectomy",
+   "date": "2017-11-05"
+  }
+ ],
+ "tests": [
+  {
+   "name": "abdominal ultrasound",
+   "date": "2023-02-07"
+  }
+ ],
+ "allergies": [
+  {
+   "name": "penicillin",
+   "date": "2014-08-29"
+  }
+ ]
+}

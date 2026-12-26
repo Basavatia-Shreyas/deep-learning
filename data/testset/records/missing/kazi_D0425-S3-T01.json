@@ -1,0 +1,77 @@
+{
+ "patient_id": "pt_37f2eca1",
+ "visit_date": "2024-06-01",
+ "medications": [
+  {
+   "name": "benzoyl peroxide",
+   "status": "active",
+   "authored_on": "2020-11-13"
+  },
+  {
+   "name": "cholecalciferol",
+   "status": "active",
+   "authored_on": "2023-09-18"
+  },
+  {
+   "name": "cetirizine",
+   "status": "active",
+   "authored_on": "2023-01-09"
+  }
+ ],
+ "conditions": [
+  {
+   "name": "appendicitis",
+   "status": "resolved",
+   "date": "2019-09-01"
+  },
+  {
+   "name": "acne vulgaris",
+   "status": "active",
+   "date": "2021-02-25"
+  },
+  {
+   "name": "vitamin d deficiency",
+   "status": "active",
+   "date": "2017-01-21"
+  },
+  {
+   "name": "seasonal allergic rhinitis",
+   "status": "active",
+   "date": "2018-04-03"
+  },
+  {
+   "name": "impacted wisdom teeth",
+   "status": "resolved",
+   "date": "2018-12-11"
+  }
+ ],
+ "procedures": [
+  {
+   "name": "appendectomy",
+   "date": "2018-09-18"
+  },
+  {
+   "name": "wisdom tooth extraction",
+   "date": "2021-02-21"
+  }
+ ],
+ "tests": [
+  {
+   "name": "abdominal ultrasound",
+   "date": "2023-01-28"
+  },
+  {
+   "name": "vitamin d level",
+   "date": "2022-09-03"
+  },
+  {
+   "name": "allergy skin test",
+   "date": "2022-02-11"
+  },
+  {
+   "name": "dental x ray",
+   "date": "2022-10-08"
+  }
+ ],
+ "allergies": []
+}

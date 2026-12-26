@@ -1,0 +1,84 @@
+{
+ "patient_id": "pt_8470afc1",
+ "visit_date": "2024-06-01",
+ "medications": [
+  {
+   "name": "hydrocortisone",
+   "status": "stopped",
+   "stopped_on": "2023-05-23"
+  },
+  {
+   "name": "zyrtec",
+   "status": "stopped",
+   "authored_on": "2020-04-12",
+   "stopped_on": "2023-06-02",
+   "dose_text": "1 po qhs"
+  },
+  {
+   "name": "AMOXICILLIN",
+   "status": "stopped",
+   "stopped_on": "2023-06-05"
+  },
+  {
+   "name": "ferrous sulfate",
+   "status": "stopped",
+   "stopped_on": "2023-09-21"
+  }
+ ],
+ "conditions": [
+  {
+   "name": "otitis media",
+   "status": "resolved"
+  },
+  {
+   "name": "eczema",
+   "status": "active",
+   "date": "2020-07-14"
+  },
+  {
+   "name": "recurrent tonsillitis",
+   "status": "resolved"
+  },
+  {
+   "name": "gestatonal diabetes",
+   "status": "active",
+   "date": "2017-12-18"
+  },
+  {
+   "name": "IRON DEFICIENCY ANEMIA",
+   "status": "active",
+   "date": "2019-07-30"
+  },
+  {
+   "name": "recurrent tonsillitis",
+   "status": "resolved"
+  },
+  {
+   "name": "seasonal allergic rhinitis",
+   "status": "active",
+   "date": "2021-06-25"
+  }
+ ],
+ "procedures": [],
+ "tests": [
+  {
+   "name": "ferriin"
+  },
+  {
+   "name": "AUDIOGRAM"
+  },
+  {
+   "name": "ALLERGY SKIN TEST"
+  },
+  {
+   "name": "ferritin"
+  },
+  {
+   "name": "allergy skin test"
+  },
+  {
+   "name": "THROAT CULTURE"
+  }
+ ],
+ "allergies": []
+}

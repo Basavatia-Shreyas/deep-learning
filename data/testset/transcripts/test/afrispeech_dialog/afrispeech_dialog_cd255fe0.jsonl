@@ -1,0 +1,84 @@
+{"speaker": "patient", "text": "You have my consent."}
+{"speaker": "doctor", "text": "Thank you very much, Chike. Are you a male or a female?"}
+{"speaker": "patient", "text": "I'm a male"}
+{"speaker": "doctor", "text": "Ok. May I know how old you are Mr. Chike?"}
+{"speaker": "patient", "text": "I am 35-years-old."}
+{"speaker": "doctor", "text": "Ok, thank you very much. May I know what brought you to the hospital today?"}
+{"speaker": "patient", "text": "I've been passing loose stool."}
+{"speaker": "doctor", "text": "You've been passing loose stool. For how long now?"}
+{"speaker": "patient", "text": "Two days."}
+{"speaker": "doctor", "text": "Ok. You're saying you've had frequent loose stool for over two days now?"}
+{"speaker": "patient", "text": "Yes."}
+{"speaker": "doctor", "text": "Ok, thank you very much. I want to know if this was sudden in onset or it was gradual in onset."}
+{"speaker": "patient", "text": "It was sudden in onset."}
+{"speaker": "doctor", "text": "Ok, I want to know this loose stool that you have been passing for the past two days, is it bloody? Is there a stain of blood in it?"}
+{"speaker": "patient", "text": "It's not bloody."}
+{"speaker": "doctor", "text": "Alright. Thank you very much. Is there pus in it?"}
+{"speaker": "patient", "text": "No pus."}
+{"speaker": "doctor", "text": "Alright. I want to know how many episodes you have passed since the past two days."}
+{"speaker": "patient", "text": "It's up to ten."}
+{"speaker": "doctor", "text": "You've had over ten episodes of this passage of loose stool?"}
+{"speaker": "patient", "text": "Yes."}
+{"speaker": "doctor", "text": "Alright, thank you very much. I want to know, is there a fever?"}
+{"speaker": "patient", "text": "Yes."}
+{"speaker": "doctor", "text": "Ok. You've also had a fever?"}
+{"speaker": "patient", "text": "Yes."}
+{"speaker": "doctor", "text": "How long now?"}
+{"speaker": "patient", "text": "For one day."}
+{"speaker": "doctor", "text": "Ok. Can you describe this fever? Is it high-grade fever or low-grade fever?"}
+{"speaker": "patient", "text": "It's high-grade."}
+{"speaker": "doctor", "text": "Ok, I want to know. This fever, is there a particular time of the day it is worse or it is constant throughout the day?"}
+{"speaker": "patient", "text": "It's constant."}
+{"speaker": "doctor", "text": "Ok, thank you very much. I want to know is there an associated abdominal pain?"}
+{"speaker": "patient", "text": "No."}
+{"speaker": "doctor", "text": "Ok. You don't feel pain in your abdomen?"}
+{"speaker": "patient", "text": "No."}
+{"speaker": "doctor", "text": "Ok, thank you very much. I want to know also, is there vomiting?"}
+{"speaker": "patient", "text": "No."}
+{"speaker": "doctor", "text": "Ok. So I want to know, has there been a recent change in your diet or water source?"}
+{"speaker": "patient", "text": "No."}
+{"speaker": "doctor", "text": "Ok, thank you. Have you had contact with anyone with similar illness?"}
+{"speaker": "patient", "text": "No, I have not."}
+{"speaker": "doctor", "text": "Ok, thank you. Is there a previous history of similar diarrhoea? Have you had similar diarrhoea issue?"}
+{"speaker": "patient", "text": "No."}
+{"speaker": "doctor", "text": "Ok, thank you. Have you had a recent travel to a rural area in the past one week?"}
+{"speaker": "patient", "text": "Yes, I 've had."}
+{"speaker": "doctor", "text": "Ok, thank you very much, thank you very much. So I want to know, is there a previous history of any chronic disease?"}
+{"speaker": "patient", "text": "No."}
+{"speaker": "doctor", "text": "Ok. So I want to know, who prepares your food?"}
+{"speaker": "patient", "text": "I prepare them myself."}
+{"speaker": "doctor", "text": "Do you wash your hand before preparing your food?"}
+{"speaker": "patient", "text": "Yes, I do."}
+{"speaker": "doctor", "text": "Do you patronize food vendors outside?"}
+{"speaker": "patient", "text": "No, I don't."}
+{"speaker": "doctor", "text": "Ok, thank you very much. Is there a a family history of similar illness?"}
+{"speaker": "patient", "text": "No."}
+{"speaker": "doctor", "text": "Do you drink alcohol?"}
+{"speaker": "patient", "text": "No, I don't drink."}
+{"speaker": "doctor", "text": "Do you smoke cigarette?"}
+{"speaker": "patient", "text": "No. I don't smoke."}
+{"speaker": "doctor", "text": "Ok, thank you very much. Are you allergic to any drug?"}
+{"speaker": "patient", "text": "No, I'm not."}
+{"speaker": "doctor", "text": "Ok. So there is no known drug allergy?"}
+{"speaker": "patient", "text": "No known drug allergy."}
+{"speaker": "doctor", "text": "Have you had any past surgery?"}
+{"speaker": "patient", "text": "No, I have had none."}
+{"speaker": "doctor", "text": "Past hospital admission?"}
+{"speaker": "patient", "text": "No."}
+{"speaker": "doctor", "text": "Ok, thank you very much. Do you live alone?"}
+{"speaker": "patient", "text": "Yes, I do."}
+{"speaker": "doctor", "text": "Ok, thank you. So you live alone and there is no history of similar illness in the past?"}
+{"speaker": "patient", "text": "Yes."}
+{"speaker": "doctor", "text": "Both in your family?"}
+{"speaker": "patient", "text": "Yes."}
+{"speaker": "doctor", "text": "Ok. Are you a smoker?"}
+{"speaker": "patient", "text": "I don't smoke."}
+{"speaker": "doctor", "text": "Do you take alcohol?"}
+{"speaker": "patient", "text": "Occasionally."}
+{"speaker": "doctor", "text": "Ok, thank you very much. Do you take recreational drugs?"}
+{"speaker": "patient", "text": "No."}
+{"speaker": "doctor", "text": "Ok, thank you. So, you are not allergic to any drug or medication. Right?"}
+{"speaker": "patient", "text": "No, I'm not allergic to any."}
+{"speaker": "doctor", "text": "Ok, thank you very much. May I know your source of water, your drinking water and your cooking water?"}
+{"speaker": "patient", "text": "Tap water."}
+{"speaker": "doctor", "text": "Ok, tap water. Ok, thank you very much"}

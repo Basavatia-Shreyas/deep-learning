@@ -1,0 +1,61 @@
+{
+ "patient_id": "pt_4f8ce7c7",
+ "visit_date": "2024-06-01",
+ "medications": [
+  {
+   "name": "FERROUS SULFATE",
+   "status": "stopped",
+   "authored_on": "2021-04-15",
+   "stopped_on": "2023-11-05"
+  },
+  {
+   "name": "hydrcortisone",
+   "status": "stopped",
+   "stopped_on": "2024-03-16"
+  }
+ ],
+ "conditions": [
+  {
+   "name": "appendicitis",
+   "status": "resolved",
+   "date": "2021-04-04"
+  },
+  {
+   "name": "appendicitis",
+   "status": "resolved",
+   "date": "2021-04-04"
+  },
+  {
+   "name": "eczema",
+   "status": "resolved",
+   "date": "2016-07-26"
+  },
+  {
+   "name": "HTN",
+   "status": "active",
+   "date": "2023-09-01"
+  },
+  {
+   "name": "IRON DEFICIENCY ANEMIA",
+   "status": "resolved",
+   "date": "2018-07-15"
+  },
+  {
+   "name": "iron deficiency anemia",
+   "status": "resolved",
+   "date": "2018-07-15"
+  }
+ ],
+ "procedures": [],
+ "tests": [
+  {
+   "name": "FERRITIN",
+   "date": "2022-03-18"
+  },
+  {
+   "name": "abdominal ultrasound",
+   "date": "2023-07-20"
+  }
+ ],
+ "allergies": []
+}

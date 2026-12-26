@@ -1,0 +1,59 @@
+{
+ "patient_id": "pt_c22de744",
+ "visit_date": "2024-06-01",
+ "medications": [
+  {
+   "name": "thyroxine",
+   "status": "active",
+   "authored_on": "2022-11-22"
+  },
+  {
+   "name": "sumatriptan",
+   "status": "active",
+   "authored_on": "2023-10-01"
+  }
+ ],
+ "conditions": [
+  {
+   "name": "hyperthyroidism",
+   "status": "active",
+   "date": "2017-11-11"
+  },
+  {
+   "name": "impacted wisdom teeth",
+   "status": "resolved",
+   "date": "2019-09-01"
+  },
+  {
+   "name": "wrist fracture",
+   "status": "resolved",
+   "date": "2015-09-10"
+  },
+  {
+   "name": "migraine",
+   "status": "active",
+   "date": "2019-07-02"
+  }
+ ],
+ "procedures": [
+  {
+   "name": "wisdom tooth extraction",
+   "date": "2018-05-28"
+  },
+  {
+   "name": "closed reduction",
+   "date": "2022-04-06"
+  }
+ ],
+ "tests": [
+  {
+   "name": "dental x ray",
+   "date": "2023-03-16"
+  },
+  {
+   "name": "wrist x ray",
+   "date": "2022-04-21"
+  }
+ ],
+ "allergies": []
+}

@@ -1,0 +1,92 @@
+{
+ "patient_id": "pt_22f3adba",
+ "visit_date": "2024-06-01",
+ "medications": [
+  {
+   "name": "cholecalciferol",
+   "status": "active",
+   "authored_on": "2023-08-27",
+   "dose_text": "1 po qhs"
+  },
+  {
+   "name": "aller tec",
+   "status": "active"
+  },
+  {
+   "name": "sumatriptan",
+   "status": "active",
+   "authored_on": "2024-03-03",
+   "dose_text": "bid prn"
+  },
+  {
+   "name": "SUMATRIPTAN",
+   "status": "active",
+   "authored_on": "2024-03-03",
+   "dose_text": "bid prn"
+  }
+ ],
+ "conditions": [
+  {
+   "name": "appendicitis",
+   "status": "resolved",
+   "date": "2017-09-05"
+  },
+  {
+   "name": "recurrent tonsillitis",
+   "status": "resolved",
+   "date": "2019-05-04"
+  },
+  {
+   "name": "recurrent tonsillitis",
+   "status": "resolved",
+   "date": "2019-05-04"
+  },
+  {
+   "name": "seasonal allergic rhinitis",
+   "status": "active"
+  },
+  {
+   "name": "miraine",
+   "status": "active",
+   "date": "2018-03-03"
+  },
+  {
+   "name": "vitamin d deficiency",
+   "status": "active",
+   "date": "2018-04-23"
+  }
+ ],
+ "procedures": [
+  {
+   "name": "APPENDECTOMY",
+   "date": "2017-09-03"
+  },
+  {
+   "name": "TONSILLECTOMY",
+   "date": "2018-11-12"
+  }
+ ],
+ "tests": [
+  {
+   "name": "abdominal ultrasound",
+   "date": "2023-12-25"
+  },
+  {
+   "name": "vitamin d level"
+  },
+  {
+   "name": "THROAT CULTURE",
+   "date": "2022-06-29"
+  },
+  {
+   "name": "allergy skin test",
+   "date": "2022-01-03"
+  }
+ ],
+ "allergies": [
+  {
+   "name": "CEPHALEXIN",
+   "date": "2014-09-11"
+  }
+ ]
+}

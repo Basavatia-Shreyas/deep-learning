@@ -1,0 +1,92 @@
+{
+ "patient_id": "pt_0057cc08",
+ "visit_date": "2024-06-01",
+ "medications": [
+  {
+   "name": "epsolay",
+   "status": "active",
+   "authored_on": "2020-09-28",
+   "dose_text": "bid prn"
+  },
+  {
+   "name": "sumatriptan",
+   "status": "active"
+  }
+ ],
+ "conditions": [
+  {
+   "name": "migraine",
+   "status": "active",
+   "date": "2019-09-27"
+  },
+  {
+   "name": "DEPRESSIONS",
+   "status": "active",
+   "date": "2021-04-05"
+  },
+  {
+   "name": "acne vulgaris",
+   "status": "active",
+   "date": "2020-01-02"
+  },
+  {
+   "name": "acne vulgaris",
+   "status": "active",
+   "date": "2020-01-02"
+  },
+  {
+   "name": "RECURRENT TONSILLITIS",
+   "status": "resolved",
+   "date": "2021-03-26"
+  },
+  {
+   "name": "wrist fracture",
+   "status": "resolved"
+  },
+  {
+   "name": "appendicitis",
+   "status": "resolved",
+   "date": "2018-09-14"
+  },
+  {
+   "name": "wrist frature",
+   "status": "resolved"
+  }
+ ],
+ "procedures": [
+  {
+   "name": "CLOSED REDUCTION"
+  },
+  {
+   "name": "TONSILLECTOMY",
+   "date": "2017-11-05"
+  },
+  {
+   "name": "APPENDECTOMY",
+   "date": "2018-08-01"
+  }
+ ],
+ "tests": [
+  {
+   "name": "wrist x ray",
+   "date": "2024-01-12"
+  },
+  {
+   "name": "throat culture",
+   "date": "2023-06-02"
+  },
+  {
+   "name": "ABDOMINAL ULTRASOUND"
+  },
+  {
+   "name": "WRIST X RAY",
+   "date": "2024-01-12"
+  }
+ ],
+ "allergies": [
+  {
+   "name": "PENICILLIN",
+   "date": "2014-08-29"
+  }
+ ]
+}

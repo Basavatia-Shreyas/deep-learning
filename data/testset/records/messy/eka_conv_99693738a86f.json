@@ -1,0 +1,46 @@
+{
+ "patient_id": "pt_a447b72a",
+ "visit_date": "2024-06-01",
+ "medications": [
+  {
+   "name": "BENZOYL PEROXIDE",
+   "status": "active",
+   "authored_on": "2020-06-22",
+   "dose_text": "take as directed"
+  }
+ ],
+ "conditions": [
+  {
+   "name": "IMPACTED WISDOM TEETH",
+   "status": "resolved"
+  },
+  {
+   "name": "acne vulgaris",
+   "status": "active"
+  },
+  {
+   "name": "RECURRENT TONSILLITIS",
+   "status": "resolved"
+  }
+ ],
+ "procedures": [
+  {
+   "name": "WISDOM TOOTH EXTRACTION"
+  },
+  {
+   "name": "TONSILLECTOMY",
+   "date": "2020-06-02"
+  }
+ ],
+ "tests": [
+  {
+   "name": "dentl x ray",
+   "date": "2022-11-29"
+  },
+  {
+   "name": "throat culture",
+   "date": "2023-10-03"
+  }
+ ],
+ "allergies": []
+}

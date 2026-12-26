@@ -1,0 +1,80 @@
+{
+ "patient_id": "pt_f221e376",
+ "visit_date": "2024-06-01",
+ "medications": [
+  {
+   "name": "cortenema",
+   "status": "stopped",
+   "authored_on": "2019-12-28",
+   "stopped_on": "2023-02-19"
+  },
+  {
+   "name": "ferrous sulfate",
+   "status": "stopped",
+   "authored_on": "2018-05-20",
+   "stopped_on": "2024-02-27"
+  },
+  {
+   "name": "cholecaliferol",
+   "status": "stopped",
+   "authored_on": "2019-04-01",
+   "stopped_on": "2022-11-18"
+  },
+  {
+   "name": "moxatag",
+   "status": "active",
+   "authored_on": "2022-10-01",
+   "dose_text": "1 po qhs"
+  }
+ ],
+ "conditions": [
+  {
+   "name": "IRON DEFICIENCY ANEMIA",
+   "status": "resolved"
+  },
+  {
+   "name": "eczema",
+   "status": "resolved",
+   "date": "2020-12-13"
+  },
+  {
+   "name": "iron deficiency anemia",
+   "status": "resolved"
+  },
+  {
+   "name": "ECZEMA",
+   "status": "resolved",
+   "date": "2020-12-13"
+  },
+  {
+   "name": "appendicitis",
+   "status": "resolved",
+   "date": "2016-10-04"
+  },
+  {
+   "name": "vitamin d deficiency",
+   "status": "resolved",
+   "date": "2018-03-20"
+  }
+ ],
+ "procedures": [
+  {
+   "name": "appendectomy"
+  }
+ ],
+ "tests": [
+  {
+   "name": "abdominal ultrasound",
+   "date": "2022-03-30"
+  },
+  {
+   "name": "vitami d level",
+   "date": "2023-09-16"
+  },
+  {
+   "name": "ferritin",
+   "date": "2023-01-09"
+  }
+ ],
+ "allergies": []
+}

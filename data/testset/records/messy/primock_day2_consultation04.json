@@ -1,0 +1,73 @@
+{
+ "patient_id": "pt_78df2b95",
+ "visit_date": "2024-06-01",
+ "medications": [
+  {
+   "name": "inova",
+   "status": "stopped",
+   "authored_on": "2021-03-21",
+   "stopped_on": "2023-01-13"
+  },
+  {
+   "name": "cholecalciferol",
+   "status": "stopped",
+   "stopped_on": "2022-06-28",
+   "dose_text": "1 po qhs"
+  },
+  {
+   "name": "metotrexate",
+   "status": "active",
+   "authored_on": "2023-09-04"
+  },
+  {
+   "name": "hydrocortisone",
+   "status": "stopped",
+   "authored_on": "2019-09-16",
+   "stopped_on": "2022-12-23"
+  },
+  {
+   "name": "ferrous sulfate",
+   "status": "stopped",
+   "authored_on": "2018-12-31",
+   "stopped_on": "2023-10-03"
+  }
+ ],
+ "conditions": [
+  {
+   "name": "iron deficiency anemia",
+   "status": "active",
+   "date": "2016-12-31"
+  },
+  {
+   "name": "eczema",
+   "status": "active"
+  },
+  {
+   "name": "ACNE VULGARIS",
+   "status": "active",
+   "date": "2017-03-05"
+  },
+  {
+   "name": "vitamin d deficiency",
+   "status": "active",
+   "date": "2015-08-16"
+  },
+  {
+   "name": "VITAMIN D DEFICIENCY",
+   "status": "active",
+   "date": "2015-08-16"
+  }
+ ],
+ "procedures": [],
+ "tests": [
+  {
+   "name": "VITAMIN D LEVEL",
+   "date": "2024-02-13"
+  },
+  {
+   "name": "FERRITIN",
+   "date": "2022-02-22"
+  }
+ ],
+ "allergies": []
+}

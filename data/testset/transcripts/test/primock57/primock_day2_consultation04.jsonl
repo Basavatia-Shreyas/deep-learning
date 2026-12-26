@@ -1,0 +1,153 @@
+{"speaker": "doctor", "text": "Hi there. Good morning."}
+{"speaker": "patient", "text": "Hello."}
+{"speaker": "doctor", "text": "Um, I'm Doctor Deen Mirza from GP at Hand. Nice to see you."}
+{"speaker": "patient", "text": "Lovely to meet you."}
+{"speaker": "doctor", "text": "OK. So, before we start your appointment. Can I please confirm your full name and date of birth?"}
+{"speaker": "patient", "text": "Uh my name is, Tracy Chapman, and, um, my date of birth is."}
+{"speaker": "patient", "text": "God., I'm forty five."}
+{"speaker": "doctor", "text": "Just tell me how old you are."}
+{"speaker": "doctor", "text": ", OK. Uh, and could you just confirm the first line of your address, and your postcode?"}
+{"speaker": "patient", "text": "Uh, fifteen Babylon Street. Um, W six five."}
+{"speaker": "doctor", "text": ""}
+{"speaker": "doctor", "text": "That's great, OK, thank you. Um, are you in a private place where you're OK to speak at the moment?"}
+{"speaker": "patient", "text": "Yes."}
+{"speaker": "doctor", "text": "OK, fantastic. All right, so tell me what's been going on. You said you're, a bit short of breath. Is that right?"}
+{"speaker": "patient", "text": "Yeah, yeah, feeling very sort of breathless recently."}
+{"speaker": "patient", "text": "Um, like, I don't know, whenever I like breathe deeply, I, it sort of catches in, in the, right-hand side of my back."}
+{"speaker": "doctor", "text": "Right, OK, OK. And how long has this been going on for now?"}
+{"speaker": "patient", "text": "Just, just today really."}
+{"speaker": "doctor", "text": "Right, OK. Any other symptoms at the same time, uh, that you've had this pain?"}
+{"speaker": "patient", "text": "Um, well I've had a, I've got a bit of slight fever, um, and, and, uh, well like, I coughed up a bit of blood on, on two occasions."}
+{"speaker": "doctor", "text": ""}
+{"speaker": "doctor", "text": ""}
+{"speaker": "doctor", "text": "Right, OK."}
+{"speaker": "patient", "text": "what that means."}
+{"speaker": "doctor", "text": "OK, all right., well it might, it might all be connected then. Um, and um, yesterday, before this, all of this, were you completely fine?"}
+{"speaker": "patient", "text": "Um, yeah, yeah, kind of, I, I, I can sort of feel my heart beating, but, other than that, no, sort of fine."}
+{"speaker": "doctor", "text": ""}
+{"speaker": "doctor", "text": "OK. So you can feel your heart kind of, um, beating a little bit, bit faster, do you think than normal? Is that?"}
+{"speaker": "patient", "text": ""}
+{"speaker": "patient", "text": ", I don't know I can just sort of feel it, more, you know. Um, but I've, I've also, I've been feeling a bit, like a bit tired at work."}
+{"speaker": "doctor", "text": "OK. Sure."}
+{"speaker": "patient", "text": "Haven't really been, like exercising has been a bit difficult, because I've been feeling tired."}
+{"speaker": "patient", "text": "Um, and,, yeah performing,, performing daily activities has, has been a bit harder than usual."}
+{"speaker": "doctor", "text": ""}
+{"speaker": "doctor", "text": ". OK, all right., and um, how long has that been for? The tiredness and, you know,, not wanting to exercise and."}
+{"speaker": "patient", "text": "Um,, only after, only for a couple of weeks or so."}
+{"speaker": "doctor", "text": "Couple of weeks, OK. And then, and the last day or so that's when you get the cough and the pain in the side? And you've cough blood, OK, all right. Um, you said you felt a bit warm., have you measured your temperature at all?"}
+{"speaker": "patient", "text": "Yep."}
+{"speaker": "patient", "text": "Um, with the back of my, my hand, yes."}
+{"speaker": "doctor", "text": "just with that, OK, fair enough, all right. Um, OK. And now, can I just ask? Um, do you smoke at all?"}
+{"speaker": "patient", "text": "Uh, no."}
+{"speaker": "doctor", "text": "OK. What do you work as?"}
+{"speaker": "patient", "text": "Um, I work in an office, just a, desk job."}
+{"speaker": "doctor", "text": "OK, all right. And, um, do you live alone?"}
+{"speaker": "patient", "text": "Uh, yes."}
+{"speaker": "doctor", "text": "Yeah. In a flat or a house?"}
+{"speaker": "patient", "text": "Flat."}
+{"speaker": "doctor", "text": "OK. Do you have any pets?"}
+{"speaker": "patient", "text": "Cat."}
+{"speaker": "doctor", "text": "A cat, OK. Um, uh, uh, are you on, any medication at all? Regular medication?"}
+{"speaker": "patient", "text": ""}
+{"speaker": "patient", "text": "Uh, yeah, um,, Methotrexate, Methotrexate, that's."}
+{"speaker": "doctor", "text": "Methotrexate. OK., what are you on that for?"}
+{"speaker": "patient", "text": "Um, I've, I've got SLE."}
+{"speaker": "doctor", "text": "SLE, OK. Do you have any other, diagnoses? Any other illnesses at all?"}
+{"speaker": "patient", "text": "No."}
+{"speaker": "doctor", "text": "Right, OK. Um, and do you have any allergies to any medication?"}
+{"speaker": "patient", "text": "No."}
+{"speaker": "doctor", "text": "Any other allergies at all?"}
+{"speaker": "patient", "text": "No."}
+{"speaker": "doctor", "text": "OK. So, um, you're on, you're taking Methotrexate at the moment. When was the last time you had Methotrexate?"}
+{"speaker": "patient", "text": "Uh, this morning."}
+{"speaker": "doctor", "text": "Ohh, you had it this morning. OK, ohh right, all right."}
+{"speaker": "patient", "text": ""}
+{"speaker": "patient", "text": ""}
+{"speaker": "doctor", "text": "OK. Um, um, couple of things I'd like to do in order to try and um, get an idea of how, unwell you are."}
+{"speaker": "doctor", "text": "OK. Um, the first thing I'd like to do, is to try and measure your pulse."}
+{"speaker": "doctor", "text": "So, what, the way we're gonna do this, is that, if you're, if I can get you to try and locate the pulse in your wrist."}
+{"speaker": "doctor", "text": ". Not everyone can do this, so don't worry if you can't."}
+{"speaker": "doctor", "text": "But if you, if you can tell me whether you can feel the regular pulse. It's just under the thumb. If you put two fingers up and down like that, you might be able to feel the pulse."}
+{"speaker": "patient", "text": "I've got it."}
+{"speaker": "doctor", "text": "You got it, OK. Are you sure?"}
+{"speaker": "patient", "text": "Yep."}
+{"speaker": "doctor", "text": "All right. So what I'm going to do, is I'm going to tell you when to start counting, and when to stop counting OK. So I'll just get my stopwatch up."}
+{"speaker": "doctor", "text": "OK. So if you can, um, you've still got the pulse?"}
+{"speaker": "patient", "text": "Yep."}
+{"speaker": "doctor", "text": "OK. So if you can start counting, now please."}
+{"speaker": "patient", "text": "One, two, three."}
+{"speaker": "patient", "text": "Five, six,, eight,, ten,."}
+{"speaker": "patient", "text": ""}
+{"speaker": "doctor", "text": "If you can stop now,. That, I think that was about eleven or twelve. Um, so that would make your heart rate about, sixty six to seventy four, that's, that's OK, good."}
+{"speaker": "doctor", "text": "Fantastic. And the next thing I'd like you to try and do, OK. Um, it depends on the lighting, so it may not be possible."}
+{"speaker": "doctor", "text": "But the next thing I'd like you to try and do is just, to get you to squeeze the tip of your finger."}
+{"speaker": "doctor", "text": "And then let me see how quickly the redness come back. OK, so if you can see what I'm doing now. My finger's come, right behind the screen, I'm squeezing it, OK., just watch me first, it's all right, just watch me first. Yeah, I'm, I'm squeezing it."}
+{"speaker": "doctor", "text": "And then you can see, that, it goes, pale and then it goes back to the normal red colour, OK."}
+{"speaker": "doctor", "text": "So if I can get you just to put your finger up to the, your camera. And then with the other hand, just try and squeeze it, and see."}
+{"speaker": "patient", "text": ""}
+{"speaker": "patient", "text": "You look like you've got very good circulation."}
+{"speaker": "patient", "text": ""}
+{"speaker": "doctor", "text": "OK, perfect, that's great. Thank you so much."}
+{"speaker": "doctor", "text": "The last thing I'd like to do, is I'd like, to, try and have a look down your throat."}
+{"speaker": "doctor", "text": "OK. Are, are you doing this consultation via, um, a phone or a, laptop?"}
+{"speaker": "patient", "text": "Phone."}
+{"speaker": "doctor", "text": "A phone?"}
+{"speaker": "patient", "text": "rested it on my laptop, so I think we're good to go."}
+{"speaker": "doctor", "text": ", sorry, say that again."}
+{"speaker": "patient", "text": "Got it rested the laptop but I can."}
+{"speaker": "doctor", "text": ""}
+{"speaker": "doctor", "text": "OK,, OK. So if you, if you, um, position your device up above your head, put your head back, mouth open wide, and let me see if I can have a. That's, fantastic. And say ah."}
+{"speaker": "patient", "text": "Ah."}
+{"speaker": "doctor", "text": ""}
+{"speaker": "doctor", "text": "Perfect. Thank you for that. Excellent."}
+{"speaker": "patient", "text": "Lovely."}
+{"speaker": "doctor", "text": "OK. Last thing, is if I can get you to feel inside your neck. Just on the sides here, OK, um, by your Adam's apple. Tell me whether you can feel any enlarged glands or not."}
+{"speaker": "patient", "text": "No, they feel pretty normal to me."}
+{"speaker": "doctor", "text": ". OK."}
+{"speaker": "patient", "text": "I think."}
+{"speaker": "doctor", "text": "All right. Um."}
+{"speaker": "doctor", "text": "Now, um, uh,. Sorry, I've forgotten your name."}
+{"speaker": "patient", "text": "Um, Doris."}
+{"speaker": "doctor", "text": ""}
+{"speaker": "doctor", "text": "Doris, OK Doris. Um, so, so Doris, um, what, what I think we need to do, is um. This sounds like you might have a chest infection."}
+{"speaker": "doctor", "text": "OK. If you're coughing up blood, and you're feeling your heart racing. Um."}
+{"speaker": "doctor", "text": "Uh, I think, you need to be examined today, someone needs to listen to your chest."}
+{"speaker": "doctor", "text": "And, um, maybe check your blood pressure as well, check that, you're stable. I have to say examining you now, from what limited, examination I could do online."}
+{"speaker": "patient", "text": ""}
+{"speaker": "doctor", "text": "You're, everything does seem to be OK, in terms of, you, you don't seem acutely unstable."}
+{"speaker": "doctor", "text": "However, if you've got, this kind of pain, um, when taking a deep breath in and you're coughing up blood. We do, do, we do need to assess you to figure out whether you have a Pneumonia or chest infection."}
+{"speaker": "doctor", "text": "And um, that would involve someone listening to your chest with a stethoscope, and you may need um, an antibiotic. Uh, there's one thing I need to ask you. Have you been, on any long-haul flight recently?"}
+{"speaker": "patient", "text": ""}
+{"speaker": "patient", "text": "No, no."}
+{"speaker": "doctor", "text": "No, OK. Have you ever had any clots in your legs, or clots in your lung? Blood clots?"}
+{"speaker": "patient", "text": "Not that I know of, no."}
+{"speaker": "doctor", "text": "No, OK. Anyone in the family have that?"}
+{"speaker": "patient", "text": "No."}
+{"speaker": "doctor", "text": "No, OK. All right. Um, what I think we'll do is um, we'll arrange for you to get reviewed in a clinic today."}
+{"speaker": "doctor", "text": "OK. Um, I would like someone to listen to your chest, and check your blood pressure."}
+{"speaker": "doctor", "text": "And to, to recheck your pulse as well. Just make sure, and check your temperature, make sure all those parameters are OK."}
+{"speaker": "doctor", "text": "You may well need an antibiotic, OK. Um, do you have any allergies to any antibiotics?"}
+{"speaker": "patient", "text": "No."}
+{"speaker": "doctor", "text": "No, OK. Um, I, I'm not, I'm gonna, not, I'm not going to prescribe anything for you now, because I think you need to have that, basic assessment first."}
+{"speaker": "doctor", "text": "Um, before we proceed to the next step. But the, that's what I would predict the next step might be. Um, I'm going to leave the number in the notes for this appointment, for you to ring our support team."}
+{"speaker": "doctor", "text": "And then, they will, book you in for a face-to-face appointment with one of our GPs today."}
+{"speaker": "doctor", "text": "And then, they'll do that assessment, and then we'll take it from there, OK."}
+{"speaker": "patient", "text": "OK."}
+{"speaker": "patient", "text": "But we don't think I'm dying of lung cancer."}
+{"speaker": "doctor", "text": "Um, uh, given the, the way in which you uh, have presented now. Just one day, with a fever and, this slight pain,, concurrent with the, the blood in the, the, the flem."}
+{"speaker": "doctor", "text": "That's not usually how lung cancer is presented. It's more insidious, over a longer period of time, with other symptoms."}
+{"speaker": "doctor", "text": "Um, however, we might need to get some investigations to exclude that. It depends on the examination finding, when we see you."}
+{"speaker": "patient", "text": "OK."}
+{"speaker": "doctor", "text": "All right., are you worried about lung cancer?"}
+{"speaker": "patient", "text": "Well you know, you start coughing up blood and you think you're, gonna, die of lung cancer, so."}
+{"speaker": "doctor", "text": ". Sure, of course yeah. So, just remind me how old you are again. I'm sorry."}
+{"speaker": "patient", "text": "Forty five."}
+{"speaker": "doctor", "text": "Forty five, OK. It's something we do need to be cognisant of, OK. Um, and, we may end up having to do a follow-up chest X-ray, if things don't settle down. But at the moment, it, it seems more like a chest infection, rather than a lung cancer."}
+{"speaker": "patient", "text": "That's good to know."}
+{"speaker": "doctor", "text": "Yeah, that, that is good to know, yeah, so that's, 'cause that's easier to treat. But we still need to make sure that things are OK because, chest infections can become nasty as well."}
+{"speaker": "doctor", "text": "It can lead to infection inside the body,, we want to avoid that as well. So, let's get you checked out today, and hopefully we can put your mind to rest, and get you on the right course of treatment."}
+{"speaker": "patient", "text": "Yep."}
+{"speaker": "patient", "text": "Perfect. Thank you very much."}
+{"speaker": "doctor", "text": "All right, you're welcome. All right, take care then. All the best."}
+{"speaker": "patient", "text": ""}
+{"speaker": "doctor", "text": "Bye."}

@@ -1,0 +1,62 @@
+{
+ "patient_id": "pt_e6bbbe36",
+ "visit_date": "2024-06-01",
+ "medications": [
+  {
+   "name": "cholecalciferol",
+   "status": "stopped",
+   "stopped_on": "2022-07-23"
+  },
+  {
+   "name": "cholecalciferol",
+   "status": "stopped",
+   "stopped_on": "2022-07-23"
+  }
+ ],
+ "conditions": [
+  {
+   "name": "impacted wisdom teeth",
+   "status": "resolved",
+   "date": "2014-12-05"
+  },
+  {
+   "name": "vitamin d deficiency",
+   "status": "active",
+   "date": "2018-04-03"
+  },
+  {
+   "name": "RECURRENT TONSILLITIS",
+   "status": "resolved",
+   "date": "2021-10-31"
+  },
+  {
+   "name": "POLYPS",
+   "status": "active",
+   "date": "2021-01-14"
+  }
+ ],
+ "procedures": [
+  {
+   "name": "tonsllectomy",
+   "date": "2017-09-04"
+  },
+  {
+   "name": "wisdom tooth extraction"
+  }
+ ],
+ "tests": [
+  {
+   "name": "throa culture",
+   "date": "2023-09-24"
+  },
+  {
+   "name": "VITAMIN D LEVEL",
+   "date": "2023-12-25"
+  },
+  {
+   "name": "DENTAL X RAY",
+   "date": "2022-08-14"
+  }
+ ],
+ "allergies": []
+}

@@ -1,0 +1,59 @@
+{
+ "patient_id": "pt_261e68ff",
+ "visit_date": "2024-06-01",
+ "medications": [
+  {
+   "name": "ferrous sulfate",
+   "status": "stopped",
+   "authored_on": "2019-10-18",
+   "stopped_on": "2023-04-01"
+  }
+ ],
+ "conditions": [
+  {
+   "name": "diabetes",
+   "status": "active",
+   "date": "2020-07-02"
+  },
+  {
+   "name": "recurrent tonsillitis",
+   "status": "resolved",
+   "date": "2016-02-27"
+  },
+  {
+   "name": "iron deficiency anemia",
+   "status": "active",
+   "date": "2019-08-13"
+  },
+  {
+   "name": "impacted wisdom teeth",
+   "status": "resolved",
+   "date": "2016-06-10"
+  },
+  {
+   "name": "wrist fracture",
+   "status": "resolved",
+   "date": "2017-01-01"
+  }
+ ],
+ "procedures": [],
+ "tests": [
+  {
+   "name": "throat culture",
+   "date": "2022-03-27"
+  },
+  {
+   "name": "ferritin",
+   "date": "2022-09-24"
+  },
+  {
+   "name": "dental x ray",
+   "date": "2022-10-01"
+  },
+  {
+   "name": "wrist x ray",
+   "date": "2022-05-22"
+  }
+ ],
+ "allergies": []
+}

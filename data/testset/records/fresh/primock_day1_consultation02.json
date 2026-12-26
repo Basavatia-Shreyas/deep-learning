@@ -1,0 +1,76 @@
+{
+ "patient_id": "pt_b8743a52",
+ "visit_date": "2024-06-01",
+ "medications": [
+  {
+   "name": "antihistamines",
+   "status": "active",
+   "authored_on": "2023-04-12"
+  },
+  {
+   "name": "benzoyl peroxide",
+   "status": "stopped",
+   "authored_on": "2020-11-01",
+   "stopped_on": "2023-09-18"
+  },
+  {
+   "name": "sumatriptan",
+   "status": "stopped",
+   "authored_on": "2018-08-17",
+   "stopped_on": "2022-12-02"
+  }
+ ],
+ "conditions": [
+  {
+   "name": "asthma",
+   "status": "active",
+   "date": "2018-05-28"
+  },
+  {
+   "name": "recurrent tonsillitis",
+   "status": "resolved",
+   "date": "2021-04-04"
+  },
+  {
+   "name": "acne vulgaris",
+   "status": "resolved",
+   "date": "2017-08-03"
+  },
+  {
+   "name": "appendicitis",
+   "status": "resolved",
+   "date": "2017-08-02"
+  },
+  {
+   "name": "migraine",
+   "status": "resolved",
+   "date": "2018-10-09"
+  }
+ ],
+ "procedures": [
+  {
+   "name": "tonsillectomy",
+   "date": "2018-11-17"
+  },
+  {
+   "name": "appendectomy",
+   "date": "2018-12-14"
+  }
+ ],
+ "tests": [
+  {
+   "name": "throat culture",
+   "date": "2022-05-10"
+  },
+  {
+   "name": "abdominal ultrasound",
+   "date": "2022-05-13"
+  }
+ ],
+ "allergies": [
+  {
+   "name": "latex",
+   "date": "2013-04-13"
+  }
+ ]
+}

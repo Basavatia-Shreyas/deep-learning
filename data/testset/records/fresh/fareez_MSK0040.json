@@ -1,0 +1,74 @@
+{
+ "patient_id": "pt_88202555",
+ "visit_date": "2024-06-01",
+ "medications": [
+  {
+   "name": "ibuprofen",
+   "status": "active",
+   "authored_on": "2023-10-23"
+  },
+  {
+   "name": "cholecalciferol",
+   "status": "stopped",
+   "authored_on": "2018-07-10",
+   "stopped_on": "2023-04-26"
+  },
+  {
+   "name": "hydrocortisone",
+   "status": "stopped",
+   "authored_on": "2020-01-28",
+   "stopped_on": "2023-07-14"
+  },
+  {
+   "name": "sumatriptan",
+   "status": "stopped",
+   "authored_on": "2017-10-02",
+   "stopped_on": "2023-05-23"
+  },
+  {
+   "name": "benzoyl peroxide",
+   "status": "stopped",
+   "authored_on": "2021-06-20",
+   "stopped_on": "2024-01-21"
+  }
+ ],
+ "conditions": [
+  {
+   "name": "impacted wisdom teeth",
+   "status": "resolved",
+   "date": "2020-02-25"
+  },
+  {
+   "name": "vitamin d deficiency",
+   "status": "resolved",
+   "date": "2021-07-30"
+  },
+  {
+   "name": "eczema",
+   "status": "resolved",
+   "date": "2016-03-18"
+  },
+  {
+   "name": "migraine",
+   "status": "resolved",
+   "date": "2017-10-30"
+  },
+  {
+   "name": "acne vulgaris",
+   "status": "resolved",
+   "date": "2019-10-24"
+  }
+ ],
+ "procedures": [],
+ "tests": [
+  {
+   "name": "dental x ray",
+   "date": "2023-11-26"
+  },
+  {
+   "name": "vitamin d level",
+   "date": "2023-12-12"
+  }
+ ],
+ "allergies": []
+}

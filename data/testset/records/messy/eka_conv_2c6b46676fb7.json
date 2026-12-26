@@ -1,0 +1,68 @@
+{
+ "patient_id": "pt_33af8073",
+ "visit_date": "2024-06-01",
+ "medications": [
+  {
+   "name": "cholecalciferol",
+   "status": "active",
+   "authored_on": "2023-04-27",
+   "dose_text": "1 po qhs"
+  },
+  {
+   "name": "hydrocortsone",
+   "status": "active",
+   "authored_on": "2022-05-12",
+   "dose_text": "1 po qhs"
+  }
+ ],
+ "conditions": [
+  {
+   "name": "eczema",
+   "status": "active",
+   "date": "2022-02-04"
+  },
+  {
+   "name": "vitamin d deficiency",
+   "status": "active",
+   "date": "2015-11-10"
+  },
+  {
+   "name": "vitamin d deficiency",
+   "status": "active",
+   "date": "2015-11-10"
+  },
+  {
+   "name": "ECZEMA",
+   "status": "active",
+   "date": "2022-02-04"
+  },
+  {
+   "name": "recurrent tonsillitis",
+   "status": "resolved",
+   "date": "2016-11-24"
+  }
+ ],
+ "procedures": [
+  {
+   "name": "tonsillctomy",
+   "date": "2021-12-31"
+  }
+ ],
+ "tests": [
+  {
+   "name": "vitamin d level"
+  },
+  {
+   "name": "THROAT CULTURE"
+  },
+  {
+   "name": "vitamin d level"
+  }
+ ],
+ "allergies": [
+  {
+   "name": "LATEX",
+   "date": "2014-11-15"
+  }
+ ]
+}

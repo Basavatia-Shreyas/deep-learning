@@ -1,0 +1,70 @@
+{
+ "patient_id": "pt_e61bb37f",
+ "visit_date": "2024-06-01",
+ "medications": [
+  {
+   "name": "ephedrine",
+   "status": "stopped",
+   "authored_on": "2022-07-10",
+   "stopped_on": "2023-12-26"
+  },
+  {
+   "name": "cholecalciferol",
+   "status": "stopped",
+   "authored_on": "2020-10-15",
+   "stopped_on": "2023-10-29"
+  }
+ ],
+ "conditions": [
+  {
+   "name": "depression",
+   "status": "active",
+   "date": "2024-03-22"
+  },
+  {
+   "name": "vitamin d deficiency",
+   "status": "active",
+   "date": "2018-07-10"
+  },
+  {
+   "name": "recurrent tonsillitis",
+   "status": "resolved",
+   "date": "2021-09-16"
+  },
+  {
+   "name": "wrist fracture",
+   "status": "resolved",
+   "date": "2016-09-15"
+  }
+ ],
+ "procedures": [
+  {
+   "name": "tonsillectomy",
+   "date": "2021-09-05"
+  },
+  {
+   "name": "closed reduction",
+   "date": "2020-01-16"
+  }
+ ],
+ "tests": [
+  {
+   "name": "vitamin d level",
+   "date": "2022-06-20"
+  },
+  {
+   "name": "throat culture",
+   "date": "2023-11-18"
+  },
+  {
+   "name": "wrist x ray",
+   "date": "2023-09-05"
+  }
+ ],
+ "allergies": [
+  {
+   "name": "ibuprofen",
+   "date": "2017-10-01"
+  }
+ ]
+}

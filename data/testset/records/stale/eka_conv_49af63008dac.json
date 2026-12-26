@@ -1,0 +1,39 @@
+{
+ "patient_id": "pt_90b31eaa",
+ "visit_date": "2024-06-01",
+ "medications": [],
+ "conditions": [
+  {
+   "name": "vitamin d deficiency",
+   "status": "active",
+   "date": "2017-01-26"
+  },
+  {
+   "name": "appendicitis",
+   "status": "resolved",
+   "date": "2019-08-31"
+  }
+ ],
+ "procedures": [
+  {
+   "name": "appendectomy",
+   "date": "2018-03-28"
+  }
+ ],
+ "tests": [
+  {
+   "name": "vitamin d level",
+   "date": "2023-02-19"
+  },
+  {
+   "name": "abdominal ultrasound",
+   "date": "2022-01-20"
+  }
+ ],
+ "allergies": [
+  {
+   "name": "cephalexin",
+   "date": "2018-08-17"
+  }
+ ]
+}

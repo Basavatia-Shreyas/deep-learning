@@ -1,0 +1,77 @@
+{
+ "patient_id": "pt_5071e081",
+ "visit_date": "2024-06-01",
+ "medications": [
+  {
+   "name": "ativan",
+   "status": "active",
+   "authored_on": "2023-10-25"
+  },
+  {
+   "name": "persa gel",
+   "status": "active",
+   "authored_on": "2020-06-23",
+   "dose_text": "take as directed"
+  },
+  {
+   "name": "ambien",
+   "status": "stopped",
+   "stopped_on": "2023-05-07"
+  }
+ ],
+ "conditions": [
+  {
+   "name": "WRIST FRACTURE",
+   "status": "resolved"
+  },
+  {
+   "name": "wrist fracture",
+   "status": "resolved"
+  },
+  {
+   "name": "acne vulgaris",
+   "status": "active",
+   "date": "2021-04-07"
+  },
+  {
+   "name": "IMPACTED WISDOM TEETH",
+   "status": "resolved",
+   "date": "2019-02-25"
+  },
+  {
+   "name": "acne vlgaris",
+   "status": "active",
+   "date": "2021-04-07"
+  }
+ ],
+ "procedures": [
+  {
+   "name": "WISDOM TOOTH EXTRACTION"
+  },
+  {
+   "name": "wisdom tooth extraction"
+  },
+  {
+   "name": "closed reduction",
+   "date": "2020-04-30"
+  }
+ ],
+ "tests": [
+  {
+   "name": "dental x ray"
+  },
+  {
+   "name": "dental x ray"
+  },
+  {
+   "name": "wrist xray",
+   "date": "2023-08-30"
+  }
+ ],
+ "allergies": [
+  {
+   "name": "sulfamethoxazole",
+   "date": "2011-11-13"
+  }
+ ]
+}

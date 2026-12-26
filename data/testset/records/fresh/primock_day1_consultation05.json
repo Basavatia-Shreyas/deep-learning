@@ -1,0 +1,83 @@
+{
+ "patient_id": "pt_2610aff1",
+ "visit_date": "2024-06-01",
+ "medications": [
+  {
+   "name": "implanon",
+   "status": "active",
+   "authored_on": "2022-08-03"
+  },
+  {
+   "name": "hydrocortisone",
+   "status": "stopped",
+   "authored_on": "2020-08-13",
+   "stopped_on": "2022-04-18"
+  },
+  {
+   "name": "cetirizine",
+   "status": "stopped",
+   "authored_on": "2021-08-10",
+   "stopped_on": "2023-10-26"
+  }
+ ],
+ "conditions": [
+  {
+   "name": "impacted wisdom teeth",
+   "status": "resolved",
+   "date": "2017-02-05"
+  },
+  {
+   "name": "wrist fracture",
+   "status": "resolved",
+   "date": "2021-10-19"
+  },
+  {
+   "name": "recurrent tonsillitis",
+   "status": "resolved",
+   "date": "2017-10-20"
+  },
+  {
+   "name": "eczema",
+   "status": "active",
+   "date": "2019-11-26"
+  },
+  {
+   "name": "seasonal allergic rhinitis",
+   "status": "active",
+   "date": "2016-03-14"
+  }
+ ],
+ "procedures": [
+  {
+   "name": "wisdom tooth extraction",
+   "date": "2021-12-19"
+  },
+  {
+   "name": "closed reduction",
+   "date": "2017-06-17"
+  },
+  {
+   "name": "tonsillectomy",
+   "date": "2019-06-12"
+  }
+ ],
+ "tests": [
+  {
+   "name": "dental x ray",
+   "date": "2024-02-10"
+  },
+  {
+   "name": "wrist x ray",
+   "date": "2024-02-28"
+  },
+  {
+   "name": "throat culture",
+   "date": "2022-03-06"
+  },
+  {
+   "name": "allergy skin test",
+   "date": "2024-04-11"
+  }
+ ],
+ "allergies": []
+}

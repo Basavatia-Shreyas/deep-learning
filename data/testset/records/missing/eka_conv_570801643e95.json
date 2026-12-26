@@ -1,0 +1,82 @@
+{
+ "patient_id": "pt_e1a69d89",
+ "visit_date": "2024-06-01",
+ "medications": [
+  {
+   "name": "cetirizine",
+   "status": "active",
+   "authored_on": "2023-06-23"
+  },
+  {
+   "name": "benzoyl peroxide",
+   "status": "active",
+   "authored_on": "2024-03-26"
+  },
+  {
+   "name": "ferrous sulfate",
+   "status": "active",
+   "authored_on": "2023-07-20"
+  }
+ ],
+ "conditions": [
+  {
+   "name": "seasonal allergic rhinitis",
+   "status": "active",
+   "date": "2015-08-22"
+  },
+  {
+   "name": "acne vulgaris",
+   "status": "active",
+   "date": "2019-07-29"
+  },
+  {
+   "name": "impacted wisdom teeth",
+   "status": "resolved",
+   "date": "2016-10-25"
+  },
+  {
+   "name": "wrist fracture",
+   "status": "resolved",
+   "date": "2021-05-26"
+  },
+  {
+   "name": "iron deficiency anemia",
+   "status": "active",
+   "date": "2018-09-01"
+  }
+ ],
+ "procedures": [
+  {
+   "name": "wisdom tooth extraction",
+   "date": "2016-05-07"
+  },
+  {
+   "name": "closed reduction",
+   "date": "2020-04-29"
+  }
+ ],
+ "tests": [
+  {
+   "name": "allergy skin test",
+   "date": "2022-05-03"
+  },
+  {
+   "name": "dental x ray",
+   "date": "2023-03-01"
+  },
+  {
+   "name": "wrist x ray",
+   "date": "2023-10-29"
+  },
+  {
+   "name": "ferritin",
+   "date": "2022-01-09"
+  }
+ ],
+ "allergies": [
+  {
+   "name": "latex",
+   "date": "2012-08-16"
+  }
+ ]
+}

@@ -1,0 +1,79 @@
+{
+ "patient_id": "pt_b8743a52",
+ "visit_date": "2024-06-01",
+ "medications": [
+  {
+   "name": "antiistamines",
+   "status": "active",
+   "authored_on": "2023-04-12",
+   "dose_text": "1 po qhs"
+  },
+  {
+   "name": "benzac",
+   "status": "stopped",
+   "authored_on": "2020-11-01",
+   "stopped_on": "2023-09-18",
+   "dose_text": "take as directed"
+  },
+  {
+   "name": "sumariptan",
+   "status": "stopped",
+   "authored_on": "2018-08-17",
+   "stopped_on": "2022-12-02"
+  },
+  {
+   "name": "antihistamines",
+   "status": "active",
+   "authored_on": "2023-04-12",
+   "dose_text": "1 po qhs"
+  }
+ ],
+ "conditions": [
+  {
+   "name": "RECURRENT TONSILLITIS",
+   "status": "resolved",
+   "date": "2021-04-04"
+  },
+  {
+   "name": "appendicitis",
+   "status": "resolved"
+  },
+  {
+   "name": "migraines NOS",
+   "status": "resolved"
+  },
+  {
+   "name": "asthma, unspecified",
+   "status": "active"
+  },
+  {
+   "name": "ACNE VULGARIS",
+   "status": "resolved",
+   "date": "2017-08-03"
+  }
+ ],
+ "procedures": [
+  {
+   "name": "TONSILLECTOMY",
+   "date": "2018-11-17"
+  },
+  {
+   "name": "appendectomy",
+   "date": "2018-12-14"
+  }
+ ],
+ "tests": [
+  {
+   "name": "ABDOMINAL ULTRASOUND",
+   "date": "2022-05-13"
+  },
+  {
+   "name": "throat culture"
+  }
+ ],
+ "allergies": [
+  {
+   "name": "latex"
+  }
+ ]
+}

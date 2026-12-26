@@ -1,0 +1,133 @@
+{"speaker": "doctor", "text": "Hello?"}
+{"speaker": "patient", "text": "Hello?"}
+{"speaker": "doctor", "text": "Hello. Can you hear me?"}
+{"speaker": "patient", "text": "Yes."}
+{"speaker": "doctor", "text": "Great, excellent. Before I go any further, can I confirm you name and your, um, age please?"}
+{"speaker": "patient", "text": "Uh yes. Um Laura Parkinson. And uh I'm forty five."}
+{"speaker": "doctor", "text": "Forty five. Alright Laura, well how can I help you this afternoon?"}
+{"speaker": "patient", "text": "Uh yeah. So I have uh soreness in my fingers, my finger, like, the skin on my hands is kind of cracked."}
+{"speaker": "doctor", "text": "OK. When, when did this all start?"}
+{"speaker": "patient", "text": "Um, a couple of months ago. I got it three, four months ago."}
+{"speaker": "doctor", "text": "OK so it's been that long, has it? OK. And so you mentioned your, is it the skin on your hand, mainly that's dry?"}
+{"speaker": "patient", "text": "Yeah."}
+{"speaker": "patient", "text": "Yeah, I haven't noticed. I mean, I have dryness, like you know, in other parts, like my legs. But it's not, it's not very, it's not severe. It's just you know, I've always, you know, I don't hydrate very much. So"}
+{"speaker": "doctor", "text": "Right. OK."}
+{"speaker": "patient", "text": ""}
+{"speaker": "patient", "text": "Yeah. Like it's very, it's very bad in my hands."}
+{"speaker": "doctor", "text": "OK. Can I ask why have you come to see me today? Uh is it because it's got worse recently, your symptoms?"}
+{"speaker": "patient", "text": "Yeah I mean, it's gotten to a point where, where it hurts a lot. And I can't really do my job. So, I thought I should probably get it checked out."}
+{"speaker": "doctor", "text": "Yeah, that sounds like a very sensible plan. Um, which part of your hands are affected, mainly?"}
+{"speaker": "patient", "text": "Uh the palm. I don't get, yeah."}
+{"speaker": "doctor", "text": "Um, OK alright. Um, have you any itchiness in your palms?"}
+{"speaker": "patient", "text": "Yeah, it's itchy. Not all the time, but yeah, it does get itchy."}
+{"speaker": "doctor", "text": "OK. Any bleeding at all?"}
+{"speaker": "patient", "text": "Um um I don't, I mean, no I don't think so."}
+{"speaker": "doctor", "text": "you scratch yourself, you scratching yourself often, and bleeding?"}
+{"speaker": "patient", "text": "Um, yeah I guess when I scratched it, yes it has bled sometimes but, yeah. Otherwise, it hasn't bled on its own."}
+{"speaker": "doctor", "text": "OK. Um, fine. Uh"}
+{"speaker": "doctor", "text": "OK. Sorry, I'm writing notes as we go along. Um, and you mentioned that skin is quite cracked as well. Is that right?"}
+{"speaker": "patient", "text": "Yes, that's right."}
+{"speaker": "doctor", "text": "OK, alright. Um"}
+{"speaker": "doctor", "text": ", I know it's a long time ago, but do you remember how it all started? what were you doing at the time when it all started? Is it anything you may have done, to bring your symptoms on?"}
+{"speaker": "patient", "text": "Uh, I mean I am a, I do work as a housekeeper. Um"}
+{"speaker": "doctor", "text": ""}
+{"speaker": "patient", "text": "And to be honest, I'm not always very good about wearing gloves. So that could be related. Um, I switched jobs, uh four months ago. Uh"}
+{"speaker": "doctor", "text": "OK. OK."}
+{"speaker": "doctor", "text": "OK."}
+{"speaker": "patient", "text": "I've been working for, as a housekeeper for, for a while now, but um, that's the only thing I can think of."}
+{"speaker": "doctor", "text": "Yeah, I think that might be quite important actually. I think there's definitely, maybe a correlation between the two."}
+{"speaker": "doctor", "text": "Um, fine. And so you mentioned something about having general dryness. Is that, you mentioned in your legs as well?"}
+{"speaker": "patient", "text": "Yeah. Yeah but isn't, sorry."}
+{"speaker": "doctor", "text": "Is that, is that something you've, you've had for a while now?"}
+{"speaker": "patient", "text": "Yeah. It's not really, it's not really major. Uh yeah it's just like literally grinding my legs."}
+{"speaker": "doctor", "text": "OK."}
+{"speaker": "patient", "text": ""}
+{"speaker": "doctor", "text": "Right, OK."}
+{"speaker": "patient", "text": "trouble."}
+{"speaker": "doctor", "text": "OK. I'm just going to ask you some very brief yes or no questions, if that's OK. With your symptoms, have you, have you had any other symptoms, such as fever, or temperatures?"}
+{"speaker": "patient", "text": "No."}
+{"speaker": "doctor", "text": "Any nausea, or any vomiting?"}
+{"speaker": "patient", "text": "No."}
+{"speaker": "doctor", "text": "Any problem with your bowels?"}
+{"speaker": "patient", "text": "No."}
+{"speaker": "doctor", "text": "Any problem with your urine, or waterworks?"}
+{"speaker": "doctor", "text": ""}
+{"speaker": "patient", "text": "No."}
+{"speaker": "doctor", "text": "Otherwise you feel well, do you? And yourself, your eating, drinking, your appetite is well-maintained?"}
+{"speaker": "patient", "text": "Yeah."}
+{"speaker": "doctor", "text": ""}
+{"speaker": "doctor", "text": "OK, alright. Fine. Um, in terms of your past medical history, do you have any other conditions at all?"}
+{"speaker": "patient", "text": "I have diabetes."}
+{"speaker": "doctor", "text": "Do you know if that's type one or type two?"}
+{"speaker": "patient", "text": "Type two."}
+{"speaker": "doctor", "text": "Diabetes, OK. Anything else?"}
+{"speaker": "patient", "text": "Um no."}
+{"speaker": "doctor", "text": "Any skin problems?"}
+{"speaker": "patient", "text": "No."}
+{"speaker": "doctor", "text": "Eczema, dermatitis, for exmaple?"}
+{"speaker": "patient", "text": "Not that I know of. No, I haven't been diagnosed."}
+{"speaker": "doctor", "text": "No, OK. Which medications do you take?"}
+{"speaker": "patient", "text": ""}
+{"speaker": "doctor", "text": "Metformin, OK. Do you have any allergies, either to any medications or in general?"}
+{"speaker": "patient", "text": "No."}
+{"speaker": "doctor", "text": "OK. Family history-wise, is there anything I should be aware of?"}
+{"speaker": "patient", "text": "Diabetes and what?"}
+{"speaker": "doctor", "text": "Diabetes as well. OK. Again, any skin problems?"}
+{"speaker": "patient", "text": "Yeah."}
+{"speaker": "patient", "text": "Uh no, not that I know of."}
+{"speaker": "doctor", "text": "Any history of asthma, or bowel problems?"}
+{"speaker": "patient", "text": "Uh, no."}
+{"speaker": "doctor", "text": "No. OK, alright. Um"}
+{"speaker": "doctor", "text": "Fine. In terms of social history, you mentioned that you work as a housekeeper. Um are you, you're not always very good at wearing gloves."}
+{"speaker": "patient", "text": "Yeah."}
+{"speaker": "doctor", "text": "Um, you've recently changed jobs. Which which kind of places do you work in? Is it mainly residential, or is it commercial?"}
+{"speaker": "patient", "text": "Yeah."}
+{"speaker": "patient", "text": "At a hotel. I have to do the whole thing like bedrooms, bathrooms,."}
+{"speaker": "doctor", "text": "Hotel, OK."}
+{"speaker": "doctor", "text": "OK. OK."}
+{"speaker": "doctor", "text": ""}
+{"speaker": "doctor", "text": "Do you think there might be a relationship between the two? Between the, kind of the products you're using, and your symptoms?"}
+{"speaker": "patient", "text": "Yeah, I usually use those for bathrooms. But, yeah bedrooms and corridors not always."}
+{"speaker": "doctor", "text": "OK. Have your symptoms stopped you from doing any work? Have you had to take time off work recently?"}
+{"speaker": "patient", "text": "Uh, yeah like the past three days, I haven't been able to go to work."}
+{"speaker": "doctor", "text": "OK. Can I ask a couple questions? Do you smoke at all?"}
+{"speaker": "patient", "text": "No."}
+{"speaker": "doctor", "text": "Do you drink much in the way of alcohol?"}
+{"speaker": "patient", "text": "pints a week."}
+{"speaker": "doctor", "text": "Once a week?"}
+{"speaker": "patient", "text": "Uh, a couple of pints a week."}
+{"speaker": "doctor", "text": "a week. OK so, very minimal, alcohol there. Um"}
+{"speaker": "doctor", "text": "have you tried anything for your symptoms? Have you tried anything over the counter? Any creams?"}
+{"speaker": "patient", "text": "Yeah. I tried uh E forty five."}
+{"speaker": "doctor", "text": "Any luck with that?"}
+{"speaker": "doctor", "text": ""}
+{"speaker": "patient", "text": "Yeah, no it didn't really do anything."}
+{"speaker": "doctor", "text": "No, OK. Alright. Um"}
+{"speaker": "patient", "text": "I also tried an antihistamine, antihistamine. Uh but it didn't"}
+{"speaker": "doctor", "text": ". OK, alright."}
+{"speaker": "doctor", "text": "Um, Mrs. Parkinson, so I think um, based on your story, I I think you might have something called dermatitis or contact dermatitis. Which is very common in, particularly people in your in your in your field, who are using cleaning products, not using gloves. And sometimes you get a bit of reaction between the chemicals and your skin."}
+{"speaker": "doctor", "text": "Um, so moving forward there's a couple of options. So firstly, what we try and do is, you know, avoid the triggers. In your case, I strongly recommend that you wear gloves when cleaning at all times."}
+{"speaker": "patient", "text": "Yeah."}
+{"speaker": "doctor", "text": "OK. And in terms of helping your dryness and the cracking of your skin, um we can try some steroid creams to help with the inflammation."}
+{"speaker": "patient", "text": "Yeah."}
+{"speaker": "doctor", "text": ""}
+{"speaker": "patient", "text": ""}
+{"speaker": "doctor", "text": "As well as some stronger emollients, um which you really need to kind of coat on, three four times a day, for the next couple of weeks, just to help with the moisturizing of your skin."}
+{"speaker": "doctor", "text": ""}
+{"speaker": "patient", "text": ""}
+{"speaker": "doctor", "text": "Um if it still hasn't got better in about a week, two weeks time, I really need you to come back and see me again. And we can maybe think about other things we can give to you."}
+{"speaker": "doctor", "text": ""}
+{"speaker": "patient", "text": "OK."}
+{"speaker": "doctor", "text": "Is that all clear?"}
+{"speaker": "patient", "text": "Uh yeah, that sounds good."}
+{"speaker": "doctor", "text": "Great. Do you have any questions for me?"}
+{"speaker": "patient", "text": "Um, where do I get the medicine from?"}
+{"speaker": "doctor", "text": "I'll I'll I'll do a prescription for you now, and send it over to your pharmacy."}
+{"speaker": "patient", "text": "OK great. Yeah, uh so you said a couple of weeks, it should get better, right?"}
+{"speaker": "doctor", "text": "OK."}
+{"speaker": "doctor", "text": "I think I think minimum couple of weeks. Uh ten days to fourteen days. Um and if it still hasn't got better, or indeed if it's getting worse, like if it's spreading, or dryness is getting worse, come back and see me sooner."}
+{"speaker": "doctor", "text": "OK."}
+{"speaker": "doctor", "text": "Great. Thank you Laura. Thank you."}
+{"speaker": "patient", "text": "Alright. Thank you very much."}
+{"speaker": "doctor", "text": ". Bye bye now."}
+{"speaker": "patient", "text": "Bye."}

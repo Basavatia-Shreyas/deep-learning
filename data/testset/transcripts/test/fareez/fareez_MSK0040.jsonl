@@ -1,0 +1,119 @@
+{"speaker": "doctor", "text": "How may I help you?"}
+{"speaker": "patient", "text": "So I've had this ankle pain for the past day, and and it doesn't seem to be getting better. My right ankle looks swollen and it's bruised and is pretty painful so I just wanted to come here to check, check it out, see if I need any thing done to it."}
+{"speaker": "doctor", "text": "Yeah, absolutely, uh OK. So you said that this started yesterday. Was there any like trauma to the ankle or leg or did you have a fall or or some sort of injury?"}
+{"speaker": "patient", "text": "Yeah so I play rugby and I might have, so I fell during a tackle motion type thing and I fell on that leg and my leg, my foot kind of in, pointed inwards as I fell an I kind of fell on um on my ankle kind of just above, above my lateral side of the foot, so where that bony prominence is."}
+{"speaker": "doctor", "text": "OK, I see and and your foot kind of it turned inwards when you fell?"}
+{"speaker": "patient", "text": "Yes, that's right."}
+{"speaker": "doctor", "text": "OK, and was there pain immediately after the this incident?"}
+{"speaker": "patient", "text": "Yes."}
+{"speaker": "doctor", "text": "OK, were you able to like walk off the field at all, or did you need to be carried? Or were you able to walk at any point after?"}
+{"speaker": "patient", "text": "Um so I can walk um, but. It is very painful and I'm putting a lot of weight on my left foot so it's almost like I'm hopping on my left foot."}
+{"speaker": "doctor", "text": "OK. And and is the pain. Actually, so where is the pain specifically located on your foot or ankle?"}
+{"speaker": "patient", "text": "So it's um specifically, it's on the like lateral malleolus area."}
+{"speaker": "doctor", "text": "OK, and how would you describe the pain in terms of its character or quality, like is it sharp burning, stinging?"}
+{"speaker": "patient", "text": "It feels sharp."}
+{"speaker": "doctor", "text": "OK, and do you feel the pain radiating anywhere else?"}
+{"speaker": "patient", "text": "Oh no, it's pretty much in that area just in the ankle area."}
+{"speaker": "doctor", "text": "OK, and has there been anything you've tried to make the pain better?"}
+{"speaker": "patient", "text": "I've tried some ibuprofen and some ice that seems to help temporarily, but it doesn't help with like like it's not permanent."}
+{"speaker": "doctor", "text": "OK, and. Has there been anything that's made it worse?"}
+{"speaker": "patient", "text": "Um just putting weight or like trying to bear any weight on that ankle has made it worse."}
+{"speaker": "doctor", "text": "OK, and what would you say the severity of the pain is on a scale of 10 to one, with 10 being the worst pain you've ever felt."}
+{"speaker": "patient", "text": "I would say it's like a 7 or 8."}
+{"speaker": "doctor", "text": "OK, and have you ever had a pain like this before to the ankle or ever injured your foot before?"}
+{"speaker": "patient", "text": "No, nothing like this."}
+{"speaker": "doctor", "text": "OK. And have you had any any headaches?"}
+{"speaker": "patient", "text": "Uh no headaches."}
+{"speaker": "doctor", "text": "Had any fevers or chills?"}
+{"speaker": "patient", "text": "No"}
+{"speaker": "doctor", "text": "How about night sweats?"}
+{"speaker": "patient", "text": "No."}
+{"speaker": "doctor", "text": "Have you had any unexpected weight loss?"}
+{"speaker": "patient", "text": "No."}
+{"speaker": "doctor", "text": "OK, and have you had any sensory changes like changes your vision, hearing or even your sense of smell or sense of taste?"}
+{"speaker": "patient", "text": "No, nothing like that."}
+{"speaker": "doctor", "text": "OK, and have you had any neurological symptoms such as like numbness or tingling?"}
+{"speaker": "patient", "text": "No."}
+{"speaker": "doctor", "text": "OK, now have you noticed any sensory loss over your leg or ankle?"}
+{"speaker": "patient", "text": "No, no, no no sensory loss."}
+{"speaker": "doctor", "text": "OK. And have you had any muscle weakness?"}
+{"speaker": "patient", "text": "No."}
+{"speaker": "doctor", "text": "OK. and, and have you had any infectious symptoms, like having like a runny nose or feeling congested or maybe even a sore throat?"}
+{"speaker": "patient", "text": "No."}
+{"speaker": "doctor", "text": "Alright, and have you had a cough?"}
+{"speaker": "patient", "text": "No cough."}
+{"speaker": "doctor", "text": "How about shortness of breath?"}
+{"speaker": "patient", "text": "No."}
+{"speaker": "doctor", "text": "Alright, have you had any chest pain or feeling like your heart's racing?"}
+{"speaker": "patient", "text": "No."}
+{"speaker": "doctor", "text": "Have you had any dizziness or lightheadedness?"}
+{"speaker": "patient", "text": "No."}
+{"speaker": "doctor", "text": "Alright, and have you had any nausea or vomiting?"}
+{"speaker": "patient", "text": "No."}
+{"speaker": "doctor", "text": "How about any loss of appetite?"}
+{"speaker": "patient", "text": "No."}
+{"speaker": "doctor", "text": "Have you had any abdominal pain?"}
+{"speaker": "patient", "text": "No."}
+{"speaker": "doctor", "text": "Have you any diarrhea, constipation, or or blood in the stool?"}
+{"speaker": "patient", "text": "No."}
+{"speaker": "doctor", "text": "OK, and have you had any changes to urinary patterns?"}
+{"speaker": "patient", "text": "No."}
+{"speaker": "doctor", "text": "OK, and have you had any changes to your energy recently?"}
+{"speaker": "patient", "text": "No, no changes to my energy."}
+{"speaker": "doctor", "text": "Alright, and in the past, have you been diagnosed with any medical conditions or any reason to see a doctor regularly?"}
+{"speaker": "patient", "text": "Uh no I've been pretty healthy otherwise."}
+{"speaker": "doctor", "text": "OK, so do you take any medications regularly, either over the counter or prescribed?"}
+{"speaker": "patient", "text": "No."}
+{"speaker": "doctor", "text": "Alright, then do you have any allergies?"}
+{"speaker": "patient", "text": "No."}
+{"speaker": "doctor", "text": "OK, and are your immunizations up to date?"}
+{"speaker": "patient", "text": "I think so. I gave them the most recent ones I've received in high school."}
+{"speaker": "doctor", "text": "OK, OK that's good and have you had any surgeries before or any reasons for hospitalizations?"}
+{"speaker": "patient", "text": "Um no I've never, yeah I've never been hospitalized."}
+{"speaker": "doctor", "text": "OK, uh and. Alright, could you tell me a little bit about your living situation right now, like who you're living with and whereabouts?"}
+{"speaker": "patient", "text": "I live with both my parents as well as two of my siblings. They are younger. We live in a house downtown."}
+{"speaker": "doctor", "text": "OK and are you currently in school?"}
+{"speaker": "patient", "text": "I am. I'm in grade 11."}
+{"speaker": "doctor", "text": "OK, awesome and then how's that been going so far?"}
+{"speaker": "patient", "text": "Going pretty well."}
+{"speaker": "doctor", "text": "OK. And have you been around anybody who's been sick recently?"}
+{"speaker": "patient", "text": "No, no one's been sick."}
+{"speaker": "doctor", "text": "OK, and how about have you traveling anywhere?"}
+{"speaker": "patient", "text": "No, we haven't been doing any of that so since COVID."}
+{"speaker": "doctor", "text": "OK, and and I know sometimes people at like in high school and certainly in your age group may experience with things like smoking. Smoking tobacco or cigarettes, drinking alcohol or using marijuana. Have you used any of those, those substances?"}
+{"speaker": "patient", "text": "No."}
+{"speaker": "doctor", "text": "OK. And and are you currently sexually active?"}
+{"speaker": "patient", "text": "Um I am."}
+{"speaker": "doctor", "text": "OK, and could you tell me about your partners or or partner?"}
+{"speaker": "patient", "text": "Um yeah, she's been my girlfriend for the past two years. And we use protection."}
+{"speaker": "doctor", "text": "OK, great. And any concerns for any sexually transmitted infection at this time?"}
+{"speaker": "patient", "text": "No."}
+{"speaker": "doctor", "text": "OK. And in the family, has there been any history of musculoskeletal or neurological problems?"}
+{"speaker": "patient", "text": "Uh, no, nothing like that."}
+{"speaker": "doctor", "text": "OK, and how about any autoimmune conditions?"}
+{"speaker": "patient", "text": "No."}
+{"speaker": "doctor", "text": "OK, and so I next wanted to move to the physical exam component and ask you to have a look at your ankles. And are you seeing any swelling or redness or discolouration?"}
+{"speaker": "patient", "text": "So I there's a. Like there's a bruise about 4 centimeters wide and it appear swollen, but just by right ankle."}
+{"speaker": "doctor", "text": "Just your right ankle, OK. And is there any temperature changes like warmth when you touch it?"}
+{"speaker": "patient", "text": "Uh slightly warm yeah."}
+{"speaker": "doctor", "text": "OK. And are you seeing any muscle atrophy or deformities of the of the ankle or foot."}
+{"speaker": "patient", "text": "No."}
+{"speaker": "doctor", "text": "OK. Uhm and, uh if you press on areas of your of your ankle and foot, do you feel pain at the lateral malleolus or the medial malleolus?"}
+{"speaker": "patient", "text": "Uh, there's a lot of pain on the lateral malleolus."}
+{"speaker": "doctor", "text": "OK. Um and do you feel pain if you press on the top of your foot like a?"}
+{"speaker": "patient", "text": "Um on the, no no pain at the top of my foot."}
+{"speaker": "doctor", "text": "OK, and how about on the like outside or lateral aspect of your foot you'll feel a kind of, it's a bony prominence that that sticks out at the base of the 5th or you're kind of last metatarsals is there any pain there?"}
+{"speaker": "patient", "text": "No, no pain there."}
+{"speaker": "doctor", "text": "OK, and then how about any pains on that like medial side of your foot?"}
+{"speaker": "patient", "text": "On the medial side, no."}
+{"speaker": "doctor", "text": "OK, and then when it comes to moving the foot, are you able to point your toes on your foot up towards your face?"}
+{"speaker": "patient", "text": "Up towards my face that's hard."}
+{"speaker": "doctor", "text": "OK, so dorsiflexion is limited. And how about pushing your foot down like you're pressing on the gas pedal?"}
+{"speaker": "patient", "text": "I can do that, but it's still painful just to move the ankle."}
+{"speaker": "doctor", "text": "OK, so planter flexion is is painful as well. And then any issues with moving your toes?"}
+{"speaker": "patient", "text": "No."}
+{"speaker": "doctor", "text": "OK, and then you mentioned that with walking you're having a limp currently?"}
+{"speaker": "patient", "text": "Yes."}
+{"speaker": "doctor", "text": "OK, so we have an antalgic gates with an inability to bear weight as well. OK, so the that was everything that I wanted to ask and check today and based on these features it is starting like it could be either an ankle fracture or an ankle sprain. But because of the pin-point tenderness or that you're finding on the lateral side as well as some of the the inability to bear weight as you're describing it'll be important to get an X-Ray to make sure that there's not a fracture. Um and yeah, and if there is then it will be important to have some sort of air boot or casting so that to make sure that we're offloading the area for the bones to heal, but we'll see what the X-Ray shows."}
+{"speaker": "patient", "text": "OK, that sounds great, thank you."}
+{"speaker": "doctor", "text": "Thank you."}

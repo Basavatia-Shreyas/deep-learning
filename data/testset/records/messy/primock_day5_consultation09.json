@@ -1,0 +1,51 @@
+{
+ "patient_id": "pt_fb97af5d",
+ "visit_date": "2024-06-01",
+ "medications": [
+  {
+   "name": "sumatriptan",
+   "status": "active"
+  },
+  {
+   "name": "procto med",
+   "status": "active",
+   "authored_on": "2022-11-18",
+   "dose_text": "take as directed"
+  }
+ ],
+ "conditions": [
+  {
+   "name": "eczema",
+   "status": "active",
+   "date": "2021-06-10"
+  },
+  {
+   "name": "migraines NOS",
+   "status": "active"
+  },
+  {
+   "name": "WRIST FRACTURE",
+   "status": "resolved",
+   "date": "2020-04-24"
+  }
+ ],
+ "procedures": [
+  {
+   "name": "closed reduction"
+  },
+  {
+   "name": "closed reduction"
+  }
+ ],
+ "tests": [
+  {
+   "name": "wrist x ray",
+   "date": "2022-05-18"
+  },
+  {
+   "name": "wrist x ray",
+   "date": "2022-05-18"
+  }
+ ],
+ "allergies": []
+}

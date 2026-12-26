@@ -1,0 +1,55 @@
+{
+ "patient_id": "pt_a43eb402",
+ "visit_date": "2024-06-01",
+ "medications": [
+  {
+   "name": "cetirizine",
+   "status": "active"
+  }
+ ],
+ "conditions": [
+  {
+   "name": "recurrent tonsillitis",
+   "status": "resolved",
+   "date": "2019-07-30"
+  },
+  {
+   "name": "SEASONAL ALLERGIC RHINITIS",
+   "status": "active",
+   "date": "2020-06-06"
+  },
+  {
+   "name": "appendicitis",
+   "status": "resolved",
+   "date": "2015-04-26"
+  }
+ ],
+ "procedures": [
+  {
+   "name": "tonsillectomy",
+   "date": "2018-10-27"
+  },
+  {
+   "name": "appedectomy",
+   "date": "2018-03-06"
+  }
+ ],
+ "tests": [
+  {
+   "name": "allergy skin test",
+   "date": "2021-12-30"
+  },
+  {
+   "name": "abdoinal ultrasound",
+   "date": "2023-09-12"
+  },
+  {
+   "name": "allergy skin test",
+   "date": "2021-12-30"
+  },
+  {
+   "name": "throat culture"
+  }
+ ],
+ "allergies": []
+}

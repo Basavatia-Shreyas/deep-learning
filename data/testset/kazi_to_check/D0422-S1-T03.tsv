@@ -1,0 +1,157 @@
+row	start	end	speaker	priority	checked	text	google_differs
+0	0.94	2.50	doctor	low		Hi. Come on in.	
+1	2.54	4.18	patient	low		I like that chair.	
+2	3.98	5.30	doctor	medium		Oh, thank you.	oh thank you > -
+3	5.82	8.50	patient	low		I think we have this exact same chair.	
+4	8.86	11.14	doctor	low		Do you? It's from the furniture store.	
+5	11.34	14.34	patient	medium		Oh, I just from I forgot the name. How are you?	i forgot > -
+6	14.48	15.55	doctor	low		Good. Thank you.	
+7	16.18	30.85	patient	medium		I had another hard week. I just feel like since I've been coming here, I have become more detached. Like, I just feel really alienated from Harold. I don't know. It's almost like I just You know, in defense, I just feel really detached.	in defense > and
+8	32.95	36.03	doctor	medium		How do you link it to coming here and feeling more detached?	and > in
+9	36.73	45.62	patient	medium		Because the reason I came was to be more in touch with my feelings and be able to express my feelings. I imagine that's a scary thing for me, so protections.	because > -
+10	46.09	47.81	doctor	low		You're going in the other direction?	
+11	48.30	50.26	patient	low		Yeah. That's what it feels like.	
+12	51.31	52.39	doctor	low		How's your picking?	
+13	53.82	79.85	patient	medium		I can definitely Okay. I think I can definitely tie it to getting worse than when I'm feeling more detached, which is why I questioned whether it is something similar to I know we talked about before about borderline personality disorder, and I know that they cut to feel something because they feel, and I just think there's some of that there because I seem to do more picking when I'm more anxious and detached.	detached > discharge | questioned > question | - > is | before > work | detached > attached
+14	79.89	108.58	patient	high	c	So it's I don't know. I can't. I don't want to know if I can say it's better. It depends. Some day's better, some day's not. You know, I think the other thing is the feeling. The first feeling that I think I can get in touch with is anger, and I don't want to, you know, feel it. I just feel like this whole thing with Harold just has, you know, built up in me for a long time. Just anger at him not feeling well, feeling depressed, not enjoying his retirement,	it depends > to depend | day s > days | day s > days | is > his | feel it > sheila | harold > hair or | built > who | anger > angry
+15	108.55	118.32	patient	medium		not appreciating. I feel not appreciating everything due to what this situation is, like, for me. And so I don't quite know what to do with that.	this > the
+16	118.89	128.14	doctor	medium		And you were talking about it, I guess, a small piece, but certainly a piece of it is knowing that having lost your inheritance and retirement yourself through your family's loss and the vast amount of money.	a > it s | your > her | and the > in a
+17	129.82	154.91	patient	medium		Yes. Yes. That kind of. I kind of just accepted it. I haven't really dealt with it. I think I I think Harold expressed more. He was more in touch with being angry about that than I was. I don't know. I think at the same time, I was more concerned about what my mother was going to do. So when it was all happening and then afterwards, it was just, no. I think you're right. Now I want to retire. I can't. So it is an issue.	that > - | i > - | expressed > express | no > now
+18	155.33	166.46	doctor	medium		On that practical level, which has deep emotional implications and feelings, may be angry at your dad for not taking someone's advice for feeling angry at life, for being so unjust.	that > a
+19	167.26	174.26	patient	medium		I guess. I'm not totally in touch with that because I also felt at the same time that I'm lucky to have what I have. And I know there are people	felt at > saw
+20	174.22	197.00	patient	medium		that are a lot worse off than I am, and I'll manage somehow. I may have to work until I'm eighty, but I don't. I mean, if there is anger about that, I'm sure there probably is. I'm not in touch with it at all. I'm more feeling I'm feeling it more, I think, directed to Harold because I feel like he has this opportunity. He's not really enjoying it and appreciating it the way I think I would.	until i m > on | there > they re | harold > hell
+21	197.96	227.03	patient	medium		And I also think that this being that I'm working full time and he's working part time and it's, you know, way less. It's two days a week. Well, it's four days a week. But hours wise, it's maybe twelve hours a week. I just feel like that should make our life easier because Harold has time to do a lot of things that I'm still doing. I'm still cooking. I'm still doing the food shopping. A lot of times when I bring it up, he says, you know, why don't you ask me? I say, why should I have to ask you?	a > -
+22	228.20	239.68	patient	medium		You know, I feel like it's things that have to be done that have to be done the second we both. Why should I be the one that has to say, you know, take the garbage out because it's Tuesday?	have > has | that > but
+23	239.88	243.60	doctor	medium		You wanna feel like he's chipping in, maybe even trying to take care of you?	wanna > want to | chipping in maybe > tripping it
+24	244.01	261.84	patient	high	c	Yeah. I feel like, you know I mean, I guess my image of Harold retiring was that there would be some more time for him to take care of me because Or do things that would make our life easier. But, you know, he's, like, going to the doctors all the time and not feeling well. All winter, he basically has been Said he's sick.	feel > m still | doctors > doctor s | winter > wonder | s sick > said
+25	262.14	263.55	doctor	medium		Ring. Ring. Sorry.	ring ring > ming ming
+26	265.40	291.72	patient	medium	c	He did go to the new psychologist, and he did change his medication for depression that he takes. He was talking Taking Wellbutrin and something else. They took him off that and put him on Zoloft. So I don't know. Maybe that will help. I guess it's the part that whenever anything comes up about something I haven't done or a negative to me, I just feel like what	talking > talkin | him > them | feel > filled
+27	292.00	316.19	patient	medium		I just feel like what about everything I do. He says, look. You know I love you. You know I respect you. You know I would never do anything. I tried to explain to him that it doesn't matter. But if you do do something, even if you don't mean it and it upsets me, I need to be able to give you that feedback. And now he would say that's ridiculous. You're overreacting. So I think he heard that a little bit last night.	mean > need
+28	316.39	345.25	patient	medium		I also think, you know, he says my perception is not right. Clearly, his perception is not right. It's like, there's no point in trying to. There are times I say, okay. I'm going to write it down on the calendar. Every day that Harold says that he doesn't feel well. Every day that he does this. Every day that he does that, I don't do it, and that he'll say that's your perception. And, you know, that's not true. You know, maybe once in a while, I do that. I'm mad at myself that I let the girls talk me into the dog.	- > that | clearly > really | perception > reception | girls > girl
+29	345.03	346.44	doctor	medium		So you don't want the dot?	so > - | dot > dog
+30	348.81	355.10	patient	low		I like the dog. I don't want the responsibility. It's just another thing for me to have responsibility for.	
+31	354.83	360.23	doctor	low		Are you worried about sort of his physical limitations now, what it will look like in the future?	
+32	360.81	363.10	patient	medium		Oh, yeah. I've thought about that for a long time.	ve > -
+33	363.05	364.38	doctor	medium		What worries you?	what worries you > -
+34	364.88	370.20	patient	medium		That he's, you know, basically going to be debilitated. He's not going to be able to do anything.	s > is
+35	370.09	373.66	doctor	medium		Do you feel like that his limitations are gonna get worse?	gonna > going to
+36	374.64	375.64	patient	low		Yeah. Definitely.	
+37	375.86	377.74	doctor	medium	c	Is that inevitable with the arthritis?	inevitable > an edible | the > -
+38	379.03	401.66	patient	high	c	Well, I think it's inevitable because he has arthritis all over. So he had one knee replaced and the other one needs to be replaced, but he won't do it because it was such a bad experience the first time. So that's just going to get worse. It's not going to get better. His shoulder is really bad. Even though he's in physical therapy, it seems it's not getting better. I'm Yeah. I mean And the pain, I just think it sucks.	but he > they | his shoulder is > builders | it > is | it s > - | i m > -
+39	403.30	413.88	patient	medium		Well, I guess part of my detachment is if I remove myself from it, I can be happier. You know? I can go out with my friends. I can do things. You know? Maybe You know? It's just sort of came to me.	happier > happy or
+40	413.80	416.33	doctor	medium		Does the detachment itself cause you distress?	does > is
+41	416.95	435.06	patient	medium		Yes. It's a detachment and the sex thing, and the more I put an effort into trying, you know, like, thinking about it and trying to do something about it, the more it's on my mind all the time and basically ends up backfiring. You know? So that I'm very aware. In the last few weeks, I haven't had much physical contact at all.	a > the | and > in | backfiring > back burner | aware > where
+42	435.27	442.28	doctor	medium		Well, yes, there are a couple explanations for that. One explanation is you're in touch with being angry, so you don't want physical contact.	well yes > i guess | explanations > explanation | you re > your
+43	443.00	460.55	patient	medium		Yeah. Harold doesn't understand that. I don't know if men just don't understand that. His serious part of feeling that way is because we're not being intimate. If we would just be more intimate, we would be able to handle those kinds of things better. I see. You know, I understand what he's saying, but it doesn't work like that for me.	harold doesn t > how does not | his > is | we > you | better > but
+44	460.75	466.47	doctor	medium		So what do you think of that? You're here to feel more in touch with your emotions, and it's having the opposite effect.	and it > that
+45	466.44	467.45	patient	low		Yeah.	
+46	467.22	472.95	doctor	medium		To some extent, I don't think that's entirely true. I think that I've seen you be more in touch here. But what do you think that's about?	to some extent > is that i said
+47	473.72	497.61	patient	medium		I'm just assuming it's that same feeling that I know. I've been there. I felt the intensity when I start to get in touch with whatever feelings it is that I push away, and it's just easier for me to probably just do what I've done my whole life from a child. It's easier for me to function and be somewhat together and find things. I, you know, find enjoyment out of life and without letting my feelings get in the way.	that > - | push > pushed | do > you | life > flies
+48	497.45	501.09	doctor	low		When you start feeling the intensity, what is that like?	
+49	501.08	506.69	patient	medium		I haven't felt it in a long time, actually. It's just something bubbles up and I just can't stop crying.	it > -
+50	506.65	509.49	doctor	medium		So you associate it with feeling sad, overwhelmed?	so you associate it > the associated
+51	509.93	527.97	patient	medium		I don't know what it is. I wouldn't jump to say it's sad. I think there is a sadness there, but it just seems more than that. It's interesting. I was talking to my older sister and she said she, in one of her therapy experiences, really got in touch with, like, this primal, really primal hurt and sadness and anger.	s > - | - > is | experiences > experience has | got in > gone
+52	528.09	532.37	doctor	medium		What did you what did you think or feel when you heard that?	- > do
+53	533.07	552.45	patient	medium		I just remember that one time where I was in therapy and thought that it was possible that I could do this. I just remember leaving there one session and getting into my car and just being his millennial his millennial and just, like, feeling like something's really tense and was just, you know, about to happen.	there > their | into > it to | millennial his millennial > real | tense > hands | - > it
+54	552.58	563.50	doctor	medium		In that memory about going to Virginia to the doctor and your mom taking your hand and you're not wanting it, is that In that memory, are you Is it sort of an anger refusal, or is it just, like, I'm not interested?	in that > not | and > in | re > - | are you > ru | anger > angry
+55	563.65	566.01	patient	low		No. It's kind of an aversion.	
+56	565.87	568.39	doctor	low		An aversion, like, almost a disgust?	
+57	569.01	570.17	patient	medium		A what?	a > -
+58	569.87	571.27	doctor	medium		A disgust response.	a > i
+59	572.05	574.73	patient	medium		Like, I don't. Yeah. Okay.	yeah > ya
+60	575.16	577.12	doctor	low		Don't touch me like crouching.	
+61	577.54	588.71	patient	medium		I also felt that way when I was older and my father would try to be affectionate. He's not Wasn't I don't think a very affectionate person, but I have the same feeling about the touch.	have > had | touch > charge
+62	589.73	592.25	doctor	high	c	What about it do you think was aversive to you?	aversive to you glad you said > a verse of tia radisson
+63	592.86	603.62	patient	medium		I don't know. I don't know. I know that I'm very in touch with that point. You know? My kids want me to touch them. You know? I'm just very in touch with how glad that makes me feel.	don t > -
+64	603.83	605.15	doctor	low		Glad you said?	
+65	605.54	606.47	patient	low		Yeah.	
+66	606.31	609.15	doctor	low		Because you're afraid that they would have the same response as you?	
+67	609.30	610.31	patient	low		Yes.	
+68	610.25	614.28	doctor	low		Do you think we could try to get into that memory more?	
+69	615.78	617.11	patient	low		The doctor, you mean?	
+70	617.20	624.45	doctor	medium		Yeah. I'm just wondering if there's a way we can kind of get into it more to see what you've imagined it felt like. Aversion is such a visceral response.	ve imagined > imagine | aversion is > a version of | visceral response > measure of thoughts
+71	625.59	639.59	patient	medium		I can. I actually can think of it more with my father only because it was later. I was really young, and I don't know what I really felt then. I know I had an issue as I got older with my father wanting to, you know, put his arm around me.	then > - | - > do
+72	639.80	641.61	doctor	medium		Would you sort of move away?	sort of move away > start at midway
+73	641.38	643.19	patient	low		Yeah. I could feel the aversion.	
+74	643.16	645.45	doctor	low		What would happen if you let him touch you?	
+75	646.15	647.87	patient	medium		It didn't feel comfortable.	it > i
+76	647.89	652.65	doctor	low		Did it feel like an invasion of your space, or did it	
+77	651.59	657.39	patient	low	c	I just didn't feel comfortable with at all. I'm just feeling something right now. I'm feeling sick.	
+78	657.29	658.93	doctor	high	c	You're feeling sick in your belly?	sick > sex
+79	659.45	664.45	patient	low		I don't know what it is. I guess it feels good to be feeling something.	
+80	664.98	669.50	doctor	medium	c	Are you feeling anything anywhere except for your belly? Is it a pressure or a pain?	are you feeling > revealing | a > -
+81	669.52	672.37	patient	low	c	I don't feel it now. It was just kind of anxiety.	
+82	672.58	675.26	doctor	medium		Are there any words to what you're feeling or what you're feeling?	words to > worse than
+83	676.02	678.38	patient	low		I don't know. I'm just sad and scared.	
+84	678.49	681.17	doctor	low		Does anything come to mind about what you're scared about?	
+85	681.62	696.67	patient	medium		I don't know. Something about my father. I think just with this whole thing about potential abuse in July, I just couldn't help but have it in the back of my mind to think, you know, was it my father? I mean, what if it was my father? Now I'm just back to a blank.	it > - | think > thank | was it > that wasn t | back > about
+86	697.39	700.62	doctor	low		Did you go there all at once, or was it a gradual process?	
+87	700.96	701.88	patient	low		What?	
+88	701.97	704.09	doctor	low		Going back, was it like a switch?	
+89	704.32	706.28	patient	low		I	
+90	705.17	706.49	doctor	low		I'm serious.	
+91	706.72	708.92	patient	low		don't know. What did it look like to you?	
+92	708.53	709.69	doctor	low		I don't know.	
+93	709.84	710.76	patient	low		I don't know.	
+94	711.17	725.53	doctor	high	c	One of the reasons I asked is because I'm just really trying to kind of focus in and be very kind of attentive to all this. Have had you had that feeling before in your belly or stomach? It seems like have you had that feeling before? Is it usually associated with crying?	1 of > what are | reasons > reason | asked > ask | attentive to > attempted | - > i
+95	729.06	732.62	patient	medium	c	I think so. More just severe anxiety, which I don't get that often.	so more > somewhere
+96	732.87	736.43	doctor	medium		I know this is kind of an odd type question, but what do you think is in there?	type > -
+97	739.50	751.07	patient	medium		Feelings, they're stuffed away. It's disconcerting to me that I could You know, maybe I'm saying that it wasn't gradual then, but I just kind of I just turned it off.	they re stuffed away > there such a way | turned > turn
+98	751.12	753.64	doctor	low		Gradual or not, you know this about yourself.	
+99	754.29	766.41	patient	low		Yeah. I definitely know about myself. I think my whole life, it was a comfortable place for me to be. I also Maybe anger has always been the easiest feeling for me to express.	
+100	766.64	769.97	doctor	low		I couldn't tell you if you said express or suppress.	
+101	770.19	771.12	patient	low		Express.	
+102	771.28	775.40	doctor	low		Express. That is what I was guessing. What did you think about anger that made it easier?	
+103	776.43	805.28	patient	high	c	Well, I think anger sometimes just masks your real feelings. So it's not really a feeling necessarily. I think with Harold, it's probably easier than dealing with how sad it is, what his situation is, what happened to his life. Well, I guess that also being detached serves my purpose well. My situation with Harold because I don't have to walk around feeling upset all the time with that Harold is in pain or Harold isn't happy. He can't do certain things.	well > why | sometimes > sometime | feelings > feeling | well i guess that > why cats are | harold isn t > how old is a
+104	806.08	811.64	doctor	low		Right. That's the adaptive part of you. The downside is that you're feeling those things could draw you closer to him.	
+105	811.74	814.18	patient	low		I know. I understand. That's why I'm here, I guess.	
+106	814.40	821.24	doctor	medium		Well, maybe I say that because that should be a question. Maybe you're afraid those feelings would actually push you away, at least the anger part.	well > or | maybe > if
+107	821.83	822.84	patient	low		What do you mean?	
+108	823.11	840.37	doctor	medium		The sadness. I don't know. I'm just wondering. You know, on one level, it makes sense if you really allowed yourself to have those feelings, you'd feel close to him, but it feels like that's not the All of how it feels to you. Maybe those feelings, I don't know, drive a wedge or make things intolerable. There's something. It makes you feel helpless.	d > would | make things > making
+109	841.29	869.90	patient	medium		I don't know. I just thought about it, and I don't know what made me think of this. But when I worked at Walter Reed Hospital, it was with with with kids, like, twelve kids, and one of them was borderline personality disorder. You know, you spend your whole life time there trying to develop relationships with them. She was obviously very difficult. One time, you know, I asked her what was going on, and one time she actually told me, and it was like, I don't want to know. Okay. Thank you. I will never ask that question again.	there > they re | that > a
+110	869.94	872.06	patient	low		That's just what came to my mind.	
+111	872.45	875.94	doctor	medium		Is it the same feeling as your father wanting to put his arm around you?	wanting > wanted
+112	875.80	877.12	patient	low		I think so.	
+113	877.17	880.42	doctor	medium		I get this image of you just wanting to push something away.	get > got
+114	880.76	881.37	patient	low		Yeah.	
+115	881.81	884.81	doctor	low		What did it feel like when she started telling you?	
+116	885.62	892.46	patient	low		It was like, I couldn't even believe that anybody could have those going on inside their mind with their feelings. It was scary.	
+117	892.48	894.92	doctor	low		Did you feel scared for her or scared for you?	
+118	896.02	902.65	patient	low		Not really scared, more like, how can anybody live like that? How do you live with all that stuff going on inside?	
+119	902.50	904.38	doctor	medium		Do you think that's how your mother lived?	how > why | lived > left
+120	906.28	924.31	patient	medium		So, like, my mother was very fragile. Even now, she sees herself as being so self aware. But if I think if you ever really got anywhere, got really Got her to really look inside, I think she would fall apart. I think that's how she got through life is to have the same kind of detachment.	so like > always | - > it | detachment > attachment
+121	925.29	949.13	patient	medium		She lost her mother. She hated her father because he was cheating on her mother, and she blamed him for her mother's death. She had a brother who died. She had a brother who was mentally retarded. He was bitter and jealous of her and now doesn't talk to her. She she knows all the right I mean, she intellectually, she's got all the right stuff, but I don't think she has	blamed > blames | s death > said | she > - | - > in text
+122	949.49	965.39	patient	medium		at all ever really delved into her feelings. She is In some way, she still does it with us. I think about when I'm old, I kind of feel fortunate that my mother is so independent and that she doesn't rely on us for, you know, for a lot.	at > - | delved into > don t listen to
+123	966.48	981.24	patient	medium		I mean, she knows, you know, she knows we love her and we'd be there in a second if she needed us. We go down as often as we can, but she has her own life there in California and it's not really part of ours. And in some ways, you know, I feel lucky for that.	d be > need | ours > hours | for that > forgot
+124	981.36	996.36	patient	medium		And then in some ways, I don't want to be like that with my kids. Now that I want them to feel like I'm a burden, but I would want more of a closeness, more of them in my life, especially as I get to, you know, as I'm getting older.	of them > exam
+125	997.47	1000.07	patient	low		That's what you have left at this point in your family.	
+126	1000.38	1013.92	doctor	medium		So, you know, you've named all these really traumatic things that your mother experienced. It's quite a list. Do you feel that if she got in touch with those that she would be just too overwhelmed at what life has given her to have forced her to deal with. And she simply say this was just too much.	experienced it s > experience is | have forced > force | was > is
+127	1016.37	1044.08	patient	medium		Yeah. Because that's basically what happened. She just couldn't handle life. She couldn't handle having kids. She couldn't handle It really was wasn't until she got involved. Volunteer work just delved into it. It just changed her life. I think she When she became president of the country County, sorry, and she was doing speeches all the time and she was, you know, I think that she just kind of got lost	work > worked | delved > dells | her > your
+128	1044.69	1054.00	patient	medium		herself and that became a different person. I think if she didn't have that, she hadn't had that. I don't know what would happen to her.	have that > i but | would happen > what happened
+129	1054.17	1065.48	doctor	medium	c	This is a really bizarre analogy, but I was thinking about a muscle that gets underused such that it gets atrophied and then gets so brittle it can break versus a muscle that keeps getting used and fortified and strengthened over time.	underused such > under you said | atrophied > atrophies | gets > get | used and > using | strengthened over time > strength and overtime
+130	1065.93	1066.45	patient	low		Yes.	
+131	1066.80	1073.88	doctor	low	c	And I was thinking that muscle being, like, exercising one's emotional. I don't know exactly. Emotional emotions or something like that.	
+132	1074.21	1074.88	patient	low		Yes.	
+133	1075.75	1081.78	doctor	low		But that, if it's If they're so underused, it's like that's where the fragility comes from in a way.	
+134	1081.66	1083.22	patient	low		Yeah. Yeah.	
+135	1083.35	1086.74	doctor	low		Do you worry that you don't have the strength to deal with all the feelings that you have?	
+136	1087.42	1103.36	patient	low		Not consciously in mind. I mean, not consciously, but I'm sure I do. I mean, I feel like I've dealt with a lot more at this point in my life. I've dealt with life and things, and I'm sure I will be able to deal with whatever it is. It's just I don't know how to get there.	
+137	1103.54	1105.73	doctor	low		Maybe you got there a little today.	
+138	1107.06	1116.35	doctor	medium		I was thinking that sometimes it's good to know the road you took to get to a place. And if the goal is to get to a place, maybe it doesn't matter which road you took. It does and it doesn't, I guess.	that > - | a place > it | it > - | i > my
+139	1116.68	1117.28	patient	low		Yes.	
+140	1118.15	1120.51	doctor	medium		We're gonna need to stop for today. Okay?	gonna > going to
+141	1121.42	1122.33	patient	medium		Okay.	ok oh > -
+142	1121.99	1123.47	doctor	low		I will see you next week.	
+143	1124.38	1126.41	patient	medium		Oh, I'm not gonna be here next week.	gonna > going to
+144	1126.49	1127.40	doctor	low		Okay.	
+145	1127.82	1133.93	patient	medium		I'm going to be at a work thing combined with a fun thing. I'm going to Austin for I've never been to Austin.	at a > out of | thing > then | - > it | ve > -
+146	1133.92	1134.76	doctor	medium		Oh, wow.	oh wow oh fun > girlfriend
+147	1135.10	1146.26	patient	medium		My friend Jean is meeting me there because her daughter She's not working right now. Her daughter lives in San Francisco. And the plan was originally that she would come drive to San Francisco with me so he could	jean > gina | s > -
+148	1147.62	1161.58	patient	medium		so he could meet Melanie, but doesn't off during weekends. So my daughter is coming out to Austin while we're there, and then I'll have some free time with them. And then I'm working. And then on two Thursday, we're getting a car.	doesn t > does not | weekends > weekend | and then on 2 > - | we re > -
+149	1165.25	1166.41	doctor	low		Oh, fun.	
+150	1166.75	1169.67	patient	medium		So I can see Melanie, so I'll be on for a week.	so > - | so i ll be on for a week > -
+151	1169.81	1170.41	doctor	low		Okay.	
+152	1175.07	1175.75	patient	low		Yes.	
+153	1177.38	1180.46	doctor	low		Oh, sorry. Okay. So I will see you in two weeks then?	
+154	1180.21	1180.89	patient	low		Yes.	
+155	1181.22	1182.78	doctor	low		Okay. Great. Take care.	

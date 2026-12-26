@@ -1,0 +1,45 @@
+{
+ "patient_id": "pt_1fbdb306",
+ "visit_date": "2024-06-01",
+ "medications": [
+  {
+   "name": "atorvastatin",
+   "status": "active",
+   "authored_on": "2022-06-18"
+  },
+  {
+   "name": "meclizine",
+   "status": "active",
+   "authored_on": "2020-07-07"
+  }
+ ],
+ "conditions": [
+  {
+   "name": "hypertension",
+   "status": "active",
+   "date": "2020-12-07"
+  },
+  {
+   "name": "hyperlipidemia",
+   "status": "active",
+   "date": "2015-06-25"
+  },
+  {
+   "name": "benign paroxysmal positional vertigo",
+   "status": "active",
+   "date": "2017-08-19"
+  }
+ ],
+ "procedures": [],
+ "tests": [
+  {
+   "name": "lipid panel",
+   "date": "2022-08-15"
+  },
+  {
+   "name": "audiogram",
+   "date": "2023-04-22"
+  }
+ ],
+ "allergies": []
+}

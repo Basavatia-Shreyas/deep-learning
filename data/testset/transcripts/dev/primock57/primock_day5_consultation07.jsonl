@@ -1,0 +1,120 @@
+{"speaker": "doctor", "text": "Hi there, it's Doctor Smith from Babylon."}
+{"speaker": "patient", "text": "Hi."}
+{"speaker": "doctor", "text": "Hi. Can you confirm you name, date of birth and your home address, please?"}
+{"speaker": "patient", "text": "Uh, Sandra Bullock, uh, twentieth of February, nineteen fifty eight."}
+{"speaker": "doctor", "text": "Hello."}
+{"speaker": "doctor", "text": "And your home address?"}
+{"speaker": "patient", "text": "Uh, seven three four, court in St.."}
+{"speaker": "doctor", "text": "OK, that's fine. Uh, are you in a private place that you can have a consultation at the moment?"}
+{"speaker": "patient", "text": "Yeah, yeah, I am."}
+{"speaker": "doctor", "text": "OK, what can I do for you today?"}
+{"speaker": "patient", "text": "Um, well, like five days ago I started having problems like a cough, and my nose is just constantly streaming."}
+{"speaker": "doctor", "text": "OK. And, and are you normally fit and well?"}
+{"speaker": "patient", "text": "Yeah, normally I'm diabetic, but other than that, like, generally pretty good."}
+{"speaker": "doctor", "text": "Right, OK. So, just tell me about the last, did you say five days?"}
+{"speaker": "patient", "text": "Yeah, five days or so ago."}
+{"speaker": "doctor", "text": "OK. How about your cough at the moment?"}
+{"speaker": "patient", "text": "Uh, it's quite bad. It's kind of quite dry, um."}
+{"speaker": "patient", "text": "I'm coughing maybe every twenty, thirty minutes or so."}
+{"speaker": "doctor", "text": "OK, you bringing up any phlegm at all?"}
+{"speaker": "patient", "text": "No."}
+{"speaker": "doctor", "text": "No. Any chest pain?"}
+{"speaker": "patient", "text": "No."}
+{"speaker": "patient", "text": "Chest what, sorry?"}
+{"speaker": "doctor", "text": "Any pain in your chest?"}
+{"speaker": "patient", "text": "Uh, no."}
+{"speaker": "doctor", "text": "Any difficulty breathing, feeling short of breath or any pain when you take a deep breath?"}
+{"speaker": "patient", "text": "No, that's all fine."}
+{"speaker": "doctor", "text": "Have you coughed up any blood or anything like that?"}
+{"speaker": "patient", "text": "Nope."}
+{"speaker": "doctor", "text": "And what about your nose symptoms?"}
+{"speaker": "doctor", "text": "Are you front of your sinuses or anything?"}
+{"speaker": "patient", "text": "Uh, just."}
+{"speaker": "patient", "text": "Uh, nothing up in here but just constant streaming, like, using a million tissues."}
+{"speaker": "doctor", "text": "OK. And any blood coming from the nose?"}
+{"speaker": "patient", "text": "No, it's pretty green."}
+{"speaker": "doctor", "text": "Right, OK. Any other symptoms, like sore ears? Sore throat?"}
+{"speaker": "patient", "text": "Uh, I I've been feeling really hot, um, I don't know if it's fever as such, but, like, to touch I'm quite hot but sometimes I'm feeling really chilly, needing to be under a blanket, that sort of thing."}
+{"speaker": "doctor", "text": "Have you checked your temperature with a thermometer?"}
+{"speaker": "patient", "text": "Uhh, no, I haven't."}
+{"speaker": "doctor", "text": "OK. Um, and are you eating and drinking normally?"}
+{"speaker": "patient", "text": "Uhh, yes. Um, kind of around when it started, I had some diarrhoea, but I don't know if that was associated. But since then it's all been pretty fine."}
+{"speaker": "doctor", "text": "OK. So, you're drinking well, holding down fluids OK?"}
+{"speaker": "patient", "text": "Yeah."}
+{"speaker": "doctor", "text": "And passing water OK?"}
+{"speaker": "patient", "text": "Yeah, that's fine."}
+{"speaker": "doctor", "text": "No vomiting, diarrhoea now?"}
+{"speaker": "patient", "text": "No."}
+{"speaker": "doctor", "text": "OK, that's fine. Um, any rashes that you've noticed?"}
+{"speaker": "patient", "text": "Rashes? Uhh, no, nothing like that."}
+{"speaker": "doctor", "text": "Yeah."}
+{"speaker": "doctor", "text": "Any headaches or change in your vision?"}
+{"speaker": "patient", "text": "No, um, I've had quite achy muscles, but that's pretty much it."}
+{"speaker": "doctor", "text": "OK. And normally, do you have any chest problems?"}
+{"speaker": "patient", "text": "Uh, no."}
+{"speaker": "doctor", "text": "Do you ever get wheezing, short of breath?"}
+{"speaker": "patient", "text": "Uh, I mean, like, if I do intense exercise, then yes. But not."}
+{"speaker": "doctor", "text": ". And, do you regularly have any infections in your chest, or anything that needs treatment, normally?"}
+{"speaker": "patient", "text": "No, uh, I've got hypertension, um, so I'm on some drugs for that, um, but that's it, really."}
+{"speaker": "doctor", "text": "OK. Um, any other medical problems?"}
+{"speaker": "patient", "text": "Uh, just the hypertension and the diabetes."}
+{"speaker": "doctor", "text": "OK, and what type of drugs are you on?"}
+{"speaker": "patient", "text": "Uh, I think something called metformin, and lisinopril I think is the other one."}
+{"speaker": "doctor", "text": "OK, and when did you last have your blood pressure checked?"}
+{"speaker": "patient", "text": "Uh, ooh, uh, a while ago. Um,."}
+{"speaker": "doctor", "text": "Do you know if it, do you know if it's been stable?"}
+{"speaker": "patient", "text": "Uh, I can't remember."}
+{"speaker": "doctor", "text": "OK. And with your blood, with your diabetes, have you had a blood test recently?"}
+{"speaker": "patient", "text": "Um, yeah. Like."}
+{"speaker": "patient", "text": "Yeah, it was normal. It was around three weeks ago."}
+{"speaker": "doctor", "text": "OK, and do you know what dose of the lisinopril you're taking?"}
+{"speaker": "patient", "text": "Uh, two hundred."}
+{"speaker": "doctor", "text": "OK. Have you been able to pass water normally? Any increase in in frequency that you're passing water or any increased thirst?"}
+{"speaker": "patient", "text": "Uh, no, not particularly."}
+{"speaker": "doctor", "text": "And has your weight been stable?"}
+{"speaker": "patient", "text": "Yeah."}
+{"speaker": "doctor", "text": "What is your weight and height?"}
+{"speaker": "patient", "text": "Uh, my height is five foot five, and my weight is sixty five kilograms."}
+{"speaker": "doctor", "text": "OK. And do you smoke at all?"}
+{"speaker": "patient", "text": ""}
+{"speaker": "doctor", "text": "You drink any alcohol?"}
+{"speaker": "patient", "text": "Yes, the odd cherry."}
+{"speaker": "doctor", "text": "OK.Um, who do you live with at home?"}
+{"speaker": "patient", "text": "Uh, my partner and my dog."}
+{"speaker": "doctor", "text": "And do you work?"}
+{"speaker": "patient", "text": "Uh, yes. I'm an office manager."}
+{"speaker": "doctor", "text": "OK."}
+{"speaker": "doctor", "text": "And have you been doing anything yourself to help with the symptoms? Anything that you've bought in the chemist?"}
+{"speaker": "patient", "text": "Um, uh, a quite a few lemon sips. Um, they seems to be helping."}
+{"speaker": "doctor", "text": ""}
+{"speaker": "doctor", "text": "Do you, what, what do you mean by quite a few? How many in, in a day do you normally take?"}
+{"speaker": "patient", "text": "Uh, maybe two or three. Maybe, like, at the start of the day and at the end of the day."}
+{"speaker": "doctor", "text": "OK. Have you noticed any improvement in that?"}
+{"speaker": "patient", "text": "Yeah. It tends to soothe my throat a bit for when I'm going to sleep."}
+{"speaker": "doctor", "text": "OK. Um, do you have any allergies to anything?"}
+{"speaker": "patient", "text": "Uh, I sometimes suffer from some, like, hay fever. But, um, but it's not bad"}
+{"speaker": "doctor", "text": "Any. Any allergies to any medications at all?"}
+{"speaker": "patient", "text": "Not that I'm aware of, no."}
+{"speaker": "doctor", "text": "OK. So, what you've described to me, it sounds like you, you probably have got an infection in the chest, um, because it's, it, you know, you're obviously getting symptoms of from your nose and your chest. Um, it sounds like you might have a high temperature, it's definitely worth getting a thermometer and checking your temperature."}
+{"speaker": "patient", "text": "OK. I can just get one of those at a pharmacy or something?"}
+{"speaker": "doctor", "text": "Yeah, and most of the time, these infections are caused by viruses, so they do normally settle by themselves. But it can take, you know, a week or two, um, and you can persistently have the cough ongoing longer than that."}
+{"speaker": "doctor", "text": "Um, the important thing to do would be to take your temperature."}
+{"speaker": "doctor", "text": "Um, and if you feel like, if the temperature's ongoing, above thirty seven point five, thirty eight, um, and you keep spiking temperatures and that's not settling down, or your cough's getting worse, you're coughing up lots of nasty phlegm or you cough up any blood or get blood coming out your nose,"}
+{"speaker": "doctor", "text": "um, or any shortness of breath, chest pain, then we certainly would need to speak to you again. With the diabetes you are a bit more likely to get a bacterial infection than if you didn't have the diabetes, so it's something we do need to be careful of."}
+{"speaker": "patient", "text": "OK."}
+{"speaker": "patient", "text": "OK. So, then we would at potentially antibiotics at that time, perhaps?"}
+{"speaker": "doctor", "text": "Yeah, potentially. If it is, if it's not settling or the temperature's ongoing, getting worse, then we definitely need to talk to you again."}
+{"speaker": "patient", "text": "OK."}
+{"speaker": "doctor", "text": "Um, have you got any other questions?"}
+{"speaker": "patient", "text": "Um, no, that's all fine."}
+{"speaker": "doctor", "text": "It's fine to carry on what you're doing at the moment, with the lemsip. I wouldn't take, and that, that contains paracetamol so don't take any other paracetamol containing products, um, with that at the same time."}
+{"speaker": "patient", "text": "Yeah."}
+{"speaker": "doctor", "text": "Um, the cough syrup isn't advisable in the daytime because it's best for your body if you just keep coughing. But if you're kept up all night and you can't sleep at all, then it, it's OK to have a little bit of cough syrup, just to settle that down."}
+{"speaker": "patient", "text": "OK. Cool."}
+{"speaker": "doctor", "text": "OK? Do you have blood sugar checking equipment? Do you check? No, OK. Well, if you make sure that you have the regular diabetes and blood pressure checkups that your GP has asked you for?"}
+{"speaker": "patient", "text": "Yep."}
+{"speaker": "patient", "text": "I'm not at home."}
+{"speaker": "patient", "text": "Yeah."}
+{"speaker": "doctor", "text": "OK, great. Alright then, take care. Bye."}
+{"speaker": "patient", "text": ""}
+{"speaker": "patient", "text": "Alright. Thanks so much. Bye."}

@@ -1,0 +1,81 @@
+{
+ "patient_id": "pt_d6b7ba04",
+ "visit_date": "2024-06-01",
+ "medications": [
+  {
+   "name": "cetirizine",
+   "status": "active",
+   "authored_on": "2020-11-29"
+  },
+  {
+   "name": "hydrocortisone",
+   "status": "active",
+   "dose_text": "1 tab po qd"
+  },
+  {
+   "name": "ferrous sulfate",
+   "status": "active",
+   "authored_on": "2022-11-13",
+   "dose_text": "1 tab po qd"
+  }
+ ],
+ "conditions": [
+  {
+   "name": "recurrent tonsillitis",
+   "status": "resolved",
+   "date": "2019-10-31"
+  },
+  {
+   "name": "appenicitis",
+   "status": "resolved"
+  },
+  {
+   "name": "appendicitis",
+   "status": "resolved"
+  },
+  {
+   "name": "iron deficiency anemia",
+   "status": "active",
+   "date": "2015-03-29"
+  },
+  {
+   "name": "IRON DEFICIENCY ANEMIA",
+   "status": "active",
+   "date": "2015-03-29"
+  },
+  {
+   "name": "seasonal allegic rhinitis",
+   "status": "active",
+   "date": "2022-03-02"
+  }
+ ],
+ "procedures": [
+  {
+   "name": "apendectomy",
+   "date": "2018-05-26"
+  },
+  {
+   "name": "TONSILLECTOMY",
+   "date": "2020-08-11"
+  }
+ ],
+ "tests": [
+  {
+   "name": "ALLERGY SKIN TEST",
+   "date": "2023-12-19"
+  },
+  {
+   "name": "THROAT CULTURE",
+   "date": "2023-10-25"
+  },
+  {
+   "name": "FERRITIN",
+   "date": "2023-12-18"
+  },
+  {
+   "name": "ABDOMINAL ULTRASOUND",
+   "date": "2022-05-07"
+  }
+ ],
+ "allergies": []
+}

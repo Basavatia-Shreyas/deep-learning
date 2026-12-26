@@ -1,0 +1,84 @@
+{
+ "patient_id": "pt_dc528cff",
+ "visit_date": "2024-06-01",
+ "medications": [
+  {
+   "name": "cholecalciferol",
+   "status": "stopped",
+   "stopped_on": "2022-12-17",
+   "dose_text": "1 tab po qd"
+  },
+  {
+   "name": "thera d",
+   "status": "stopped",
+   "stopped_on": "2022-12-17",
+   "dose_text": "1 tab po qd"
+  },
+  {
+   "name": "epsolay",
+   "status": "stopped",
+   "stopped_on": "2023-11-26",
+   "dose_text": "1 tab po qd"
+  },
+  {
+   "name": "HYDROCORTISONE",
+   "status": "stopped",
+   "authored_on": "2017-11-22",
+   "stopped_on": "2023-02-20",
+   "dose_text": "1 po qhs"
+  }
+ ],
+ "conditions": [
+  {
+   "name": "ACNE VULGARIS",
+   "status": "active"
+  },
+  {
+   "name": "appenicitis",
+   "status": "resolved",
+   "date": "2015-12-31"
+  },
+  {
+   "name": "eczema",
+   "status": "active",
+   "date": "2017-12-06"
+  },
+  {
+   "name": "impacted wisdom teeth",
+   "status": "resolved",
+   "date": "2019-02-13"
+  },
+  {
+   "name": "VITAMIN D DEFICIENCY",
+   "status": "active",
+   "date": "2015-03-10"
+  },
+  {
+   "name": "impacted wisdom teeth",
+   "status": "resolved",
+   "date": "2019-02-13"
+  },
+  {
+   "name": "eczema",
+   "status": "active",
+   "date": "2017-12-06"
+  }
+ ],
+ "procedures": [],
+ "tests": [
+  {
+   "name": "ABDOMINAL ULTRASOUND"
+  },
+  {
+   "name": "vitamin d level",
+   "date": "2023-02-24"
+  },
+  {
+   "name": "dental x ray"
+  },
+  {
+   "name": "abdominal ultrasound"
+  }
+ ],
+ "allergies": []
+}

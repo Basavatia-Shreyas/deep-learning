@@ -1,0 +1,72 @@
+{
+ "patient_id": "pt_6b28b2cc",
+ "visit_date": "2024-06-01",
+ "medications": [
+  {
+   "name": "hydrocortisone",
+   "status": "active",
+   "authored_on": "2022-12-10"
+  },
+  {
+   "name": "sumatriptan",
+   "status": "active",
+   "authored_on": "2022-06-04"
+  }
+ ],
+ "conditions": [
+  {
+   "name": "wrist fracture",
+   "status": "resolved",
+   "date": "2020-02-22"
+  },
+  {
+   "name": "eczema",
+   "status": "active",
+   "date": "2017-02-09"
+  },
+  {
+   "name": "appendicitis",
+   "status": "resolved",
+   "date": "2014-12-26"
+  },
+  {
+   "name": "recurrent tonsillitis",
+   "status": "resolved",
+   "date": "2017-12-15"
+  },
+  {
+   "name": "migraine",
+   "status": "active",
+   "date": "2015-02-01"
+  }
+ ],
+ "procedures": [
+  {
+   "name": "closed reduction",
+   "date": "2019-01-13"
+  },
+  {
+   "name": "appendectomy",
+   "date": "2021-11-10"
+  },
+  {
+   "name": "tonsillectomy",
+   "date": "2022-05-02"
+  }
+ ],
+ "tests": [
+  {
+   "name": "wrist x ray",
+   "date": "2023-02-01"
+  },
+  {
+   "name": "abdominal ultrasound",
+   "date": "2022-05-01"
+  },
+  {
+   "name": "throat culture",
+   "date": "2022-04-08"
+  }
+ ],
+ "allergies": []
+}

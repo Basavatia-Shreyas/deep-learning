@@ -1,0 +1,34 @@
+{"speaker": "doctor", "text": "Okay, how old are you?"}
+{"speaker": "patient", "text": "I am 45 years old."}
+{"speaker": "doctor", "text": "Okay. You're welcome, my dear. What brought you here?"}
+{"speaker": "patient", "text": "I am, I have rectal bleeding and abdominal pain."}
+{"speaker": "doctor", "text": "Okay, can you tell me more about it?"}
+{"speaker": "patient", "text": "Okay. The pain started, the abdominal pain started like two weeks ago and the rectal bleeding, when I wanted to urinate, I see, I use to see red blood, but it's not mixed with, with stool, and the abdominal pain also started same time."}
+{"speaker": "doctor", "text": "Oh, okay, okay. Have you gotten to any check-up."}
+{"speaker": "patient", "text": "No, no, this is my first time coming here because it started two weeks ago and I think that it will, it will relieve me."}
+{"speaker": "doctor", "text": "How severe is the abdominal pain, from the range of 1 to 10?"}
+{"speaker": "patient", "text": "6"}
+{"speaker": "doctor", "text": "Okay. Now, which side of the abdominal region do you feel the pain?"}
+{"speaker": "patient", "text": "I feel the pain in my lower abdominal region, like as I'm touching it like this, it's even paining me, if I put more pressure on it, like if I force my hand on it, it will even pain me more."}
+{"speaker": "doctor", "text": "Okay."}
+{"speaker": "patient", "text": "And since last two weeks, as I've started the abdominal pain, I have not been able to eat well. I lost appetite. I feel tired."}
+{"speaker": "doctor", "text": "Did you travel?"}
+{"speaker": "patient", "text": "No, I don't travel, I'm not a traveling person, I don't like traveling."}
+{"speaker": "doctor", "text": "Okay, have you marry?"}
+{"speaker": "patient", "text": "Yes, I'm married."}
+{"speaker": "doctor", "text": "With how many kids?"}
+{"speaker": "patient", "text": "Like, I'm married, I have four children but me and my husband, we're not living together now. My husband is living in, in another state, while me I'm living in this place."}
+{"speaker": "doctor", "text": "Madam, have you undergo any surgery before?"}
+{"speaker": "patient", "text": "No."}
+{"speaker": "doctor", "text": "Okay. Do you smoke?"}
+{"speaker": "patient", "text": "No."}
+{"speaker": "doctor", "text": "What about, do you take alcohol?"}
+{"speaker": "patient", "text": "No"}
+{"speaker": "doctor", "text": "What about your family, did anybody have similar issue?"}
+{"speaker": "patient", "text": "Yes, my mother had colorectal cancer before."}
+{"speaker": "doctor", "text": "Okay. What food do you normally take?"}
+{"speaker": "patient", "text": "I like taking swallow. I like swallow a lot."}
+{"speaker": "doctor", "text": "Okay. Are you allergic to any food?"}
+{"speaker": "patient", "text": "No."}
+{"speaker": "doctor", "text": "Okay, okay. Alright, thank you, you're welcome."}
+{"speaker": "patient", "text": "Okay, doctor"}

@@ -1,0 +1,53 @@
+{
+ "patient_id": "pt_6cffd33c",
+ "visit_date": "2024-06-01",
+ "medications": [
+  {
+   "name": "cholecalciferol",
+   "status": "active",
+   "authored_on": "2022-01-12"
+  }
+ ],
+ "conditions": [
+  {
+   "name": "appendicitis",
+   "status": "resolved",
+   "date": "2020-02-13"
+  },
+  {
+   "name": "vitamin d deficiency",
+   "status": "active",
+   "date": "2016-04-21"
+  },
+  {
+   "name": "wrist fracture",
+   "status": "resolved",
+   "date": "2019-04-13"
+  }
+ ],
+ "procedures": [
+  {
+   "name": "appendectomy",
+   "date": "2020-06-19"
+  },
+  {
+   "name": "closed reduction",
+   "date": "2019-08-04"
+  }
+ ],
+ "tests": [
+  {
+   "name": "abdominal ultrasound",
+   "date": "2022-06-14"
+  },
+  {
+   "name": "vitamin d level",
+   "date": "2022-08-07"
+  },
+  {
+   "name": "wrist x ray",
+   "date": "2022-10-14"
+  }
+ ],
+ "allergies": []
+}

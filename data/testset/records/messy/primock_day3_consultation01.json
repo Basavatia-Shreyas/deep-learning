@@ -1,0 +1,65 @@
+{
+ "patient_id": "pt_a6dd4e8b",
+ "visit_date": "2024-06-01",
+ "medications": [
+  {
+   "name": "cortef",
+   "status": "active",
+   "authored_on": "2021-12-05",
+   "dose_text": "bid prn"
+  },
+  {
+   "name": "ferrous sulfate",
+   "status": "active",
+   "authored_on": "2023-02-14",
+   "dose_text": "bid prn"
+  },
+  {
+   "name": "tosymra",
+   "status": "active",
+   "authored_on": "2022-05-14",
+   "dose_text": "bid prn"
+  },
+  {
+   "name": "hydrocortisone",
+   "status": "active",
+   "authored_on": "2021-12-05",
+   "dose_text": "bid prn"
+  },
+  {
+   "name": "feosol",
+   "status": "active",
+   "authored_on": "2023-02-14",
+   "dose_text": "bid prn"
+  }
+ ],
+ "conditions": [
+  {
+   "name": "migraines NOS",
+   "status": "active",
+   "date": "2017-02-18"
+  },
+  {
+   "name": "iron deficiency anemia",
+   "status": "active",
+   "date": "2015-01-13"
+  },
+  {
+   "name": "eczema",
+   "status": "active"
+  },
+  {
+   "name": "abronchial asthma",
+   "status": "active",
+   "date": "2018-09-04"
+  }
+ ],
+ "procedures": [],
+ "tests": [
+  {
+   "name": "FERRITIN",
+   "date": "2022-12-04"
+  }
+ ],
+ "allergies": []
+}

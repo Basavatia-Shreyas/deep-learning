@@ -1,0 +1,77 @@
+{
+ "patient_id": "pt_f59a6def",
+ "visit_date": "2024-06-01",
+ "medications": [
+  {
+   "name": "calcium carbonate",
+   "status": "active",
+   "authored_on": "2020-09-07"
+  },
+  {
+   "name": "cetirizine",
+   "status": "active",
+   "authored_on": "2019-01-02"
+  },
+  {
+   "name": "hydrocortisone",
+   "status": "stopped",
+   "authored_on": "2019-10-25",
+   "stopped_on": "2022-10-24"
+  },
+  {
+   "name": "sumatriptan",
+   "status": "stopped",
+   "authored_on": "2017-11-26",
+   "stopped_on": "2022-11-11"
+  }
+ ],
+ "conditions": [
+  {
+   "name": "reflux",
+   "status": "active",
+   "date": "2021-10-06"
+  },
+  {
+   "name": "wrist fracture",
+   "status": "resolved",
+   "date": "2020-06-17"
+  },
+  {
+   "name": "seasonal allergic rhinitis",
+   "status": "active",
+   "date": "2018-05-28"
+  },
+  {
+   "name": "eczema",
+   "status": "active",
+   "date": "2017-01-16"
+  },
+  {
+   "name": "migraine",
+   "status": "active",
+   "date": "2018-06-17"
+  },
+  {
+   "name": "impacted wisdom teeth",
+   "status": "resolved",
+   "date": "2019-06-06"
+  }
+ ],
+ "procedures": [
+  {
+   "name": "closed reduction",
+   "date": "2021-07-14"
+  },
+  {
+   "name": "wisdom tooth extraction",
+   "date": "2018-10-15"
+  }
+ ],
+ "tests": [
+  {
+   "name": "allergy skin test",
+   "date": "2022-11-02"
+  }
+ ],
+ "allergies": []
+}

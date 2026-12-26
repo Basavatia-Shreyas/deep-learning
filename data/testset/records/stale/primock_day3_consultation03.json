@@ -1,0 +1,67 @@
+{
+ "patient_id": "pt_48d32fa7",
+ "visit_date": "2024-06-01",
+ "medications": [
+  {
+   "name": "thyroxine",
+   "status": "active",
+   "authored_on": "2022-06-20"
+  }
+ ],
+ "conditions": [
+  {
+   "name": "acid reflux",
+   "status": "active",
+   "date": "2021-02-18"
+  },
+  {
+   "name": "seasonal allergic rhinitis",
+   "status": "active",
+   "date": "2020-03-03"
+  },
+  {
+   "name": "recurrent tonsillitis",
+   "status": "resolved",
+   "date": "2017-10-20"
+  },
+  {
+   "name": "appendicitis",
+   "status": "resolved",
+   "date": "2020-02-07"
+  },
+  {
+   "name": "wrist fracture",
+   "status": "resolved",
+   "date": "2018-12-13"
+  }
+ ],
+ "procedures": [
+  {
+   "name": "tonsillectomy",
+   "date": "2020-01-28"
+  },
+  {
+   "name": "appendectomy",
+   "date": "2018-05-31"
+  },
+  {
+   "name": "closed reduction",
+   "date": "2016-10-14"
+  }
+ ],
+ "tests": [
+  {
+   "name": "allergy skin test",
+   "date": "2022-08-17"
+  },
+  {
+   "name": "abdominal ultrasound",
+   "date": "2022-11-11"
+  },
+  {
+   "name": "wrist x ray",
+   "date": "2022-05-09"
+  }
+ ],
+ "allergies": []
+}

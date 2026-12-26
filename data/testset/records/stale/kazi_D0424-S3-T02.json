@@ -1,0 +1,51 @@
+{
+ "patient_id": "pt_6251bd85",
+ "visit_date": "2024-06-01",
+ "medications": [
+  {
+   "name": "hydrocortisone",
+   "status": "active",
+   "authored_on": "2022-10-12"
+  },
+  {
+   "name": "benzoyl peroxide",
+   "status": "active",
+   "authored_on": "2022-01-20"
+  }
+ ],
+ "conditions": [
+  {
+   "name": "appendicitis",
+   "status": "resolved",
+   "date": "2015-11-06"
+  },
+  {
+   "name": "eczema",
+   "status": "active",
+   "date": "2016-09-25"
+  },
+  {
+   "name": "acne vulgaris",
+   "status": "active",
+   "date": "2021-07-18"
+  }
+ ],
+ "procedures": [
+  {
+   "name": "appendectomy",
+   "date": "2021-08-18"
+  }
+ ],
+ "tests": [
+  {
+   "name": "abdominal ultrasound",
+   "date": "2022-08-27"
+  }
+ ],
+ "allergies": [
+  {
+   "name": "penicillin",
+   "date": "2015-07-24"
+  }
+ ]
+}

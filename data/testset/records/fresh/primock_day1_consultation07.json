@@ -1,0 +1,89 @@
+{
+ "patient_id": "pt_c81ecedd",
+ "visit_date": "2024-06-01",
+ "medications": [
+  {
+   "name": "cholecalciferol",
+   "status": "active",
+   "authored_on": "2020-08-29"
+  }
+ ],
+ "conditions": [
+  {
+   "name": "diabetes",
+   "status": "active",
+   "date": "2022-09-07"
+  },
+  {
+   "name": "appendicitis",
+   "status": "resolved",
+   "date": "2017-10-10"
+  },
+  {
+   "name": "wrist fracture",
+   "status": "resolved",
+   "date": "2021-07-19"
+  },
+  {
+   "name": "impacted wisdom teeth",
+   "status": "resolved",
+   "date": "2020-05-17"
+  },
+  {
+   "name": "vitamin d deficiency",
+   "status": "active",
+   "date": "2019-03-02"
+  },
+  {
+   "name": "recurrent tonsillitis",
+   "status": "resolved",
+   "date": "2017-04-16"
+  }
+ ],
+ "procedures": [
+  {
+   "name": "appendectomy",
+   "date": "2019-06-08"
+  },
+  {
+   "name": "closed reduction",
+   "date": "2017-06-04"
+  },
+  {
+   "name": "wisdom tooth extraction",
+   "date": "2021-07-10"
+  },
+  {
+   "name": "tonsillectomy",
+   "date": "2021-11-10"
+  }
+ ],
+ "tests": [
+  {
+   "name": "abdominal ultrasound",
+   "date": "2023-11-01"
+  },
+  {
+   "name": "wrist x ray",
+   "date": "2022-04-25"
+  },
+  {
+   "name": "dental x ray",
+   "date": "2023-09-07"
+  },
+  {
+   "name": "vitamin d level",
+   "date": "2022-03-05"
+  },
+  {
+   "name": "throat culture",
+   "date": "2022-04-25"
+  }
+ ],
+ "allergies": [
+  {
+   "name": "latex",
+   "date": "2018-02-11"
+  }
+ ]
+}

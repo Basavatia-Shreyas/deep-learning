@@ -1,0 +1,81 @@
+{
+ "patient_id": "pt_ff7dcd27",
+ "visit_date": "2024-06-01",
+ "medications": [
+  {
+   "name": "hydrocortisone",
+   "status": "active",
+   "authored_on": "2023-05-23"
+  },
+  {
+   "name": "cetirizine",
+   "status": "active",
+   "authored_on": "2023-11-18"
+  }
+ ],
+ "conditions": [
+  {
+   "name": "impacted wisdom teeth",
+   "status": "resolved",
+   "date": "2021-05-24"
+  },
+  {
+   "name": "appendicitis",
+   "status": "resolved",
+   "date": "2019-10-21"
+  },
+  {
+   "name": "recurrent tonsillitis",
+   "status": "resolved",
+   "date": "2021-02-19"
+  },
+  {
+   "name": "eczema",
+   "status": "active",
+   "date": "2015-10-05"
+  },
+  {
+   "name": "seasonal allergic rhinitis",
+   "status": "active",
+   "date": "2015-11-14"
+  }
+ ],
+ "procedures": [
+  {
+   "name": "wisdom tooth extraction",
+   "date": "2020-03-19"
+  },
+  {
+   "name": "appendectomy",
+   "date": "2022-03-10"
+  },
+  {
+   "name": "tonsillectomy",
+   "date": "2017-09-22"
+  }
+ ],
+ "tests": [
+  {
+   "name": "dental x ray",
+   "date": "2022-07-23"
+  },
+  {
+   "name": "abdominal ultrasound",
+   "date": "2023-10-25"
+  },
+  {
+   "name": "throat culture",
+   "date": "2023-10-14"
+  },
+  {
+   "name": "allergy skin test",
+   "date": "2023-10-08"
+  }
+ ],
+ "allergies": [
+  {
+   "name": "sulfamethoxazole",
+   "date": "2011-05-21"
+  }
+ ]
+}

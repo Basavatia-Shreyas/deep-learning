@@ -1,0 +1,81 @@
+{
+ "patient_id": "pt_3b49ad72",
+ "visit_date": "2024-06-01",
+ "medications": [
+  {
+   "name": "ibuprofen",
+   "status": "active",
+   "authored_on": "2022-03-23"
+  },
+  {
+   "name": "morphine",
+   "status": "active",
+   "authored_on": "2023-05-25"
+  },
+  {
+   "name": "sumatriptan",
+   "status": "active",
+   "authored_on": "2021-12-17"
+  }
+ ],
+ "conditions": [
+  {
+   "name": "recurrent tonsillitis",
+   "status": "resolved",
+   "date": "2021-11-12"
+  },
+  {
+   "name": "migraine",
+   "status": "active",
+   "date": "2021-08-15"
+  },
+  {
+   "name": "appendicitis",
+   "status": "resolved",
+   "date": "2016-06-17"
+  },
+  {
+   "name": "wrist fracture",
+   "status": "resolved",
+   "date": "2018-12-26"
+  },
+  {
+   "name": "impacted wisdom teeth",
+   "status": "resolved",
+   "date": "2016-02-01"
+  }
+ ],
+ "procedures": [
+  {
+   "name": "tonsillectomy",
+   "date": "2022-02-17"
+  },
+  {
+   "name": "appendectomy",
+   "date": "2016-09-28"
+  },
+  {
+   "name": "closed reduction",
+   "date": "2019-07-21"
+  },
+  {
+   "name": "wisdom tooth extraction",
+   "date": "2019-11-30"
+  }
+ ],
+ "tests": [
+  {
+   "name": "throat culture",
+   "date": "2022-01-26"
+  },
+  {
+   "name": "abdominal ultrasound",
+   "date": "2023-01-19"
+  },
+  {
+   "name": "wrist x ray",
+   "date": "2022-11-28"
+  }
+ ],
+ "allergies": []
+}

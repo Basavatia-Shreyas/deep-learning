@@ -1,0 +1,65 @@
+{
+ "patient_id": "pt_5071e081",
+ "visit_date": "2024-06-01",
+ "medications": [
+  {
+   "name": "lorazepam",
+   "status": "active",
+   "authored_on": "2023-10-25"
+  },
+  {
+   "name": "ambien",
+   "status": "stopped",
+   "authored_on": "2022-10-30",
+   "stopped_on": "2023-05-07"
+  },
+  {
+   "name": "benzoyl peroxide",
+   "status": "active",
+   "authored_on": "2020-06-23"
+  }
+ ],
+ "conditions": [
+  {
+   "name": "acne vulgaris",
+   "status": "active",
+   "date": "2021-04-07"
+  },
+  {
+   "name": "impacted wisdom teeth",
+   "status": "resolved",
+   "date": "2019-02-25"
+  },
+  {
+   "name": "wrist fracture",
+   "status": "resolved",
+   "date": "2019-01-25"
+  }
+ ],
+ "procedures": [
+  {
+   "name": "wisdom tooth extraction",
+   "date": "2016-07-13"
+  },
+  {
+   "name": "closed reduction",
+   "date": "2020-04-30"
+  }
+ ],
+ "tests": [
+  {
+   "name": "dental x ray",
+   "date": "2022-09-28"
+  },
+  {
+   "name": "wrist x ray",
+   "date": "2023-08-30"
+  }
+ ],
+ "allergies": [
+  {
+   "name": "sulfamethoxazole",
+   "date": "2011-11-13"
+  }
+ ]
+}

@@ -1,0 +1,110 @@
+{
+ "patient_id": "pt_2fa6e3da",
+ "visit_date": "2024-06-01",
+ "medications": [
+  {
+   "name": "benzoyl peroxide",
+   "status": "stopped",
+   "stopped_on": "2023-04-12"
+  },
+  {
+   "name": "cetirizine",
+   "status": "stopped",
+   "authored_on": "2021-02-24",
+   "stopped_on": "2023-06-12",
+   "dose_text": "bid prn"
+  },
+  {
+   "name": "CHOLECALCIFEROL",
+   "status": "stopped",
+   "authored_on": "2018-03-16",
+   "stopped_on": "2023-12-12",
+   "dose_text": "take as directed"
+  },
+  {
+   "name": "CETIRIZINE",
+   "status": "stopped",
+   "authored_on": "2021-02-24",
+   "stopped_on": "2023-06-12",
+   "dose_text": "bid prn"
+  },
+  {
+   "name": "benzoyl peroxide",
+   "status": "stopped",
+   "stopped_on": "2023-04-12"
+  },
+  {
+   "name": "hydrocortisone",
+   "status": "stopped",
+   "authored_on": "2019-07-31",
+   "stopped_on": "2023-12-28",
+   "dose_text": "1 tab po qd"
+  },
+  {
+   "name": "hydrocortsone",
+   "status": "stopped",
+   "authored_on": "2019-07-31",
+   "stopped_on": "2023-12-28",
+   "dose_text": "1 tab po qd"
+  }
+ ],
+ "conditions": [
+  {
+   "name": "seasonal allergic rhinitis",
+   "status": "active",
+   "date": "2018-10-13"
+  },
+  {
+   "name": "ibs",
+   "status": "active"
+  },
+  {
+   "name": "acne vulgaris",
+   "status": "active",
+   "date": "2021-03-10"
+  },
+  {
+   "name": "APPENDICITIS",
+   "status": "resolved",
+   "date": "2016-05-17"
+  },
+  {
+   "name": "ACNE VULGARIS",
+   "status": "active",
+   "date": "2021-03-10"
+  },
+  {
+   "name": "SEASONAL ALLERGIC RHINITIS",
+   "status": "active",
+   "date": "2018-10-13"
+  },
+  {
+   "name": "vitamin d deficiency",
+   "status": "active",
+   "date": "2018-10-27"
+  },
+  {
+   "name": "eczema",
+   "status": "active",
+   "date": "2016-09-02"
+  }
+ ],
+ "procedures": [
+  {
+   "name": "appendectomy"
+  }
+ ],
+ "tests": [
+  {
+   "name": "ALLERGY SKIN TEST"
+  },
+  {
+   "name": "VITAMIN D LEVEL",
+   "date": "2022-06-12"
+  },
+  {
+   "name": "abdominal ultrasound"
+  }
+ ],
+ "allergies": []
+}

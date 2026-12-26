@@ -1,0 +1,101 @@
+{"speaker": "doctor", "text": "How may I help you?"}
+{"speaker": "patient", "text": "I've been having difficulties breathing over these last few days."}
+{"speaker": "doctor", "text": "When did it start?"}
+{"speaker": "patient", "text": "It started about, like, three or four days ago."}
+{"speaker": "doctor", "text": "OK, and since then, has it gotten any better or worse?"}
+{"speaker": "patient", "text": "It has, maybe gotten a little bit worse, but not, maybe, a little worse."}
+{"speaker": "doctor", "text": "And are there certain times when you feel that you're more short of breath than other times? Anything in particular that you're doing that makes it worse?"}
+{"speaker": "patient", "text": "Uhm, not really, it's kind of, I just feel like, it's just more difficult to breathe, uh, most of the time."}
+{"speaker": "doctor", "text": "And, has this happened to you before?"}
+{"speaker": "patient", "text": "Uhm, not like, no, nothing like this has happened before."}
+{"speaker": "doctor", "text": "OK, do you have a history of any lung problems?"}
+{"speaker": "patient", "text": "No, I don't, I've been healthy."}
+{"speaker": "doctor", "text": "So no COPD, no asthma, nothing like that, right?"}
+{"speaker": "patient", "text": "No, nothing like that."}
+{"speaker": "doctor", "text": "OK, so you're just having difficulties breathing for the past three-four days. Do you have any, uh, do you have a cough?"}
+{"speaker": "patient", "text": "I did have a, uh, yeah, I've had a cough as well, over these last few days."}
+{"speaker": "doctor", "text": "And has it been a dry cough or wet cough?"}
+{"speaker": "patient", "text": "I've been bringing up, some, like, uh, whitish sputum. It's like, yeah, whitish or clear."}
+{"speaker": "doctor", "text": "And you haven't seen blood anytime right? In your sputum?"}
+{"speaker": "patient", "text": "No."}
+{"speaker": "doctor", "text": "OK, and has the cough gotten any worse overtime?"}
+{"speaker": "patient", "text": "Uh, it's been about the same."}
+{"speaker": "doctor", "text": "And have you had fevers or chills?"}
+{"speaker": "patient", "text": "I have felt hot but no chills."}
+{"speaker": "doctor", "text": "OK. What about, any redness in your eyes or any congestion in your nose?"}
+{"speaker": "patient", "text": "Uh, I haven't noticed anything like that."}
+{"speaker": "doctor", "text": "OK, have you had a sore throat?"}
+{"speaker": "patient", "text": "Uh, it's felt a little itchy I guess but no pain with swallowing."}
+{"speaker": "doctor", "text": "And do you have any chest pain or chest pressure?"}
+{"speaker": "patient", "text": "Yeah, when I like, uh, take a deep breath or after after I cough I've been having some chest pain."}
+{"speaker": "doctor", "text": "To give it a number from one to ten, what would you say in terms of how severe it is with ten being the worst pain ever."}
+{"speaker": "patient", "text": "I would say, maybe six. It feels pretty sharp when it happens and it goes away after a few minutes."}
+{"speaker": "doctor", "text": "OK, and where exactly is it, is the pain?"}
+{"speaker": "patient", "text": "Uh yeah, I kind of feel it, Yeah, just over on the right side of the sternum."}
+{"speaker": "doctor", "text": "OK. Alright, and does it radiate anywhere? Does it go anywhere other than that one location?"}
+{"speaker": "patient", "text": "No, I feel it just in the one spot."}
+{"speaker": "doctor", "text": "OK, uhm, and has that pain gotten worse overtime?"}
+{"speaker": "patient", "text": "No, that pain started, I guess like two days ago. More recent than the cough or shortness of breath."}
+{"speaker": "doctor", "text": "I see, I see, OK. And so you said that coughing makes it worse and sometimes breathing in. So is it just normal breathing or when you're doing like, deep breathing?"}
+{"speaker": "patient", "text": "Deep breathing."}
+{"speaker": "doctor", "text": "Deep breathing hurts? OK. Alright, and you've never experienced this before, right?"}
+{"speaker": "patient", "text": "No, I haven't had a pain like this before."}
+{"speaker": "doctor", "text": "OK, when you sort of touch that area over your chest, does touching it make it worse?"}
+{"speaker": "patient", "text": "Uhm, no, I haven't noticed that, touching it doesn't make it worse."}
+{"speaker": "doctor", "text": "OK. Uhm, alright, have you had a headache?"}
+{"speaker": "patient", "text": "Uh, no."}
+{"speaker": "doctor", "text": "No, OK. What about fatigue or muscle aches?"}
+{"speaker": "patient", "text": "I've been fatigued. No muscle aches."}
+{"speaker": "doctor", "text": "OK, any pain in your belly?"}
+{"speaker": "patient", "text": "No."}
+{"speaker": "doctor", "text": "Any diarrhea?"}
+{"speaker": "patient", "text": "No."}
+{"speaker": "doctor", "text": "Constipation?"}
+{"speaker": "patient", "text": "No."}
+{"speaker": "doctor", "text": "Any changes in your, uh, any changes when you pee?"}
+{"speaker": "patient", "text": "Uh, nothing there."}
+{"speaker": "doctor", "text": "No. OK. Any rash that you've noticed on your skin?"}
+{"speaker": "patient", "text": "No."}
+{"speaker": "doctor", "text": "OK. Any changes in your sense of taste?"}
+{"speaker": "patient", "text": "No."}
+{"speaker": "doctor", "text": "Changes in your sense of smell?"}
+{"speaker": "patient", "text": "No."}
+{"speaker": "doctor", "text": "OK, alright. So sounds like for the past three-four days you've had difficulties breathing and a cough with this whitish sputum, whitish or clear sputum. You've also been feeling a little bit feverish. Have you checked your temperature?"}
+{"speaker": "patient", "text": "No, I haven't. I don't have a thermometer at home."}
+{"speaker": "doctor", "text": "Yeah, no problem and your throat's been a little bit itchy and then two days ago you also started having this pain in your chest. Is there any other symptom that I have not mentioned that you have been experiencing over the past couple of days?"}
+{"speaker": "patient", "text": "No, that's everything."}
+{"speaker": "doctor", "text": "Yeah, OK. And you mentioned that you don't have a history of asthma or COPD. Do you have any other medical conditions?"}
+{"speaker": "patient", "text": "I have high blood pressure. And I take Amlodipine, for that."}
+{"speaker": "doctor", "text": "OK any other over the counter medications or any other medication that you're on?"}
+{"speaker": "patient", "text": "No."}
+{"speaker": "doctor", "text": "Any allergies?"}
+{"speaker": "patient", "text": "No allergies."}
+{"speaker": "doctor", "text": "OK, and where do you currently live?"}
+{"speaker": "patient", "text": "In a townhouse just outside of the city here."}
+{"speaker": "doctor", "text": "I see, do you live alone?"}
+{"speaker": "patient", "text": "No, I live with my wife and daughter."}
+{"speaker": "doctor", "text": "And have your wife and daughter been sick recently or have either of you had contact with someone who's been sick?"}
+{"speaker": "patient", "text": "I've been working from home, uhm, but my daughter has recently started going back to high school and she's had a runny nose recently and a sore throat, but that's about it."}
+{"speaker": "doctor", "text": "And what about your wife?"}
+{"speaker": "patient", "text": "She's been fine. Yeah, she's been healthy."}
+{"speaker": "doctor", "text": "OK, good. Other than your daughter, have you been in contact with anyone else who might have, who might be sick or might have symptoms similar to what your daughter has?"}
+{"speaker": "patient", "text": "I don't think so."}
+{"speaker": "doctor", "text": "OK, alright, and do you, have you traveled anywhere recently?"}
+{"speaker": "patient", "text": "No, I've been just, uh, working from home."}
+{"speaker": "doctor", "text": "OK, and do you smoke?"}
+{"speaker": "patient", "text": "No."}
+{"speaker": "doctor", "text": "Ever smoked in the past?"}
+{"speaker": "patient", "text": "No, I've never smoked before."}
+{"speaker": "doctor", "text": "Marijuana?"}
+{"speaker": "patient", "text": "I mean, I'll have a joint sometimes with friends at a party or something, but that's maybe once a month?"}
+{"speaker": "doctor", "text": "Sure, and any street drugs?"}
+{"speaker": "patient", "text": "Nope, nothing like that."}
+{"speaker": "doctor", "text": "OK, and do you drink alcohol?"}
+{"speaker": "patient", "text": "I have a beer a couple of times per week."}
+{"speaker": "doctor", "text": "Alright, and you told me about your medical history, but do you have, have you ever had any surgeries or any hospitalizations in the past?"}
+{"speaker": "patient", "text": "Uh, I've had a hernia repair, about seven years ago. I haven't had any issues since."}
+{"speaker": "doctor", "text": "Alright, OK, uhm, and are there any medical conditions that run in your family?"}
+{"speaker": "patient", "text": "Uhm, my grand-father had a heart attack, in his seventies. And, I think my dad has high blood pressure as well, but, I think that's it."}
+{"speaker": "doctor", "text": "Alright, well, so, I think that's all that I wanted to know. I can see that you haven't been feeling well over the past couple of days and I'll go back to my attending and we will come back and chat with you little bit more and do a physical exam and go from there."}
+{"speaker": "patient", "text": "Sounds good, thank you."}
+{"speaker": "doctor", "text": "You're welcome."}

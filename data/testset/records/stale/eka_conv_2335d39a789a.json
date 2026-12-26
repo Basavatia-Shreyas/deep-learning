@@ -1,0 +1,46 @@
+{
+ "patient_id": "pt_ffc9faf2",
+ "visit_date": "2024-06-01",
+ "medications": [
+  {
+   "name": "ferrous sulfate",
+   "status": "active",
+   "authored_on": "2020-12-31"
+  }
+ ],
+ "conditions": [
+  {
+   "name": "iron deficiency anemia",
+   "status": "active",
+   "date": "2016-06-15"
+  },
+  {
+   "name": "eczema",
+   "status": "active",
+   "date": "2018-02-19"
+  },
+  {
+   "name": "impacted wisdom teeth",
+   "status": "resolved",
+   "date": "2020-03-31"
+  }
+ ],
+ "procedures": [
+  {
+   "name": "wisdom tooth extraction",
+   "date": "2018-09-25"
+  }
+ ],
+ "tests": [
+  {
+   "name": "dental x ray",
+   "date": "2022-02-26"
+  }
+ ],
+ "allergies": [
+  {
+   "name": "sulfamethoxazole",
+   "date": "2011-01-02"
+  }
+ ]
+}

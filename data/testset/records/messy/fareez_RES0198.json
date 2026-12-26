@@ -1,0 +1,70 @@
+{
+ "patient_id": "pt_261e68ff",
+ "visit_date": "2024-06-01",
+ "medications": [
+  {
+   "name": "fer in sol",
+   "status": "stopped",
+   "stopped_on": "2023-04-01",
+   "dose_text": "bid prn"
+  }
+ ],
+ "conditions": [
+  {
+   "name": "iron deficiencyanemia",
+   "status": "active",
+   "date": "2019-08-13"
+  },
+  {
+   "name": "iron deficiency anemia",
+   "status": "active",
+   "date": "2019-08-13"
+  },
+  {
+   "name": "RECURRENT TONSILLITIS",
+   "status": "resolved"
+  },
+  {
+   "name": "IMPACTED WISDOM TEETH",
+   "status": "resolved",
+   "date": "2016-06-10"
+  },
+  {
+   "name": "wrist fracture",
+   "status": "resolved",
+   "date": "2017-01-01"
+  },
+  {
+   "name": "recurrent tonsillitis",
+   "status": "resolved"
+  },
+  {
+   "name": "diabetes",
+   "status": "active",
+   "date": "2020-07-02"
+  }
+ ],
+ "procedures": [],
+ "tests": [
+  {
+   "name": "THROAT CULTURE"
+  },
+  {
+   "name": "wrist x ray",
+   "date": "2022-05-22"
+  },
+  {
+   "name": "DENTAL X RAY",
+   "date": "2022-10-01"
+  },
+  {
+   "name": "WRIST X RAY",
+   "date": "2022-05-22"
+  },
+  {
+   "name": "FERRITIN",
+   "date": "2022-09-24"
+  }
+ ],
+ "allergies": []
+}

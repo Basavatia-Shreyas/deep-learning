@@ -1,0 +1,51 @@
+{
+ "patient_id": "pt_fb58ec3f",
+ "visit_date": "2024-06-01",
+ "medications": [
+  {
+   "name": "benzoyl peroxide",
+   "status": "active",
+   "authored_on": "2020-11-09"
+  },
+  {
+   "name": "hydrocortisone",
+   "status": "active",
+   "authored_on": "2020-12-06"
+  },
+  {
+   "name": "cetirizine",
+   "status": "active",
+   "authored_on": "2023-09-22"
+  }
+ ],
+ "conditions": [
+  {
+   "name": "acne vulgaris",
+   "status": "active",
+   "date": "2016-09-08"
+  },
+  {
+   "name": "eczema",
+   "status": "active",
+   "date": "2020-06-12"
+  },
+  {
+   "name": "seasonal allergic rhinitis",
+   "status": "active",
+   "date": "2016-06-26"
+  }
+ ],
+ "procedures": [],
+ "tests": [
+  {
+   "name": "allergy skin test",
+   "date": "2022-12-31"
+  }
+ ],
+ "allergies": [
+  {
+   "name": "penicillin",
+   "date": "2014-03-11"
+  }
+ ]
+}

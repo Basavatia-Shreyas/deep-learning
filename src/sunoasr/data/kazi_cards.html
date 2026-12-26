@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Kazi flashcards</title>
+<style>
+:root{color-scheme:light dark;--bg:#f4f6f8;--card:#fff;--ink:#17212b;--dim:#5d6b79;--line:#d9e0e6;--go:#0b6e5f;--on:#fff;--mark:#ffe9a8;--bad:#a63a2b}
+@media(prefers-color-scheme:dark){:root{--bg:#11171d;--card:#1a222a;--ink:#e8edf2;--dim:#9aa8b5;--line:#2f3b46;--go:#46b8a3;--on:#08201c;--mark:#5c4a12;--bad:#f0907f}}
+*{box-sizing:border-box}[hidden]{display:none!important}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.5 system-ui,sans-serif}
+main{max-width:760px;margin:0 auto;padding:20px 16px 40px}
+.top{display:flex;justify-content:space-between;gap:12px;color:var(--dim);font-size:14px;font-variant-numeric:tabular-nums}
+progress{width:100%;height:6px;margin:8px 0 18px;accent-color:var(--go)}
+.card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:22px}
+.who{display:flex;justify-content:space-between;gap:12px;font-size:14px;color:var(--dim)}.who b{color:var(--ink)}
+.play{display:flex;flex-wrap:wrap;gap:8px;margin:14px 0 6px}
+.pos{display:flex;align-items:center;gap:10px;margin:8px 0 16px;font-size:14px;color:var(--dim);font-variant-numeric:tabular-nums}#seek{flex:1;min-width:0;height:36px;margin:0;accent-color:var(--go);cursor:grab;touch-action:none}#seek:active{cursor:grabbing}
+.ctx{color:var(--dim);font-size:14px;margin:0}
+#text{font-size:23px;line-height:1.45;margin:12px 0;overflow-wrap:anywhere;cursor:text}
+mark{background:var(--mark);color:inherit;border-radius:3px;padding:0 2px}mark.odd{background:none;text-decoration:underline wavy var(--bad) 2px;text-underline-offset:5px}#script{margin:14px 0 0;font-size:15px}
+textarea{width:100%;font:21px/1.45 system-ui,sans-serif;color:inherit;background:var(--bg);border:2px solid var(--go);border-radius:8px;padding:10px;margin:12px 0;resize:vertical}
+#google{font-size:14px;color:var(--dim);margin:14px 0 0;padding-top:12px;border-top:1px solid var(--line)}
+button{font:inherit;font-weight:600;color:inherit;background:transparent;border:1px solid var(--line);border-radius:9px;padding:10px 14px;cursor:pointer;min-height:44px}
+button:hover{border-color:var(--dim)}button:focus-visible,#text:focus-visible{outline:3px solid var(--go);outline-offset:2px}
+.speed{display:flex;flex-wrap:wrap;align-items:center;gap:10px;margin-top:10px;font-size:14px;color:var(--dim)}.speed input{flex:1 1 160px;min-height:32px;accent-color:var(--go)}.speed output{min-width:46px;color:var(--ink);font-weight:600;font-variant-numeric:tabular-nums}.speed button{min-height:32px;padding:4px 10px}
+#rate:focus-visible,#seek:focus-visible{outline:3px solid var(--go);outline-offset:2px}
+kbd{font:12px ui-monospace,monospace;opacity:.7;margin-left:6px}
+.main{background:var(--go);border-color:var(--go);color:var(--on);flex:1 1 220px}
+.answers{display:flex;flex-wrap:wrap;gap:8px;margin-top:16px}
+.foot{display:flex;justify-content:space-between;margin-top:12px}.foot button{border:0;color:var(--dim);padding:8px 4px}
+#msg{color:var(--bad);font-weight:600;min-height:24px;margin:8px 0 0}
+</style></head><body><main>
+<div class="top"><span id="count">Loading…</span><span id="deck"></span></div>
+<progress id="prog" value="0" max="1" aria-label="Cards checked"></progress>
+<section class="card" id="card" hidden>
+  <div class="who"><b id="who"></b><span id="done"></span></div>
+  <div class="play"><button id="play">Play<kbd>space</kbd></button><button id="restart">Start over<kbd>R</kbd></button><button id="around">Hear what's around it<kbd>C</kbd></button></div>
+  <div class="speed"><label for="rate">Speed</label><input type="range" id="rate" min="0.5" max="3" step="0.05" value="1"><output id="rateout" for="rate"></output><button id="normal">Reset</button><span class="hint"><kbd>S</kbd> slower <kbd>D</kbd> faster</span></div>
+  <div class="pos"><span id="now">0:00.0</span><input type="range" id="seek" min="0" max="1" step="0.01" value="0" aria-label="Position in the clip"><span id="len">0:00.0</span></div>
+  <p class="ctx" id="before"></p>
+  <p id="text" tabindex="0" title="Click to fix"></p>
+  <textarea id="edit" rows="4" aria-label="Correct the transcript" hidden></textarea>
+  <p class="ctx" id="after"></p>
+  <p id="script"></p>
+  <p id="google"></p>
+</section>
+<div id="controls" hidden>
+  <div class="answers"><button class="main" id="ok"></button><button id="fix">Fix it<kbd>E</kbd></button><button id="bad">Can't make it out<kbd>X</kbd></button></div>
+  <div class="foot"><button id="back">← Previous</button><button id="skip">Skip for now →</button></div>
+</div>
+<section class="card" id="end" hidden><h1 id="endh"></h1><p id="endp"></p><button class="main" id="again"></button></section>
+<p id="msg" role="alert"></p>
+</main><script>
+const $=i=>document.getElementById(i),A=new Audio();let D=[],i=0,phase='focus',busy=false,mode='',cache=new Map(),turn=0;
+const cur=()=>D[i],esc=s=>s.replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
+const editing=()=>!$('edit').hidden;
+function clip(k){if(!cache.has(k)){const p=fetch('/clip/'+k).then(r=>{if(!r.ok)throw 0;return r.blob()}).then(URL.createObjectURL);p.catch(()=>cache.delete(k));cache.set(k,p);
+  if(cache.size>12){const[o,q]=cache.entries().next().value;cache.delete(o);q.then(URL.revokeObjectURL,()=>{})}}return cache.get(k)}
+async function play(ctx){const t=++turn,k=cur().id+(ctx?'_context':'');try{const u=await clip(k);if(t!==turn)return;A.src=u;ready=true;want=null;A.preservesPitch=true;setRate(rate());await A.play();$('msg').textContent=''}
+  catch(e){if(t===turn&&e.name!=='AbortError')$('msg').textContent=e.name==='NotAllowedError'?'Press Play to start the sound.':'The clip did not load. Is the flashcard program still running?'}}
+// Position slider. Dragging moves the playhead of the running audio; it never pauses it. Seeks are
+// spaced out so a little sound is heard at each spot instead of silence.
+let ready=false,want=null,drag=false,last=0,timer=0;
+const clock=t=>Math.floor(t/60)+':'+(t%60).toFixed(1).padStart(4,'0');
+function draw(t){$('now').textContent=clock(Math.floor(t*10)/10);if(!drag)$('seek').value=t}
+function pump(){clearTimeout(timer);if(want===null)return;const wait=70-(performance.now()-last);if(A.seeking||A.readyState<1||wait>0){timer=setTimeout(pump,Math.max(wait,15));return}
+  A.currentTime=want;want=null;last=performance.now()}
+async function seek(t){if(!ready){await play(false);if(!ready)return}want=Math.max(0,Math.min(t,(A.duration||0)-.05));draw(want);pump();if(A.paused)A.play().catch(()=>{})}
+function reset(){ready=false;want=null;clearTimeout(timer);$('seek').value=0;$('now').textContent=$('len').textContent=clock(0)}
+A.ondurationchange=()=>{if(A.duration){$('seek').max=A.duration;$('len').textContent=clock(A.duration)}};
+A.onplay=A.onpause=()=>$('play').firstChild.data=A.paused?'Play':'Pause';
+(function tick(){if(ready&&want===null&&!drag)draw(A.currentTime);requestAnimationFrame(tick)})();
+$('seek').oninput=()=>seek(+$('seek').value);$('seek').onpointerdown=()=>drag=true;
+onpointerup=onpointercancel=()=>{if(drag){drag=false;$('seek').blur()}};
+function marked(c){const t=c.text,odd=c.suspect||[],all=[...new Set([...odd,...c.terms])];if(!all.length)return esc(t);const r=all.sort((a,b)=>b.length-a.length).map(x=>x.replace(/[^a-z0-9 ]/gi,'\\$&').replace(/ /g,"[\\s\\W]+")).join('|');
+  let o='',p=0;for(const m of t.matchAll(new RegExp('\\b(?:'+r+')\\b','gi'))){const bad=odd.some(x=>x.replace(/[^a-z0-9]/g,'')===m[0].toLowerCase().replace(/[^a-z0-9]/g,''));o+=esc(t.slice(p,m.index))+(bad?'<mark class="odd">':'<mark>')+esc(m[0])+'</mark>';p=m.index+m[0].length}return o+esc(t.slice(p))}
+function google(c){return c.google.split(' | ').filter(Boolean).map(x=>x.split(' > ')).filter(x=>x.length===2).slice(0,6).map(([a,b])=>a==='-'?`also heard “${esc(b)}”`:b==='-'?`did not hear “${esc(a)}”`:`heard “${esc(b)}” for “${esc(a)}”`).join('; ')}
+const line=(w,x)=>x?`${x.speaker==='doctor'?'Doctor':'Patient'} ${w}: ${x.text.length>170?(w==='before'?'…'+x.text.slice(-170):x.text.slice(0,170)+'…'):x.text}`:'';
+function label(){const e=editing(),ch=e&&$('edit').value.trim()!==cur().text;$('ok').innerHTML=(ch?'Save fix':'Matches the audio')+'<kbd>enter</kbd>';$('fix').firstChild.data=e?'Cancel fix':'Fix it';$('fix').lastChild.textContent=e?'esc':'E'}
+function edit(on){$('edit').hidden=!on;$('text').hidden=on;if(on){$('edit').value=cur().text;$('edit').focus()}label()}
+function counts(){const d=D.filter(c=>c.deck===phase),n=d.filter(c=>c.checked).length;$('count').textContent=`${n} of ${d.length} checked`;$('prog').max=d.length;$('prog').value=n;return[n,d.length]}
+function show(auto=true){turn++;A.pause();counts();$('msg').textContent='';const c=cur();$('card').hidden=$('controls').hidden=!c;$('end').hidden=!!c;if(!c)return;
+  phase=c.deck;counts();$('deck').textContent=({focus:'Close call · ',spot_check:'Spot check · ',terms:''})[phase]+c.session;$('script').hidden=!c.script;$('script').textContent=c.script?`Original script: “${c.script}” (the actors didn't always follow it)`:'';$('who').textContent=c.speaker==='doctor'?'Doctor':'Patient';
+  $('done').textContent=c.checked==='y'?'Already checked':c.checked==='x'?"Marked can't make out":c.checked==='c'?'Fixed by AI, not heard yet':c.recheck?'Second look':c.priority==='high'?'Listen closely: a medical term is in doubt':'';
+  $('text').innerHTML=marked(c);$('before').textContent=line('before',c.before);$('after').textContent=line('after',c.after);const g=google(c);$('google').hidden=!g;$('google').innerHTML='Google '+g;
+  edit(false);reset();if(auto)play(false);const n=next(i+1);if(n>=0)clip(D[n].id).catch(()=>{})}
+function next(from){for(let k=0;k<D.length;k++){const j=(from+k)%D.length;if(D[j].deck===phase&&!D[j].checked&&j!==i)return j}return cur()&&!cur().checked?i:-1}
+function advance(){const n=next(i+1);if(n>=0&&!(n===i&&cur().checked)){i=n;show();return}finish()}
+const left=d=>D.filter(c=>c.deck===d&&!c.checked).length;let then='';
+function finish(){i=-1;show(false);then=['focus','terms','spot_check'].find(left)||'';if(then===phase)then='';const more=!!then;$('endh').textContent=phase==='focus'?'The close calls are done':more?'This set is done':'Everything is checked';
+  $('endp').textContent=then==='terms'?`You can stop here and rebuild the test set (see the README). ${left('terms')} ordinary medical-term cards are left if you want more clips in the test set.`:more?`${left('spot_check')} random clips are left. They show how often Deepgram and Google both missed a medical term.`:'Now rebuild the test set (see the README).';$('again').hidden=!more;$('again').textContent=then==='terms'?'Do the ordinary cards':'Start the spot check'}
+$('again').onclick=()=>{phase=then;i=next(0);show()};
+async function answer(m){if(busy||!cur())return;const c=cur(),text=editing()&&m==='y'?$('edit').value.trim():c.text;if(m==='y'&&!text){$('msg').textContent="The text is empty. Use “Can't make it out” instead.";return}busy=true;
+  try{const r=await fetch('/save',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({id:c.id,checked:m,text})});if(!r.ok)throw 0;c.text=text;c.checked=m;busy=false;advance()}
+  catch(e){busy=false;$('msg').textContent='Not saved. Check that the flashcard program is still running, then try again.'}}
+$('ok').onclick=()=>answer('y');$('bad').onclick=()=>answer('x');$('fix').onclick=()=>edit(!editing());$('text').onclick=()=>edit(true);$('edit').oninput=label;
+const toggle=()=>{if(!ready||A.ended)play(false);else if(A.paused)A.play().catch(()=>{});else A.pause()};
+$('play').onclick=toggle;$('restart').onclick=()=>ready?seek(0):play(false);$('around').onclick=()=>play(true);
+const rate=()=>+$('rate').value;function setRate(v){$('rate').value=v;v=rate();A.defaultPlaybackRate=A.playbackRate=v;$('rateout').textContent=v.toFixed(2)+'×';try{localStorage.kaziRate=v}catch{}}
+$('rate').oninput=()=>setRate(rate());$('rate').onchange=()=>$('rate').blur();$('normal').onclick=()=>setRate(1);let saved=1;try{saved=+localStorage.kaziRate||1}catch{}setRate(saved);
+$('back').onclick=()=>{let j=i-1;if(j>=0){i=j;show()}};$('skip').onclick=()=>{const n=next(i+1);if(n>=0){i=n;show()}else finish()};
+onkeydown=e=>{if(e.target===$('seek')&&['ArrowLeft','ArrowRight'].includes(e.key)){e.preventDefault();seek((want??A.currentTime)+(e.key==='ArrowRight'?1:-1));return}
+  if(!cur()||e.metaKey||e.ctrlKey||e.altKey||e.repeat||e.isComposing)return;if(e.target===$('rate')&&e.key.startsWith('Arrow'))return;const k=e.key.toLowerCase();
+  if(e.target===$('edit')){if(k==='enter'){e.preventDefault();answer('y')}else if(k==='escape')edit(false);return}
+  const f={' ':toggle,enter:()=>answer('y'),e:()=>edit(true),x:()=>answer('x'),c:()=>play(true),r:()=>$('restart').click(),s:()=>setRate(rate()-.25),d:()=>setRate(rate()+.25),arrowleft:()=>$('back').click(),arrowright:()=>$('skip').click(),escape:()=>edit(false)}[k];if(f){e.preventDefault();f()}};
+fetch('/cards').then(r=>r.json()).then(d=>{D=d;phase=['focus','terms','spot_check'].find(left)||'focus';i=-1;const n=D.findIndex(c=>c.deck===phase&&!c.checked);if(n<0)finish();else{i=n;show()}}).catch(()=>$('msg').textContent='Could not load the cards.');
+</script></body></html>

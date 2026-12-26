@@ -1,0 +1,68 @@
+{
+ "patient_id": "pt_100c0bd1",
+ "visit_date": "2024-06-01",
+ "medications": [
+  {
+   "name": "cholecalciferol",
+   "status": "active",
+   "authored_on": "2023-10-18"
+  },
+  {
+   "name": "benzoyl peroxide",
+   "status": "active",
+   "authored_on": "2020-08-14"
+  }
+ ],
+ "conditions": [
+  {
+   "name": "vitamin d deficiency",
+   "status": "active",
+   "date": "2021-05-17"
+  },
+  {
+   "name": "appendicitis",
+   "status": "resolved",
+   "date": "2018-07-10"
+  },
+  {
+   "name": "acne vulgaris",
+   "status": "active",
+   "date": "2017-10-10"
+  },
+  {
+   "name": "recurrent tonsillitis",
+   "status": "resolved",
+   "date": "2017-03-09"
+  }
+ ],
+ "procedures": [
+  {
+   "name": "appendectomy",
+   "date": "2016-05-30"
+  },
+  {
+   "name": "tonsillectomy",
+   "date": "2020-08-21"
+  }
+ ],
+ "tests": [
+  {
+   "name": "vitamin d level",
+   "date": "2023-04-12"
+  },
+  {
+   "name": "abdominal ultrasound",
+   "date": "2023-01-25"
+  },
+  {
+   "name": "throat culture",
+   "date": "2024-04-06"
+  }
+ ],
+ "allergies": [
+  {
+   "name": "latex",
+   "date": "2019-01-22"
+  }
+ ]
+}

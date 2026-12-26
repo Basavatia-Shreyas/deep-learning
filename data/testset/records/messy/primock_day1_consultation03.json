@@ -1,0 +1,61 @@
+{
+ "patient_id": "pt_cf730ac4",
+ "visit_date": "2024-06-01",
+ "medications": [
+  {
+   "name": "ala cort",
+   "status": "stopped",
+   "authored_on": "2017-11-08",
+   "stopped_on": "2023-10-13"
+  },
+  {
+   "name": "MICROGYNON",
+   "status": "active",
+   "authored_on": "2022-11-05",
+   "dose_text": "1 tab po qd"
+  },
+  {
+   "name": "feosol",
+   "status": "stopped",
+   "authored_on": "2018-06-01",
+   "stopped_on": "2023-03-30"
+  }
+ ],
+ "conditions": [
+  {
+   "name": "IRON DEFICIENCY ANEMIA",
+   "status": "resolved",
+   "date": "2019-08-24"
+  },
+  {
+   "name": "APPENDICITIS",
+   "status": "resolved"
+  },
+  {
+   "name": "eczema",
+   "status": "resolved",
+   "date": "2021-07-21"
+  }
+ ],
+ "procedures": [
+  {
+   "name": "appendectomy",
+   "date": "2018-08-09"
+  }
+ ],
+ "tests": [
+  {
+   "name": "ABDOMINAL ULTRASOUND",
+   "date": "2022-09-29"
+  },
+  {
+   "name": "FERRITIN",
+   "date": "2022-09-25"
+  },
+  {
+   "name": "ferritin",
+   "date": "2022-09-25"
+  }
+ ],
+ "allergies": []
+}

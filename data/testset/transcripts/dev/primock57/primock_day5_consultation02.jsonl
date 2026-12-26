@@ -1,0 +1,131 @@
+{"speaker": "doctor", "text": "Good morning. I'm Doctor Smith from Babylon. Can you just confirm your name, date of birth, and the first line of your address please?"}
+{"speaker": "patient", "text": "Hi. My name is Susan. Um, thirty, Redbridge Street, SW two two HZ."}
+{"speaker": "doctor", "text": "Hello."}
+{"speaker": "doctor", "text": "And your date of birth?"}
+{"speaker": "patient", "text": "forty, oh two, nineteen seventy four."}
+{"speaker": "doctor", "text": "OK. Are you in a private place so you can have a consultation today?"}
+{"speaker": "patient", "text": "Yes I am."}
+{"speaker": "doctor", "text": "OK. What can I do for you?"}
+{"speaker": "patient", "text": "It hurts when I pee."}
+{"speaker": "doctor", "text": "OK, and how long has that been going on for?"}
+{"speaker": "patient", "text": "It stays now."}
+{"speaker": "doctor", "text": "Pardon?"}
+{"speaker": "patient", "text": "Uh, six days."}
+{"speaker": "doctor", "text": "Six days, OK. And just tell me a bit more about that. How did it start?"}
+{"speaker": "patient", "text": "Um, I've got this thing when I pee, and it hurts when I go to the loo, and I've got this very unpleasant smell that comes out."}
+{"speaker": "doctor", "text": ""}
+{"speaker": "doctor", "text": "OK. And, have you had any other symptoms along with that? Have you had any abdominal pain, or back, lower back pain at all?"}
+{"speaker": "patient", "text": "I've got, pain in my tummy."}
+{"speaker": "doctor", "text": "Uh, whereabouts?"}
+{"speaker": "patient", "text": "In my lower tummy."}
+{"speaker": "doctor", "text": "OK. Is it one-sided, or in the middle?"}
+{"speaker": "patient", "text": "In the middle."}
+{"speaker": "doctor", "text": "And how bad would you say that is on a scale of one to ten? With ten being the worst pain."}
+{"speaker": "patient", "text": "Seven."}
+{"speaker": "patient", "text": "Seven."}
+{"speaker": "doctor", "text": "And is it, constant, or does it come and go?"}
+{"speaker": "patient", "text": "Comes and goes."}
+{"speaker": "doctor", "text": "OK. And have you actually been able to pass water OK?"}
+{"speaker": "patient", "text": "Yes, but I've had spotted, uh, blood in my urine. Spots."}
+{"speaker": "doctor", "text": "OK. And is that just over the last, six days?"}
+{"speaker": "patient", "text": "Yes."}
+{"speaker": "doctor", "text": "Right. And have you been able to eat and drink OK?"}
+{"speaker": "patient", "text": "Yes."}
+{"speaker": "doctor", "text": "Um, and, have you had a temperature? Do you feel like you've been feverish, or had a temperature with this?"}
+{"speaker": "patient", "text": "No, not at all."}
+{"speaker": "doctor", "text": "Um, and any, did you, you said you didn't have any lower back pain?"}
+{"speaker": "patient", "text": "No, I've got."}
+{"speaker": "patient", "text": "Um, and no loin pain as well."}
+{"speaker": "doctor", "text": "OK. And, have you had these symptoms before?"}
+{"speaker": "patient", "text": "No."}
+{"speaker": "doctor", "text": "Never."}
+{"speaker": "patient", "text": "No."}
+{"speaker": "doctor", "text": "And was there anything you were doing recently, which you think may have contributed to it? Have you, have you been doing lots of exercise, been dehydrated, um, been having regular sexual intercourse or anything?"}
+{"speaker": "patient", "text": "No."}
+{"speaker": "doctor", "text": "No, OK. And, any, any other symptoms, any vaginal discharge or, anything like that?"}
+{"speaker": "patient", "text": "No, just the blood spot, in my."}
+{"speaker": "doctor", "text": "No. Do you have regular periods?"}
+{"speaker": "patient", "text": "Yes I do."}
+{"speaker": "doctor", "text": "OK."}
+{"speaker": "doctor", "text": "Um, and, in the past, have you had any medical problems at all?"}
+{"speaker": "patient", "text": "No medical, no."}
+{"speaker": "doctor", "text": "Have you had any problems with your kidneys, or any urine infections?"}
+{"speaker": "patient", "text": "I had IBS before."}
+{"speaker": "doctor", "text": "OK."}
+{"speaker": "doctor", "text": "And how's that been recently? Any change in your bowel habit? Any blood when you pass stool?"}
+{"speaker": "patient", "text": "Yeah, I've had spotting in my urine."}
+{"speaker": "doctor", "text": "In your, OK. Um, any change in your bowel habit? Any weight loss or anything?"}
+{"speaker": "patient", "text": "No."}
+{"speaker": "patient", "text": "No."}
+{"speaker": "doctor", "text": "Any other medical problems, or surgery in the past?"}
+{"speaker": "patient", "text": "No."}
+{"speaker": "doctor", "text": "Do you take regular medications?"}
+{"speaker": "patient", "text": "I've had Mebeverine, Mebeverine. I've had Mebeverine."}
+{"speaker": "doctor", "text": "Pardon? No birth."}
+{"speaker": "doctor", "text": "Do you take that regularly?"}
+{"speaker": "patient", "text": "Yes."}
+{"speaker": "doctor", "text": "OK. And it, do you take it three times a day?"}
+{"speaker": "patient", "text": "Yes I do."}
+{"speaker": "doctor", "text": "Two hundred milligrams?"}
+{"speaker": "patient", "text": "Yes."}
+{"speaker": "doctor", "text": "Any allergies?"}
+{"speaker": "doctor", "text": "Any allergies?"}
+{"speaker": "patient", "text": "Clindamycin."}
+{"speaker": "doctor", "text": "You're allergic to Clindamycin, OK."}
+{"speaker": "doctor", "text": "And anyone in your family had any medical problems?"}
+{"speaker": "patient", "text": "No."}
+{"speaker": "doctor", "text": "That's fine. And whereabouts, do you live? Do you live with friends, family?"}
+{"speaker": "patient", "text": "I live with friends."}
+{"speaker": "doctor", "text": "OK. And where do you work? What's your job?"}
+{"speaker": "patient", "text": "I'm a support worker."}
+{"speaker": "doctor", "text": "OK. Do you drink alcohol at all?"}
+{"speaker": "patient", "text": "Occasionally."}
+{"speaker": "doctor", "text": "So how much in a average week?"}
+{"speaker": "patient", "text": "One glass of wine a week."}
+{"speaker": "doctor", "text": "OK. And do you smoke?"}
+{"speaker": "patient", "text": "No."}
+{"speaker": "doctor", "text": "OK. Um, it sounds very much like you, might have an infection in your urine. Did you say, you haven't felt feverish?"}
+{"speaker": "patient", "text": "No fever at all."}
+{"speaker": "doctor", "text": "Have you got a thermometer at home?"}
+{"speaker": "patient", "text": "No."}
+{"speaker": "doctor", "text": "OK. It would be helpful if you could get a thermometer from the pharmacy and, do check your temperature, just to make sure that it isn't, going up and down."}
+{"speaker": "patient", "text": "OK."}
+{"speaker": "doctor", "text": "Um, normally we can treat this infection without having to test your urine. Uh, with, with a course of antibiotics."}
+{"speaker": "patient", "text": "OK."}
+{"speaker": "doctor", "text": "Um, how do you feel about that? Are you happy to take a course of antibiotics?"}
+{"speaker": "patient", "text": "Yes I would be."}
+{"speaker": "doctor", "text": "It would just be for three days."}
+{"speaker": "patient", "text": "OK."}
+{"speaker": "doctor", "text": "Um."}
+{"speaker": "patient", "text": ", get my prescription."}
+{"speaker": "doctor", "text": "Yes, so I can send a prescription through to your requested pharmacy for that. If you take them, as soon as you can, get them, pick them up as soon as you can, and start taking them."}
+{"speaker": "doctor", "text": "The other thing which is important to do is to drink, lots of water. So, two and a half to three litres a day."}
+{"speaker": "patient", "text": ""}
+{"speaker": "doctor", "text": "Um, you can get some cranberry juice and take, drink that as well, that sometimes helps. And also some, sachets um, which you can get from the chemist, some sachets which just help change the acidity of your urine. So I, I can put the details of that on your notes."}
+{"speaker": "patient", "text": "Yeah."}
+{"speaker": "patient", "text": "OK then."}
+{"speaker": "doctor", "text": "Um, if you feel like your pain is getting worse or not settling, you get lower back pain, um, or you're getting a high temperature, or you have any problems actually passing urine. Then it's very important that we speak to you again."}
+{"speaker": "patient", "text": "OK."}
+{"speaker": "doctor", "text": "Um, the other thing is that if it becomes a, common, thing or a recurrent problem. Then we need to talk to you again about it."}
+{"speaker": "patient", "text": "So, do I have to call after I finish my course of antibiotics."}
+{"speaker": "doctor", "text": "No, not if you're better. If you're, if you feel like your symptoms get worse at any point, or they're not resolving with the treatment. Or you keep getting a similar, um, you keep getting a similar, problem, reccurently. Then it's important for us to talk, talk to you in more detail about that."}
+{"speaker": "patient", "text": "OK."}
+{"speaker": "patient", "text": "Yeah."}
+{"speaker": "patient", "text": "OK then."}
+{"speaker": "doctor", "text": "Um, have you got any other questions?"}
+{"speaker": "patient", "text": "Uh, no. Uh, where will be the pharmacy I'll be picking up, my medication from?"}
+{"speaker": "doctor", "text": "Um, so have you already requested a pharmacy through Babylon?"}
+{"speaker": "patient", "text": "Yes I did."}
+{"speaker": "doctor", "text": "Can I just check that with you?"}
+{"speaker": "patient", "text": "Knightsbridge, Practice."}
+{"speaker": "doctor", "text": "OK, that's fine. So the antibiotics, that I'm gonna prescribe, um, will go through to that, pharmacy."}
+{"speaker": "patient", "text": "How soon?"}
+{"speaker": "doctor", "text": "And then, you'll be able to pick them up from there."}
+{"speaker": "patient", "text": "How soon is that gonna be, at the practice? In five minutes?"}
+{"speaker": "doctor", "text": "Um, I would give it longer than that. Give it a, an hour or so."}
+{"speaker": "patient", "text": ""}
+{"speaker": "patient", "text": "All right then. Thank you, I'll pick that at lunchtime."}
+{"speaker": "doctor", "text": "OK. All right then. Take care. Bye."}
+{"speaker": "patient", "text": "Thank you."}
+{"speaker": "patient", "text": ". Bye."}
+{"speaker": "doctor", "text": "Sorry, I."}

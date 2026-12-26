@@ -1,0 +1,329 @@
+row	start	end	speaker	priority	checked	text	google_differs
+0	0.70	2.02	doctor	low		Well, what's happening?	
+1	3.98	25.39	patient	medium		I don't know where to begin. So probably best place is present moment, which is just trying to figure out where I'm at present moment wise, which is probably going to the course or the session where I'm at this morning is Lieutenant Daines, strapped to the mast of the boat raging against the storm.	daines > dane | mast > mass
+2	26.89	27.81	doctor	low		Why?	
+3	28.74	29.98	patient	low		That's where I'm at.	
+4	31.29	45.77	doctor	medium		It's a good thing that I get the movie reference because whenever I find Whenever I use movie reference in classes, all of mine are from the nineties and the eighties. So that's pretty I got that one. That's my genre.	nineties > 90s | eighties > 80s | genre > jonra
+5	47.04	69.05	patient	medium		I mean, it's like there's nothing more raw than lieutenant Dane Dan's screaming at the storm. So yes. And I'm remembering a sentence from a few sessions back. How would I know you're angry? Well, I'm not sure that I'm in this place physically showing it, but it's plausible.	s > is | raw than > robin | dane dan s > dame sans | plausible > possible
+6	70.64	73.16	doctor	low		I can see it. What's been happening?	
+7	75.52	83.23	patient	low		Why don't you take me, if you can? Can you take me back to where we lost our last session?	
+8	83.93	112.27	doctor	medium		Yes. Well, we were talking a lot. I mean, you kind of surprisingly told me that you had a discussion with your wife, and you talked a bit about being unhappy. And she acknowledged that, but then it was kind of dropped. I also remember that she had an opportunity to continue the conversation when you went to go see your kid at Indiana University. Right? And she chose to drive with a friend instead. And so I think that's where we were.	yes > - | to > -
+9	113.28	122.68	patient	low		Yes. Okay. Yes. So that weekend that weekend, I went to see the kids. So I had an opportunity to see my son, Harry, in	
+10	124.08	145.17	patient	low		Monroe, and he had a conference. I stayed over with him. Lovely, lovely evening. Went out to dinner or went out to breakfast. Went to out to dinner when my daughter came over. So we had I had an opportunity to connect with all of the kids.	
+11	146.75	148.31	doctor	low		And was it just you?	
+12	150.65	169.50	patient	medium		It was just me because my wife at the conference with her friends, and then we all we all converged at Indiana University, Sunday afternoon. My son was in a show. I didn't know the show. The show was a little night music.	
+13	171.00	175.60	doctor	low		Okay. I'm not familiar, and I'm a musical I love musicals.	
+14	177.24	186.56	patient	medium		Yes. Me too. And I said, there's a Steven Sondheim that I've never seen.	steven s domehold > stephens hold
+15	187.41	188.97	doctor	low		Interesting. Okay.	
+16	190.90	213.41	patient	medium		So it's where the song send in the clowns comes from. Okay. And it's all about these love triangles of people and unhappy marriages and mistress Mistresses. And here's my son playing me on stage. And I said, oh god. This is really the irony here. It's too thick for me to even sit in.	and > in | - > of | here > there | it s > is
+17	214.03	215.19	doctor	low		Tell me about it.	
+18	217.34	229.61	patient	low		Yes. I don't know if there's much more to tell other than that, but hearing send in the clowns will never sound the same again. So it's just like	
+19	230.31	232.11	doctor	low	c	It's like a punch to the gut.	
+20	232.46	259.97	patient	medium	c	Yes. Yes. And then yes. So it's recognizing the lid. It's just coming off of the pressure cooker. Other image that I have is I am I don't know. It's terribly unpleasant, but just vomiting up emotion. And it's the best that I can be is restrained, but I recognize that I've been having these physical reactions.	of > with
+21	259.84	266.66	patient	low		I can feel it. It's like being with the sensations of the body and	
+22	267.68	269.88	doctor	low		What physical reactions are you having?	
+23	270.70	299.22	patient	medium		just a lot of tension. I recognize the closer I drive to going home, it's just this buildup of tension. It's just such a, yes, virtual feeling. So give me a second to try and pull it together. But I'm trying to remember a series of events. So that so that was the weekend. I think that I'm just going to	buildup > build up | it > up
+24	299.42	326.41	patient	medium		throw stuff out there. At this point, it feels like no movie movie reference, but just this visual of I got these puzzle pieces, and I'm throwing them on the table like I don't know what. So there's a sense of, okay. It's not unreasonable to wanna have a relationship, emotional and physical intimacy. This is crazy.	movie > ruby | this > a | wanna > want to
+25	326.45	331.31	patient	medium		And there's just all of this anger just kind of building up and,	of > -
+26	331.89	334.73	doctor	low		It's all the anger you've been holding back for a long time.	
+27	335.83	362.03	patient	medium		oh my god, decades. And it's probably anger that predates my marriage. I don't know. And then, yes, I don't know if I can really remember if there were other significant events of that week. But the weekend for Christmas this year, we decided not to buy gifts. We ended up buying a season subscription to Broadway on Detroit.	predates > create | decided not to buy gifts > decide knots by guess
+28	361.98	386.80	patient	medium	y	So we got tickets, and we ended up going to the first one of those shows on Sunday night. And we ended up going to dinner ahead of time. And I was just in this place of kind of of now, kind of of this, but we're in this public place, and it doesn't take brain surgeon to know that there's something wrong. So she's asking me what's going on. And I say,	ended > end | - > a | surgeons > surgeon
+29	386.75	409.58	patient	low		recognizing that I am trying to jump back into those old patterns of I'm not saying the words, but they're right there. There's nothing wrong. I'm fine. But I'm not going there. So I'm just sitting with it. And there's maybe some awkward silence, but I was finally And again,	
+30	409.91	438.93	patient	medium		I'm not going to be able to give this verbatim or anything like that, but I was able in probably choppy sentences and language, able to get out expressing all of this anger that I That I'm feeling about. And, again, I wish I had my recorder so I could have gone back and replayed what was that we You were really able to say. But	this verbatim > the serbian them | sentences > senses | of > - | that i m > am
+31	439.20	465.98	patient	medium		I know that words probably, like, the bullet point that you could have used for the six o'clock news was I was able to say I'm a third person relationship, and I'm the odd man out. I did say seven or eight years ago, you hauled down the flag from the flagship, and you transferred it to Lisa's house, and you left me here with nothing.	o clock > - | i m > - | hauled > called
+32	467.36	469.48	doctor	low		That's amazing and very powerful.	
+33	471.11	498.04	patient	medium		And so I know that was kind of, like, where I may recall other things that I was able to say. But for me, it was like, okay. And the point that I'm trying to I'm I was saying it, but there was I don't know, remember the sense of being out of control. It was more a sense of there was almost just calm determination.	recall > or call | say > stay | i m > -
+34	498.88	511.31	patient	low		I'm saying this, I just kind of learned, leaned into it a little bit, and it was okay. Uh, and as a matter of fact, it was like, wow.	
+35	512.14	513.23	doctor	low		Wow is right.	
+36	514.07	518.91	patient	medium		You know, the anticipation of saying that was far worse than saying it.	
+37	519.60	526.84	doctor	medium		So what not only enabled you to do that, but what enabled you to do that? And then what reaction did you get?	enabled > enables | enabled > enables
+38	528.08	554.15	patient	medium		What enabled me, I think, just the work that we've been doing, pushing the canoe, sitting with this. I think coming to some kind of resolve, but I don't know when that happened. But I got to this point, and I remember saying it out loud. Damn it. I'm going to have to get intimacy back into my life.	what enabled me > wooden table mean | pushing > questioning
+39	554.51	569.16	patient	medium		And this is not an unreasonable thing for me to want, so I got to do something. I gotta take some action to make this happen. And recognizing that sitting on my emotions and being dishonest with myself is not going to get me there.	gotta > got to | and > i m | that > not
+40	570.08	571.64	doctor	low		What reaction did you get?	
+41	572.52	600.38	patient	medium		I think, initially, there was a sense of being There was some talk about kind of where this is coming from, but it's kind of like the process I'm talking about that through work I'm doing with individual counseling and stuff like that, there was the sense of, like, oh, I'm really so happy for you, and you're doing this.	through > s true | with > within | i m > -
+42	600.92	621.75	patient	medium		And it will be not those were the words, but the essence that was it will be so great when you finally get all fixed and come back and everything will be hunky dory. And it was just that. It That was, like, throwing gasoline on the fire. And I said,	that > - | it > -
+43	622.30	625.86	doctor	low		Oh, yes. Sure. That made it much worse. I can see that.	
+44	626.35	627.43	patient	low		oh my god.	
+45	628.39	640.36	doctor	low		Yes. Well, it's patronizing. You go do your job, and you just get that fixed with your little counseling program over there. And when you're all fixed, come back, and we'll go back to the way we were.	
+46	641.03	656.53	patient	medium		Right. And it's just I recognize just that kind of inflamed the torch or the fire. And then I also recognize that the other kicker in that was that whenever we talk about intimacy	or > where | recognize > recognized
+47	657.27	658.36	doctor	low		You and she?	
+48	659.03	678.23	patient	medium		Yes. It's like we're not talking the same language. And she says she's starting to get a little defensive, and then the tears are welling up and that kind of thing. And she says, but all of the things that I do for you to show you how much I care, my love and affection for you,	but > -
+49	678.42	706.72	patient	high	c	and all of the intimacy that I give you, you're just not there for that. I said, well, tell me what that looks like because I believe that's what you're going You're trying to do, but I don't know what looks like that. And she says, well, I give you a kiss in the morning on my way out the door, and I tell you I love you. And it just came out of my mouth, and I said, yes. But you know	of > - | you re > your | and > when
+50	707.31	719.86	patient	medium		what that looks like to me. It's just a reminder of all the things that I don't have in my life. It's just like, well, this was probably not the most sensitive thing to say in the moment, but it was	say > stay
+51	720.31	721.79	doctor	low		It was deeply honest.	
+52	722.86	725.22	patient	medium		I get a peck on the head, and that's it.	get > got | peck > pack
+53	725.99	726.90	doctor	low		Right.	
+54	728.70	731.87	doctor	medium		And least, like, it's the emotional intimacy that you're missing.	least like it s > lisa gets
+55	733.85	739.81	patient	medium		Yes. And then it was kind of I recognize that I	
+56	741.37	767.51	patient	medium		recognize that was as far as she could go with that moment. And she kind of went into this place of And it was almost time for us to move to the show. But then it became mindless conversation about this and that. And she was fiddling on the phone and looking at Facebook and telling me about this and that. I was just like, before, though,	mindless > mine was | and that > not
+57	768.03	796.65	patient	medium		I was saying that we were talking about physical intimacy. So that conversation then spilled into whatever we were talking about about intimacy. It's automatic. It's about sexual intimacy. And you said you're not hearing me. You're not hearing me. And I get it. I get her fear of sexual intimacy is so deep. That's that. But she started talking about our sexual intimacy in terms of past tense. It's in completely past tense.	it s > is | s > - | it s in completely > is incompletely
+58	797.93	799.57	doctor	medium		Give me some verbiage.	verbiage > verbage
+59	800.42	829.54	patient	medium		We had a really wonderful sexual intimacy in our life. We have three wonderful kids. It's not necessarily she said these words, but it's That's over now, and I can't go there anymore. And it's kind of like, it sort of happened at the moment, but the stone that kind of got pushed over there, it took a while before that all started to roll into a avalanche. And it's like, wow. Okay. That's been my experience for the last seven years,	it s > - | - > s
+60	830.15	836.27	patient	medium		but that's never been stated. That's never been stated like, yes. It's completely over.	yes > yeah
+61	837.19	839.63	doctor	low		And how did you react to her sentence?	
+62	840.63	857.36	patient	medium	c	I have this image that I'm the guy that's been sitting at the railway station for the last seven years waiting for the train to show up. And I said, dude, what a dumbass. This train is not even coming back, and you're still sitting at the chain at the station.	rarewell > rear well
+63	858.26	861.03	doctor	medium		You sat at the station for some very good reasons.	sat at > said it
+64	861.77	868.37	patient	medium		Yes. I get that. But, I mean, that's where the anger is at. And this morning, it was I don't know.	and > in
+65	869.16	870.00	doctor	low		Go ahead.	
+66	871.01	875.61	patient	low		Well, I'm trying to decide if that's the chain of events.	
+67	876.61	878.81	doctor	low		Even out of sequence. It's okay.	
+68	879.89	903.14	patient	medium		So I get the fact that all of this emotion is out there. And I know it's not It gotta be scaring the living Jesus out of her because I'm shifting paradigms, and it's in a pretty big way. And I recognize that may not have been my intent, but I don't want to hit the plunger.	the fact > this back | gotta > s got to | scaring > scary | shifting paragraphs > programs
+69	903.42	920.82	patient	medium	c	But there you go. I put the nuclear option on the table. And, again, where did this conversation fit into it? I'm not a hundred percent sure, but I was able to say, you know what? I need physical and emotional intimacy in my life, and I'm no longer willing to live without it.	a > -
+70	921.40	922.40	doctor	low		Good for you.	
+71	925.10	945.16	patient	medium		And that was the conversation that happened around the kitchen table maybe yesterday or the day before. I'm not sure. I don't know. It all started to And I recognize it This emotional rage or whatever that I'm in right now, and I just started puking at junk, and I'm sorry.	the > a | recognize > recognized | at > up
+72	946.32	949.80	doctor	medium		Emotional honesty. It's not junk, Seamus.	seamus > sheamus
+73	950.88	951.87	patient	low		Yes. I know.	
+74	952.99	979.87	doctor	high	c	It's not junk. It's a truth that's always been there that she has ignored because it was convenient. And you've been trying to ignore so you didn't have to have the conversation. So although I imagine it's a deeply painful space, it's a cathartic space because this is all the stuff that you've been holding in. And it's, in some ways, it's unfair that you're the one who has to hold it in, and she lives from the benefits of your holding it.	- > it | re > are
+75	980.23	985.87	doctor	low		And you shouldn't have to hold it anymore because you're not asking for anything unreasonable.	
+76	987.39	995.99	patient	medium	c	Well, I can't. I can't. And it's coming out, and I get that it's painful for me and her and everybody else. It's just like	it s > is
+77	996.49	997.97	doctor	medium		But it needed to happen.	
+78	998.86	1010.42	patient	medium		But I'm done. At some point, I don't know why. But it is just And I have kind of shut out music a lot in my life over the past seven years, and I don't know why.	but > -
+79	1011.07	1012.55	doctor	medium		No. You know why.	no > i know
+80	1013.49	1015.45	patient	low		Well, I shut down everything.	
+81	1016.12	1027.68	doctor	medium		Well, not only that, but you guys met around music. Music is what sometimes pulls her away from me. Sometimes pulls her away from you. I mean, I	what > white
+82	1028.19	1030.63	patient	low		Okay. You know what? Okay.	
+83	1032.11	1046.78	doctor	low		Yes. I mean And so And whenever you are forced to connect, it's forced to connect instead of wanting. It's around music or her concerts or her deciding what you're going to do. So I get it.	
+84	1047.74	1076.37	patient	medium	y	And music, of course, touches the emotional cores. So why the hell put yourself there? Whether it's classical music or country music or whatever. I fired up an old Johnny Cash, the last Johnny Cash album. He did a cover of Tom's Petty. I Don't I Won't Back Down, And I just like playing that. And then it bumps up against his cover of Nine Inch Nails Hurt,	and > the | the > - | course > cores | s > -
+85	1076.33	1085.35	patient	medium		which is is just so incredibly raw that I'm like, okay. I'm not sure if I can even go here today.	which is > witches
+86	1086.55	1094.43	doctor	low		So you said to her, I'm not going to put up with this anymore. And how What did she How did she respond to that?	
+87	1095.47	1123.79	patient	medium		Oh, yes. And, again, whether this is all out and doesn't matter, I mean, it's how memory works. This is why you can ask me nine different people what happened at the scene, the incident, and you're gonna get nine different explanations. But at some point, something Well, you know what you're asking me. You're asking me to choose to go to some place where I can't go or you're leaving, and	what happened at the scene > would happen up a seen | you > they | gonna > going to | explanations > explanation | to > - | some place > someplace
+88	1123.92	1129.71	patient	medium		I didn't all I said were those words, and that was her interpretation of that.	were > where
+89	1130.94	1144.82	doctor	low		Did you take any of that kind of guilt inducing statement into yourself? Because that's not actually what I'm hearing that you said, that maybe what she heard. You're stating your own needs, and she's received it. Yes.	
+90	1148.76	1157.43	patient	medium		You know, I think that was the really amazing part of all of this. All I can feel is anger. I'm not feeling the guilt.	i m > -
+91	1158.24	1160.36	doctor	low		Okay. Good. Good.	
+92	1161.78	1190.22	patient	medium		Yes. I get that you're hurting, and I know that would have done to me in the past, and I'm not backing down. And I know that there's going to be an onslaught. I mean, this is a fucking fire swamp. I mean, this is just going to be. This is going to be, and I get it. This is karma. This is the path that you set up a long time ago. Intentionally,	karma > -
+93	1190.36	1204.96	patient	medium		unintentionally, it doesn't make a difference. It's all the damn dominoes that you've set up. You can't talk about your feelings. You can't do this. It's twenty seven years of this, so here's what happened. Here's what happened after twenty seven years of setting up those dominoes.	- > or | dominoes > domino s | ve > - | dominoes > domino s
+94	1205.48	1209.20	doctor	medium		Well, okay. But this is a two percent issue.	% > person
+95	1209.99	1213.14	patient	low		Oh, I know. But I'm going to take responsibility for me.	
+96	1214.07	1241.54	doctor	medium		Sure. But you're not. Yes. And my guess is there were times in the marriage you did try to talk about your feelings, and you were shut down, and maybe her as well. That's usually what happens. Somebody teaches you how receptive they are to what you think and feel, but you're not able to do that anymore, and you're not asking anything unreasonable at all. Physical and emotional intimacy,	happens > happened | at all physical > what is a call
+97	1241.66	1270.50	doctor	medium	c	that's one of the reasons why people get married and have romantic relationships in the first place, those two things. So this isn't anything that's unreasonable. It's a game changer, right, because you're married kind of in name only. And she's okay with that because she's getting her emotional needs met elsewhere, but you're not okay with it anymore. I mean, I'm very proud of you even though I recognize that it's a deeply painful experience.	s a > said
+98	1270.87	1275.62	doctor	low		But it almost needed to happen because you're not good at being honest with you.	
+99	1277.57	1280.09	patient	low		I'm not good at being honest with me.	
+100	1280.56	1284.52	doctor	low		You're not good at being honest with you. You can do it, but	
+101	1285.41	1288.33	patient	low		I think I've been doing it for a long time.	
+102	1289.22	1304.45	doctor	medium		Yes. But it's taken its toll. Yes. And what you're asking, the compliment that's missed is I want to be close to you. That's not what she heard, but in some ways	compliment > complement
+103	1305.83	1310.43	patient	medium		But I don't Yes. You know what? I don't think that's there.	yes > guess
+104	1311.05	1338.32	doctor	medium		Well, I and I hear what you're saying, but the idea that I want intimacy and this is your expectation, I don't know if you guys can do that or have that given all of the damage that's been done. I don't know that you can't have it, but I don't know. And I don't know if that's what you're seeking from her. But stating that expectation, there's still an inherent compliment, and it	of > - | - > what | s > - | compliment > complement
+105	1338.67	1342.07	doctor	low		is this is what I've been looking for. This is what I need.	
+106	1343.51	1368.56	patient	medium		Yes. And if anything, the only thing that I can hold onto right now is that I can say that to me. I can say that to me. It's okay. Another event had happened is in sharing some of this with a friend. There was this image that came back to me in some work that I had done a long time ago in the terms of, like, the inner child kind of thing.	- > say | happened > happen | in sharing > insurance
+107	1368.92	1397.52	patient	medium		And this is back when I was doing my master's in religious education. I did a pro golfing journaling class. So you're doing this imagery stuff, and you're going back and revisiting past hurts and that kind of thing. But this image this friend had talked about about this dream where she rescued this child from this real seedy hotel. She knew	master s > masters | golfing > golf thing | image > in | this dream > the stream | this > the | seedy > city | she knew that > -
+108	1398.17	1427.06	patient	medium		that there was this child in there someplace, and she went in and rescued this child. And it seems like a really powerful image to me. I just kind of sat. And with that for a while, I kind of envisioned the seedy hotel. And I'm walking down this hallway. And at the end of this hallway, I opened the door and in front of me, my childhood home, I find myself, the five year old self who's hiding in the bushes. And I remember the scene, but this hiding from	rescued > did | and > - | envisioned > envision | seedy > cd | this > the | i opened > open | and > - | this > the
+109	1427.11	1451.85	patient	medium		a couple of neighborhood boys who were laughing at me at the time. I don't remember why, but that was what was going on. And I had this vision or have worked with this image before. And it was like Always like you go and talk to the child and tell the child it's okay what ever it was, blah blah blah blah.	worked > work | like > liked | the > her
+110	1452.13	1463.13	patient	medium		And this time, there was no talking. I was just grabbing up this five year old image of myself, and it has been hugely powerful thing because he had Hasn't left me.	was > is
+111	1464.00	1465.95	doctor	low		Tell me what the image means to you.	
+112	1466.75	1472.87	patient	medium		The image is just this deep sense of giving myself some love, just like cradling those parts of me.	the image is > images
+113	1473.68	1479.72	doctor	low	c	I can see that it's painful for you. Can you tell me what you're feeling right now as you're telling me about it?	
+114	1480.75	1492.75	patient	medium		The sense of all those years of not being able to do that, all those years of this little child who just had been alone and hurt or whatever that is?	not being > be | little > foolish | blown > alone
+115	1494.26	1495.73	doctor	low		Having to hide even.	
+116	1496.79	1505.73	patient	low	c	Yes. And can't speak. And interesting enough, there's this mask. I'm wearing the Lone Ranger mask and a little cowboy hat.	
+117	1506.27	1507.43	doctor	low		The five year old.	
+118	1507.86	1513.97	patient	medium		Yes. This five year old. And I got rid of all that stuff. You don't even need to have this on.	5 year old > fight world
+119	1515.15	1519.26	doctor	medium		So you saved you, comforted you, hugged you.	hugged > hugs
+120	1520.43	1528.39	patient	low		Yes. So I do meditation in the morning, and I got this meditation bench. So the	
+121	1529.87	1544.47	patient	medium		the posture that I have is you kneeling on the floor in this bench, and this five year old is just right from me. And it's just It's really powerful imagery right now, and it That's really	posture > pastor | - > s
+122	1546.17	1575.06	doctor	low		It's almost like And part of my interpretation if it's not correct, But it's almost like I'm kind of walking with you through this image, but I imagine for the first time in being honest about your feelings, not only do you validate them, but you comforted yourself. So in some ways, you provide the intimacy that you needed because you believe that your feelings are true, honest, and valid. And before, you had been dismissing them.	
+123	1576.16	1595.42	patient	medium		Yes. And I really do feel like there's a sense of commitment to that. There's a sense of power to that. There's a sense of I know there's been no way that I can go back to whatever that was. So that's been a powerful game changer for me, sitting on Matt and Claire Carson's workshop.	been > what
+124	1595.74	1596.82	doctor	low		How did that go?	
+125	1598.27	1608.77	patient	medium		It was good. The thing that I brought out of that was working with men is working with a deep sense of shame. Some of the pieces started to fall together there.	men > man
+126	1609.21	1610.53	doctor	low		Tell me about the pieces.	
+127	1611.85	1629.00	patient	medium		My issue of having this mild deformity in my penis or my penis is this huge shame that has been the major defining Definitive kind of thing that's going on in my life and recognizing the power of that shame. My god.	of > with | definitive > defended | on in > out of
+128	1629.89	1656.15	doctor	medium		Well, it's almost like you've been multiply shamed in multiple areas. So the penis is a symbol of manhood. That for you is a source of shame. Men, I was just having this conversation with my husband, and this is what makes me crazy about our society, how we tell boys, don't feel, man up, be a man, which I think are the most destructive messages you can give another human.	multiply shamed > multiple ashamed | tell > how | man up > nana
+129	1656.67	1673.98	doctor	medium		Don't feel. And if you feel you're weak or vulnerable. And on so many levels, you've been told, don't be. Don't be. Don't be you. Don't feel. And in some ways, that's not even who you are. And so undoing all those damaging messages takes a long time.	undoing > i m doing | those > this
+130	1675.54	1678.93	patient	low		Yes. So I'm really trying to be patient with myself because Yes.	
+131	1679.48	1686.56	doctor	high	c	Well, damn. I mean, you've some amazing work in a short amount of time. It's painful work, but for	ve > - | painful work > paperwork
+132	1687.31	1690.71	patient	low		Well, I'm not running away from it, and I'm not backing down from it.	
+133	1691.13	1692.61	doctor	low		no. You're not.	
+134	1693.25	1698.48	patient	medium		I get it. This really hugely watershed stuff, and it's	get it > got
+135	1699.29	1703.81	doctor	low	c	It can either be painful ending or a new beginning or both.	
+136	1705.04	1733.53	patient	medium		Yes. It's already both, and I just don't know what the new beginning is. But whether Whatever was ending a long time ago, and it's just recognition that that was over. Now whatever comes out of what I don't know. At this point, I still lashed out to the mass, and I'm screaming. There ain't no love, and there ain't no compassion. And until that tempest dies down, there's going to be no reasoning with this right now.	that > but | lashed > washed | - > that
+137	1734.30	1736.50	doctor	low		What's it? Go ahead. Sorry.	
+138	1737.33	1764.55	patient	medium		No. I was just going to say, yes. It was yesterday because we had the snow yesterday that I was in this place. And she was home from school, and I was trying to get some work done. And then it was So we had this conversation talking about trying to go down that road of talking about intimacy and recognizing that we're talking two complete different languages. And I	and > - | we re > were | 2 > to
+139	1764.99	1779.53	patient	medium		recognize in just sitting there, just trying to not get into counselor mode, but really just trying to deeply listen to what she was saying. I feel and hear that she was so completely petrified of moving down the road of	recognize > recognized | just > - | not get > knock it | she was > you were
+140	1780.28	1782.00	doctor	low		Physical intimacy.	
+141	1782.22	1789.21	patient	low		Yes. That's There's just And she's just screaming against it and yelling at me.	
+142	1789.64	1791.20	doctor	low		Yelling at you physically.	
+143	1791.73	1801.49	patient	medium		Oh, yes. I can't go there. And if I had some kind of thing, if I was in a car accident and I was	- > that like
+144	1803.06	1826.25	patient	medium	c	a quadriplegic and you would stop loving me then too. And I get, you know, I get this is a very real thing for her. And she says, fine. If intimacy is, if that's so important to you, then just go find somebody and have yourself a good lay. And then so she's just yelling.	a quadrilegal > quadrilingual | too > to
+145	1827.05	1829.25	doctor	low		And then and then what?	
+146	1830.27	1835.26	patient	medium		Yes. I don't know. And be happy or something. She can't understand. She can't hear what I'm saying.	t > -
+147	1836.35	1858.93	doctor	medium		Sure. Because she's coming from her own place of fear. But, again, it's unfortunate that she's not hearing what you're saying. Because for her, it's about you're going to ask me to do something that I don't want to do. And what? It's certainly not unreasonable that married people have sex regardless of whatever age across the lifespan.	
+148	1859.87	1861.74	patient	medium		You would think, though, it would be.	though > so
+149	1862.75	1866.87	doctor	low		Yes. But it's Most married couples have sex.	
+150	1867.24	1869.12	patient	low		Well, not according to her.	
+151	1869.23	1871.91	doctor	low		Well, but research shows differently.	
+152	1872.52	1874.00	patient	low		Her research, however.	
+153	1874.41	1885.16	doctor	medium		Yes. But she's not able to hear the emotional intimate piece. Physical intimacy is an outgrowth of the emotional intimacy typically in a marriage. Right?	- > be
+154	1885.50	1886.17	patient	low		Right.	
+155	1887.32	1893.76	doctor	low		What was it like for you to kind of say these things to her and then get yelled at or not be heard?	
+156	1894.49	1899.09	patient	low		You know, I think, again, it was just pouring more gasoline on the fire.	
+157	1899.74	1911.29	doctor	medium		Yes. I almost hear that your needs were diminished. Like, if you just want sex, you go out and find it. It's not just sex, and sex is actually pretty important.	it s > -
+158	1912.11	1928.93	patient	medium		She can't hear that. She's never been able to hear that. And I get that now. I get that probably all the way to the beginning of our relationship, but that's not the way the relationship started, which is so completely confusing because she was the one that initiated everything in the beginning. And I	our > a relationship | so > still
+159	1929.61	1930.44	doctor	low		Sexually?	
+160	1931.14	1937.82	patient	medium		Yes. And so that was so all of a sudden, we got this completely upside down relationship.	of a > the
+161	1939.11	1946.51	doctor	low		How do you think that having sort of the physical deformity and her cutting off sex seven years ago?	
+162	1948.21	1949.53	patient	low		Oh, that was huge.	
+163	1950.33	1955.96	doctor	low		Yes. How do you think those things kind of have impacted you?	
+164	1956.79	1961.62	patient	low		Well, it confirmed my worst fears that I wasn't lovable.	
+165	1962.18	1963.66	doctor	low		Even though that's not true.	
+166	1964.70	1977.74	patient	medium		Oh, of course. And even though that wasn't what she was saying, all of that aside, deep down inside the story that I was really listening to, that And that happened prior to seven years ago. That happened.	oh > -
+167	1978.83	1983.27	doctor	low		Sure. Are you familiar with the narrative therapy at all?	
+168	1983.24	1984.23	patient	low		Yes.	
+169	1984.76	1986.31	doctor	medium		You've changed your narrative.	ve > -
+170	1987.00	1987.99	patient	low		Oh, I know.	
+171	1988.62	1993.14	doctor	medium		We're in an alternate story here. You changed the dominant narrative.	here > hear | changed > change
+172	1993.97	1995.85	patient	low		Well, tell me what you're hearing.	
+173	1996.46	2020.42	doctor	medium		Yes. Well, the the dominant the dominant narrative is what we've been looking at this whole time, all these messages of inadequacy, these messages about your worth and keeping your feelings. But you, as of last week or two weeks ago now, just changed the narrative completely. Like, I don't want that anymore.	the dominant > diamond tip | changed > change
+174	2020.62	2045.12	doctor	medium		We've been talking about the old scripts and how they weren't true and how you're kind of really talented man who can pick up and do all three careers and do them well and how you're sort of a very deeply feeling man even though that has been told. You have been told that's not okay. And you got rid of that negative narrative.	you re > your | that has > it s | have > ve
+175	2045.56	2074.45	doctor	low	c	It's brought you to a painful place, but a very honest place, and a place where So I'm hearing her kind of saying these things and diminishing your needs, but I'm also hearing that you did not take that in and say, you know what? You're right. Maybe I should, but you would have. That's how we know that the narrative has changed. You would have gone, okay. You're right. Maybe I shouldn't want sex, which is insane. It's insane.	
+176	2075.43	2080.27	patient	low		Yes. It's insane, and that's what I did for a long time.	
+177	2081.22	2091.18	doctor	medium		Well, the insane part is if your expectations were unreasonable, but they're not unreasonable. They're normal, healthy expectations for a marriage.	the insane part > same thing hurt | they re > their | for > or
+178	2092.83	2098.91	patient	low		Yes. I can see if I'm only If my only expression of sex was	
+179	2100.31	2101.55	patient	medium	c	sadomasochism.	cytomassicism > sado masochism
+180	2102.52	2122.30	doctor	low		Sure. Exactly. Exactly. And, I mean, yes, it's her own terror and things like this. I get that. And have a lot of experience working with individuals of sexual abuse. I get that. But the fact that it's a surprise that you need these things is troubling.	
+181	2123.18	2124.90	patient	low		It's not a surprise.	
+182	2125.38	2129.26	doctor	low		No. She's surprised that you are saying you need these things.	
+183	2130.38	2140.55	patient	medium		Maybe not. I mean, this has always been an issue. And she's always It's always been this kind of thing. Like, you can't just love me for who I am. You gotta have to have sex.	has > is | t > - | gotta > got to
+184	2141.72	2156.08	doctor	medium		Okay. Can you take me back then before the kind of seven year absence period, past the beginning part of the relationship? You had three kids. You've had to have sex to have three kids.	period > -
+185	2157.13	2158.37	patient	low		All three times.	
+186	2158.93	2172.02	doctor	medium		Yes. Exact Yes. At least three times. But so how was this what was being conveyed in your marriage, let's say, fifteen years ago, sexually about sex.	exact > exactly | sexually > actually
+187	2172.65	2184.45	patient	medium		Same story. Same story. I'm not sure what point the honeymoon ended. It didn't last long, and I'm sure after the kids, it's kind of like the sense of, okay. I got three kids. We're done.	it s > - | we re > were
+188	2185.20	2187.88	doctor	low		So sex was always an issue?	
+189	2188.16	2193.49	patient	low		Yes. I don't know. And I don't know if it's difficult to go back, but it's been a very long time.	
+190	2194.39	2199.98	doctor	medium		And always the message was you always want sex. You always want sex.	
+191	2200.66	2202.78	patient	low		Can't you just love me for who I am?	
+192	2203.62	2218.26	doctor	medium		Wow. That's a pretty loaded message. You know what it says? You're not supposed to want this from me. What's wrong with you that you want me to have sex? You're depraved or whatever, which is completely not the case.	you re > your
+193	2220.66	2235.94	patient	medium		But that's the but that's the relationship. And over time over time, it eventually got to the place where we couldn't have sex at home anymore. So sex was relegated to maybe three or four times a year by going away for the weekend.	- > in overtime overtime | over time over time it > - | 3 > it free
+194	2236.94	2241.54	doctor	low		And then was it awkward, or was it always initiated by you?	
+195	2242.47	2257.19	patient	medium		Oh, it was pretty much always initiated by me. And we got to the point that the only way you're going to have sex is if you had two of her drinks beforehand, So you had to get in the self medicated state before you could go there.	oh it > i | initiated > initiate | is > as | of her > or 4 | medicated > medicating | could > -
+196	2257.67	2260.83	doctor	low		And how is sex after the medicated state?	
+197	2261.79	2275.92	patient	medium		Perfunctory, probably not satisfying, whatever. Yes. You kind of just recognize this, and it's just ugly. Ugly to pull out of the garage out. But, yes, I think that I got to the point that	for > 4 | pull > call
+198	2274.64	2286.52	doctor	medium		Well, no wonder you stopped having sex. If you get told that something's wrong with you, basically, or why can't you just love me for who I am, Pretty soon, you're like, it's not worth it.	stopped > stop | get > could
+199	2287.82	2306.91	patient	high	c	Well, I think yes. I think between that and for at least ten years, she had these premenopause migraines. So, I mean, if it's not a headache or working or the kids or whatever, there's no time, and it's like, wow. There's just no time. There's no time. And then	that > matt | migraines > migraine | s > is | and > when
+200	2307.12	2321.34	doctor	high	c	You know what I wonder? Sorry to interrupt you. It's almost like And, obviously, I don't know your wife, but it's almost like you know what the real fear might be about for her, finding out there's something wrong with her.	the > their
+201	2321.91	2323.70	patient	low		Oh, yes. I know that.	
+202	2323.64	2325.84	doctor	low		Yes. Right. And so	
+203	2326.22	2328.66	patient	low		Because there's nothing wrong with her.	
+204	2329.16	2357.84	doctor	medium		Yes. Well, so instead, I say there's something wrong with you. There's something wrong with your expectation. But deep down, I wonder because I don't know. I think it's pretty common knowledge or maybe because I teach the human sexuality class, but most married couples have sex around once a week. Younger married couples have sex more. Middle aged couples usually have sex about one time a week.	have > has
+205	2358.28	2386.21	doctor	medium		This is not anything that's unexpected, out of the norm. It's really not. And so I wonder if the fear is you're asking me to give you something I can't give you, I'm not capable of. What's wrong with me? So it's just a lot easier to say what's wrong with you that you even want this. Well, of course, you would. I mean, it's a healthy need, absolutely normal, nothing wrong with it.	of > out | you > he | need > knead
+206	2386.41	2399.82	doctor	medium		It's the expectation that you would be having sex with your wife. But this, of course, sex is the smallest piece of this. This is not about sex. Sex is just a way to communicate emotional intimacy.	but this > what does
+207	2400.76	2410.67	patient	medium		Right. And this And the conversation always gets derailed around this. We end up talking about this, and it's like, okay. We're missing a point. Missing the point completely.	and > in | a > the
+208	2411.24	2419.61	doctor	medium		And if you could tell her right now what the point is in a sentence, what would be your point? What would you want her to know?	what > but
+209	2420.39	2429.32	patient	low		You got some serious hurts, and you're going to need to get them fixed. And there's no hope for intimacy until you can fix that, and I don't know.	
+210	2429.75	2432.19	doctor	low		How would you define intimacy to her?	
+211	2432.80	2455.78	patient	medium	c	Intimacy is the ability to completely vulnerable to the other person. And right now, I know that I can't go there. I've never been able to go there with her because there's such a huge part of her life that's been walled off. I recognize that I can't bring my vulnerability too because that's like, okay. Well, I'm going to be completely open and vulnerable with you, but you don't have to be.	vulnerable to > learn about | s been rolled off > - | burnability too > word ability to | burnable > burn a bowl
+212	2457.09	2485.73	doctor	medium		But in some ways, you did by putting your feelings out there and by being honest even through anger. Right? So you go from a place of not expressing your feelings to expressing your true feelings, whatever they are. In some ways, you did. I mean, that's the amazing part about this. I'm not throwing that word around because I like it. I mean, it's amazing what you did after years of feeling stuck and silenced and not being able to do this.	you > he | silenced > silence
+213	2486.61	2513.90	doctor	low		You were dead honest, unflinchingly, about how you feel and what you want despite the fact that you've been told for so long that that's not okay. Some part of you doesn't believe that, and you put it out there making yourself vulnerable. And then refusing to take in any guilt about it or refusing to take in and this was not unkind. This is just really honest	
+214	2513.78	2520.26	doctor	low		refusing to kind of continue in this place of being stuck. You're certainly not stuck anymore.	
+215	2521.01	2526.25	patient	medium		No. No. And it's like, screw it. I'm getting it. I'm putting my intimacy into my life.	it > -
+216	2527.10	2535.39	doctor	low		Well, what do you think about this idea being thrown in your face of just go and find someone if that's important to you?	
+217	2536.79	2557.04	patient	medium		You know what? To a certain degree, I feel like I made this commitment to myself, whatever, a week ago, two weeks ago. And I said, you know, I already have friends. I already have friends. I have friends that care about me, and I recognize some things about me. Who the hell says I can't have relationships, friendships? Can I just explore that?	a certain degree > ascertain agree
+218	2558.26	2560.38	doctor	low		She meant sexually, though.	
+219	2561.33	2563.61	patient	low		I know she did, and I'm not ready to go there.	
+220	2564.26	2575.59	doctor	medium		No. And I'm not suggesting or encouraging you to do that. But I'm saying, what do you think about her throwing that at you? What did you do with that piece?	at > out
+221	2576.65	2581.89	patient	medium		It made me feel really cheap. May It made me feel really angry. Like, god.	may > -
+222	2582.85	2592.25	doctor	medium		That's what I was concerned about. It was designed That comment was designed to minimize your sexual needs and to make you feel cheap, but it shouldn't.	what > why
+223	2593.82	2623.01	patient	medium		I didn't accept it. I mean, I feel that. And at the time, I was in this place of listening to it, but I wasn't in a place of reacting. I went quickly to this place of, you know what? I can sit here and listen, and I can just be in the moment and listen. And that's all I can handle. And I'm not feeling, like not that I'm tamping down my emotions, but I feel like at point, I'm just giving her the gift and allowing her to get it out.	m tamping > am having
+224	2623.76	2629.56	doctor	low		Sure. Sure. So where does all of this leave you? It's a lot.	
+225	2630.51	2657.14	patient	medium	c	Well, this morning, and I recognize that for I don't know how many years, I showed up faithfully to Wednesday night choir practice, and she goes out with the girls every Wednesday night. I know that. I go home after choir practice. I go home and whatever. Watch a series I've been watching on Netflix or whatever. So last night, it was, screw this. I'm not going home anymore. I'm tired of sitting in front of the goddamn	wednesday night i know that > once in a while | goddamn > god damn
+226	2657.33	2666.09	patient	medium		television and wasting my life. So I asked one of the guys, I don't want to go to the bar, but how about Starbucks? Do you wanna grab a Starbucks?	1 of > him | wanna > want to
+227	2667.31	2669.27	doctor	low		Sure. And you did.	
+228	2669.19	2670.34	patient	low		I did.	
+229	2670.51	2672.63	doctor	low		Good for you. How did that feel?	
+230	2673.19	2680.03	patient	medium		It was okay. I recognize I started listening to Brown. Are you familiar with that name?	- > graham
+231	2680.37	2681.05	doctor	low		No.	
+232	2681.83	2704.30	patient	medium		And type Brene Brown. It And that's spelled b r e n e, Brown. And she got some TED Talks on shame and vulnerability, and they were hitting me in a hard place. You know? Right kind of stuff. And one of the things, there was a little five minute segment, and you get to	and > in | breanne > brianna | and > s in | s > - | were > re | minute segment > minutes segments
+233	2707.31	2729.32	patient	medium		you get to the TED Talk, and there's a little five minute segment where she's talking with Oprah. You know, it was just like a little segment of six people you shouldn't share your vulnerability with, people who don't deserve your vulnerability. And I recognize in the midst of this last night, going out with this guy was like, we're not going there.	minute > minutes | vulnerability > inability | vulnerability > credibility | recognize > recognized | midst > mist
+234	2730.01	2732.92	doctor	low		Right. Right. Well And that's okay.	
+235	2733.28	2734.36	patient	low		And that's okay.	
+236	2734.97	2737.49	doctor	low		You did it to get Yes.	
+237	2738.95	2742.91	patient	low		I did it. I said okay. I got to go now.	
+238	2744.10	2747.90	doctor	low		What would it be like for you to not go to choir practice anymore?	
+239	2749.62	2769.03	patient	medium		Oh, that's coming. Instead of going out with the girls last night, she went home. But she didn't tell me she was going home. So I get this text. I'm almost home. I get this text. So are you okay? Where are you? I came home after choir practice, and you weren't here. And I just I could have just started to feel it bubbling up.	
+240	2769.41	2770.97	doctor	low		It? What it?	
+241	2771.87	2786.89	patient	medium		Rage, anger. And I said this all about clinging now. This is all about recognizing that I put the goddamn nuclear option on the table. And now after seven years, you're finally going to pay some attention to me. It's just it's just	clinging > clean | you re > are
+242	2788.08	2791.40	doctor	medium		I can see physically. It's, like, viscerally.	viscerally > this early
+243	2792.79	2819.62	patient	medium		And then I have a routine in the morning. I have a routine in the morning for years. And this has been spoken about. It's known. I wake up very slowly in the mornings. I have an half hour to forty five minute meditation routine exercise. I have to go walk the dog, and I move. I get up very early in the morning because that's my time. She got up this morning at five thirty, and she's out there making breakfast. And	a routine > ever seen | it s > its | an > and | minute > minutes | 530 > 5 30
+244	2819.63	2820.39	doctor	low		Pissed.	
+245	2821.56	2841.61	patient	medium		and I'm getting up, and I went out, and I walked the dog. We normally walk for five minutes, but I just walked. And I was so in touch with one of the other episodes where I where I was that angry, and I just ended up walking down the country road for about three miles, and I wasn't coming back. It was just like, I'm And I'm still	walked > walk | - > was
+246	2842.71	2848.35	doctor	low		And do you know why you're so pissed? I mean, I think I get it, but do you know why?	
+247	2849.40	2851.44	patient	low		It's just too little, too late.	
+248	2852.42	2858.78	doctor	medium		Yes. Well, it's faux intimacy. It's like putting a Band Aid over a gunshot wound.	faux > so
+249	2859.72	2861.36	patient	low		Exactly. So then	
+250	2861.87	2863.99	doctor	low		So you're going to make me breakfast now.	
+251	2864.60	2875.75	patient	medium		And she's saying those words to me. So what I feel is I'm putting all this intimacy out here, and you're just pushing me away. And I said, I can't just turn it on like a spigot.	and she s saying > interesting
+252	2876.12	2882.96	doctor	low		Sure. Sure. And it's still another representation of the fact that she doesn't even get what you're asking.	
+253	2883.23	2884.39	patient	low		She doesn't get it.	
+254	2885.42	2911.39	doctor	medium		Like, if I just come home from choir practice and make you breakfast, then we'll be okay, and we can go back to what we were. But you aren't going back. That's not possible. And it's not about breakfast. Right? Maybe a decade ago, it might have been about breakfast and talking over breakfast, but we're far beyond that point. It's In some ways, I would imagine it minimizes what you feel.	aren > weren
+255	2912.43	2923.38	patient	high	c	I was sitting there, and I'm physically felt like I was going to vomit. And I was shaking. I could barely talk. I was able to tell her that I'm feeling such anger and rage right now that I can't even function.	
+256	2924.01	2924.93	doctor	low		Good for you.	
+257	2926.15	2938.51	patient	medium		And at that point, I just got up. I just Whatever I was doing, I was getting. I recognized I didn't shave. I barely remembered to get my books. I said, oh, man. I'm such a place here this morning. I can barely contain it.	remembered > remember | contain it > payment
+258	2939.23	2949.27	doctor	medium		Yes. Because you can't live with a dishonesty anymore, and that's dishonest. You cannot live with a hypocrisy anymore, and there it is, looking you in the face.	a > the | and > i d | a > the
+259	2950.26	2961.76	patient	low	c	It's all fucking around. And I said, yes. Sitting around in choir practice last night, I said, I'm so fucking tired of this. I'm living this lie. I'm done. I'm done with this shit.	
+260	2961.90	2963.22	doctor	low		I hear that.	
+261	2964.12	2970.46	patient	low		Done with. So I recognize that this is a huge It's going to be We're not talking like, I don't know.	
+262	2971.02	2973.62	doctor	medium		Who else can you talk to about all of these things?	- > you
+263	2974.49	2986.08	patient	medium		Well, I have one friend, and I think that at this point, unfortunately, I don't know. I don't know if it's fortunate or unfortunate, but we're both really kind of in the same boat right now.	that > -
+264	2986.83	2989.26	doctor	low		Okay. That might not be a bad thing.	
+265	2990.70	3001.93	patient	low		But I think we both recognize how needy we are, how What the needs are for boundaries in this. So I think we're trying to really work on that, but I feel so out of control.	
+266	3002.67	3004.23	doctor	low		Very raw right now.	
+267	3005.45	3008.61	patient	medium		And I'm just I don't wanna hurt anybody else.	wanna > want to
+268	3010.14	3025.13	doctor	medium		Seamus, I don't think you're gonna hurt anybody else. I don't think you need to worry about hurting other people, but you might think of other people, even people who you might not have known long, maybe even students in the program who you have a connection with.	seamus > sheamus | gonna > going to
+269	3026.49	3037.11	patient	medium		You know, I do have a connection with some people, and I feel like I've got people. I've got a network of people here. Thank god I've got a network of people here and a little bit here and a little bit there.	and > in | and > in
+270	3037.26	3038.42	doctor	low		Use your network.	
+271	3039.23	3045.67	patient	medium		Yes. And I recognize that there's some professional boundary things that I've got to be really concerned about and that kind of thing.	and > in
+272	3046.72	3074.09	doctor	medium	c	Probably less so with some of the students in the program, given they're in the same place. You can share a piece with this person and a piece with And that's one of the things I typically find with students in that program. With students who support other students, they're typically really good at doing that, but you are processing this, so you're in the middle of it. Like I said, I'm really proud of you even though I know that this is a really painful place.	this > a | that > the | they re > - | are > were
+273	3074.71	3097.05	doctor	medium		But I also know I mean, I want you to think about how much this took out of you. I mean, I want you I guess I want you to know how brave you are. This is an act of bravery. Because if we went back to And we can because they're all on tape. Earlier sessions, even my mentioning the idea of your anger, you said, I can't go there.	this took > the stick
+274	3097.42	3105.26	doctor	low	c	Even the idea of thinking about talking to your wife brought up all this anxiety, and you just busted through that in such a short amount of time.	
+275	3106.53	3116.10	patient	medium		Yes. I know. I know. And I guess it's just the the way. I don't know. I suppose if I sat and reflected on it, I suppose that that's kind of the way I do things.	- > and
+276	3116.60	3118.80	doctor	low		Okay. It's been a long time coming.	
+277	3119.34	3131.53	patient	medium		Like, planning and planning to build a house, and finally, boom, we're going to make it happen. Planning and planning to start your own business, and it's like, okay. This is it. So I suppose that that's the way I do things. I don't know.	and > in
+278	3132.31	3157.17	doctor	medium		Well, if anything comes up and you need to talk, even though we're on spring break next week, if you send me an email, I'll call you. And I don't offer if I don't mean it. So if you say And it's the best way to get in touch with me because the phone's right there. So if you say, can you give me a call? I'll say, yes. What time do you have? I'll definitely give you a call. That's never a problem.	phone s > phones
+279	3157.62	3158.30	patient	medium		Thank you.	
+280	3159.13	3174.97	doctor	medium		So if you still need to process this or if something happens and you need to kind of explore that, please go ahead. And, again, I will say I will never offer that if I don't mean it. So if you email me, I will give you a call.	explore > explorer
+281	3175.47	3179.34	patient	medium		Yes. No. It's yes. It's pretty unfamiliar place.	unfamiliar > in from earlier
+282	3179.49	3182.74	doctor	low		Yes. I don't think you have to be afraid of it, though.	
+283	3183.38	3187.26	patient	low		No. It's just looking at, yes, looking at the consequences of everything.	
+284	3187.97	3192.73	doctor	low		I don't know. In some ways, I think you've made the decision not to waste another day.	
+285	3193.92	3196.60	patient	low		Oh, yes. That was definitely set.	
+286	3196.70	3198.51	doctor	low		So you're not stuck.	
+287	3198.72	3200.12	patient	low		No. I'm not stuck.	
+288	3200.70	3203.86	doctor	low		You've changed the course of what this could look like for you.	
+289	3204.59	3210.46	patient	low		Yes. It's just that I've put in motion of getting some names of a couple counselors, but	
+290	3210.88	3213.32	doctor	low		I know some good ones, so let me know.	
+291	3214.35	3236.80	patient	medium		I'll take suggestions, but I remember talking to someone who's this couple's counselor. She said, yes. I work with a couple. It's just that I ask them up front, are you with me on this? And a lot of the times, I get a lot of resistance. Can you at least give me twenty five percent you're in on this? And I got nothing. I'm bringing nothing to the table. And I'll give you what I	couple s > couples | ask > asked | a lot of > all | can > - | at > -
+292	3237.25	3245.80	patient	medium		That I will go, but there's just absolutely nothing. But today, anger and rage, I I've got no compassion today.	that > -
+293	3246.69	3260.80	doctor	medium		Sure. Well, I The only person you need compassion for right now is yourself because you have not given you much compassion over the years. So right now, I hope you are most compassionate with yourself.	have > ve
+294	3262.18	3266.78	patient	low		I can do that even though I'm getting the message of you being incredibly selfish.	
+295	3267.49	3295.13	doctor	medium		Yes. I don't see it that way. Not that I'm an expert on such things, but I guess if I thought that there was some unreasonable expectation, then I'd say, let's look at your expectations. But I hear very normal, healthy expectations for a marriage, nothing that's not. Nobody's perfect, but wanting physical and emotional intimacy from and with your wife, stating that as a need is absolutely normal.	- > a
+296	3296.00	3300.44	patient	low		It does sound pretty ridiculous just to be saying that in this room, doesn't it?	
+297	3300.47	3302.75	doctor	low		It doesn't sound ridiculous, but	
+298	3303.12	3307.32	patient	low		It sounds ridiculous that I would be thinking that, and that would be acceptable.	
+299	3308.07	3319.98	doctor	low		Well, I think you've been told for so long. So you will give me a call next week if you need to, or send me an email, and I'll give you a call right back. Please do.	
+300	3319.85	3321.01	patient	low		I will.	
+301	3321.38	3329.84	doctor	low		And I'm glad that we were able to get in today for sure. Let me know. We're back to our regular Tuesday time, the week after next.	
+302	3330.25	3331.73	patient	low		Right. Not next week.	
+303	3331.81	3334.24	doctor	low		Not next week, but the week after next.	
+304	3334.91	3341.59	patient	medium		Yes. And she has a three day thing. She's going up with the band at the beginning part of the next week. So	the > -
+305	3341.62	3343.66	doctor	low		So some relief there.	
+306	3344.11	3346.70	patient	medium		I'll get a little bit of a respite.	
+307	3347.22	3352.54	doctor	medium		Yes. Don't watch that movie now. No. I don't think you need to see that.	see > do
+308	3354.36	3357.20	patient	medium		I don't want to go watch that movie in the first place.	go > get | movie > in the
+309	3358.08	3361.47	doctor	low		Yes. Well, I don't think we need the movie anymore.	
+310	3362.47	3370.26	patient	low		Yes. And now I'm feeling like what I'm going to be dealing with is this clingy behavior, which is all I'm going to be like.	
+311	3370.76	3371.76	doctor	low		Maybe.	
+312	3372.22	3373.55	patient	low		Inflaming things.	
+313	3374.44	3382.66	doctor	medium		As long as you are honest in your feelings and in your words, whatever her behavior, if you find that objectionable, you can say why.	in > and
+314	3382.97	3384.53	patient	low		Yes. I suppose I can.	
+315	3384.95	3395.58	doctor	medium		And so then you will find her behavior less objectionable because you are being honest about why it triggers you so. So as long as you are honest in your feelings and your behavior,	are > re | are > re
+316	3396.26	3398.78	patient	medium		That's true. I'm going to stay with that.	that s true > astro
+317	3399.70	3414.70	doctor	medium	c	you have to stay with that because then you can be honest about why the cleaning is like nails on a chalkboard, why that's not okay. And, again, I think that's a pretty accurate accurate response, not unreasonable. Okay. Take care of yourself.	unreasonable > reasonable
+318	3414.97	3416.69	patient	low		I will. I can.	
+319	3416.74	3418.62	doctor	low		And let me know. Let me know.	
+320	3419.22	3420.29	patient	low		And thank you.	
+321	3420.36	3427.20	doctor	low		No. It's I really enjoy working with you, Seamus. Think of yourself as brave, incredibly brave.	
+322	3427.72	3429.76	patient	low		I think of myself as	
+323	3430.28	3432.24	doctor	low		Yes. For sure. For sure.	
+324	3432.76	3434.40	patient	low		You seen the Lego movie?	
+325	3434.54	3441.86	doctor	medium		No. The Lego movie. Is that a modern movie that's out? Because I am so out of touch with modern movies. Do I need to see that?	
+326	3443.36	3448.36	patient	low		I don't know. I'm identifying with this little character who's the main character in the movie.	
+327	3448.95	3454.03	doctor	low		Okay. I'll have to look that up. Okay. Take care. Alright. Bye bye.	

@@ -1,0 +1,55 @@
+{
+ "patient_id": "pt_ec57162e",
+ "visit_date": "2024-06-01",
+ "medications": [
+  {
+   "name": "naproxen",
+   "status": "active",
+   "authored_on": "2022-12-29"
+  },
+  {
+   "name": "ferrous sulfate",
+   "status": "active",
+   "authored_on": "2020-11-11"
+  }
+ ],
+ "conditions": [
+  {
+   "name": "acne vulgaris",
+   "status": "active",
+   "date": "2016-05-22"
+  },
+  {
+   "name": "appendicitis",
+   "status": "resolved",
+   "date": "2016-12-14"
+  },
+  {
+   "name": "iron deficiency anemia",
+   "status": "active",
+   "date": "2015-06-10"
+  },
+  {
+   "name": "wrist fracture",
+   "status": "resolved",
+   "date": "2017-06-06"
+  }
+ ],
+ "procedures": [
+  {
+   "name": "appendectomy",
+   "date": "2017-05-18"
+  },
+  {
+   "name": "closed reduction",
+   "date": "2020-01-20"
+  }
+ ],
+ "tests": [
+  {
+   "name": "abdominal ultrasound",
+   "date": "2022-02-03"
+  }
+ ],
+ "allergies": []
+}

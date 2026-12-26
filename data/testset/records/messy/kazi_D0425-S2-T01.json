@@ -1,0 +1,64 @@
+{
+ "patient_id": "pt_0a92c511",
+ "visit_date": "2024-06-01",
+ "medications": [
+  {
+   "name": "feosol",
+   "status": "active",
+   "authored_on": "2021-08-05",
+   "dose_text": "take as directed"
+  },
+  {
+   "name": "cholecalciferol",
+   "status": "active",
+   "authored_on": "2020-09-15"
+  }
+ ],
+ "conditions": [
+  {
+   "name": "iron deficency anemia",
+   "status": "active",
+   "date": "2020-06-11"
+  },
+  {
+   "name": "recurrent tonsillitis",
+   "status": "resolved",
+   "date": "2021-05-10"
+  },
+  {
+   "name": "vitamin d deficiency",
+   "status": "active",
+   "date": "2021-10-16"
+  },
+  {
+   "name": "recurrent tonsillitis",
+   "status": "resolved",
+   "date": "2021-05-10"
+  }
+ ],
+ "procedures": [
+  {
+   "name": "tonsillectomy",
+   "date": "2016-11-18"
+  }
+ ],
+ "tests": [
+  {
+   "name": "throat culture",
+   "date": "2022-03-26"
+  },
+  {
+   "name": "vitamin d level",
+   "date": "2023-05-15"
+  },
+  {
+   "name": "FERRITIN",
+   "date": "2022-04-20"
+  }
+ ],
+ "allergies": [
+  {
+   "name": "latex"
+  }
+ ]
+}

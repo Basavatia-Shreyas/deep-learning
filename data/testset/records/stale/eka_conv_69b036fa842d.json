@@ -1,0 +1,51 @@
+{
+ "patient_id": "pt_30c59a1c",
+ "visit_date": "2024-06-01",
+ "medications": [
+  {
+   "name": "cholecalciferol",
+   "status": "active",
+   "authored_on": "2020-10-03"
+  },
+  {
+   "name": "sumatriptan",
+   "status": "active",
+   "authored_on": "2022-07-21"
+  },
+  {
+   "name": "hydrocortisone",
+   "status": "active",
+   "authored_on": "2021-03-05"
+  }
+ ],
+ "conditions": [
+  {
+   "name": "vitamin d deficiency",
+   "status": "active",
+   "date": "2020-10-31"
+  },
+  {
+   "name": "migraine",
+   "status": "active",
+   "date": "2020-01-19"
+  },
+  {
+   "name": "eczema",
+   "status": "active",
+   "date": "2021-05-29"
+  }
+ ],
+ "procedures": [],
+ "tests": [
+  {
+   "name": "vitamin d level",
+   "date": "2022-08-27"
+  }
+ ],
+ "allergies": [
+  {
+   "name": "ibuprofen",
+   "date": "2015-08-09"
+  }
+ ]
+}

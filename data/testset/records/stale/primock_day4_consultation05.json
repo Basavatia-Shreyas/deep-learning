@@ -1,0 +1,69 @@
+{
+ "patient_id": "pt_5c4972e7",
+ "visit_date": "2024-06-01",
+ "medications": [
+  {
+   "name": "cetirizine",
+   "status": "active",
+   "authored_on": "2022-05-19"
+  },
+  {
+   "name": "hydrocortisone",
+   "status": "active",
+   "authored_on": "2020-10-16"
+  }
+ ],
+ "conditions": [
+  {
+   "name": "anxiety",
+   "status": "active",
+   "date": "2017-09-27"
+  },
+  {
+   "name": "appendicitis",
+   "status": "resolved",
+   "date": "2016-05-02"
+  },
+  {
+   "name": "wrist fracture",
+   "status": "resolved",
+   "date": "2015-11-24"
+  },
+  {
+   "name": "seasonal allergic rhinitis",
+   "status": "active",
+   "date": "2019-02-19"
+  },
+  {
+   "name": "eczema",
+   "status": "active",
+   "date": "2017-09-08"
+  }
+ ],
+ "procedures": [
+  {
+   "name": "appendectomy",
+   "date": "2019-07-29"
+  },
+  {
+   "name": "closed reduction",
+   "date": "2017-09-18"
+  }
+ ],
+ "tests": [
+  {
+   "name": "abdominal ultrasound",
+   "date": "2021-12-21"
+  },
+  {
+   "name": "wrist x ray",
+   "date": "2022-10-09"
+  }
+ ],
+ "allergies": [
+  {
+   "name": "ibuprofen",
+   "date": "2019-06-30"
+  }
+ ]
+}

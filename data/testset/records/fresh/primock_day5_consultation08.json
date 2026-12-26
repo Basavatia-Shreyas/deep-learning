@@ -1,0 +1,88 @@
+{
+ "patient_id": "pt_8c909fcb",
+ "visit_date": "2024-06-01",
+ "medications": [
+  {
+   "name": "sumatriptan",
+   "status": "stopped",
+   "authored_on": "2020-04-17",
+   "stopped_on": "2022-06-21"
+  },
+  {
+   "name": "cholecalciferol",
+   "status": "stopped",
+   "authored_on": "2019-08-15",
+   "stopped_on": "2023-09-07"
+  }
+ ],
+ "conditions": [
+  {
+   "name": "asthma",
+   "status": "active",
+   "date": "2018-02-16"
+  },
+  {
+   "name": "eczema",
+   "status": "active",
+   "date": "2019-12-25"
+  },
+  {
+   "name": "recurrent tonsillitis",
+   "status": "resolved",
+   "date": "2021-06-20"
+  },
+  {
+   "name": "impacted wisdom teeth",
+   "status": "resolved",
+   "date": "2016-07-17"
+  },
+  {
+   "name": "migraine",
+   "status": "active",
+   "date": "2015-01-03"
+  },
+  {
+   "name": "vitamin d deficiency",
+   "status": "active",
+   "date": "2016-03-02"
+  },
+  {
+   "name": "wrist fracture",
+   "status": "resolved",
+   "date": "2021-06-28"
+  }
+ ],
+ "procedures": [
+  {
+   "name": "tonsillectomy",
+   "date": "2018-10-26"
+  },
+  {
+   "name": "wisdom tooth extraction",
+   "date": "2020-04-03"
+  },
+  {
+   "name": "closed reduction",
+   "date": "2019-11-16"
+  }
+ ],
+ "tests": [
+  {
+   "name": "throat culture",
+   "date": "2023-11-18"
+  },
+  {
+   "name": "dental x ray",
+   "date": "2022-04-07"
+  },
+  {
+   "name": "vitamin d level",
+   "date": "2022-11-04"
+  },
+  {
+   "name": "wrist x ray",
+   "date": "2022-08-26"
+  }
+ ],
+ "allergies": []
+}

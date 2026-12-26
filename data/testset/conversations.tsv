@@ -1,0 +1,286 @@
+split	source	encounter_id	type	accent	roles	speaker_ids	minutes	utterances	term_mentions	licence
+test	afrispeech_dialog	afrispeech_dialog_247554f8	conversation	African	doctor,patient	afrispeech_dialog_voice_12,afrispeech_dialog_voice_26	1.9	29	5	CC BY-NC-SA 4.0
+test	afrispeech_dialog	afrispeech_dialog_304d6402	conversation	African	doctor,patient	afrispeech_dialog_voice_07,afrispeech_dialog_voice_14	1.7	26	14	CC BY-NC-SA 4.0
+test	afrispeech_dialog	afrispeech_dialog_392c7093	conversation	African	doctor,patient	afrispeech_dialog_voice_15,afrispeech_dialog_voice_28	10.8	131	88	CC BY-NC-SA 4.0
+test	afrispeech_dialog	afrispeech_dialog_4696599d	conversation	African	doctor,patient	afrispeech_dialog_voice_04,afrispeech_dialog_voice_15	12.7	167	77	CC BY-NC-SA 4.0
+test	afrispeech_dialog	afrispeech_dialog_46aacf84	conversation	African	doctor,patient	afrispeech_dialog_voice_03,afrispeech_dialog_voice_24	3.5	74	15	CC BY-NC-SA 4.0
+test	afrispeech_dialog	afrispeech_dialog_4fc2c19e	conversation	African	doctor,patient	afrispeech_dialog_voice_21,afrispeech_dialog_voice_32	9.5	62	57	CC BY-NC-SA 4.0
+test	afrispeech_dialog	afrispeech_dialog_63e6abb7	conversation	African	doctor,patient	afrispeech_dialog_voice_06,afrispeech_dialog_voice_29	3.9	65	22	CC BY-NC-SA 4.0
+test	afrispeech_dialog	afrispeech_dialog_656c42a7	conversation	African	doctor,patient	afrispeech_dialog_voice_01,afrispeech_dialog_voice_25	2.8	73	23	CC BY-NC-SA 4.0
+test	afrispeech_dialog	afrispeech_dialog_68f2adb6	conversation	African	doctor,patient	afrispeech_dialog_voice_19,afrispeech_dialog_voice_30	6.2	62	50	CC BY-NC-SA 4.0
+test	afrispeech_dialog	afrispeech_dialog_7e832fef	conversation	African	doctor,patient	afrispeech_dialog_voice_05,afrispeech_dialog_voice_27	8.0	31	47	CC BY-NC-SA 4.0
+test	afrispeech_dialog	afrispeech_dialog_818f0aa2	conversation	African	doctor,patient	afrispeech_dialog_voice_08,afrispeech_dialog_voice_16	4.2	51	16	CC BY-NC-SA 4.0
+test	afrispeech_dialog	afrispeech_dialog_95aed576	conversation	African	doctor,patient	afrispeech_dialog_voice_13,afrispeech_dialog_voice_31	3.0	61	17	CC BY-NC-SA 4.0
+test	afrispeech_dialog	afrispeech_dialog_9d838ece	conversation	African	doctor,patient	afrispeech_dialog_voice_02,afrispeech_dialog_voice_24	2.9	64	33	CC BY-NC-SA 4.0
+test	afrispeech_dialog	afrispeech_dialog_c46ac19c	conversation	African	doctor,patient	afrispeech_dialog_voice_10,afrispeech_dialog_voice_21	5.4	66	39	CC BY-NC-SA 4.0
+test	afrispeech_dialog	afrispeech_dialog_cd255fe0	conversation	African	doctor,patient	afrispeech_dialog_voice_23,afrispeech_dialog_voice_25	2.8	73	21	CC BY-NC-SA 4.0
+test	afrispeech_dialog	afrispeech_dialog_d2f0bed6	conversation	African	doctor,patient	afrispeech_dialog_voice_09,afrispeech_dialog_voice_21	4.9	65	32	CC BY-NC-SA 4.0
+test	afrispeech_dialog	afrispeech_dialog_eceb9468	conversation	African	doctor,patient	afrispeech_dialog_voice_07,afrispeech_dialog_voice_26	2.8	30	12	CC BY-NC-SA 4.0
+test	eka	eka_conv_02307bd4fdab	conversation	Indian	other	eka_unknown_02307bd4fdab	0.4	3	1	MIT
+test	eka	eka_conv_03c23f5cb0f0	conversation	Indian	other	eka_unknown_03c23f5cb0f0	0.8	3	0	MIT
+test	eka	eka_conv_0b6ad503cc07	conversation	Indian	other	eka_unknown_0b6ad503cc07	0.9	5	6	MIT
+test	eka	eka_conv_0faf056dd4b9	conversation	Indian	other	eka_unknown_0faf056dd4b9	0.6	2	5	MIT
+test	eka	eka_conv_0fe5ce8d8255	conversation	Indian	other	eka_unknown_0fe5ce8d8255	0.2	1	0	MIT
+test	eka	eka_conv_10263eba7a75	conversation	Indian	other	eka_unknown_10263eba7a75	1.1	4	10	MIT
+test	eka	eka_conv_1ae39b79bf5d	conversation	Indian	other	eka_unknown_1ae39b79bf5d	0.3	2	2	MIT
+test	eka	eka_conv_1fcff5963a80	conversation	Indian	other	eka_unknown_1fcff5963a80	1.2	5	13	MIT
+test	eka	eka_conv_2335d39a789a	conversation	Indian	other	eka_unknown_2335d39a789a	0.2	1	1	MIT
+test	eka	eka_conv_2a0bfd6e0fec	conversation	Indian	other	eka_unknown_2a0bfd6e0fec	0.6	2	10	MIT
+test	eka	eka_conv_2c6b46676fb7	conversation	Indian	other	eka_unknown_2c6b46676fb7	0.1	1	0	MIT
+test	eka	eka_conv_300f60ade9d0	conversation	Indian	other	eka_unknown_300f60ade9d0	0.3	1	6	MIT
+test	eka	eka_conv_3043a866b3c0	conversation	Indian	other	eka_unknown_3043a866b3c0	0.9	4	9	MIT
+test	eka	eka_conv_365fe17ee6b5	conversation	Indian	other	eka_unknown_365fe17ee6b5	0.5	2	5	MIT
+test	eka	eka_conv_4751ab127e3a	conversation	Indian	other	eka_unknown_4751ab127e3a	0.3	1	1	MIT
+test	eka	eka_conv_4935d2b927cd	conversation	Indian	other	eka_unknown_4935d2b927cd	0.5	2	9	MIT
+test	eka	eka_conv_49af63008dac	conversation	Indian	other	eka_unknown_49af63008dac	1.3	4	9	MIT
+test	eka	eka_conv_570801643e95	conversation	Indian	other	eka_unknown_570801643e95	0.0	1	0	MIT
+test	eka	eka_conv_58282ce11c9b	conversation	Indian	other	eka_unknown_58282ce11c9b	0.8	2	9	MIT
+test	eka	eka_conv_5954386cda36	conversation	Indian	other	eka_unknown_5954386cda36	0.0	1	0	MIT
+test	eka	eka_conv_5989a0e3a258	conversation	Indian	other	eka_unknown_5989a0e3a258	0.0	1	0	MIT
+test	eka	eka_conv_6103952a87b6	conversation	Indian	other	eka_unknown_6103952a87b6	0.2	2	2	MIT
+test	eka	eka_conv_638e618fafd7	conversation	Indian	other	eka_unknown_638e618fafd7	0.2	1	0	MIT
+test	eka	eka_conv_69b036fa842d	conversation	Indian	other	eka_unknown_69b036fa842d	0.4	2	7	MIT
+test	eka	eka_conv_73d4588f143b	conversation	Indian	other	eka_unknown_73d4588f143b	0.3	2	0	MIT
+test	eka	eka_conv_7438bf008597	conversation	Indian	other	eka_unknown_7438bf008597	0.8	3	8	MIT
+test	eka	eka_conv_852cf6a1f378	conversation	Indian	other	eka_unknown_852cf6a1f378	1.3	5	9	MIT
+test	eka	eka_conv_99693738a86f	conversation	Indian	other	eka_unknown_99693738a86f	0.4	2	1	MIT
+test	eka	eka_conv_9c6590780015	conversation	Indian	other	eka_unknown_9c6590780015	2.2	6	9	MIT
+test	eka	eka_conv_9cdda0a9f01f	conversation	Indian	other	eka_unknown_9cdda0a9f01f	0.5	2	5	MIT
+test	eka	eka_conv_a5fa6691f2e3	conversation	Indian	other	eka_unknown_a5fa6691f2e3	0.3	1	0	MIT
+test	eka	eka_conv_b11e46288d2e	conversation	Indian	other	eka_unknown_b11e46288d2e	0.1	1	2	MIT
+test	eka	eka_conv_b4b9d190020b	conversation	Indian	other	eka_unknown_b4b9d190020b	1.2	5	2	MIT
+test	eka	eka_conv_bacd928a4e4d	conversation	Indian	other	eka_unknown_bacd928a4e4d	1.6	7	8	MIT
+test	eka	eka_conv_c9c3497490d7	conversation	Indian	other	eka_unknown_c9c3497490d7	0.2	1	1	MIT
+test	eka	eka_conv_d387a8048786	conversation	Indian	other	eka_unknown_d387a8048786	0.4	2	4	MIT
+test	eka	eka_conv_d3a675f969e5	conversation	Indian	other	eka_unknown_d3a675f969e5	0.8	5	2	MIT
+test	eka	eka_conv_de2b9f884bcd	conversation	Indian	other	eka_unknown_de2b9f884bcd	0.3	2	1	MIT
+test	eka	eka_conv_e4678758da04	conversation	Indian	other	eka_unknown_e4678758da04	0.5	1	5	MIT
+test	eka	eka_conv_edee2aed802d	conversation	Indian	other	eka_unknown_edee2aed802d	1.0	3	11	MIT
+test	eka	eka_read_03831c7699	read_speech	Indian	other	eka_03831c7699	9.9	41	120	MIT
+test	eka	eka_read_0dbf51f01c	read_speech	Indian	other	eka_0dbf51f01c	6.3	30	65	MIT
+test	eka	eka_read_0e68417415	read_speech	Indian	other	eka_0e68417415	0.2	3	2	MIT
+test	eka	eka_read_1271c41eb0	read_speech	Indian	other	eka_1271c41eb0	9.3	30	108	MIT
+test	eka	eka_read_13e7abae88	read_speech	Indian	other	eka_13e7abae88	7.5	30	85	MIT
+test	eka	eka_read_169e9dc0e5	read_speech	Indian	other	eka_169e9dc0e5	9.1	32	107	MIT
+test	eka	eka_read_1c36a1f430	read_speech	Indian	other	eka_1c36a1f430	7.8	31	104	MIT
+test	eka	eka_read_1ea51acd6a	read_speech	Indian	other	eka_1ea51acd6a	0.9	11	3	MIT
+test	eka	eka_read_25aa53bd6b	read_speech	Indian	other	eka_25aa53bd6b	6.6	30	67	MIT
+test	eka	eka_read_2d71d43d05	read_speech	Indian	other	eka_2d71d43d05	8.7	31	67	MIT
+test	eka	eka_read_393a1b72bd	read_speech	Indian	other	eka_393a1b72bd	4.3	89	34	MIT
+test	eka	eka_read_3c8d7dbcaa	read_speech	Indian	other	eka_3c8d7dbcaa	0.4	2	1	MIT
+test	eka	eka_read_3d500ee94b	read_speech	Indian	other	eka_3d500ee94b	7.7	31	92	MIT
+test	eka	eka_read_4cca6dc3bb	read_speech	Indian	other	eka_4cca6dc3bb	6.5	30	80	MIT
+test	eka	eka_read_509fa989f3	read_speech	Indian	other	eka_509fa989f3	8.8	30	84	MIT
+test	eka	eka_read_50bd799427	read_speech	Indian	other	eka_50bd799427	22.0	358	136	MIT
+test	eka	eka_read_5161f9f8b5	read_speech	Indian	other	eka_5161f9f8b5	1.8	24	9	MIT
+test	eka	eka_read_6190e0e5df	read_speech	Indian	other	eka_6190e0e5df	0.1	2	2	MIT
+test	eka	eka_read_64cf9eb5e5	read_speech	Indian	other	eka_64cf9eb5e5	8.9	30	90	MIT
+test	eka	eka_read_7385c7c433	read_speech	Indian	other	eka_7385c7c433	8.2	30	67	MIT
+test	eka	eka_read_76721ffeb8	read_speech	Indian	other	eka_76721ffeb8	43.2	557	199	MIT
+test	eka	eka_read_76abe9f0bb	read_speech	Indian	other	eka_76abe9f0bb	5.0	96	25	MIT
+test	eka	eka_read_76c5f02866	read_speech	Indian	other	eka_76c5f02866	8.6	30	93	MIT
+test	eka	eka_read_80a3abb845	read_speech	Indian	other	eka_80a3abb845	15.4	64	188	MIT
+test	eka	eka_read_8253f83f7f	read_speech	Indian	other	eka_8253f83f7f	4.5	68	20	MIT
+test	eka	eka_read_842a0d15d9	read_speech	Indian	other	eka_842a0d15d9	35.1	518	211	MIT
+test	eka	eka_read_8763f34ccf	read_speech	Indian	other	eka_8763f34ccf	6.5	30	76	MIT
+test	eka	eka_read_8ae1406d36	read_speech	Indian	other	eka_8ae1406d36	7.5	30	56	MIT
+test	eka	eka_read_8c790dc243	read_speech	Indian	other	eka_8c790dc243	8.5	34	75	MIT
+test	eka	eka_read_8c824d5233	read_speech	Indian	other	eka_8c824d5233	0.6	8	2	MIT
+test	eka	eka_read_95e32c8e1a	read_speech	Indian	other	eka_95e32c8e1a	7.3	31	99	MIT
+test	eka	eka_read_9b21c8c629	read_speech	Indian	other	eka_9b21c8c629	7.5	32	84	MIT
+test	eka	eka_read_9cd3a5e28f	read_speech	Indian	other	eka_9cd3a5e28f	7.4	31	94	MIT
+test	eka	eka_read_a066e86148	read_speech	Indian	other	eka_a066e86148	9.5	142	49	MIT
+test	eka	eka_read_a5dc27145f	read_speech	Indian	other	eka_a5dc27145f	0.1	3	2	MIT
+test	eka	eka_read_ac49bfbb9c	read_speech	Indian	other	eka_ac49bfbb9c	6.9	31	89	MIT
+test	eka	eka_read_ac7c7789e6	read_speech	Indian	other	eka_ac7c7789e6	8.0	30	81	MIT
+test	eka	eka_read_ae043f4ce8	read_speech	Indian	other	eka_ae043f4ce8	7.2	31	99	MIT
+test	eka	eka_read_b3fddd31a6	read_speech	Indian	other	eka_b3fddd31a6	9.8	35	114	MIT
+test	eka	eka_read_d67864f009	read_speech	Indian	other	eka_d67864f009	8.5	30	66	MIT
+test	eka	eka_read_d9373f9aeb	read_speech	Indian	other	eka_d9373f9aeb	7.4	31	81	MIT
+test	eka	eka_read_de8b73f50e	read_speech	Indian	other	eka_de8b73f50e	1.9	26	8	MIT
+test	eka	eka_read_e38f5edbe5	read_speech	Indian	other	eka_e38f5edbe5	16.5	299	106	MIT
+test	eka	eka_read_e45d6e3713	read_speech	Indian	other	eka_e45d6e3713	9.1	32	83	MIT
+test	eka	eka_read_e9cd9c0b17	read_speech	Indian	other	eka_e9cd9c0b17	6.9	31	87	MIT
+test	eka	eka_read_f6f830de89	read_speech	Indian	other	eka_f6f830de89	15.5	53	143	MIT
+test	fareez	fareez_CAR0001	conversation	other	doctor,patient	fareez_voice_23,fareez_voice_32	8.2	110	48	CC0
+test	fareez	fareez_GAS0004	conversation	other	doctor,patient	fareez_voice_14,fareez_voice_34	8.3	72	29	CC0
+test	fareez	fareez_MSK0010	conversation	other	doctor,patient	fareez_voice_09,fareez_voice_25	11.0	90	79	CC0
+test	fareez	fareez_MSK0011	conversation	other	doctor,patient	fareez_voice_06,fareez_voice_21	10.6	87	66	CC0
+test	fareez	fareez_MSK0019	conversation	other	doctor,patient	fareez_voice_06,fareez_voice_33	10.1	94	72	CC0
+test	fareez	fareez_MSK0037	conversation	other	doctor,patient	fareez_voice_10,fareez_voice_21	12.1	114	99	CC0
+test	fareez	fareez_MSK0040	conversation	other	doctor,patient	fareez_voice_25,fareez_voice_31	10.9	114	89	CC0
+test	fareez	fareez_MSK0044	conversation	other	doctor,patient	fareez_voice_04,fareez_voice_19	7.8	67	41	CC0
+test	fareez	fareez_RES0005	conversation	other	doctor,patient	fareez_voice_10,fareez_voice_20	11.4	111	80	CC0
+test	fareez	fareez_RES0006	conversation	other	doctor,patient	fareez_voice_05,fareez_voice_21	9.1	95	61	CC0
+test	fareez	fareez_RES0012	conversation	other	doctor,patient	fareez_voice_12,fareez_voice_32	14.4	128	99	CC0
+test	fareez	fareez_RES0013	conversation	other	doctor,patient	fareez_voice_12,fareez_voice_32	9.3	84	56	CC0
+test	fareez	fareez_RES0034	conversation	other	doctor,patient	fareez_voice_01,fareez_voice_22	11.9	108	76	CC0
+test	fareez	fareez_RES0037	conversation	other	doctor,patient	fareez_voice_05,fareez_voice_19	10.8	100	67	CC0
+test	fareez	fareez_RES0048	conversation	other	doctor,patient	fareez_voice_07,fareez_voice_33	12.4	117	75	CC0
+test	fareez	fareez_RES0058	conversation	other	doctor,patient	fareez_voice_19,fareez_voice_32	11.0	123	68	CC0
+test	fareez	fareez_RES0060	conversation	other	doctor,patient	fareez_voice_19,fareez_voice_32	12.7	125	82	CC0
+test	fareez	fareez_RES0068	conversation	other	doctor,patient	fareez_voice_06,fareez_voice_34	8.6	97	45	CC0
+test	fareez	fareez_RES0075	conversation	other	doctor,patient	fareez_voice_06,fareez_voice_20	7.9	80	59	CC0
+test	fareez	fareez_RES0076	conversation	other	doctor,patient	fareez_voice_05,fareez_voice_21	10.1	111	83	CC0
+test	fareez	fareez_RES0078	conversation	other	doctor,patient	fareez_voice_19,fareez_voice_29	9.1	92	66	CC0
+test	fareez	fareez_RES0084	conversation	other	doctor,patient	fareez_voice_06,fareez_voice_34	11.8	102	83	CC0
+test	fareez	fareez_RES0095	conversation	other	doctor,patient	fareez_voice_22,fareez_voice_28	9.9	87	56	CC0
+test	fareez	fareez_RES0098	conversation	other	doctor,patient	fareez_voice_05,fareez_voice_26	9.6	73	67	CC0
+test	fareez	fareez_RES0104	conversation	other	doctor,patient	fareez_voice_06,fareez_voice_26	10.5	97	65	CC0
+test	fareez	fareez_RES0111	conversation	other	doctor,patient	fareez_voice_30,fareez_voice_33	6.9	82	45	CC0
+test	fareez	fareez_RES0130	conversation	other	doctor,patient	fareez_voice_19,fareez_voice_32	9.2	80	60	CC0
+test	fareez	fareez_RES0131	conversation	other	doctor,patient	fareez_voice_25,fareez_voice_34	8.6	92	61	CC0
+test	fareez	fareez_RES0136	conversation	other	doctor,patient	fareez_voice_08,fareez_voice_28	8.8	95	62	CC0
+test	fareez	fareez_RES0149	conversation	other	doctor,patient	fareez_voice_24,fareez_voice_30	9.2	79	59	CC0
+test	fareez	fareez_RES0150	conversation	other	doctor,patient	fareez_voice_24,fareez_voice_28	9.3	74	51	CC0
+test	fareez	fareez_RES0158	conversation	other	doctor,patient	fareez_voice_10,fareez_voice_23	7.1	70	35	CC0
+test	fareez	fareez_RES0163	conversation	other	doctor,patient	fareez_voice_03,fareez_voice_28	8.1	83	44	CC0
+test	fareez	fareez_RES0180	conversation	other	doctor,patient	fareez_voice_23,fareez_voice_33	7.6	81	49	CC0
+test	fareez	fareez_RES0184	conversation	other	doctor,patient	fareez_voice_23,fareez_voice_34	6.7	96	58	CC0
+test	fareez	fareez_RES0193	conversation	other	doctor,patient	fareez_voice_11,fareez_voice_23	9.8	86	53	CC0
+test	fareez	fareez_RES0198	conversation	other	doctor,patient	fareez_voice_09,fareez_voice_32	5.8	73	39	CC0
+test	fareez	fareez_RES0201	conversation	other	doctor,patient	fareez_voice_13,fareez_voice_31	7.1	86	34	CC0
+test	fareez	fareez_RES0208	conversation	other	doctor,patient	fareez_voice_16,fareez_voice_30	8.8	77	50	CC0
+test	fareez	fareez_RES0209	conversation	other	doctor,patient	fareez_voice_15,fareez_voice_34	7.3	83	35	CC0
+test	fareez	fareez_RES0216	conversation	other	doctor,patient	fareez_voice_15,fareez_voice_18	8.9	74	34	CC0
+test	kazi	kazi_D0420-S1-T01	conversation	US	doctor,patient	kazi_voice_05,kazi_voice_10	1.6	12	16	CC BY 4.0
+test	kazi	kazi_D0420-S1-T02	conversation	US	doctor,patient	kazi_voice_05,kazi_voice_10	1.2	7	8	CC BY 4.0
+test	kazi	kazi_D0420-S1-T03	conversation	US	doctor,patient	kazi_voice_05,kazi_voice_10	1.7	9	13	CC BY 4.0
+test	kazi	kazi_D0420-S1-T04	conversation	US	doctor,patient	kazi_voice_05,kazi_voice_10	1.4	8	10	CC BY 4.0
+test	kazi	kazi_D0420-S1-T05	conversation	US	doctor,patient	kazi_voice_05,kazi_voice_10	5.4	25	41	CC BY 4.0
+test	kazi	kazi_D0420-S2-T01	conversation	US	doctor,patient	kazi_voice_01,kazi_voice_09	10.6	38	71	CC BY 4.0
+test	kazi	kazi_D0420-S3-T01	conversation	US	doctor,patient	kazi_voice_04,kazi_voice_08	2.4	10	13	CC BY 4.0
+test	kazi	kazi_D0420-S3-T02	conversation	US	doctor,patient	kazi_voice_04,kazi_voice_08	7.6	37	42	CC BY 4.0
+test	kazi	kazi_D0420-S3-T03	conversation	US	doctor,patient	kazi_voice_04,kazi_voice_08	1.8	5	5	CC BY 4.0
+test	kazi	kazi_D0420-S4-T01	conversation	US	doctor,patient	kazi_voice_03,kazi_voice_07	2.3	8	11	CC BY 4.0
+test	kazi	kazi_D0420-S4-T02	conversation	US	doctor,patient	kazi_voice_03,kazi_voice_07	20.0	56	103	CC BY 4.0
+test	kazi	kazi_D0421-S1-T01	conversation	US	doctor,patient	kazi_voice_07,kazi_voice_08	6.5	22	39	CC BY 4.0
+test	kazi	kazi_D0421-S1-T02	conversation	US	doctor,patient	kazi_voice_07,kazi_voice_08	6.7	28	45	CC BY 4.0
+test	kazi	kazi_D0421-S1-T03	conversation	US	patient	kazi_voice_08	1.0	3	3	CC BY 4.0
+test	kazi	kazi_D0421-S1-T04	conversation	US	doctor,patient	kazi_voice_07,kazi_voice_08	2.9	9	14	CC BY 4.0
+test	kazi	kazi_D0421-S1-T05	conversation	US	doctor,patient	kazi_voice_07,kazi_voice_08	3.2	10	15	CC BY 4.0
+test	kazi	kazi_D0421-S2-T01	conversation	US	doctor,patient	kazi_voice_01,kazi_voice_05	11.3	32	22	CC BY 4.0
+test	kazi	kazi_D0421-S2-T02	conversation	US	doctor,patient	kazi_voice_01,kazi_voice_05	7.0	28	37	CC BY 4.0
+test	kazi	kazi_D0421-S3-T01	conversation	US	doctor,patient	kazi_voice_02,kazi_voice_04	5.0	13	15	CC BY 4.0
+test	kazi	kazi_D0421-S3-T02	conversation	US	patient	kazi_voice_04	0.8	3	3	CC BY 4.0
+test	kazi	kazi_D0421-S3-T03	conversation	US	doctor,patient	kazi_voice_02,kazi_voice_04	2.4	7	5	CC BY 4.0
+test	kazi	kazi_D0421-S3-T04	conversation	US	doctor,patient	kazi_voice_02,kazi_voice_04	4.9	13	21	CC BY 4.0
+test	kazi	kazi_D0421-S3-T05	conversation	US	doctor,patient	kazi_voice_02,kazi_voice_04	1.7	5	4	CC BY 4.0
+test	kazi	kazi_D0422-S1-T01	conversation	US	doctor,patient	kazi_voice_04,kazi_voice_05	10.0	33	77	CC BY 4.0
+test	kazi	kazi_D0422-S1-T02	conversation	US	doctor,patient	kazi_voice_04,kazi_voice_05	3.2	10	25	CC BY 4.0
+test	kazi	kazi_D0422-S1-T03	conversation	US	doctor,patient	kazi_voice_04,kazi_voice_05	3.0	15	18	CC BY 4.0
+test	kazi	kazi_D0422-S1-T04	conversation	US	doctor,patient	kazi_voice_04,kazi_voice_06	1.0	3	3	CC BY 4.0
+test	kazi	kazi_D0422-S2-T01	conversation	US	patient	kazi_voice_03	1.4	4	4	CC BY 4.0
+test	kazi	kazi_D0422-S2-T02	conversation	US	doctor,patient	kazi_voice_03,kazi_voice_11	8.3	37	43	CC BY 4.0
+test	kazi	kazi_D0422-S3-T01	conversation	US	doctor,patient	kazi_voice_01,kazi_voice_09	3.1	18	20	CC BY 4.0
+test	kazi	kazi_D0422-S3-T02	conversation	US	doctor,patient	kazi_voice_01,kazi_voice_09	0.9	4	5	CC BY 4.0
+test	kazi	kazi_D0422-S3-T03	conversation	US	patient	kazi_voice_01	1.8	7	7	CC BY 4.0
+test	kazi	kazi_D0422-S3-T04	conversation	US	doctor,patient	kazi_voice_01,kazi_voice_09	3.1	10	14	CC BY 4.0
+test	kazi	kazi_D0422-S3-T05	conversation	US	patient	kazi_voice_01	1.2	5	6	CC BY 4.0
+test	kazi	kazi_D0422-S3-T06	conversation	US	doctor,patient	kazi_voice_01,kazi_voice_09	0.1	3	3	CC BY 4.0
+test	kazi	kazi_D0422-S4-T01	conversation	US	doctor,patient	kazi_voice_07,kazi_voice_08	6.5	21	32	CC BY 4.0
+test	kazi	kazi_D0422-S4-T02	conversation	US	doctor,patient	kazi_voice_07,kazi_voice_08	12.0	45	74	CC BY 4.0
+test	kazi	kazi_D0422-S4-T03	conversation	US	doctor,patient	kazi_voice_07,kazi_voice_08	1.2	4	5	CC BY 4.0
+test	kazi	kazi_D0422-S4-T04	conversation	US	doctor,patient	kazi_voice_07,kazi_voice_08	1.6	7	7	CC BY 4.0
+test	kazi	kazi_D0422-S4-T05	conversation	US	patient	kazi_voice_07	1.3	4	4	CC BY 4.0
+test	kazi	kazi_D0423-S1-T01	conversation	US	doctor,patient	kazi_voice_03,kazi_voice_08	7.4	26	24	CC BY 4.0
+test	kazi	kazi_D0423-S1-T02	conversation	US	doctor,patient	kazi_voice_03,kazi_voice_08	2.9	10	8	CC BY 4.0
+test	kazi	kazi_D0423-S1-T03	conversation	US	patient	kazi_voice_03	0.4	1	1	CC BY 4.0
+test	kazi	kazi_D0423-S2-T01	conversation	US	doctor	kazi_voice_10	2.2	6	8	CC BY 4.0
+test	kazi	kazi_D0423-S2-T02	conversation	US	doctor,patient	kazi_voice_07,kazi_voice_10	1.2	4	4	CC BY 4.0
+test	kazi	kazi_D0423-S2-T03	conversation	US	doctor,patient	kazi_voice_07,kazi_voice_10	4.2	11	9	CC BY 4.0
+test	kazi	kazi_D0424-S1-T01	conversation	US	doctor,patient	kazi_voice_03,kazi_voice_04	0.5	2	2	CC BY 4.0
+test	kazi	kazi_D0424-S1-T02	conversation	US	doctor,patient	kazi_voice_03,kazi_voice_04	1.0	3	2	CC BY 4.0
+test	kazi	kazi_D0424-S1-T03	conversation	US	patient	kazi_voice_04	2.3	6	7	CC BY 4.0
+test	kazi	kazi_D0424-S2-T01	conversation	US	patient	kazi_voice_09	5.6	17	19	CC BY 4.0
+test	kazi	kazi_D0424-S2-T02	conversation	US	doctor,patient	kazi_voice_09,kazi_voice_10	2.4	11	8	CC BY 4.0
+test	kazi	kazi_D0424-S2-T03	conversation	US	doctor,patient	kazi_voice_09,kazi_voice_10	3.7	12	11	CC BY 4.0
+test	kazi	kazi_D0424-S2-T04	conversation	US	doctor,patient	kazi_voice_09,kazi_voice_10	5.0	16	17	CC BY 4.0
+test	kazi	kazi_D0424-S2-T05	conversation	US	doctor,patient	kazi_voice_09,kazi_voice_10	4.2	11	11	CC BY 4.0
+test	kazi	kazi_D0424-S2-T06	conversation	US	doctor,patient	kazi_voice_09,kazi_voice_10	2.9	12	20	CC BY 4.0
+test	kazi	kazi_D0424-S3-T01	conversation	US	doctor,patient	kazi_voice_01,kazi_voice_05	7.8	21	26	CC BY 4.0
+test	kazi	kazi_D0424-S3-T02	conversation	US	doctor,patient	kazi_voice_01,kazi_voice_05	3.6	13	15	CC BY 4.0
+test	kazi	kazi_D0424-S3-T03	conversation	US	patient	kazi_voice_01	0.8	2	3	CC BY 4.0
+test	kazi	kazi_D0424-S3-T04	conversation	US	doctor,patient	kazi_voice_01,kazi_voice_05	1.4	8	6	CC BY 4.0
+test	kazi	kazi_D0425-S1-T01	conversation	US	doctor	kazi_voice_07	0.3	1	1	CC BY 4.0
+test	kazi	kazi_D0425-S1-T02	conversation	US	patient	kazi_voice_10	0.8	4	4	CC BY 4.0
+test	kazi	kazi_D0425-S1-T03	conversation	US	doctor,patient	kazi_voice_07,kazi_voice_10	1.5	5	5	CC BY 4.0
+test	kazi	kazi_D0425-S2-T01	conversation	US	doctor,patient	kazi_voice_01,kazi_voice_09	4.4	14	14	CC BY 4.0
+test	kazi	kazi_D0425-S2-T02	conversation	US	doctor,patient	kazi_voice_01,kazi_voice_09	4.1	12	16	CC BY 4.0
+test	kazi	kazi_D0425-S2-T03	conversation	US	patient	kazi_voice_01	2.0	7	9	CC BY 4.0
+test	kazi	kazi_D0425-S2-T04	conversation	US	doctor,patient	kazi_voice_01,kazi_voice_09	1.3	5	6	CC BY 4.0
+test	kazi	kazi_D0425-S3-T01	conversation	US	doctor,patient	kazi_voice_04,kazi_voice_05	1.4	6	7	CC BY 4.0
+test	kazi	kazi_D0425-S3-T02	conversation	US	doctor,patient	kazi_voice_04,kazi_voice_05	1.5	9	9	CC BY 4.0
+test	kazi	kazi_D0425-S3-T03	conversation	US	doctor,patient	kazi_voice_04,kazi_voice_05	2.1	8	6	CC BY 4.0
+test	kazi	kazi_D0425-S3-T04	conversation	US	doctor,patient	kazi_voice_04,kazi_voice_05	2.7	10	11	CC BY 4.0
+test	kazi	kazi_D0425-S3-T05	conversation	US	doctor,patient	kazi_voice_04,kazi_voice_05	2.2	7	7	CC BY 4.0
+test	primock57	primock_day1_consultation01	conversation	UK	doctor,patient	primock_clinician_04,primock_day1_consultation01_patient	5.7	81	29	CC BY 4.0
+test	primock57	primock_day1_consultation02	conversation	UK	doctor,patient	primock_clinician_04,primock_day1_consultation02_patient	5.7	97	33	CC BY 4.0
+test	primock57	primock_day1_consultation03	conversation	UK	doctor,patient	primock_clinician_04,primock_day1_consultation03_patient	5.9	110	40	CC BY 4.0
+test	primock57	primock_day1_consultation04	conversation	UK	doctor,patient	primock_clinician_04,primock_day1_consultation04_patient	6.9	101	38	CC BY 4.0
+test	primock57	primock_day1_consultation05	conversation	UK	doctor,patient	primock_clinician_04,primock_day1_consultation05_patient	6.4	87	46	CC BY 4.0
+test	primock57	primock_day1_consultation06	conversation	UK	doctor,patient	primock_clinician_04,primock_day1_consultation06_patient	8.2	140	42	CC BY 4.0
+test	primock57	primock_day1_consultation07	conversation	UK	doctor,patient	primock_clinician_04,primock_day1_consultation07_patient	8.6	117	35	CC BY 4.0
+test	primock57	primock_day1_consultation08	conversation	UK	doctor,patient	primock_clinician_04,primock_day1_consultation08_patient	5.4	99	31	CC BY 4.0
+test	primock57	primock_day1_consultation09	conversation	UK	doctor,patient	primock_clinician_04,primock_day1_consultation09_patient	5.6	84	33	CC BY 4.0
+test	primock57	primock_day1_consultation10	conversation	UK	doctor,patient	primock_clinician_04,primock_day1_consultation10_patient	7.2	89	36	CC BY 4.0
+test	primock57	primock_day1_consultation11	conversation	UK	doctor,patient	primock_clinician_04,primock_day1_consultation11_patient	9.4	117	40	CC BY 4.0
+test	primock57	primock_day1_consultation12	conversation	UK	doctor,patient	primock_clinician_04,primock_day1_consultation12_patient	5.0	81	28	CC BY 4.0
+test	primock57	primock_day1_consultation13	conversation	UK	doctor,patient	primock_clinician_04,primock_day1_consultation13_patient	7.9	99	47	CC BY 4.0
+test	primock57	primock_day1_consultation14	conversation	UK	doctor,patient	primock_clinician_04,primock_day1_consultation14_patient	7.4	96	45	CC BY 4.0
+test	primock57	primock_day1_consultation15	conversation	UK	doctor,patient	primock_clinician_04,primock_day1_consultation15_patient	6.7	107	20	CC BY 4.0
+test	primock57	primock_day2_consultation01	conversation	UK	doctor,patient	primock_clinician_07,primock_day2_consultation01_patient	3.8	58	18	CC BY 4.0
+test	primock57	primock_day2_consultation02	conversation	UK	doctor,patient	primock_clinician_07,primock_day2_consultation02_patient	5.9	78	25	CC BY 4.0
+test	primock57	primock_day2_consultation03	conversation	UK	doctor,patient	primock_clinician_07,primock_day2_consultation03_patient	4.9	76	15	CC BY 4.0
+test	primock57	primock_day2_consultation04	conversation	UK	doctor,patient	primock_clinician_07,primock_day2_consultation04_patient	6.4	109	35	CC BY 4.0
+test	primock57	primock_day2_consultation05	conversation	UK	doctor,patient	primock_clinician_07,primock_day2_consultation05_patient	7.8	116	48	CC BY 4.0
+test	primock57	primock_day2_consultation06	conversation	UK	doctor,patient	primock_clinician_07,primock_day2_consultation06_patient	5.8	94	35	CC BY 4.0
+test	primock57	primock_day2_consultation07	conversation	UK	doctor,patient	primock_clinician_07,primock_day2_consultation07_patient	6.2	105	29	CC BY 4.0
+test	primock57	primock_day2_consultation08	conversation	UK	doctor,patient	primock_clinician_07,primock_day2_consultation08_patient	6.9	105	42	CC BY 4.0
+test	primock57	primock_day2_consultation09	conversation	UK	doctor,patient	primock_clinician_07,primock_day2_consultation09_patient	4.4	77	13	CC BY 4.0
+test	primock57	primock_day2_consultation10	conversation	UK	doctor,patient	primock_clinician_07,primock_day2_consultation10_patient	8.0	115	49	CC BY 4.0
+test	primock57	primock_day3_consultation01	conversation	UK	doctor,patient	primock_clinician_02,primock_day3_consultation01_patient	5.5	74	17	CC BY 4.0
+test	primock57	primock_day3_consultation02	conversation	UK	doctor,patient	primock_clinician_02,primock_day3_consultation02_patient	4.2	58	37	CC BY 4.0
+test	primock57	primock_day3_consultation03	conversation	UK	doctor,patient	primock_clinician_02,primock_day3_consultation03_patient	6.8	111	26	CC BY 4.0
+test	primock57	primock_day3_consultation04	conversation	UK	doctor,patient	primock_clinician_02,primock_day3_consultation04_patient	4.6	74	36	CC BY 4.0
+test	primock57	primock_day3_consultation05	conversation	UK	doctor,patient	primock_clinician_02,primock_day3_consultation05_patient	4.5	66	22	CC BY 4.0
+test	primock57	primock_day3_consultation06	conversation	UK	doctor,patient	primock_clinician_02,primock_day3_consultation06_patient	2.1	36	9	CC BY 4.0
+test	primock57	primock_day3_consultation07	conversation	UK	doctor,patient	primock_clinician_02,primock_day3_consultation07_patient	4.9	77	29	CC BY 4.0
+test	primock57	primock_day3_consultation08	conversation	UK	doctor,patient	primock_clinician_02,primock_day3_consultation08_patient	3.8	55	21	CC BY 4.0
+test	primock57	primock_day3_consultation09	conversation	UK	doctor,patient	primock_clinician_02,primock_day3_consultation09_patient	8.3	104	37	CC BY 4.0
+test	primock57	primock_day3_consultation10	conversation	UK	doctor,patient	primock_clinician_02,primock_day3_consultation10_patient	5.2	89	15	CC BY 4.0
+test	primock57	primock_day4_consultation01	conversation	UK	doctor,patient	primock_clinician_05,primock_day4_consultation01_patient	6.4	120	39	CC BY 4.0
+test	primock57	primock_day4_consultation02	conversation	UK	doctor,patient	primock_clinician_05,primock_day4_consultation02_patient	6.2	147	17	CC BY 4.0
+test	primock57	primock_day4_consultation03	conversation	UK	doctor,patient	primock_clinician_05,primock_day4_consultation03_patient	5.2	114	36	CC BY 4.0
+test	primock57	primock_day4_consultation04	conversation	UK	doctor,patient	primock_clinician_05,primock_day4_consultation04_patient	4.3	92	34	CC BY 4.0
+test	primock57	primock_day4_consultation05	conversation	UK	doctor,patient	primock_clinician_05,primock_day4_consultation05_patient	7.1	89	24	CC BY 4.0
+test	primock57	primock_day4_consultation06	conversation	UK	doctor,patient	primock_clinician_03,primock_day4_consultation06_patient	6.8	110	33	CC BY 4.0
+test	primock57	primock_day4_consultation07	conversation	UK	doctor,patient	primock_clinician_06,primock_day4_consultation07_patient	6.6	90	48	CC BY 4.0
+test	primock57	primock_day4_consultation08	conversation	UK	doctor,patient	primock_clinician_06,primock_day4_consultation08_patient	7.6	130	15	CC BY 4.0
+test	primock57	primock_day4_consultation09	conversation	UK	doctor,patient	primock_clinician_06,primock_day4_consultation09_patient	7.6	104	57	CC BY 4.0
+test	primock57	primock_day4_consultation10	conversation	UK	doctor,patient	primock_clinician_06,primock_day4_consultation10_patient	7.7	116	41	CC BY 4.0
+dev	afrispeech_dialog	afrispeech_dialog_5b8a8e4c	conversation	African	doctor,patient	afrispeech_dialog_voice_17,afrispeech_dialog_voice_22	2.7	59	17	CC BY-NC-SA 4.0
+dev	afrispeech_dialog	afrispeech_dialog_94009039	conversation	African	doctor,patient	afrispeech_dialog_voice_20,afrispeech_dialog_voice_22	4.2	112	38	CC BY-NC-SA 4.0
+dev	afrispeech_dialog	afrispeech_dialog_fd258274	conversation	African	doctor,patient	afrispeech_dialog_voice_11,afrispeech_dialog_voice_18	6.2	103	42	CC BY-NC-SA 4.0
+dev	eka	eka_read_16278c617f	read_speech	Indian	other	eka_16278c617f	4.0	18	32	MIT
+dev	eka	eka_read_74b177d3c7	read_speech	Indian	other	eka_74b177d3c7	2.8	11	24	MIT
+dev	eka	eka_read_820da3d78e	read_speech	Indian	other	eka_820da3d78e	6.2	23	53	MIT
+dev	eka	eka_read_94e0456b0b	read_speech	Indian	other	eka_94e0456b0b	4.2	17	42	MIT
+dev	eka	eka_read_a68693e4e7	read_speech	Indian	other	eka_a68693e4e7	3.8	13	23	MIT
+dev	eka	eka_read_c339c7c25a	read_speech	Indian	other	eka_c339c7c25a	4.8	19	63	MIT
+dev	eka	eka_read_cfcf1fdbb9	read_speech	Indian	other	eka_cfcf1fdbb9	3.3	15	56	MIT
+dev	eka	eka_read_d24ac8f7b3	read_speech	Indian	other	eka_d24ac8f7b3	5.1	21	52	MIT
+dev	eka	eka_read_d590c09f14	read_speech	Indian	other	eka_d590c09f14	4.1	17	50	MIT
+dev	eka	eka_read_ea1da86e25	read_speech	Indian	other	eka_ea1da86e25	6.9	21	38	MIT
+dev	primock57	primock_day5_consultation01	conversation	UK	doctor,patient	primock_clinician_01,primock_day5_consultation01_patient	6.4	95	42	CC BY 4.0
+dev	primock57	primock_day5_consultation02	conversation	UK	doctor,patient	primock_clinician_01,primock_day5_consultation02_patient	6.4	122	27	CC BY 4.0
+dev	primock57	primock_day5_consultation03	conversation	UK	doctor,patient	primock_clinician_01,primock_day5_consultation03_patient	10.2	106	19	CC BY 4.0
+dev	primock57	primock_day5_consultation04	conversation	UK	doctor,patient	primock_clinician_01,primock_day5_consultation04_patient	5.7	106	24	CC BY 4.0
+dev	primock57	primock_day5_consultation05	conversation	UK	doctor,patient	primock_clinician_01,primock_day5_consultation05_patient	5.2	100	25	CC BY 4.0
+dev	primock57	primock_day5_consultation06	conversation	UK	doctor,patient	primock_clinician_01,primock_day5_consultation06_patient	8.5	124	36	CC BY 4.0
+dev	primock57	primock_day5_consultation07	conversation	UK	doctor,patient	primock_clinician_01,primock_day5_consultation07_patient	6.5	108	56	CC BY 4.0
+dev	primock57	primock_day5_consultation08	conversation	UK	doctor,patient	primock_clinician_01,primock_day5_consultation08_patient	7.2	129	40	CC BY 4.0
+dev	primock57	primock_day5_consultation09	conversation	UK	doctor,patient	primock_clinician_01,primock_day5_consultation09_patient	6.8	96	38	CC BY 4.0
+dev	primock57	primock_day5_consultation10	conversation	UK	doctor,patient	primock_clinician_01,primock_day5_consultation10_patient	7.3	112	44	CC BY 4.0
+dev	primock57	primock_day5_consultation11	conversation	UK	doctor,patient	primock_clinician_01,primock_day5_consultation11_patient	8.7	114	42	CC BY 4.0
+dev	primock57	primock_day5_consultation12	conversation	UK	doctor,patient	primock_clinician_01,primock_day5_consultation12_patient	4.4	89	32	CC BY 4.0

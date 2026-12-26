@@ -1,0 +1,96 @@
+row	start	end	speaker	priority	checked	text	google_differs
+0	2.30	3.30	doctor	low		Hey.	
+1	4.14	7.54	patient	low		So I made the mistake of looking into my voicemail yesterday.	
+2	8.22	9.62	doctor	low		Sorry to hear that.	
+3	10.14	37.23	patient	medium	c	I hadn't realized how long it had been since I really listened to it. And I All those I was going to delete a whole bunch of messages, and so it made me listen to them before I could listen to anything else. So there were two messages from this guy with the ambulance company. There's been this whole thing where Blue Cross said they weren't going to pay for any of the ambulance from one of those times. One of the times I was in the hospital because it was like a nonemergency thing.	listened > listen | there s > has | nonemergency > non emergency
+4	37.35	44.51	patient	medium	c	And even though So we had to write a grievance to them to say, well, I didn't have the option of refusing to take the ambulance.	well > while
+5	44.98	48.30	doctor	low		This is, like, an ER to the hospital or something.	
+6	48.52	49.45	patient	low		Yeah.	
+7	49.41	49.93	doctor	low		Yeah.	
+8	50.92	62.99	patient	low		And so that's been sent in, and they've received it. Hopefully, they'll pay for some of it at least. But I had forgotten that that was sent in, that we actually did that because I can't remember anything.	
+9	64.95	78.70	patient	medium	c	So I just thought I had been ignoring this guy from the ambulance company. And then another message was I actually didn't make it through all the messages because I was freaking out too much. Yeah. I had to hang up.	had > d
+10	80.91	96.90	patient	medium		So I had applied for this job as a substitute teacher in the city with the public schools, like, back in January or end of December. And so I had a message from when I was in the hospital in January offering me a job interview. So that didn't happen.	had > - | and > -
+11	99.34	103.22	patient	medium		So, you know, I'm sort of freaking out just telling you about it.	sort of > started
+12	105.68	128.42	patient	medium		I was really freaking out listening to it. I got home and kind of fell apart. And, you know, James comforted me and everything. And that was the rest of the day. Like, this happened right after my appointment with you yesterday. And all I could do for the rest of the day was sit and read my book because every time I stopped and, you know, tried to actually get some work done or do anything, I would just fall apart again.	i > it | james > jim s | was > with
+13	130.83	133.11	patient	low		Yeah. I don't know how to live like this.	
+14	135.39	143.03	patient	medium		It's like I spend so much of my energy not thinking about things. Well, I mean, I can't deal with problems, and then I don't have	well > while
+15	144.37	154.01	patient	low		the attention that I ordinarily would have because, you know, a huge portion of my energy is going toward staving off this panic that's there all the time.	
+16	157.57	175.26	patient	medium		This morning was going okay. Then I talked to Amanda on the phone, and that was going okay. And she said she really thought that James and I should move to San Antonio and made a pretty good case for it just in terms of having a community. But I just couldn't handle that.	then > but
+17	177.70	189.12	patient	low	c	I'm kind of trying to talk about anxiety, and I feel like I've been trying to act like it's not as much of a big deal as it is, but it's just really devastating for me. I feel like it's crippling me.	
+18	189.09	190.25	doctor	medium		Uh-huh.	huh huh > -
+19	192.04	193.60	patient	low		I'm so scared.	
+20	193.97	194.72	doctor	low		Uh-huh.	
+21	195.72	198.47	patient	low		I don't even know what I'm scared of. I'm just so scared.	
+22	198.94	199.86	doctor	low		Yeah.	
+23	203.90	211.94	doctor	low		I think some of what you're scared of is, like, an intensity of your anger at yourself for not being able to handle things you feel like you should be able to handle.	
+24	212.40	213.79	patient	low		Yeah. I do.	
+25	212.87	220.34	doctor	low		I think now sometimes you do want to kill yourself for that or kill yourself so you don't have to feel that.	
+26	220.96	236.04	patient	medium		Yeah. I feel like I'm constantly on the verge of just getting into huge trouble over something. I never know what it is. All I all have forgotten about that turned out to be really important.	all > - | all > ll
+27	236.81	253.27	doctor	medium		Well, you probably don't remember this because it was sort of in the throes of the stuff. But we had talked about how not being able to remember things can feel like having feel like not having control over things in the way you feel you should.	but > that
+28	253.63	255.91	patient	low		I don't remember talking about that.	
+29	254.35	255.51	doctor	low		Yeah.	
+30	257.71	261.19	doctor	medium		And so it can be something you blame yourself a lot for, I think.	a lot > alot
+31	262.27	264.07	patient	low		Yeah. Yeah.	
+32	266.00	279.31	patient	medium		James, you know, at the end of the day, thanked me for taking care of myself. You know, for actually just saying, well, I'm not going to be able to get anything done today. I just need to take a day off.	thanked > thank
+33	279.80	280.40	doctor	low		Yeah.	
+34	281.47	284.87	patient	medium		But I felt so bad. I hate that.	but i > play
+35	286.19	295.73	patient	low		Yeah. I hate myself when I'm like that. I don't know why I can't just get over it or push through it or something.	
+36	297.44	300.45	patient	low		Yeah. I don't know what's going to happen the rest of the day.	
+37	302.25	303.56	patient	low		I really hate this.	
+38	307.05	321.47	patient	medium		And I hope I mean, at some point, I have to listen to the rest of my messages. I hope I'll be able to do that soon, but I don't know. I know it's not that much to deal with, but it feels like too much.	and > but | - > and
+39	323.34	327.07	patient	low		My dad's coming home tomorrow. We'll see how that goes.	
+40	327.03	327.95	doctor	medium		Mhmm.	mhmm > -
+41	329.50	331.23	patient	low		Like, I just want to hide.	
+42	332.79	336.59	doctor	medium		I think you might worry that I won't react well if you hide for a little while.	worry > worried
+43	337.44	338.04	patient	low		Yeah.	
+44	339.86	346.46	doctor	low		And then I'm going to say something to you that puts some other demand on you or limitation or burden that you can't bear.	
+45	346.95	353.88	patient	low		No. Not really. I just don't really have anything to say. I don't worry too much about you.	
+46	353.99	354.59	doctor	medium		Mhmm.	mhmm > -
+47	356.95	357.88	patient	low		I don't know.	
+48	359.76	371.88	patient	high	c	Kind of not having much to say, I think is working pretty hard not to lose it right now. So I'm not really sure why. I mean, it's just because my nose runs so much.	kind of > i m | is > it s
+49	374.90	376.22	doctor	low		That's okay.	
+50	378.79	383.88	patient	low		Just why is this happening to me? Why is this my life?	
+51	384.58	386.30	doctor	low		I'm so sorry that it is.	
+52	386.87	387.63	patient	low		Thanks.	
+53	388.98	394.22	patient	low		There's no reason for me to be so scared of everything. I just am.	
+54	396.26	404.35	patient	medium		Here. I really don't want this. I'm going to go home, and I'm just going to keep going. That seems pretty bleak right now.	here > shear | i m > - | that > it
+55	404.85	405.77	doctor	medium		Mhmm.	mhmm > -
+56	409.01	409.61	doctor	low		Well,	
+57	414.86	415.95	doctor	low		I think	
+58	417.27	435.69	doctor	medium		as far as sort of the dilemma that you're in, which is on the one hand to be inclined to say things like, maybe not in an existential sense, but in other senses, know some of the way things are like this now and some of what's making you feel so, so bad.	and some of > is on
+59	435.96	437.21	patient	low		Yeah. Yeah.	
+60	437.89	463.95	doctor	medium		And some of how when particular things sort of happen, they affect you in a in a pretty ways. But on the other side, I'm inclined to I'm inclined not to say so much about because you seem pretty maxed out with what you can bear. And I think that probably pretty well reflects the dilemma that you're in, which is the things that could help. Whether it's understanding or task	some of > so is | when > 1 | things > thing | happen > happened | ways but > waste it | inclined > in line | the > a | whether it s > weather is | task > tasks
+61	464.63	468.91	doctor	low		sort of things or work often feel like way too much.	
+62	469.79	472.47	patient	low		Yeah. We went to dinner with Franco	
+63	472.51	473.44	doctor	medium		Mhmm.	mhmm huh mhmm mhmm > -
+64	473.23	479.99	patient	medium		and Franco's friends. And it went really well. And I felt better while we were there, but I really didn't wanna go.	and > in | it > i | wanna > want to
+65	481.00	481.75	doctor	low		Uh-huh.	
+66	483.67	496.35	patient	low		Yeah. Yeah. I really do want to hear the reasons because that wasn't really a rhetorical question, and I feel like I want to know. And in other ways, I feel like they're not going to give any reasons that are good enough.	
+67	497.15	497.67	doctor	low		Mhmm.	
+68	498.22	502.82	patient	low		Yeah. Nothing adds up. So I just want to stay away from it.	
+69	504.22	507.94	patient	low		I must have read four hundred pages in the last twenty four hours.	
+70	508.05	508.65	doctor	low		Mhmm.	
+71	509.82	534.30	patient	medium		And in other ways, understanding doesn't necessarily help. So it's interesting. It's distracting sometimes. It's hard for me to think about just the possibility that greater understanding wouldn't be helpful. I mean, I feel like it's kind of one of the foundational principles of life that, like, knowing is better. Yeah. Knowing will help.	so > - | that > but | yeah > -
+72	535.42	548.50	doctor	medium		I think when it comes to this stuff, I think you want to think knowing won't help because I think you don't want to know. We kind of know where a bunch of the bodies are buried at this point. I mean, there's a lot more to learn.	
+73	549.15	550.64	patient	medium		But, no, you're right.	no > know
+74	551.40	576.66	doctor	medium		I feel like we sort of a bunch in the thing In a number of things that have become really intolerable for you and some of why. And it's really hard to keep that in mind. I think, I mean, like, the phone messages, I think, are actually maybe just the right metaphor. Like, you know they're there, and it's terrifying because you know you may not be able to bear hearing them.	in the > and a | that > i | why > y
+75	579.31	594.19	doctor	medium		And if we wanted to think about it for a few minutes because probably getting much more particular about what would be hard about hearing them the message that you got a job interview, you know, and you never got	got > had
+76	595.59	604.67	doctor	medium		not far from stuff we've talked about. Again, I don't have a complete understanding, or I'm sure that there's a lot of important context that I don't have.	ve > - | context > contacts
+77	605.36	605.96	patient	low		Yeah.	
+78	605.63	619.59	doctor	medium		Yeah. But, yeah, I think you also I have no doubt that in moments when you're totally overwhelmed and upset, it feels like you have no idea what's going on or why it's happening. But	yeah > - | in > are
+79	619.29	624.13	patient	medium		No. You're right. I know. I know why I react the way I do.	react > reacted
+80	623.99	624.99	doctor	medium		mhmm.	mhmm > -
+81	625.13	626.13	patient	low		Yeah.	
+82	627.45	628.05	patient	low		Yeah.	
+83	628.95	636.43	doctor	medium		If you pretend you don't, you don't. And then anybody who cares and thinks that there could be reasons clearly doesn't know.	and thinks > any things
+84	637.81	641.37	patient	medium		Yeah. Yeah. But I don't wanna be like that.	- > heck | wanna > want to
+85	644.10	644.77	patient	medium		Thanks.	thanks > fix i
+86	647.53	673.17	doctor	medium		Mhmm. I really want to run with that. I don't think you do this to mention intentionally, but I think it's sort of related. I think that a lot has happened recently and more historically in your life that sort of in reality as the impression that anybody who's think Who thinks they have reasons doesn't know what they're talking about. Like, it may not be, I'm just going to throw it out there, though, anyway, and we'll think about it.	mhmm > - | to mention > too much | and > - | s think > sing | reasons > reason | though > so | we ll > won t
+87	674.43	683.99	doctor	low		So there may be times when you're feeling When your feelings are so intent and you come on in your kind of subtle way, so strongly with them that you	
+88	685.31	695.17	doctor	medium		are kind of nearly empty reassurances from somebody who are sort of anxious and have a sense of your need and don't know what to do.	are > we re | reassurances > assurances
+89	697.12	701.25	doctor	low		And that confirms your impression that they clearly have no idea what's going on or what to do.	
+90	702.27	705.12	patient	medium		Have no idea. I can't say you're wrong.	say > see
+91	706.18	712.94	doctor	medium		And, certainly, a lot about the mental health establishment plays right into that too, completely a part of you.	too > 2 | a part > apart
+92	713.55	721.75	patient	medium		Yeah. I mean, yeah. I want people to tell me it's going to be okay and I'll feel better, but, you know, how dare they?	
+93	723.84	725.48	doctor	low		Well, we should stop for now.	
+94	725.89	727.21	patient	low		Okay. Thanks.	

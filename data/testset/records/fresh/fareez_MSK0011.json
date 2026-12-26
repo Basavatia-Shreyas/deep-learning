@@ -1,0 +1,91 @@
+{
+ "patient_id": "pt_8250e186",
+ "visit_date": "2024-06-01",
+ "medications": [
+  {
+   "name": "anti inflammatories",
+   "status": "active",
+   "authored_on": "2022-07-28"
+  },
+  {
+   "name": "vitamin d",
+   "status": "active",
+   "authored_on": "2022-09-26"
+  },
+  {
+   "name": "cetirizine",
+   "status": "active",
+   "authored_on": "2022-06-25"
+  },
+  {
+   "name": "hydrocortisone",
+   "status": "active",
+   "authored_on": "2021-11-09"
+  }
+ ],
+ "conditions": [
+  {
+   "name": "recurrent tonsillitis",
+   "status": "resolved",
+   "date": "2016-06-08"
+  },
+  {
+   "name": "appendicitis",
+   "status": "resolved",
+   "date": "2014-11-25"
+  },
+  {
+   "name": "seasonal allergic rhinitis",
+   "status": "active",
+   "date": "2018-10-12"
+  },
+  {
+   "name": "impacted wisdom teeth",
+   "status": "resolved",
+   "date": "2022-01-05"
+  },
+  {
+   "name": "eczema",
+   "status": "active",
+   "date": "2019-03-09"
+  }
+ ],
+ "procedures": [
+  {
+   "name": "tonsillectomy",
+   "date": "2017-11-21"
+  },
+  {
+   "name": "appendectomy",
+   "date": "2021-06-06"
+  },
+  {
+   "name": "wisdom tooth extraction",
+   "date": "2017-08-28"
+  }
+ ],
+ "tests": [
+  {
+   "name": "throat culture",
+   "date": "2024-03-25"
+  },
+  {
+   "name": "abdominal ultrasound",
+   "date": "2022-07-14"
+  },
+  {
+   "name": "allergy skin test",
+   "date": "2024-02-05"
+  },
+  {
+   "name": "dental x ray",
+   "date": "2022-12-15"
+  }
+ ],
+ "allergies": [
+  {
+   "name": "latex",
+   "date": "2017-05-15"
+  }
+ ]
+}

@@ -1,0 +1,74 @@
+{
+ "patient_id": "pt_887afdb1",
+ "visit_date": "2024-06-01",
+ "medications": [
+  {
+   "name": "ferrous sulfate",
+   "status": "active",
+   "authored_on": "2021-12-31"
+  }
+ ],
+ "conditions": [
+  {
+   "name": "IRON DEFICIENCY ANEMIA",
+   "status": "active",
+   "date": "2015-06-29"
+  },
+  {
+   "name": "recurrent tonsillitis",
+   "status": "resolved"
+  },
+  {
+   "name": "recurrent tonsillitis",
+   "status": "resolved"
+  },
+  {
+   "name": "APPENDICITIS",
+   "status": "resolved",
+   "date": "2015-08-30"
+  },
+  {
+   "name": "IMPACTED WISDOM TEETH",
+   "status": "resolved",
+   "date": "2018-08-03"
+  }
+ ],
+ "procedures": [
+  {
+   "name": "appendectomy",
+   "date": "2021-09-04"
+  },
+  {
+   "name": "WISDOM TOOTH EXTRACTION",
+   "date": "2022-01-15"
+  },
+  {
+   "name": "tonsillctomy",
+   "date": "2017-11-02"
+  },
+  {
+   "name": "wisdom tooth extraction",
+   "date": "2022-01-15"
+  }
+ ],
+ "tests": [
+  {
+   "name": "throat culture"
+  },
+  {
+   "name": "DENTAL X RAY"
+  },
+  {
+   "name": "throat culture"
+  },
+  {
+   "name": "ABDOMINAL ULTRASOUND",
+   "date": "2023-06-24"
+  },
+  {
+   "name": "FERRITIN",
+   "date": "2022-02-01"
+  }
+ ],
+ "allergies": []
+}

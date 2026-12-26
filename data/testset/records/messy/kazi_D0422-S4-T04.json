@@ -1,0 +1,96 @@
+{
+ "patient_id": "pt_ff7dcd27",
+ "visit_date": "2024-06-01",
+ "medications": [
+  {
+   "name": "cetirizine",
+   "status": "active",
+   "authored_on": "2023-11-18"
+  },
+  {
+   "name": "cetiriine",
+   "status": "active",
+   "authored_on": "2023-11-18"
+  },
+  {
+   "name": "solu cortef",
+   "status": "active",
+   "dose_text": "1 tab po qd"
+  }
+ ],
+ "conditions": [
+  {
+   "name": "eczema",
+   "status": "active",
+   "date": "2015-10-05"
+  },
+  {
+   "name": "IMPACTED WISDOM TEETH",
+   "status": "resolved",
+   "date": "2021-05-24"
+  },
+  {
+   "name": "recurrent tonsillitis",
+   "status": "resolved",
+   "date": "2021-02-19"
+  },
+  {
+   "name": "appendicitis",
+   "status": "resolved",
+   "date": "2019-10-21"
+  },
+  {
+   "name": "RECURRENT TONSILLITIS",
+   "status": "resolved",
+   "date": "2021-02-19"
+  },
+  {
+   "name": "SEASONAL ALLERGIC RHINITIS",
+   "status": "active",
+   "date": "2015-11-14"
+  }
+ ],
+ "procedures": [
+  {
+   "name": "appendectomy",
+   "date": "2022-03-10"
+  },
+  {
+   "name": "tonsillectomy"
+  },
+  {
+   "name": "tonsillectomy"
+  },
+  {
+   "name": "WISDOM TOOTH EXTRACTION",
+   "date": "2020-03-19"
+  }
+ ],
+ "tests": [
+  {
+   "name": "throat culture",
+   "date": "2023-10-14"
+  },
+  {
+   "name": "ALLERGY SKIN TEST"
+  },
+  {
+   "name": "THROAT CULTURE",
+   "date": "2023-10-14"
+  },
+  {
+   "name": "abdominal ultrasound",
+   "date": "2023-10-25"
+  },
+  {
+   "name": "DENTAL X RAY",
+   "date": "2022-07-23"
+  }
+ ],
+ "allergies": [
+  {
+   "name": "sulfamethoxazole",
+   "date": "2011-05-21"
+  }
+ ]
+}

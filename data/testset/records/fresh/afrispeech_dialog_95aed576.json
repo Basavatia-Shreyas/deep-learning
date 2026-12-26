@@ -1,0 +1,65 @@
+{
+ "patient_id": "pt_867bd1a3",
+ "visit_date": "2024-06-01",
+ "medications": [
+  {
+   "name": "amlodipine",
+   "status": "active",
+   "authored_on": "2022-05-14"
+  },
+  {
+   "name": "latanoprost",
+   "status": "active",
+   "authored_on": "2022-02-23"
+  },
+  {
+   "name": "omeprazole",
+   "status": "stopped",
+   "authored_on": "2018-01-28",
+   "stopped_on": "2023-03-28"
+  }
+ ],
+ "conditions": [
+  {
+   "name": "hypertension",
+   "status": "active",
+   "date": "2019-12-02"
+  },
+  {
+   "name": "glaucoma",
+   "status": "active",
+   "date": "2018-01-15"
+  },
+  {
+   "name": "gallstones",
+   "status": "resolved",
+   "date": "2015-04-25"
+  },
+  {
+   "name": "colon polyps",
+   "status": "resolved",
+   "date": "2020-11-21"
+  },
+  {
+   "name": "gastroesophageal reflux disease",
+   "status": "resolved",
+   "date": "2017-08-23"
+  }
+ ],
+ "procedures": [],
+ "tests": [
+  {
+   "name": "tonometry",
+   "date": "2023-08-14"
+  },
+  {
+   "name": "abdominal ultrasound",
+   "date": "2021-12-19"
+  },
+  {
+   "name": "fecal occult blood test",
+   "date": "2023-12-09"
+  }
+ ],
+ "allergies": []
+}

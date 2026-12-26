@@ -1,0 +1,46 @@
+{
+ "patient_id": "pt_43adad9c",
+ "visit_date": "2024-06-01",
+ "medications": [
+  {
+   "name": "latanoprost",
+   "status": "active",
+   "authored_on": "2021-01-19"
+  },
+  {
+   "name": "atorvastatin",
+   "status": "active",
+   "authored_on": "2022-10-22"
+  }
+ ],
+ "conditions": [
+  {
+   "name": "osteopenia",
+   "status": "active",
+   "date": "2018-10-22"
+  },
+  {
+   "name": "glaucoma",
+   "status": "active",
+   "date": "2019-05-04"
+  },
+  {
+   "name": "hyperlipidemia",
+   "status": "active",
+   "date": "2021-01-12"
+  }
+ ],
+ "procedures": [],
+ "tests": [
+  {
+   "name": "bone density scan",
+   "date": "2023-04-21"
+  }
+ ],
+ "allergies": [
+  {
+   "name": "sulfamethoxazole",
+   "date": "2014-04-24"
+  }
+ ]
+}

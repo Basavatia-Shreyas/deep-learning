@@ -1,0 +1,93 @@
+{
+ "patient_id": "pt_d485a669",
+ "visit_date": "2024-06-01",
+ "medications": [
+  {
+   "name": "pharbetol",
+   "status": "active",
+   "authored_on": "2022-05-10",
+   "dose_text": "bid prn"
+  },
+  {
+   "name": "CETIRIZINE",
+   "status": "stopped",
+   "authored_on": "2018-02-18",
+   "stopped_on": "2023-01-03",
+   "dose_text": "take as directed"
+  },
+  {
+   "name": "amxicillin",
+   "status": "stopped",
+   "authored_on": "2017-10-03",
+   "stopped_on": "2023-02-06",
+   "dose_text": "1 tab po qd"
+  },
+  {
+   "name": "ala scalp",
+   "status": "stopped",
+   "authored_on": "2021-08-03",
+   "stopped_on": "2023-07-08",
+   "dose_text": "1 po qhs"
+  },
+  {
+   "name": "ferrous sulfate",
+   "status": "stopped",
+   "authored_on": "2019-06-18",
+   "stopped_on": "2022-05-26"
+  }
+ ],
+ "conditions": [
+  {
+   "name": "OTITIS MEDIA",
+   "status": "resolved",
+   "date": "2021-12-24"
+  },
+  {
+   "name": "recurrent onsillitis",
+   "status": "resolved",
+   "date": "2019-06-11"
+  },
+  {
+   "name": "seasonal allergic rhinitis",
+   "status": "active",
+   "date": "2019-11-17"
+  },
+  {
+   "name": "ECZEMA",
+   "status": "active"
+  },
+  {
+   "name": "iron deficiency anemia",
+   "status": "active",
+   "date": "2015-11-28"
+  },
+  {
+   "name": "iron deficiency anemia",
+   "status": "active",
+   "date": "2015-11-28"
+  },
+  {
+   "name": "seasonal allergic rhinitis",
+   "status": "active",
+   "date": "2019-11-17"
+  }
+ ],
+ "procedures": [],
+ "tests": [
+  {
+   "name": "allergy skin test"
+  },
+  {
+   "name": "throat culture"
+  },
+  {
+   "name": "FERRITIN",
+   "date": "2023-11-14"
+  },
+  {
+   "name": "AUDIOGRAM",
+   "date": "2022-10-20"
+  }
+ ],
+ "allergies": []
+}

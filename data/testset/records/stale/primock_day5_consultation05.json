@@ -1,0 +1,67 @@
+{
+ "patient_id": "pt_f221e376",
+ "visit_date": "2024-06-01",
+ "medications": [
+  {
+   "name": "amoxicillin",
+   "status": "active",
+   "authored_on": "2022-10-01"
+  },
+  {
+   "name": "hydrocortisone",
+   "status": "stopped",
+   "authored_on": "2019-12-28",
+   "stopped_on": "2023-02-19"
+  },
+  {
+   "name": "ferrous sulfate",
+   "status": "active",
+   "authored_on": "2018-05-20"
+  },
+  {
+   "name": "cholecalciferol",
+   "status": "stopped",
+   "authored_on": "2019-04-01",
+   "stopped_on": "2022-11-18"
+  }
+ ],
+ "conditions": [
+  {
+   "name": "eczema",
+   "status": "resolved",
+   "date": "2020-12-13"
+  },
+  {
+   "name": "iron deficiency anemia",
+   "status": "resolved",
+   "date": "2017-06-13"
+  },
+  {
+   "name": "appendicitis",
+   "status": "resolved",
+   "date": "2016-10-04"
+  },
+  {
+   "name": "vitamin d deficiency",
+   "status": "resolved",
+   "date": "2018-03-20"
+  }
+ ],
+ "procedures": [
+  {
+   "name": "appendectomy",
+   "date": "2019-08-09"
+  }
+ ],
+ "tests": [
+  {
+   "name": "ferritin",
+   "date": "2023-01-09"
+  },
+  {
+   "name": "abdominal ultrasound",
+   "date": "2022-03-30"
+  }
+ ],
+ "allergies": []
+}

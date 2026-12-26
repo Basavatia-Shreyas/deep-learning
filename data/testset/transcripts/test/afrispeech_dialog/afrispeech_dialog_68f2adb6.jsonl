@@ -1,0 +1,59 @@
+{"speaker": "doctor", "text": "Alright, Can I confirm your age and gender, please?"}
+{"speaker": "patient", "text": "I am a female and 35 years old."}
+{"speaker": "doctor", "text": "Okay. So, what brought you to our hospital today?"}
+{"speaker": "patient", "text": "I have been experiencing pain and swelling in my left leg, It started about two weeks ago and the pain has been constant."}
+{"speaker": "doctor", "text": "Sorry about that."}
+{"speaker": "patient", "text": "Thank you, Doctor."}
+{"speaker": "doctor", "text": "So, about the pain, Did the pain start suddenly or gradually?"}
+{"speaker": "patient", "text": "It started gradually."}
+{"speaker": "doctor", "text": "So, on a scale of 0-10, 0 being no pain at all and 10 being the worst pain ever, How severe is the pain, and how would you rate the pain?"}
+{"speaker": "patient", "text": "About 8 out of 10 in severity."}
+{"speaker": "doctor", "text": "That means you are feeling pain. Sorry about that."}
+{"speaker": "patient", "text": "Thank you, Doctor."}
+{"speaker": "doctor", "text": "So, Is the pain radiating? Is it moving to any other part of the leg or body?"}
+{"speaker": "patient", "text": "No, Doctor. The only thing is that the swelling and pain are in the same area. They are both localized to my left lower leg, and the swelling is gradually increasing in size."}
+{"speaker": "doctor", "text": "Have you noticed any other symptoms along with the pain and swelling?"}
+{"speaker": "patient", "text": "Yes, I've been having a high-grade fever, especially at night. It's been coming and going."}
+{"speaker": "doctor", "text": "Okay, Have you experienced any recent injury to your leg or traveled anywhere recently?"}
+{"speaker": "patient", "text": "No, There haven't been any injuries, and I haven't traveled anywhere recently."}
+{"speaker": "doctor", "text": "Okay, Have you tried taking any over-the-counter pain medications for relief?"}
+{"speaker": "patient", "text": "Yes, I have tried, but they haven't helped much."}
+{"speaker": "doctor", "text": "Sorry about that."}
+{"speaker": "patient", "text": "Thank you."}
+{"speaker": "doctor", "text": "So, have you experienced any numbness or tingling in your left leg?"}
+{"speaker": "patient", "text": "Yes, now that you mentioned it, I have felt some tingling sensations."}
+{"speaker": "doctor", "text": "Okay, Thank you for mentioning that. You know numbness and tingling can be important symptoms to note so that's why I asked you. So, with this along with the pain and swelling, could also indicate nerve involvement or compression. so, we'll definitely take that into consideration when doing our examination. so, Miss Kemi, Lets discuss about your medical history. Have you had any Chronic diseases or surgeries in the past?"}
+{"speaker": "patient", "text": "No, I haven't had any chronic diseases or surgeries."}
+{"speaker": "doctor", "text": "What about your family history, any similar illnesses among your relatives?"}
+{"speaker": "patient", "text": "No, There is no family history of similar illness."}
+{"speaker": "doctor", "text": "Okay, and in terms of your life style, do you smoke, drink alcohol or use recreational drugs?"}
+{"speaker": "patient", "text": "I don't smoke, but I do drink alcohol occasionally. I don't use recreational drugs."}
+{"speaker": "doctor", "text": "Okay, So, are you currently taking any medications, either prescribed or over the counter? Are you currently taking any one right now?"}
+{"speaker": "patient", "text": "No, I'm not taking any medications."}
+{"speaker": "doctor", "text": "Okay, so, Do you have any known allergies to medications or food?"}
+{"speaker": "patient", "text": "No, I don't have any known allergies."}
+{"speaker": "doctor", "text": "Okay, so As part of our examination, I'll like to ask you some questions about your gynaecological health. Have you noticed any changes in your menstrual cycle recently?"}
+{"speaker": "patient", "text": "No, my menstrual cycle has been normal."}
+{"speaker": "doctor", "text": "Okay, Have you had any abnormal vaginal discharge, itching or pain?"}
+{"speaker": "patient", "text": "No, everything has been normal in that area."}
+{"speaker": "doctor", "text": "Okay, Noted. Have you ever been pregnant and if so how many times?"}
+{"speaker": "patient", "text": "yes, I have two children"}
+{"speaker": "doctor", "text": "So, did you have any complications during your pregnancies and deliveries?"}
+{"speaker": "patient", "text": "No, they were both normal pregnancies and deliveries."}
+{"speaker": "doctor", "text": "So, have you had any recent gynaecological exams or screenings?"}
+{"speaker": "patient", "text": "No, I haven't had any recently."}
+{"speaker": "doctor", "text": "Okay,Have you ever had any gynaecological surgery, such as a hysterectomy or ovarian surgery?"}
+{"speaker": "patient", "text": "No,I haven't had any gynaecological surgeries."}
+{"speaker": "doctor", "text": "Okay, okay, have you ever had any sexually transmitted infections?"}
+{"speaker": "patient", "text": "no, I've never had any STIs."}
+{"speaker": "doctor", "text": "Okay, okay. Have you been using any form of contraception and if so, Which type?"}
+{"speaker": "patient", "text": "yes, I've been using condom with my partner."}
+{"speaker": "doctor", "text": "That's good, that's good. Have you had any pelvic pain unrelated to your menstrual cycle?"}
+{"speaker": "patient", "text": "No, I haven't had any pelvic pain."}
+{"speaker": "doctor", "text": "Okay, so thank you Kemi. Based on your responses, your gynaecological health seems to be normal. now lets continue with the examination of your leg. so based on your on our discussion, i'll like to perform a physical examination to better understand what might be causing your symptoms. we'll start by examining your leg, your left leg and checking your temperature."}
+{"speaker": "patient", "text": "Okay, Doctor"}
+{"speaker": "doctor", "text": "Okay, so based on your symptoms and examination,it's possible that you have a condition called deep vein thrombosis, which is a blood clot in one of the deep veins in your leg. This can cause pain, swelling and fever especially if the clot breaks loose and travels to your lungs causing a pulmonary embolism. However, we will need to confirm this with some tests, such as an ultrasound of your leg, and we will also check for any signs of infection, such as cellulitis. In the meantime, we are going to prescribe some drugs, some medication to help with the pain and the swelling. so, that's what we're gonna do for now."}
+{"speaker": "patient", "text": "Okay sir. thank you, doctor,"}
+{"speaker": "doctor", "text": "okay, so is there anything else you'll like to discuss?"}
+{"speaker": "patient", "text": "No, Doctor. Thank you for your help."}
+{"speaker": "doctor", "text": "you are welcome, Kemi. we'll get to the bottom of this together and make sure you are feeling better soon. take care."}

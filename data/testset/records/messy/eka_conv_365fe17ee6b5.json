@@ -1,0 +1,101 @@
+{
+ "patient_id": "pt_99963a7d",
+ "visit_date": "2024-06-01",
+ "medications": [
+  {
+   "name": "hydrocortisone",
+   "status": "active",
+   "authored_on": "2022-07-08"
+  },
+  {
+   "name": "ferrous sulfate",
+   "status": "active",
+   "authored_on": "2022-10-25",
+   "dose_text": "bid prn"
+  },
+  {
+   "name": "SUMATRIPTAN",
+   "status": "active",
+   "authored_on": "2022-08-09",
+   "dose_text": "take as directed"
+  },
+  {
+   "name": "FERROUS SULFATE",
+   "status": "active",
+   "authored_on": "2022-10-25",
+   "dose_text": "bid prn"
+  },
+  {
+   "name": "hydrocortisone",
+   "status": "active",
+   "authored_on": "2022-07-08"
+  }
+ ],
+ "conditions": [
+  {
+   "name": "wrist fracture",
+   "status": "resolved",
+   "date": "2015-03-06"
+  },
+  {
+   "name": "wrist fracture",
+   "status": "resolved",
+   "date": "2015-03-06"
+  },
+  {
+   "name": "IMPACTED WISDOM TEETH",
+   "status": "resolved",
+   "date": "2020-10-03"
+  },
+  {
+   "name": "migraine",
+   "status": "active",
+   "date": "2017-05-07"
+  },
+  {
+   "name": "ECZEMA",
+   "status": "active",
+   "date": "2021-06-13"
+  },
+  {
+   "name": "IRON DEFICIENCY ANEMIA",
+   "status": "active",
+   "date": "2017-05-20"
+  }
+ ],
+ "procedures": [
+  {
+   "name": "WISDOM TOOTH EXTRACTION"
+  },
+  {
+   "name": "closed reduction",
+   "date": "2020-09-29"
+  },
+  {
+   "name": "CLOSED REDUCTION",
+   "date": "2020-09-29"
+  }
+ ],
+ "tests": [
+  {
+   "name": "feritin"
+  },
+  {
+   "name": "wrist x ray"
+  },
+  {
+   "name": "DENTAL X RAY",
+   "date": "2023-12-30"
+  }
+ ],
+ "allergies": [
+  {
+   "name": "cephalexin",
+   "date": "2018-06-07"
+  },
+  {
+   "name": "cephalexin",
+   "date": "2018-06-07"
+  }
+ ]
+}

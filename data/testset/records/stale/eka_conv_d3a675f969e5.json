@@ -1,0 +1,74 @@
+{
+ "patient_id": "pt_26571a7e",
+ "visit_date": "2024-06-01",
+ "medications": [
+  {
+   "name": "cetirizine",
+   "status": "active",
+   "authored_on": "2022-06-28"
+  },
+  {
+   "name": "ferrous sulfate",
+   "status": "active",
+   "authored_on": "2020-07-06"
+  },
+  {
+   "name": "benzoyl peroxide",
+   "status": "active",
+   "authored_on": "2020-10-19"
+  }
+ ],
+ "conditions": [
+  {
+   "name": "seasonal allergic rhinitis",
+   "status": "active",
+   "date": "2021-04-22"
+  },
+  {
+   "name": "iron deficiency anemia",
+   "status": "active",
+   "date": "2020-01-22"
+  },
+  {
+   "name": "impacted wisdom teeth",
+   "status": "resolved",
+   "date": "2021-01-26"
+  },
+  {
+   "name": "recurrent tonsillitis",
+   "status": "resolved",
+   "date": "2015-11-28"
+  },
+  {
+   "name": "acne vulgaris",
+   "status": "active",
+   "date": "2018-09-11"
+  }
+ ],
+ "procedures": [
+  {
+   "name": "wisdom tooth extraction",
+   "date": "2016-10-06"
+  },
+  {
+   "name": "tonsillectomy",
+   "date": "2016-07-26"
+  }
+ ],
+ "tests": [
+  {
+   "name": "allergy skin test",
+   "date": "2023-01-10"
+  },
+  {
+   "name": "throat culture",
+   "date": "2022-06-09"
+  }
+ ],
+ "allergies": [
+  {
+   "name": "cephalexin",
+   "date": "2018-05-11"
+  }
+ ]
+}

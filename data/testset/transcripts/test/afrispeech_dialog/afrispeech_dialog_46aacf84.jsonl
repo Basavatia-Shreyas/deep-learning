@@ -1,0 +1,75 @@
+{"speaker": "doctor", "text": "Male or a female?"}
+{"speaker": "patient", "text": "A male"}
+{"speaker": "doctor", "text": "How old are you?"}
+{"speaker": "patient", "text": "I am 65 years old"}
+{"speaker": "doctor", "text": "Hope you don't mind if i address you as mr emeka"}
+{"speaker": "patient", "text": "I don't mind"}
+{"speaker": "doctor", "text": "Ok. Thank you very much. So what brought you to the clinic today?"}
+{"speaker": "patient", "text": "I am having difficulty in urinating"}
+{"speaker": "doctor", "text": "Ok. You have been having difficulty in urinating. For how long has this been?"}
+{"speaker": "patient", "text": "It has started for two weeks"}
+{"speaker": "doctor", "text": "You have been having difficulty in urinating for two weeks?"}
+{"speaker": "patient", "text": "Yes"}
+{"speaker": "doctor", "text": "Did it started gradually? Or"}
+{"speaker": "patient", "text": "It was gradual in onset"}
+{"speaker": "doctor", "text": "Ok. It was gradual in onset. Has it been constant? Has it always been there or it just comes and goes? Or you feel this within a particular period of the day?"}
+{"speaker": "patient", "text": "I think it goes bad of recent. It was not constant before but now it is constant"}
+{"speaker": "doctor", "text": "Ok. Thank you very much. Is this pain while urinating associated with a burning sensation?"}
+{"speaker": "patient", "text": "Is not associated with pain or a burning sensation"}
+{"speaker": "doctor", "text": "Ok. It is not associated with any pain or a burning sensation?"}
+{"speaker": "patient", "text": "Yes. It is not"}
+{"speaker": "doctor", "text": "Do you feel urgency to urinate?"}
+{"speaker": "patient", "text": "Yes. I feel urgency to urinate"}
+{"speaker": "doctor", "text": "And then are you able to pass out this urine when you feel this urgency to urinate?"}
+{"speaker": "patient", "text": "I am unable to pass out urine"}
+{"speaker": "doctor", "text": "Ok. Do you feel frequent urination? The urge to always go to the toilet?"}
+{"speaker": "patient", "text": "Yes. I am always visiting the toilet especially in the night."}
+{"speaker": "doctor", "text": "Ok. Nocturia, you always visit the toilet in the night?"}
+{"speaker": "patient", "text": "Yes, at morning. At night, at night"}
+{"speaker": "doctor", "text": "Like how many times do you urinate in the night?"}
+{"speaker": "patient", "text": "It is very frequent. I can't tell"}
+{"speaker": "doctor", "text": "More than you used to before?"}
+{"speaker": "patient", "text": "Yes. It's more than the usual two times to zero times i usually use the toilet but now it's about five times"}
+{"speaker": "doctor", "text": "Do you straint in urinate?"}
+{"speaker": "patient", "text": "Yes. I strain alot and my urine dripples"}
+{"speaker": "doctor", "text": "Ok. It dripples?"}
+{"speaker": "patient", "text": "Yeah. After urination"}
+{"speaker": "doctor", "text": "May i know if there is blood in the urine?"}
+{"speaker": "patient", "text": "There's no blood in this urine. There's no fever. I don't have fever"}
+{"speaker": "doctor", "text": "Is there pause?"}
+{"speaker": "patient", "text": "There's no pause oo"}
+{"speaker": "doctor", "text": "Do you have lower abdominal pain?"}
+{"speaker": "patient", "text": "I don't have abdominal pain"}
+{"speaker": "doctor", "text": "Ok. Thank you very much. Is there a history of trauma? Or recent catherization or urethra instrumentation?"}
+{"speaker": "patient", "text": "No. There's not"}
+{"speaker": "doctor", "text": "There's not history of trauma or catherization?"}
+{"speaker": "patient", "text": "I do not have any history of that"}
+{"speaker": "doctor", "text": "Ok. Thank you very much. Are you a main hypertensive patient? Are you hypertensive?"}
+{"speaker": "patient", "text": "Yes. I have been hypertensive for 10 years now"}
+{"speaker": "doctor", "text": "Ok. You have been hypertensive for 10 years. How do you know that you are hypertensive?"}
+{"speaker": "patient", "text": "I was told at the hospital that i was diagnosed there"}
+{"speaker": "doctor", "text": "You were diagnosed in a hospital 10 years ago?"}
+{"speaker": "patient", "text": "Yes"}
+{"speaker": "doctor", "text": "And you have been on medications?"}
+{"speaker": "patient", "text": "Yes. It has been controlled by medications"}
+{"speaker": "doctor", "text": "Ok. Thank you very much. How about diabetic? Are you diabetic?"}
+{"speaker": "patient", "text": "No. I am not diabetic"}
+{"speaker": "doctor", "text": "You are not diabetic. Ok. Is there a family history of similar condition? Is there anyone in your family that has similar condition?"}
+{"speaker": "patient", "text": "Yeah. I can remember my dad have similar condition when he was old"}
+{"speaker": "doctor", "text": "When he was old? What exactly was the problem? Did he also feel pain while trying to urinate?"}
+{"speaker": "patient", "text": "He has some urinal problem i can tell exactly. I was young at that time"}
+{"speaker": "doctor", "text": "Ok. Thank you very much. Are you a smoker?"}
+{"speaker": "patient", "text": "I don't smoke"}
+{"speaker": "doctor", "text": "Do you take alcohol?"}
+{"speaker": "patient", "text": "Yeah. I consume alcohol occasionally"}
+{"speaker": "doctor", "text": "Do you take any recreational drugs substance abuse?"}
+{"speaker": "patient", "text": "No"}
+{"speaker": "doctor", "text": "Thank you very much. Are you on your hypertensive agents?"}
+{"speaker": "patient", "text": "Yes. I am on some drugs they give me to control the hypertension"}
+{"speaker": "doctor", "text": "Can you tell me the name of the drug you are on?"}
+{"speaker": "patient", "text": "amlodepine"}
+{"speaker": "doctor", "text": "Ok. You are on amlodepine? Is there any drug you are on?"}
+{"speaker": "patient", "text": "I am not on any other. They give me just that one"}
+{"speaker": "doctor", "text": "Ok. Thank you very much. Do you have any other allergies? Do you have, are you allergic to any drug or medication?"}
+{"speaker": "patient", "text": "I am not"}
+{"speaker": "doctor", "text": "Ok. Thank you very much"}

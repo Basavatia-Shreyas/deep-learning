@@ -1,0 +1,23 @@
+row	start	end	speaker	priority	checked	text	google_differs
+0	0.14	12.10	doctor	low		Please have a seat, Meg. Thank you for coming in today. Your nutritionist referred you. It seems that she and your mother have some concerns. Can you sit down, and we will take your blood pressure and do some vitals?	
+1	12.64	20.04	patient	low		I guess. I do need to get back to my dorm to study. I have a track meet coming up also that I'm training for. I am a runner.	
+2	20.42	23.82	doctor	low		How many credits are you taking, and how are classes going?	
+3	24.33	29.97	patient	low		Twenty one credits. I am at the top of my class. Can we get this done? I need to get back.	
+4	30.52	34.96	doctor	medium		How often and far do you run for training now? You are twenty. Correct?	far > fart
+5	35.53	38.13	patient	medium		Yes. I run nine miles every day.	every day > everyday
+6	38.77	45.45	doctor	medium		Your blood pressure is one hundred over fifty, and your pulse is fifty two. Meg, how much have you been eating?	- > and
+7	46.06	51.23	patient	medium		I have been eating fine. I talked to the nutritionist about this earlier.	fine > time | - > nutrition
+8	51.99	63.79	doctor	medium	y	Let's have you stand up and face me, and I will back you onto the scale. Eyes on me, please. Thank you. And now for a height. Okay. Looks like five five. Go ahead and have a seat.	height > hike | 10 > 5 5
+9	64.34	68.61	patient	low	y	How much? Can I please see what the scale says? I'm fat.	
+10	68.67	71.35	doctor	high	y	Please sit up, and I will listen to your heart and lungs.	sit > set | lungs > lunch
+11	71.53	72.21	patient	low		Fine.	
+12	73.56	84.37	doctor	medium	y	You know that this is not a positive part of your treatment. We have discussed this before. You are here today because your nutritionist and your mom are both very concerned about you. You're very ill, Meg.	are > were | meg > make
+13	84.88	91.32	patient	medium	y	I am fine. I am eating. I tell my mom what I eat just because I am not fat like she is.	am > m
+14	92.03	99.82	doctor	low		How have you felt? Are you feeling sad or depressed? Last time we talked, you were quite unhappy. Are you feeling suicidal?	
+15	100.50	118.38	patient	medium	y	I am busy and not concerned about happiness. I need to train, and I am tired of everyone nagging me about what I eat and how much I exercise. I am the smartest in my class and one of the best runners on the team. I don't have time for all of this. I'm only here to keep my mom off my back.	nagging > asking | i am > and | of > -
+16	119.02	132.30	doctor	medium	x	When you were here last, you agreed to keep working with your nutritionist and being open with your mom and me. We need to work together to help you get well. There are regular rhythms in your heart, and I've noticed the downy hair on your back and arms.	agreed > agree
+17	132.91	139.83	patient	low		I will work with all of you. I know. I don't want to be like this. I need to run, though. It helps me.	
+18	140.58	156.73	doctor	medium	y	When you were in treatment, we were working towards some goals with your cognitive behavioral therapy. We need to revisit these goals. First, though, we need to bring your mom in and have a discussion about the next steps to help you get well. I would like to do more tests to check your electrolytes and your blood count.	towards > toward | well > why | and > in
+19	157.36	159.88	patient	low		Okay. I do want to be better.	
+20	160.15	164.03	doctor	low		I want you to feel better and be healthy. Let's have your mom come in. Okay?	
+21	164.64	165.24	patient	low		Yeah.	

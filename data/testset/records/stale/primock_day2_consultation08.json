@@ -1,0 +1,59 @@
+{
+ "patient_id": "pt_716967be",
+ "visit_date": "2024-06-01",
+ "medications": [
+  {
+   "name": "paracetamol",
+   "status": "active",
+   "authored_on": "2022-11-09"
+  },
+  {
+   "name": "ferrous sulfate",
+   "status": "active",
+   "authored_on": "2018-10-31"
+  }
+ ],
+ "conditions": [
+  {
+   "name": "hay fever",
+   "status": "active",
+   "date": "2019-08-11"
+  },
+  {
+   "name": "recurrent tonsillitis",
+   "status": "resolved",
+   "date": "2021-05-04"
+  },
+  {
+   "name": "impacted wisdom teeth",
+   "status": "resolved",
+   "date": "2021-07-20"
+  },
+  {
+   "name": "iron deficiency anemia",
+   "status": "active",
+   "date": "2016-02-22"
+  }
+ ],
+ "procedures": [
+  {
+   "name": "tonsillectomy",
+   "date": "2021-03-26"
+  },
+  {
+   "name": "wisdom tooth extraction",
+   "date": "2021-12-22"
+  }
+ ],
+ "tests": [
+  {
+   "name": "dental x ray",
+   "date": "2022-08-07"
+  },
+  {
+   "name": "ferritin",
+   "date": "2022-10-04"
+  }
+ ],
+ "allergies": []
+}

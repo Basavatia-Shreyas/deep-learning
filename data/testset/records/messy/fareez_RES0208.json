@@ -1,0 +1,103 @@
+{
+ "patient_id": "pt_f59a6def",
+ "visit_date": "2024-06-01",
+ "medications": [
+  {
+   "name": "HYDROCORTISONE",
+   "status": "stopped",
+   "authored_on": "2019-10-25",
+   "stopped_on": "2022-10-24",
+   "dose_text": "1 tab po qd"
+  },
+  {
+   "name": "calcium carbonate",
+   "status": "stopped",
+   "stopped_on": "2024-02-08",
+   "dose_text": "take as directed"
+  },
+  {
+   "name": "cetirizine",
+   "status": "stopped",
+   "authored_on": "2019-01-02",
+   "stopped_on": "2023-12-22"
+  },
+  {
+   "name": "onzetra",
+   "status": "stopped",
+   "authored_on": "2017-11-26",
+   "stopped_on": "2022-11-11"
+  }
+ ],
+ "conditions": [
+  {
+   "name": "SEASONAL ALLERGIC RHINITIS",
+   "status": "active",
+   "date": "2018-05-28"
+  },
+  {
+   "name": "ECZEMA",
+   "status": "active"
+  },
+  {
+   "name": "eczema",
+   "status": "active"
+  },
+  {
+   "name": "wrist fracture",
+   "status": "resolved",
+   "date": "2020-06-17"
+  },
+  {
+   "name": "reflux",
+   "status": "active",
+   "date": "2021-10-06"
+  },
+  {
+   "name": "REFLUX",
+   "status": "active",
+   "date": "2021-10-06"
+  },
+  {
+   "name": "migrine",
+   "status": "active",
+   "date": "2018-06-17"
+  },
+  {
+   "name": "impacted wisdom teeth",
+   "status": "resolved",
+   "date": "2019-06-06"
+  },
+  {
+   "name": "impacted wisdom teeth",
+   "status": "resolved",
+   "date": "2019-06-06"
+  }
+ ],
+ "procedures": [
+  {
+   "name": "WISDOM TOOTH EXTRACTION"
+  },
+  {
+   "name": "CLOSED REDUCTION",
+   "date": "2021-07-14"
+  }
+ ],
+ "tests": [
+  {
+   "name": "allergy skin test",
+   "date": "2022-11-02"
+  },
+  {
+   "name": "dentalx ray"
+  },
+  {
+   "name": "allergy skin test",
+   "date": "2022-11-02"
+  },
+  {
+   "name": "WRIST X RAY",
+   "date": "2023-11-17"
+  }
+ ],
+ "allergies": []
+}

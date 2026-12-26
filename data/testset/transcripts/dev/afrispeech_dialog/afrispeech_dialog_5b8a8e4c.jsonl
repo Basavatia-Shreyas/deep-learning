@@ -1,0 +1,80 @@
+{"speaker": "doctor", "text": "Alright thank you very much."}
+{"speaker": "patient", "text": "You're welcome."}
+{"speaker": "doctor", "text": "Sir I have a few questions to ask you, you said your name was what?"}
+{"speaker": "patient", "text": "Johnny Doubra."}
+{"speaker": "doctor", "text": "Alright how old are you?"}
+{"speaker": "patient", "text": "I'm 35 years old."}
+{"speaker": "doctor", "text": "Ok, please what brought you to the hospital today?"}
+{"speaker": "patient", "text": "Ok, I have been having severe headache and confusion for about 2 days time, 2 days duration now."}
+{"speaker": "doctor", "text": "2 days?"}
+{"speaker": "patient", "text": "Yes ma."}
+{"speaker": "doctor", "text": "Alright, so the headache, how did it start?"}
+{"speaker": "patient", "text": "It started suddenly."}
+{"speaker": "doctor", "text": "Ok."}
+{"speaker": "patient", "text": "Yes."}
+{"speaker": "doctor", "text": "Was there any trauma or you just dey, like did you fall? Did you hit your head? Or something?"}
+{"speaker": "patient", "text": "I had a fall 2 days ago."}
+{"speaker": "doctor", "text": "You had a fall 2 days ago?"}
+{"speaker": "patient", "text": "Yes ma."}
+{"speaker": "doctor", "text": "Ok so the headache, is it every time you feel it or it goes and comes?"}
+{"speaker": "patient", "text": "Its there, its constant."}
+{"speaker": "doctor", "text": "Its constant right?"}
+{"speaker": "patient", "text": "Yes."}
+{"speaker": "doctor", "text": "So the headache can you describe it? Is it dull? Is it hard? Is it aching? Is it throbbing? What kind of headache is it?"}
+{"speaker": "patient", "text": "Ok, I will say is throbbing."}
+{"speaker": "doctor", "text": "Ok."}
+{"speaker": "patient", "text": "Yes."}
+{"speaker": "doctor", "text": "And on a scale of 1-10, how severe is the headache?"}
+{"speaker": "patient", "text": "I will go with 9."}
+{"speaker": "doctor", "text": "9?"}
+{"speaker": "patient", "text": "Yes."}
+{"speaker": "doctor", "text": "Alright, so have you tried taking like any medications for this thing?"}
+{"speaker": "patient", "text": "Yes, I have, I bought some drugs over the counter but have not relieved the headache."}
+{"speaker": "doctor", "text": "It has not relieved?"}
+{"speaker": "patient", "text": "The headache."}
+{"speaker": "doctor", "text": "Ok, sorry about that."}
+{"speaker": "patient", "text": "Thank you."}
+{"speaker": "doctor", "text": "You also complained about confusion, you said you have been confused, this confusion when did it start?"}
+{"speaker": "patient", "text": "It started few hours after the fall and has been worsening so far."}
+{"speaker": "doctor", "text": "It has been worsening?"}
+{"speaker": "patient", "text": "Yes."}
+{"speaker": "doctor", "text": "Really?"}
+{"speaker": "patient", "text": "Yes."}
+{"speaker": "doctor", "text": "Ok so sorry, so, the confusion have you noticed that there's like, there's any loss of consciousness? Did you faint? Did you skip at any point in time?"}
+{"speaker": "patient", "text": "No I have not loss consciousness."}
+{"speaker": "doctor", "text": "You've not, alright, is there any vomiting?"}
+{"speaker": "patient", "text": "No, no vomiting."}
+{"speaker": "doctor", "text": "There's no vomiting at all? Ok, have you had any seizure?"}
+{"speaker": "patient", "text": "No, none."}
+{"speaker": "doctor", "text": "Ok do you feel like your limbs are weak?"}
+{"speaker": "patient", "text": "No, no weakness."}
+{"speaker": "doctor", "text": "Alright, did you at any point before this whole thing occurred, did you at any point drink alcohol or use drug before you fell?"}
+{"speaker": "patient", "text": "No I did not."}
+{"speaker": "doctor", "text": "Alright thank you very much. So sir, has this ever happened to you before? Have you ever have this kind of fall before?"}
+{"speaker": "patient", "text": "No, I've not"}
+{"speaker": "doctor", "text": "Ok, have you ever had any head injury before now?"}
+{"speaker": "patient", "text": "No I've not."}
+{"speaker": "doctor", "text": "Do you have any neurological disease like epilepsy?"}
+{"speaker": "patient", "text": "No."}
+{"speaker": "doctor", "text": "You don't? Ok, have you had any surgeries before?"}
+{"speaker": "patient", "text": "No I've not."}
+{"speaker": "doctor", "text": "Have you ever been admitted in the past?"}
+{"speaker": "patient", "text": "No."}
+{"speaker": "doctor", "text": "Ok, In your family, is there any similar illness like this? This same thing you are experiencing?"}
+{"speaker": "patient", "text": "No none."}
+{"speaker": "doctor", "text": "Alright."}
+{"speaker": "patient", "text": "Yes."}
+{"speaker": "doctor", "text": "Do you smoke?"}
+{"speaker": "patient", "text": "No I don't."}
+{"speaker": "doctor", "text": "Ok do you drink?"}
+{"speaker": "patient", "text": "No."}
+{"speaker": "doctor", "text": "You don't drink at all? Even if it is once in a while?"}
+{"speaker": "patient", "text": "Ok, I take alcohol occasionally, but I won't say I'm a drinker, but I drink it occasionally."}
+{"speaker": "doctor", "text": "So what do you do for work?"}
+{"speaker": "patient", "text": "I work as a construction worker"}
+{"speaker": "doctor", "text": "Works as a construction worker?"}
+{"speaker": "patient", "text": "Yes."}
+{"speaker": "doctor", "text": "So, do you have any allergy? Like do you know you are allergic to this drug, that if you take it, you will start feeling somehow?"}
+{"speaker": "patient", "text": "No I don't, I don't think so."}
+{"speaker": "doctor", "text": "Alright, thank you very much."}
+{"speaker": "patient", "text": "You are welcome"}

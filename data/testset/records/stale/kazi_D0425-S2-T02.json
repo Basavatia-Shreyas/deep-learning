@@ -1,0 +1,92 @@
+{
+ "patient_id": "pt_939b94ab",
+ "visit_date": "2024-06-01",
+ "medications": [
+  {
+   "name": "klonopin",
+   "status": "active",
+   "authored_on": "2023-05-17"
+  },
+  {
+   "name": "ferrous sulfate",
+   "status": "active",
+   "authored_on": "2020-05-19"
+  },
+  {
+   "name": "sumatriptan",
+   "status": "active",
+   "authored_on": "2022-01-13"
+  },
+  {
+   "name": "cetirizine",
+   "status": "active",
+   "authored_on": "2021-08-22"
+  }
+ ],
+ "conditions": [
+  {
+   "name": "depression",
+   "status": "active",
+   "date": "2018-03-21"
+  },
+  {
+   "name": "iron deficiency anemia",
+   "status": "active",
+   "date": "2016-01-07"
+  },
+  {
+   "name": "impacted wisdom teeth",
+   "status": "resolved",
+   "date": "2020-07-28"
+  },
+  {
+   "name": "wrist fracture",
+   "status": "resolved",
+   "date": "2021-12-01"
+  },
+  {
+   "name": "migraine",
+   "status": "active",
+   "date": "2015-08-05"
+  },
+  {
+   "name": "seasonal allergic rhinitis",
+   "status": "active",
+   "date": "2017-10-26"
+  }
+ ],
+ "procedures": [
+  {
+   "name": "wisdom tooth extraction",
+   "date": "2022-05-13"
+  },
+  {
+   "name": "closed reduction",
+   "date": "2017-12-05"
+  }
+ ],
+ "tests": [
+  {
+   "name": "ferritin",
+   "date": "2022-10-21"
+  },
+  {
+   "name": "dental x ray",
+   "date": "2022-06-14"
+  },
+  {
+   "name": "wrist x ray",
+   "date": "2022-04-22"
+  },
+  {
+   "name": "allergy skin test",
+   "date": "2023-04-16"
+  }
+ ],
+ "allergies": [
+  {
+   "name": "sulfamethoxazole",
+   "date": "2010-11-08"
+  }
+ ]
+}

@@ -1,0 +1,84 @@
+{
+ "patient_id": "pt_6f96de73",
+ "visit_date": "2024-06-01",
+ "medications": [
+  {
+   "name": "hydrocortisone",
+   "status": "active",
+   "authored_on": "2022-01-30"
+  },
+  {
+   "name": "cholecalciferol",
+   "status": "active",
+   "authored_on": "2023-06-26"
+  }
+ ],
+ "conditions": [
+  {
+   "name": "ECZEMA",
+   "status": "active",
+   "date": "2021-11-13"
+  },
+  {
+   "name": "wrist fracture",
+   "status": "resolved",
+   "date": "2015-05-09"
+  },
+  {
+   "name": "vitamin d deficiency",
+   "status": "active"
+  },
+  {
+   "name": "RECURRENT TONSILLITIS",
+   "status": "resolved",
+   "date": "2019-02-09"
+  },
+  {
+   "name": "IMPACTED WISDOM TEETH",
+   "status": "resolved",
+   "date": "2020-11-20"
+  }
+ ],
+ "procedures": [
+  {
+   "name": "closed reduction",
+   "date": "2021-05-15"
+  },
+  {
+   "name": "WISDOM TOOTH EXTRACTION",
+   "date": "2022-06-11"
+  },
+  {
+   "name": "wisdom tooth extraction",
+   "date": "2022-06-11"
+  },
+  {
+   "name": "tonsllectomy",
+   "date": "2017-05-21"
+  }
+ ],
+ "tests": [
+  {
+   "name": "WRIST X RAY",
+   "date": "2023-05-23"
+  },
+  {
+   "name": "vitamin d level"
+  },
+  {
+   "name": "dental x ray"
+  },
+  {
+   "name": "THROAT CULTURE",
+   "date": "2024-03-25"
+  }
+ ],
+ "allergies": [
+  {
+   "name": "ibuprofen"
+  },
+  {
+   "name": "IBUPROFEN"
+  }
+ ]
+}

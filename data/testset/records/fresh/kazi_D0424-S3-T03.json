@@ -1,0 +1,83 @@
+{
+ "patient_id": "pt_15568d13",
+ "visit_date": "2024-06-01",
+ "medications": [
+  {
+   "name": "sumatriptan",
+   "status": "active",
+   "authored_on": "2021-06-06"
+  },
+  {
+   "name": "ferrous sulfate",
+   "status": "active",
+   "authored_on": "2020-08-26"
+  },
+  {
+   "name": "cetirizine",
+   "status": "active",
+   "authored_on": "2024-01-12"
+  },
+  {
+   "name": "cholecalciferol",
+   "status": "active",
+   "authored_on": "2021-01-24"
+  }
+ ],
+ "conditions": [
+  {
+   "name": "depression",
+   "status": "active",
+   "date": "2017-12-07"
+  },
+  {
+   "name": "migraine",
+   "status": "active",
+   "date": "2019-10-03"
+  },
+  {
+   "name": "iron deficiency anemia",
+   "status": "active",
+   "date": "2016-07-23"
+  },
+  {
+   "name": "seasonal allergic rhinitis",
+   "status": "active",
+   "date": "2016-05-03"
+  },
+  {
+   "name": "vitamin d deficiency",
+   "status": "active",
+   "date": "2019-07-25"
+  },
+  {
+   "name": "wrist fracture",
+   "status": "resolved",
+   "date": "2021-11-19"
+  }
+ ],
+ "procedures": [
+  {
+   "name": "closed reduction",
+   "date": "2016-06-09"
+  }
+ ],
+ "tests": [
+  {
+   "name": "ferritin",
+   "date": "2022-09-27"
+  },
+  {
+   "name": "allergy skin test",
+   "date": "2022-04-24"
+  },
+  {
+   "name": "vitamin d level",
+   "date": "2023-06-04"
+  },
+  {
+   "name": "wrist x ray",
+   "date": "2023-07-03"
+  }
+ ],
+ "allergies": []
+}

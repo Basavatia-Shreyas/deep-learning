@@ -1,0 +1,72 @@
+{
+ "patient_id": "pt_47f7b6d8",
+ "visit_date": "2024-06-01",
+ "medications": [
+  {
+   "name": "benzoyl peroxide",
+   "status": "active",
+   "authored_on": "2024-01-16"
+  },
+  {
+   "name": "hydrocortisone",
+   "status": "active",
+   "authored_on": "2023-11-22"
+  }
+ ],
+ "conditions": [
+  {
+   "name": "recurrent tonsillitis",
+   "status": "resolved",
+   "date": "2021-07-30"
+  },
+  {
+   "name": "acne vulgaris",
+   "status": "active",
+   "date": "2015-01-11"
+  },
+  {
+   "name": "wrist fracture",
+   "status": "resolved",
+   "date": "2017-10-27"
+  },
+  {
+   "name": "eczema",
+   "status": "active",
+   "date": "2018-04-18"
+  },
+  {
+   "name": "impacted wisdom teeth",
+   "status": "resolved",
+   "date": "2021-07-16"
+  }
+ ],
+ "procedures": [
+  {
+   "name": "tonsillectomy",
+   "date": "2017-10-03"
+  },
+  {
+   "name": "closed reduction",
+   "date": "2020-01-31"
+  },
+  {
+   "name": "wisdom tooth extraction",
+   "date": "2020-12-11"
+  }
+ ],
+ "tests": [
+  {
+   "name": "throat culture",
+   "date": "2022-06-02"
+  },
+  {
+   "name": "wrist x ray",
+   "date": "2023-04-24"
+  },
+  {
+   "name": "dental x ray",
+   "date": "2024-02-25"
+  }
+ ],
+ "allergies": []
+}

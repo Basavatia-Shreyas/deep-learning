@@ -1,0 +1,72 @@
+{
+ "patient_id": "pt_4fbeebbe",
+ "visit_date": "2024-06-01",
+ "medications": [
+  {
+   "name": "ferrous sulfate",
+   "status": "active",
+   "authored_on": "2023-12-27"
+  }
+ ],
+ "conditions": [
+  {
+   "name": "eczema",
+   "status": "active",
+   "date": "2020-05-25"
+  },
+  {
+   "name": "hypothyroid",
+   "status": "active",
+   "date": "2020-12-10"
+  },
+  {
+   "name": "seasonal allergic rhinitis",
+   "status": "active",
+   "date": "2018-12-23"
+  },
+  {
+   "name": "recurrent tonsillitis",
+   "status": "resolved",
+   "date": "2018-07-11"
+  },
+  {
+   "name": "impacted wisdom teeth",
+   "status": "resolved",
+   "date": "2020-12-06"
+  },
+  {
+   "name": "iron deficiency anemia",
+   "status": "active",
+   "date": "2021-03-27"
+  }
+ ],
+ "procedures": [
+  {
+   "name": "tonsillectomy",
+   "date": "2022-06-19"
+  },
+  {
+   "name": "wisdom tooth extraction",
+   "date": "2020-09-27"
+  }
+ ],
+ "tests": [
+  {
+   "name": "allergy skin test",
+   "date": "2023-05-03"
+  },
+  {
+   "name": "throat culture",
+   "date": "2024-01-19"
+  },
+  {
+   "name": "dental x ray",
+   "date": "2024-04-20"
+  },
+  {
+   "name": "ferritin",
+   "date": "2023-03-31"
+  }
+ ],
+ "allergies": []
+}

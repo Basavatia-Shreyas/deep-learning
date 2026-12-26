@@ -1,0 +1,140 @@
+{"speaker": "doctor", "text": ""}
+{"speaker": "doctor", "text": "Hello."}
+{"speaker": "patient", "text": "Hello. Can you hear me?"}
+{"speaker": "doctor", "text": "Yeah, I can. Can you hear me?"}
+{"speaker": "patient", "text": ""}
+{"speaker": "doctor", "text": "Hi, my name is Doctor Gohill."}
+{"speaker": "doctor", "text": "I'm one of, Hi, I'm one of the physicians that works at Babylon."}
+{"speaker": "patient", "text": ""}
+{"speaker": "doctor", "text": "Are you in a quiet and private space to talk?"}
+{"speaker": "patient", "text": "I am, yes."}
+{"speaker": "doctor", "text": "Good, and can I confirm your name and date of birth please?"}
+{"speaker": "patient", "text": "Uh, it's Joe Bloggs. It's the seventh, of June, nineteen seventy four."}
+{"speaker": "doctor", "text": "Seventy four, and how old does that make you?"}
+{"speaker": "patient", "text": "Sorry, fifty four. I'm, suppose I'd be fifty three, well, yeah."}
+{"speaker": "doctor", "text": "Perfect."}
+{"speaker": "doctor", "text": "Great, and it says here, um, it says you're having chest discomfort. Is that correct?"}
+{"speaker": "patient", "text": "That, that is correct, yes. I'm experiencing discomfort in my chest."}
+{"speaker": "doctor", "text": ""}
+{"speaker": "doctor", "text": "OK, can you tell me a little bit more about your chest discomfort? When it started, and how you're feeling at the moment?"}
+{"speaker": "patient", "text": "Sure, um, it's been ongoing for, a couple of hours now."}
+{"speaker": "patient", "text": "Um, I'd say that it's come on, quite suddenly. I was, digging in the garden."}
+{"speaker": "patient", "text": "And it, if I had to describe where it is, it's somewhere in the middle of my chest."}
+{"speaker": "patient", "text": "And it's more, it feels like it's pressure, discomfort, than more, than a pain."}
+{"speaker": "patient", "text": "Um, if I, had to."}
+{"speaker": "patient", "text": "If I, if I had to describe what discomfort feeling, it's, it's like someone's sitting on my chest.."}
+{"speaker": "doctor", "text": "OK."}
+{"speaker": "patient", "text": "And."}
+{"speaker": "patient", "text": "Yeah."}
+{"speaker": "doctor", "text": "Great. So, you've talked about your chest. Are you still in, discomfort at the moment?"}
+{"speaker": "patient", "text": "Uh, yes I do smoke, yeah."}
+{"speaker": "doctor", "text": "OK, and when it started, how would you rate it out, out of ten?"}
+{"speaker": "patient", "text": "Say about, say, seven out of ten."}
+{"speaker": "doctor", "text": "OK,."}
+{"speaker": "patient", "text": "Ten being, very sort of, unbearable and severe pain. Seven is."}
+{"speaker": "patient", "text": "Quite manageable, well, it's quite."}
+{"speaker": "doctor", "text": "OK, and how about now?"}
+{"speaker": "patient", "text": "Um, it's still the same."}
+{"speaker": "doctor", "text": "OK, and tell me before this happened, what were you doing?"}
+{"speaker": "patient", "text": "Yeah."}
+{"speaker": "patient", "text": "Um, I was, relaxing."}
+{"speaker": "patient", "text": "My wife, and, we're watching Jeremy Kyle."}
+{"speaker": "doctor", "text": "OK."}
+{"speaker": "patient", "text": "still go out into the garden."}
+{"speaker": "doctor", "text": "OK, and how often do you do gardening?"}
+{"speaker": "patient", "text": "Um, every other week. So, fortnightly."}
+{"speaker": "doctor", "text": "OK, and are you normally fit and well? So, are you normally OK to garden as you would?"}
+{"speaker": "patient", "text": "Uh, yes."}
+{"speaker": "doctor", "text": "Great, and apart from this, do you have any other medical problems?"}
+{"speaker": "patient", "text": "Um, high cholesterol, and, I've had hypertension, hypertension."}
+{"speaker": "doctor", "text": "OK, so that's high blood pressure, and high cholesterol. Do you take any medicines for that?"}
+{"speaker": "patient", "text": ""}
+{"speaker": "patient", "text": "No, I don't take any medicine."}
+{"speaker": "doctor", "text": "OK, and are you allergic to anything?"}
+{"speaker": "patient", "text": "Uh,."}
+{"speaker": "doctor", "text": "OK. So, let me summarise what you've told me already. You were gardening a few hours ago, and you experienced chest discomfort, which was roughly seven out of ten."}
+{"speaker": "patient", "text": ""}
+{"speaker": "doctor", "text": "And it feels more like someone's sitting on your chest, as opposed to pain."}
+{"speaker": "patient", "text": "Yeah."}
+{"speaker": "patient", "text": "Yes, that's great."}
+{"speaker": "doctor", "text": "And apart from this, have you noticed anything else unusual, specifically with your breathing?"}
+{"speaker": "patient", "text": "Uh, yes I have. Um, I've got shortness of breath. And I feel slightly, light-headed."}
+{"speaker": "doctor", "text": "OK, and is that getting worse or better?"}
+{"speaker": "patient", "text": "Um, it's remained the same. Although, I would say recently I've noticed, in terms of sort of breathing, I've had, some difficulty climbing the stairs. And, if I have to sort of walk uphill, there's that sort of challenge as well."}
+{"speaker": "doctor", "text": "And when you get short of breath, when you're walking up the stairs, have you noticed any pain?"}
+{"speaker": "patient", "text": "Um, no pain as such, but there's often calf pain and, leg swellings."}
+{"speaker": "doctor", "text": "OK. So, let me confirm. You have the pressure at the moment, and you have shortness of breath, is that correct?"}
+{"speaker": "patient", "text": "That is correct, yes."}
+{"speaker": "doctor", "text": ". So, given what you've told me about your past medical history. I think it might be worth, you calling an ambulance."}
+{"speaker": "patient", "text": "OK."}
+{"speaker": "doctor", "text": "get you to the hospital as soon as possible. Because, my concern is, it might be something to do with your heart."}
+{"speaker": "doctor", "text": "So, While to you, I will ring an ambulance. Who, should come to your address."}
+{"speaker": "patient", "text": "Ohh, OK."}
+{"speaker": "patient", "text": "Ohh right."}
+{"speaker": "doctor", "text": "But in the meantime, I think we should stay on the phone. So I can gather some more information, that we can give to the paramedics. Is that OK?"}
+{"speaker": "patient", "text": "OK."}
+{"speaker": "patient", "text": "Um, should I, be concerned about anything?"}
+{"speaker": "doctor", "text": "It's nothing to worry about at the moment, but, given that you've got high blood pressure and high cholesterol, and you've got some chest pain. I'm always worried about the heart first, before anything else."}
+{"speaker": "patient", "text": ", OK,."}
+{"speaker": "doctor", "text": ", and we, and we need to look after your heart before anything else."}
+{"speaker": "doctor", "text": "So, apart from this light-headedness, and this chest discomfort, have you noticed anything else unusual?"}
+{"speaker": "patient", "text": "Um, nothing, else unusual. Um, I'm not sure if I spoke to you about nausea?"}
+{"speaker": "patient", "text": "I've noticed nausea, but no vomiting, yet."}
+{"speaker": "doctor", "text": "Did you have anything to eat or drink this morning?"}
+{"speaker": "patient", "text": "Um, no."}
+{"speaker": "doctor", "text": "And you feel, still feel nauseous at the moment?"}
+{"speaker": "patient", "text": "I have, yeah. I am, yeah."}
+{"speaker": "doctor", "text": "So, I have a couple of other questions to ask you, and I'm gonna reel them off. So, apologies for not letting you talk very much."}
+{"speaker": "patient", "text": "OK."}
+{"speaker": "patient", "text": "No, that's fine."}
+{"speaker": "doctor", "text": "Have you noticed this pressure, radiating to your head?"}
+{"speaker": "patient", "text": "Uh, not to my head, no."}
+{"speaker": "doctor", "text": "And how about to your left, or right arm?"}
+{"speaker": "patient", "text": "Uh, yes. There is some pain in my left shoulder and arm."}
+{"speaker": "doctor", "text": "And does that pain go anywhere else? To your left arm, or to your back?"}
+{"speaker": "patient", "text": "Uh, no."}
+{"speaker": "doctor", "text": "And, have you noticed any problems swallowing, or drinking water?"}
+{"speaker": "patient", "text": "Uh, no."}
+{"speaker": "doctor", "text": "Good."}
+{"speaker": "doctor", "text": "And have you noticed any problems going to the loo?"}
+{"speaker": "patient", "text": "Uh, no problems going to the loo."}
+{"speaker": "doctor", "text": "And you're normally fit and well, apart from the two things you told me about?"}
+{"speaker": "patient", "text": "Um."}
+{"speaker": "patient", "text": "Yes, however, there's some problems just, performing daily activities. Um, like I said, with the difficulties climbing up the stairs and going uphill. Um, I try to limit my daily activity to just moving around the house, nothing too strenuous."}
+{"speaker": "doctor", "text": ""}
+{"speaker": "doctor", "text": "And, do you live at home with your wife at the moment?"}
+{"speaker": "patient", "text": "Uh, yes."}
+{"speaker": "doctor", "text": "OK. I would suggest, if she's there, you let her know that, you'll both be having an adventure to the hospital today. So, she might need to get your things together."}
+{"speaker": "patient", "text": "OK."}
+{"speaker": "patient", "text": "Got it, OK."}
+{"speaker": "doctor", "text": "The ambulance should be there very soon. In the meantime, I would suggest that you stay calm, and have some water if you need to."}
+{"speaker": "patient", "text": "OK."}
+{"speaker": "doctor", "text": "Don't take any of those medications."}
+{"speaker": "patient", "text": "Right."}
+{"speaker": "patient", "text": "OK."}
+{"speaker": "doctor", "text": "And the paramedics should be with you, very shortly."}
+{"speaker": "patient", "text": "All right."}
+{"speaker": "doctor", "text": "So, when they do come, there are two things they will be worried about."}
+{"speaker": "patient", "text": "OK."}
+{"speaker": "doctor", "text": "The one is your chest, so, your heart. And the second is your breathing, which is your lungs."}
+{"speaker": "patient", "text": "Yes."}
+{"speaker": "patient", "text": "OK."}
+{"speaker": "doctor", "text": "So, they will give you lots of things to breathe through, and attach things to your arms. Just to check, things like your blood pressure, and your heart rate. So, don't be worried."}
+{"speaker": "patient", "text": "OK."}
+{"speaker": "doctor", "text": "And, when you get to the hospital, you'll be seen by a consultant, pretty, pretty much immediately."}
+{"speaker": "patient", "text": "Yeah,."}
+{"speaker": "doctor", "text": ""}
+{"speaker": "patient", "text": "Reassuring, I'm getting."}
+{"speaker": "doctor", "text": "Sure. So, I will let the paramedics do their job. And when, you're at the hospital, the consultant would normally call me within a couple of minutes, to let me know how everything's going."}
+{"speaker": "patient", "text": "Ohh, that's great."}
+{"speaker": "doctor", "text": "Great. I'll um, book another appointment, to see you soon. Uh,, once you've had your adventure."}
+{"speaker": "patient", "text": "OK."}
+{"speaker": "patient", "text": "That is perfect. Thank you so much."}
+{"speaker": "doctor", "text": "No problems. Do you have any questions for me?"}
+{"speaker": "patient", "text": "Uh, no questions. I'll just await the ambulance."}
+{"speaker": "doctor", "text": "Great, thank you very much."}
+{"speaker": "patient", "text": "No problems. I'll speak to you soon."}
+{"speaker": "doctor", "text": "Bye bye."}
+{"speaker": "patient", "text": "Thank you so much."}
+{"speaker": "patient", "text": "Bye."}
+{"speaker": "doctor", "text": ""}

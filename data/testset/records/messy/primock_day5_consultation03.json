@@ -1,0 +1,66 @@
+{
+ "patient_id": "pt_1b424643",
+ "visit_date": "2024-06-01",
+ "medications": [
+  {
+   "name": "HYDROCORTISONE",
+   "status": "active"
+  },
+  {
+   "name": "thera d",
+   "status": "active",
+   "dose_text": "1 po qhs"
+  },
+  {
+   "name": "ferrous slfate",
+   "status": "active",
+   "authored_on": "2023-05-17",
+   "dose_text": "1 po qhs"
+  }
+ ],
+ "conditions": [
+  {
+   "name": "ANXIETY",
+   "status": "active",
+   "date": "2019-04-02"
+  },
+  {
+   "name": "VITAMIN D DEFICIENCY",
+   "status": "active"
+  },
+  {
+   "name": "ECZEMA",
+   "status": "active",
+   "date": "2019-01-02"
+  },
+  {
+   "name": "iron deficiency anemia",
+   "status": "active"
+  },
+  {
+   "name": "RECURRENT TONSILLITIS",
+   "status": "resolved",
+   "date": "2016-07-04"
+  }
+ ],
+ "procedures": [
+  {
+   "name": "tonsillectomy",
+   "date": "2017-10-03"
+  }
+ ],
+ "tests": [
+  {
+   "name": "throat culture"
+  },
+  {
+   "name": "VITAMIN D LEVEL",
+   "date": "2022-05-22"
+  },
+  {
+   "name": "ferrtin",
+   "date": "2023-09-12"
+  }
+ ],
+ "allergies": []
+}

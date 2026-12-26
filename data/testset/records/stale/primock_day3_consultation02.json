@@ -1,0 +1,48 @@
+{
+ "patient_id": "pt_3fd41f31",
+ "visit_date": "2024-06-01",
+ "medications": [
+  {
+   "name": "ibuprofen",
+   "status": "active",
+   "authored_on": "2022-10-12"
+  },
+  {
+   "name": "ferrous sulfate",
+   "status": "stopped",
+   "authored_on": "2018-01-08",
+   "stopped_on": "2023-05-28"
+  },
+  {
+   "name": "benzoyl peroxide",
+   "status": "stopped",
+   "authored_on": "2017-12-15",
+   "stopped_on": "2022-02-03"
+  }
+ ],
+ "conditions": [
+  {
+   "name": "impacted wisdom teeth",
+   "status": "resolved",
+   "date": "2018-05-04"
+  },
+  {
+   "name": "iron deficiency anemia",
+   "status": "resolved",
+   "date": "2018-01-12"
+  },
+  {
+   "name": "acne vulgaris",
+   "status": "resolved",
+   "date": "2016-11-09"
+  }
+ ],
+ "procedures": [
+  {
+   "name": "wisdom tooth extraction",
+   "date": "2021-08-11"
+  }
+ ],
+ "tests": [],
+ "allergies": []
+}

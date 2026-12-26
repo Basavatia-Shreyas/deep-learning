@@ -1,0 +1,54 @@
+{
+ "patient_id": "pt_816b858d",
+ "visit_date": "2024-06-01",
+ "medications": [
+  {
+   "name": "cetirizine",
+   "status": "active",
+   "authored_on": "2021-04-25",
+   "dose_text": "bid prn"
+  }
+ ],
+ "conditions": [
+  {
+   "name": "SEASONAL ALLERGIC RHINITIS",
+   "status": "active",
+   "date": "2020-07-10"
+  },
+  {
+   "name": "APPENDICITIS",
+   "status": "resolved"
+  },
+  {
+   "name": "IMPACTED WISDOM TEETH",
+   "status": "resolved",
+   "date": "2021-04-10"
+  }
+ ],
+ "procedures": [
+  {
+   "name": "appendectomy",
+   "date": "2022-04-05"
+  },
+  {
+   "name": "WISDOM TOOTH EXTRACTION"
+  },
+  {
+   "name": "appendectomy",
+   "date": "2022-04-05"
+  }
+ ],
+ "tests": [
+  {
+   "name": "dental x ray"
+  },
+  {
+   "name": "allergy skin test"
+  },
+  {
+   "name": "ABDOMINAL ULTRASOUND",
+   "date": "2022-12-15"
+  }
+ ],
+ "allergies": []
+}

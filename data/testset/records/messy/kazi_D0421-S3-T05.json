@@ -1,0 +1,70 @@
+{
+ "patient_id": "pt_b4d52642",
+ "visit_date": "2024-06-01",
+ "medications": [
+  {
+   "name": "pacnex",
+   "status": "active",
+   "authored_on": "2022-01-13",
+   "dose_text": "1 po qhs"
+  },
+  {
+   "name": "cholecalciferol",
+   "status": "active",
+   "authored_on": "2020-12-27"
+  },
+  {
+   "name": "hydrocortisone",
+   "status": "active",
+   "authored_on": "2021-03-20",
+   "dose_text": "1 po qhs"
+  }
+ ],
+ "conditions": [
+  {
+   "name": "recurrent tonsillitis",
+   "status": "resolved",
+   "date": "2019-04-15"
+  },
+  {
+   "name": "ACNE VULGARIS",
+   "status": "active",
+   "date": "2015-04-24"
+  },
+  {
+   "name": "ECZEMA",
+   "status": "active",
+   "date": "2015-06-01"
+  },
+  {
+   "name": "VITAMIN D DEFICIENCY",
+   "status": "active"
+  },
+  {
+   "name": "RECURRENT TONSILLITIS",
+   "status": "resolved",
+   "date": "2019-04-15"
+  }
+ ],
+ "procedures": [
+  {
+   "name": "TONSILLECTOMY",
+   "date": "2020-09-07"
+  }
+ ],
+ "tests": [
+  {
+   "name": "throat culture",
+   "date": "2022-04-22"
+  },
+  {
+   "name": "throat culture",
+   "date": "2022-04-22"
+  },
+  {
+   "name": "VITAMIN D LEVEL",
+   "date": "2023-01-07"
+  }
+ ],
+ "allergies": []
+}

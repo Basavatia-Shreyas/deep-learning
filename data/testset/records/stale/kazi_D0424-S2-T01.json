@@ -1,0 +1,65 @@
+{
+ "patient_id": "pt_c638c58f",
+ "visit_date": "2024-06-01",
+ "medications": [],
+ "conditions": [
+  {
+   "name": "impacted wisdom teeth",
+   "status": "resolved",
+   "date": "2015-04-23"
+  },
+  {
+   "name": "seasonal allergic rhinitis",
+   "status": "active",
+   "date": "2021-10-08"
+  },
+  {
+   "name": "appendicitis",
+   "status": "resolved",
+   "date": "2015-11-11"
+  },
+  {
+   "name": "migraine",
+   "status": "active",
+   "date": "2015-04-05"
+  },
+  {
+   "name": "wrist fracture",
+   "status": "resolved",
+   "date": "2019-08-19"
+  }
+ ],
+ "procedures": [
+  {
+   "name": "wisdom tooth extraction",
+   "date": "2019-04-15"
+  },
+  {
+   "name": "appendectomy",
+   "date": "2018-10-04"
+  },
+  {
+   "name": "closed reduction",
+   "date": "2018-12-22"
+  }
+ ],
+ "tests": [
+  {
+   "name": "dental x ray",
+   "date": "2022-05-08"
+  },
+  {
+   "name": "allergy skin test",
+   "date": "2023-04-19"
+  },
+  {
+   "name": "abdominal ultrasound",
+   "date": "2022-06-04"
+  },
+  {
+   "name": "wrist x ray",
+   "date": "2022-02-19"
+  }
+ ],
+ "allergies": []
+}

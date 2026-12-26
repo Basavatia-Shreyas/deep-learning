@@ -1,0 +1,105 @@
+{
+ "patient_id": "pt_bf19fe4b",
+ "visit_date": "2024-06-01",
+ "medications": [
+  {
+   "name": "ASPIRIN",
+   "status": "active",
+   "authored_on": "2022-11-24"
+  },
+  {
+   "name": "FUROSEMIDE",
+   "status": "active",
+   "authored_on": "2022-07-15",
+   "dose_text": "bid prn"
+  },
+  {
+   "name": "zerviate",
+   "status": "stopped",
+   "stopped_on": "2023-04-04",
+   "dose_text": "1 po qhs"
+  },
+  {
+   "name": "furosemide",
+   "status": "active",
+   "authored_on": "2022-07-15",
+   "dose_text": "bid prn"
+  },
+  {
+   "name": "CHOLECALCIFEROL",
+   "status": "stopped",
+   "authored_on": "2019-08-14",
+   "stopped_on": "2023-03-26"
+  }
+ ],
+ "conditions": [
+  {
+   "name": "SEASONAL ALLERGIC RHINITIS",
+   "status": "active",
+   "date": "2021-02-20"
+  },
+  {
+   "name": "recurrent tonsillitis",
+   "status": "resolved",
+   "date": "2017-01-24"
+  },
+  {
+   "name": "VITAMIN D DEFICIENCY",
+   "status": "active"
+  },
+  {
+   "name": "appendcitis",
+   "status": "resolved",
+   "date": "2019-07-14"
+  },
+  {
+   "name": "impacted wisdom teeth",
+   "status": "resolved",
+   "date": "2018-05-16"
+  },
+  {
+   "name": "appendicitis",
+   "status": "resolved",
+   "date": "2019-07-14"
+  },
+  {
+   "name": "IMPACTED WISDOM TEETH",
+   "status": "resolved",
+   "date": "2018-05-16"
+  }
+ ],
+ "procedures": [
+  {
+   "name": "wisdm tooth extraction"
+  },
+  {
+   "name": "appendectomy",
+   "date": "2017-06-19"
+  },
+  {
+   "name": "TONSILLECTOMY",
+   "date": "2020-03-31"
+  }
+ ],
+ "tests": [
+  {
+   "name": "allergyskin test",
+   "date": "2022-07-20"
+  },
+  {
+   "name": "ABDOMINAL ULTRASOUND"
+  },
+  {
+   "name": "dental x ray"
+  },
+  {
+   "name": "THROAT CULTURE",
+   "date": "2024-01-23"
+  },
+  {
+   "name": "VITAMIN D LEVEL",
+   "date": "2023-09-30"
+  }
+ ],
+ "allergies": []
+}

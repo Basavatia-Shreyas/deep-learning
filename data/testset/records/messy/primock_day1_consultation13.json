@@ -1,0 +1,67 @@
+{
+ "patient_id": "pt_d6683b85",
+ "visit_date": "2024-06-01",
+ "medications": [
+  {
+   "name": "wal zyr",
+   "status": "stopped",
+   "authored_on": "2021-07-09",
+   "stopped_on": "2022-05-17"
+  },
+  {
+   "name": "cetirizine",
+   "status": "stopped",
+   "authored_on": "2021-07-09",
+   "stopped_on": "2022-05-17"
+  },
+  {
+   "name": "benzoyl peroxide",
+   "status": "stopped",
+   "stopped_on": "2023-12-06",
+   "dose_text": "1 tab po qd"
+  }
+ ],
+ "conditions": [
+  {
+   "name": "acne vulgaris",
+   "status": "active",
+   "date": "2017-11-07"
+  },
+  {
+   "name": "wrist fracture",
+   "status": "resolved",
+   "date": "2016-07-11"
+  },
+  {
+   "name": "writ fracture",
+   "status": "resolved",
+   "date": "2016-07-11"
+  },
+  {
+   "name": "seasonal allergic rhinitis",
+   "status": "active",
+   "date": "2021-02-01"
+  },
+  {
+   "name": "seasonal allergic rhinitis",
+   "status": "active",
+   "date": "2021-02-01"
+  }
+ ],
+ "procedures": [
+  {
+   "name": "clsed reduction"
+  }
+ ],
+ "tests": [
+  {
+   "name": "wrist x ray",
+   "date": "2022-12-06"
+  },
+  {
+   "name": "allergy skin test",
+   "date": "2023-12-28"
+  }
+ ],
+ "allergies": []
+}

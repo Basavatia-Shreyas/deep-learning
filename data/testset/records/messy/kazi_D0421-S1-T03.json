@@ -1,0 +1,74 @@
+{
+ "patient_id": "pt_2776d017",
+ "visit_date": "2024-06-01",
+ "medications": [
+  {
+   "name": "hydocortisone",
+   "status": "active",
+   "authored_on": "2020-07-10",
+   "dose_text": "bid prn"
+  },
+  {
+   "name": "SUMATRIPTAN",
+   "status": "active",
+   "authored_on": "2021-02-22",
+   "dose_text": "1 tab po qd"
+  }
+ ],
+ "conditions": [
+  {
+   "name": "migraines NOS",
+   "status": "active",
+   "date": "2021-01-10"
+  },
+  {
+   "name": "eczema",
+   "status": "active",
+   "date": "2018-05-16"
+  },
+  {
+   "name": "eczema",
+   "status": "active",
+   "date": "2018-05-16"
+  },
+  {
+   "name": "recurrent tonsillitis",
+   "status": "resolved",
+   "date": "2020-06-26"
+  },
+  {
+   "name": "appendicitis",
+   "status": "resolved",
+   "date": "2016-04-08"
+  },
+  {
+   "name": "recurrent tonsillitis",
+   "status": "resolved",
+   "date": "2020-06-26"
+  }
+ ],
+ "procedures": [
+  {
+   "name": "TONSILLECTOMY",
+   "date": "2021-09-25"
+  },
+  {
+   "name": "APPENDECTOMY"
+  }
+ ],
+ "tests": [
+  {
+   "name": "THROAT CULTURE",
+   "date": "2023-09-12"
+  },
+  {
+   "name": "abdominal ultrasound",
+   "date": "2022-01-07"
+  },
+  {
+   "name": "ABDOMINAL ULTRASOUND",
+   "date": "2022-01-07"
+  }
+ ],
+ "allergies": []
+}

@@ -1,0 +1,96 @@
+{
+ "patient_id": "pt_b95f2f46",
+ "visit_date": "2024-06-01",
+ "medications": [
+  {
+   "name": "hydrocortisone",
+   "status": "stopped",
+   "authored_on": "2019-02-28",
+   "stopped_on": "2024-01-04",
+   "dose_text": "1 tab po qd"
+  },
+  {
+   "name": "AMOXICILLIN",
+   "status": "stopped",
+   "authored_on": "2018-05-15",
+   "stopped_on": "2023-08-02"
+  },
+  {
+   "name": "ferrous sulfate",
+   "status": "stopped",
+   "authored_on": "2021-01-19",
+   "stopped_on": "2023-08-27"
+  },
+  {
+   "name": "hemmorex",
+   "status": "stopped",
+   "authored_on": "2019-02-28",
+   "stopped_on": "2024-01-04",
+   "dose_text": "1 tab po qd"
+  },
+  {
+   "name": "cetirizine",
+   "status": "stopped",
+   "authored_on": "2018-09-20",
+   "stopped_on": "2023-07-10"
+  }
+ ],
+ "conditions": [
+  {
+   "name": "IRON DEFICIENCY ANEMIA",
+   "status": "active",
+   "date": "2016-03-19"
+  },
+  {
+   "name": "eczema",
+   "status": "active"
+  },
+  {
+   "name": "SEASONAL ALLERGIC RHINITIS",
+   "status": "active",
+   "date": "2019-07-15"
+  },
+  {
+   "name": "OTITIS MEDIA",
+   "status": "resolved",
+   "date": "2017-04-18"
+  },
+  {
+   "name": "ELEVATED BLOOD PRESSURE",
+   "status": "active",
+   "date": "2017-10-07"
+  },
+  {
+   "name": "RECURRENT TONSILLITIS",
+   "status": "resolved",
+   "date": "2020-04-06"
+  }
+ ],
+ "procedures": [
+  {
+   "name": "tympanostomy tubes"
+  },
+  {
+   "name": "TONSILLECTOMY"
+  }
+ ],
+ "tests": [
+  {
+   "name": "throat culture",
+   "date": "2023-09-14"
+  },
+  {
+   "name": "AUDIOGRAM",
+   "date": "2023-03-23"
+  },
+  {
+   "name": "allery skin test",
+   "date": "2023-10-03"
+  },
+  {
+   "name": "FERRITIN",
+   "date": "2023-04-25"
+  }
+ ],
+ "allergies": []
+}

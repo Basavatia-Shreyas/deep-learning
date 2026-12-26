@@ -1,0 +1,102 @@
+row	start	end	speaker	priority	checked	text	google_differs
+0	1.18	7.14	doctor	low		Hello there. I'm one of the new physicians in the practice. First of all, what would you like me to call you?	
+1	7.18	9.14	patient	medium		Oh, June's fine. Yeah.	s fine yeah > sign
+2	9.66	15.47	doctor	low		Okay. Right. So what is it about that brought you to see me today?	
+3	15.92	19.88	patient	low		Well, it's the same thing that I've seen Doctor Jones about. It's my heart.	
+4	20.79	32.00	doctor	medium		Yeah. Yeah. I understand that you've been in to see him a few times over the last few months. Would you mind if I ask you to go over again what the problem is, perhaps in your own words, so that I can get an understanding of it?	ask > asked
+5	32.57	58.81	patient	medium	y	No. Not at all. It's just I keep getting these situations where my heart starts to really, really race. Like, boom. Boom. Right? I get chest pain. I can't catch my breath. It's making me feel feel funny talking to you about it. Right? And so my heart starts to race. I can't get my breath, and then I get chest pains, and I get very afraid that I'm going to have a heart attack.	that > -
+6	58.95	62.03	doctor	low		Right. And you're feeling a little bit anxious just here with me.	
+7	62.53	68.14	patient	low		I am. Okay. Yeah. Just talking about it. I can feel it starting to come up.	
+8	68.33	76.77	doctor	low	y	Right. Take your time. So your heart starts to race. It really beats fast, and you feel like you can't catch your breath. Is that right?	
+9	77.23	79.02	patient	low		Yeah. That's exactly it.	
+10	79.32	81.52	doctor	medium		How long has this been going on for?	has > is
+11	81.72	85.44	patient	low		I think it's probably about six months, basically. Yeah.	
+12	85.56	89.12	doctor	low		Right. Okay. And can you remember what happened to start it all off?	
+13	89.88	97.96	patient	medium		Well, I think we've had some problems at work. I've felt more stressed about work than I normally do. And, basically,	stressed > stress
+14	98.01	125.81	patient	medium	y	I was just trying to get into town one day on a off day, and it was very hot. One of those funny hot days. It just happened. My heart started to race and race and race, and I couldn't get my couldn't get my breath. I was just, like, gasping for breath. Then I started to get chest pains, and it was just awful. And I man Managed to sit down and call my husband, and he came out. He actually left work to come and get me.	man > m
+15	125.97	130.01	doctor	medium		So that sounds like quite an unpleasant experience for you at the time.	so that > laugh
+16	130.50	134.29	patient	medium		It was awful. It real It was really, really frightening.	real > really
+17	135.33	137.69	doctor	low		And when was that happening to you?	
+18	139.22	145.66	doctor	low		Oh, and when that was happening to you, when you were in the middle of town, what was it that you thought was going on?	
+19	146.15	149.55	patient	low	y	I thought I was having a heart attack. I am only twenty five.	
+20	150.44	152.80	doctor	low	y	You thought you were having a heart attack?	
+21	152.81	160.85	patient	low		I really did. Yeah. And each time it happens, I'm so afraid that that it is that is what's happening.	
+22	161.32	161.92	doctor	low		Okay.	
+23	164.23	170.75	patient	low		So, you know, I started to try and avoid situations where I might get like that, basically.	
+24	170.99	174.22	doctor	low	y	Right. So what kind of things are you finding yourself avoiding?	
+25	174.87	193.69	patient	medium		I can't get into town now without my husband taking me because because my husband has to take me to and from work. And I also thought I shouldn't do anything to put any strain on my heart at all. So I don't do much exercise or anything at the moment and other things as well.	because > cuz
+26	193.84	196.77	doctor	low		And other things. What sort of other things are you not doing?	
+27	197.17	199.37	patient	low		Well, just some personal things.	
+28	200.58	205.10	doctor	medium		Personal things. Okay. I guess I'm wondering if you're talking about your sex life there.	talking > talkin | life > like
+29	205.77	213.88	patient	low		Yeah. Right. I just feel that I shouldn't, you know, do anything like that because it might put too much strain on me.	
+30	214.36	218.64	doctor	medium		Right. So you're avoiding sex in the case that it puts your heart rate up?	in the > and a
+31	218.58	220.46	patient	low		Yeah. Yeah.	
+32	221.00	224.16	doctor	medium		Okay. Okay. How's that affecting things between you and your husband?	ok > -
+33	225.14	245.70	patient	medium		It's not. I mean, yeah, my husband's getting really fed up with it, to be honest, doctor. He's been really, really kind and really supportive, but I think it's starting to affect his life quite a lot now. He wanted me to go to the pub last week, and I absolutely promised that I would because I'd begun to stop wanting	he > you | promised > promise | d > ve
+34	246.06	270.11	patient	high	y	to go out because I'm so afraid it's going to happen. And I promised and promised him I go to the pub. And then when I came to to it, I just couldn't. I just sat on the sofa and it started happening to to happen again. Right. And then I was worried if I went to the pub, I'd actually get ill in the pub, and then it'd be really embarrassing for everyone. So I just	pub > tub | - > know | i > it | ill > it ll
+35	270.55	281.74	patient	low		said I couldn't go. And I think he's getting a bit to the end of his tether now because it just seems to have come out of the blue, and I've never suffered from anything like this before.	
+36	282.80	289.45	doctor	low		So it sounds like he's getting to the end of his tether, but it also sounds like you're pretty fed up with the whole thing as well. Is that right?	
+37	289.53	292.61	patient	low		Yeah. I am, actually. Yeah. Yeah.	
+38	292.52	299.69	doctor	medium		Okay. So just so that I've got the story straight, this all began about six months ago. Before that, had you had anything like this?	- > i
+39	300.17	321.73	patient	medium		No. Not at all. I mean, I think we had a new manager at work. I work in a bank, actually. And then we had a new computer system put in, so it became much more stress Stressful for all the staff, not just me. And I can sort of see I was under a lot of pressure. Right. That could be affecting me.	- > you
+40	321.56	326.64	doctor	medium		So just to make sure I've got the right way around it, it began six months ago pressure at work.	it began > if you can | at > -
+41	326.89	327.50	patient	low		Yeah.	
+42	327.85	332.77	doctor	low		You went to town, you had the first of these attacks, and then since then, you've had some more of them.	
+43	332.75	334.23	patient	low		Yeah. Yeah.	
+44	334.33	337.17	doctor	medium		And now it's kind of got to the point where you don't wanna go out.	wanna > want to
+45	337.47	338.87	patient	medium		I don't. No.	no > know
+46	339.22	342.23	doctor	low		You don't go out to town by yourself.	
+47	342.27	345.28	patient	low		No. I don't want to risk it, to be honest.	
+48	345.22	349.19	doctor	low		Right. You're not going to the pub. You're not socializing like you used to.	
+49	349.08	350.24	patient	low		No. No.	
+50	350.34	357.15	doctor	low		And you're avoiding things like exercise and things like sex, and that's having a bit of a taking its toll on your relationship.	
+51	357.38	359.18	patient	medium		It is a bit. Yeah.	
+52	359.19	362.83	doctor	low	y	Okay. Okay. I'm looking at you. I know you've had an ECG.	
+53	362.82	364.38	patient	low		Yeah. Yeah.	
+54	364.31	366.43	doctor	low		What have you been told about the results of that?	
+55	366.98	380.75	patient	medium	y	Well, I was told that it was okay, and there was no problems. And, you know, I did feel relief, you know, because, obviously, there has been heart attacks in my family. My dad died of one, you know, at seventy two.	at > i
+56	380.94	408.45	patient	medium		So I'm thinking it must be my heart. There must be something wrong with it. Right? And I did feel pleased when the doctor said that. But on the other hand, nothing's changed. You know? I'm still getting exactly the same problems. Right? Nothing. You know? I'm not getting any help with it. I just feel a bit like, well, I So I haven't got a bad heart according to the experts, but I'm still getting all the symptoms, and they're getting worse and worse.	it > of | when > with | i > -
+57	408.66	414.70	doctor	low		So even though the doctor told you there's nothing to worry about with your heart, do you still worry that there might be something wrong with your heart?	
+58	415.31	419.67	patient	low		I do. I just can't understand it. What do you think it is, doctor?	
+59	420.36	427.44	doctor	medium	y	Well, I think I'd agree with the doctor. I don't think there is anything wrong with your heart. The reason I say this is that you had an ECG,	is > s
+60	427.31	444.49	doctor	high	y	which has come back perfectly normal. And, usually, if there was a problem with the heart, the ECG would pick something up. Also, you've got none of the risk factors, really, for heart disease. Because you don't smoke, your blood pressure, from what I gather from your notes, has always been fine. You're fairly young. Before this, you were pretty fit and active. And, also,	has > is | the ecg > that you said you | up > - | ve > - | were > re | fit and > sitting
+61	444.75	461.85	doctor	medium	y	I know you're worried about your dad having had a heart attack, but, actually, he was a lot older than you are. And so you're not really in the same risk bracket as he would have been. So I don't think that there's a problem with your heart. I guess what I'm wondering is whether actually what's going on is a little bit more what the doctor thought. Whether actually	having > haven t | risk bracket > respect | heart > part | bit > - | what > with | doctor > doctors | whether > weather
+62	462.13	468.65	doctor	low	y	this might be the anxiety that's giving you a lot of these symptoms. Have you ever thought it might be something else rather than a heart problem?	
+63	469.79	486.14	patient	medium	y	I think I've been thinking more recently. It could be because my friend has panic attacks, and I've discussed it with her. And she said, to be honest, it just sounds like that. I've always thought it was my heart, and what I can't understand is how my brain is making my heart start racing like it is.	it is > not really no
+64	486.64	491.24	doctor	medium	y	Right. Okay. Has anyone explained to you about anxiety and panic attacks?	has > the | explained > explain
+65	492.88	500.97	doctor	high	y	What we have on top of our kidneys is two little glands, and they're called our adrenal glands. Right? And they produce a hormone called adrenaline. Have you heard of that?	2 > to | glands > glance | our > her
+66	500.76	502.64	patient	low		Yes. I have heard of that.	
+67	502.84	510.49	doctor	medium	y	Okay. And what adrenaline does is it prepares us for situations of fight or flight. Is that a term you perhaps remember from biology at school?	what > when | term you > charmy | from > for
+68	510.86	513.77	patient	low		I do. I do. Yeah. I do remember that.	
+69	513.59	516.27	doctor	medium		Do you remember what we mean by fight or flight?	mean by > need my
+70	516.45	521.38	patient	low		I think, like, if you're in a scary situation, you either fight or run away, basically.	
+71	521.83	536.21	doctor	high	y	Yeah. Your body starts Triggers that to do it. That's exactly it. And what's released to allow you to do the fight or flight response is the adrenaline. Right? So when your body needs you to get ready to do something, it surges out of a lot of adrenaline.	triggers that > of chiggers | surges > searches
+72	536.16	553.22	doctor	high	y	And the adrenaline basically gets you ready for action. Right? So it does things like it gets your heart rate up. It gets your breathing speed up so that you're ready to run. It can sometimes make people feel as though their mouth is dry. It can sometimes make people feel a little bit lightheaded. Are those the kind of symptoms that you get?	it gets > a guess | it gets your > i guess you re | it > and | lightheaded > light headed
+73	553.61	556.69	patient	medium		Yeah. Definitely. Yeah. Definitely. All of those, actually.	yeah > - | of > -
+74	557.26	584.50	doctor	high	y	Okay. What often happens with people with panic is that the first time it happens, the first adrenaline release occurs out of the blue and perhaps at times of stress. And you mentioned that there was stuff going on at work. You're feeling a bit stressed out, and in town, it was a bit hot. So that may have been what it was behind that first panic attack. What happens to people is that once they've had one panic attack, they're going to have more. And the reason that is is that once you've had something like that happen to you, you're kind of there thinking,	happens > happened | adrenaline > of gentle and | at times of > it time to | re > - | panic > - | to > if | is > - | ve > - | there > their
+75	584.54	587.87	doctor	medium		oh, will this happen again? Is that something that you do?	oh > -
+76	588.62	599.71	patient	high	y	Oh, absolutely. I've started to really monitor my heart. And when it starts to race, I start to get worried. And then it starts getting faster and faster. So it does feel.	- > monitor
+77	600.16	607.83	doctor	medium		You're describing it exactly. That's what we call hypervigilance. So you're there kinda keeping a bit of an eye on your heart.	hypervigilance > hyper vigilance | there kinda > their kind of
+78	607.68	608.92	patient	low		Yeah. Definitely.	
+79	609.62	620.93	doctor	medium		And for most of us, our heart rate will go up and down all throughout the day. But most of us don't worry about it because we don't notice it. But because you've had a panic attack, you're there thinking, oh, what's my heart doing?	our > are | ve > - | you re > your | oh > -
+80	621.05	621.65	patient	low		Yeah.	
+81	622.09	630.29	doctor	low		And then there The minute it starts to change, you clock it. You notice it, and then you start to get anxious thoughts. So you might start worrying.	
+82	631.07	639.27	patient	medium	x	I really do start worrying. Yes. So I keep thinking it is going to be now. You know? You know, is my heart going to stop breathing?	worrying > wearing
+83	640.18	642.78	doctor	low		Right. So you get these kind of anxious thoughts,	
+84	643.41	644.58	patient	low		Yeah. Yeah.	
+85	644.96	663.14	doctor	low	y	and they're very frightening. And because you're thinking, goodness me, could my heart stop? That's making you more anxious, and that causes even more adrenaline to be released. And that makes the symptoms even more pronounced, And that makes you believe even more that there's something wrong with you. Does that make sense as to what that might be happening?	
+86	663.43	665.15	patient	low		It does make sense, doctor.	
+87	665.57	672.65	doctor	medium	y	One of the things that you have been doing, which is something a lot of people do with anxiety, is that you've started to avoid doing things that trigger it off.	ve > - | it off > at all
+88	673.12	678.60	patient	medium		I have. Yeah. Like, not walking to town or anything. I just won't do it anymore.	yeah > ya
+89	679.23	692.99	doctor	high	y	Exactly. And, whilst in the short term, that alleviates your symptoms because you don't have to get panicky. What's happening is that the more you avoid to do things, the less likely you are to ever get around to ever finding out whether or not anything awful really happened.	whilst > willis | alleviates > alleviate | is that > as at | awful > -
+90	693.39	695.43	patient	low		Right. Yeah. Right.	
+91	695.67	697.08	doctor	low		Does that make sense?	
+92	697.07	698.96	patient	low		It does. It does make sense.	
+93	699.11	719.15	doctor	medium	y	Well, if we are struggling to tackle this as if it were an anxiety problem, there are a number of approaches. We can think about tables. We can think about other kind of talking approaches. There are pros and cons to those and side effects that we need to discuss. So I'm just slightly watchful of the time. We seem to be coming to the end of today's discussion for the appointment.	struggling > starting | there are a > the
+94	719.40	720.73	patient	medium		Oh, right. Okay.	oh right > alright
+95	721.19	731.23	doctor	medium		But what I wonder is whether we should meet again, perhaps next week, and look again more carefully at some of the treatment options and think together about which might suit you best. How would that sound?	but > -
+96	731.61	733.81	patient	low		Oh, that's fine. That's fine.	
+97	733.90	736.18	doctor	low		Any other questions before we finish?	
+98	736.17	739.25	patient	low		No. I'll make an appointment to see you next week.	
+99	739.26	741.30	doctor	low		That's fine. I'll see you next week.	
+100	741.53	743.17	patient	low		Okay. Thank you, doctor.	

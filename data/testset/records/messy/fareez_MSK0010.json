@@ -1,0 +1,77 @@
+{
+ "patient_id": "pt_f557d110",
+ "visit_date": "2024-06-01",
+ "medications": [
+  {
+   "name": "advil",
+   "status": "active"
+  },
+  {
+   "name": "decara",
+   "status": "stopped",
+   "authored_on": "2018-11-20",
+   "stopped_on": "2023-01-13"
+  },
+  {
+   "name": "ferrous sulfate",
+   "status": "stopped",
+   "authored_on": "2018-03-24",
+   "stopped_on": "2024-01-10",
+   "dose_text": "bid prn"
+  },
+  {
+   "name": "BENZOYL PEROXIDE",
+   "status": "stopped",
+   "authored_on": "2019-04-08",
+   "stopped_on": "2022-05-31",
+   "dose_text": "1 po qhs"
+  },
+  {
+   "name": "advil",
+   "status": "active"
+  }
+ ],
+ "conditions": [
+  {
+   "name": "impacted wisdom teeth",
+   "status": "resolved",
+   "date": "2022-01-07"
+  },
+  {
+   "name": "vitamin d defciency",
+   "status": "active",
+   "date": "2020-01-07"
+  },
+  {
+   "name": "iron deficiency anemia",
+   "status": "active"
+  },
+  {
+   "name": "ACNE VULGARIS",
+   "status": "active",
+   "date": "2018-08-15"
+  },
+  {
+   "name": "APPENDICITIS",
+   "status": "resolved"
+  }
+ ],
+ "procedures": [],
+ "tests": [
+  {
+   "name": "FERRITIN"
+  },
+  {
+   "name": "VITAMIN D LEVEL",
+   "date": "2023-05-19"
+  },
+  {
+   "name": "dental x ray",
+   "date": "2022-03-31"
+  },
+  {
+   "name": "ABDOMINAL ULTRASOUND"
+  }
+ ],
+ "allergies": []
+}

@@ -1,0 +1,58 @@
+{
+ "patient_id": "pt_9434dd83",
+ "visit_date": "2024-06-01",
+ "medications": [
+  {
+   "name": "cholecalciferol",
+   "status": "stopped",
+   "authored_on": "2017-10-13",
+   "stopped_on": "2023-04-04"
+  },
+  {
+   "name": "benzoyl peroxide",
+   "status": "stopped",
+   "authored_on": "2019-08-29",
+   "stopped_on": "2023-02-06"
+  },
+  {
+   "name": "ferrous sulfate",
+   "status": "stopped",
+   "authored_on": "2021-02-10",
+   "stopped_on": "2022-03-24"
+  }
+ ],
+ "conditions": [
+  {
+   "name": "vitamin d deficiency",
+   "status": "active",
+   "date": "2015-07-28"
+  },
+  {
+   "name": "acne vulgaris",
+   "status": "active",
+   "date": "2021-12-04"
+  },
+  {
+   "name": "recurrent tonsillitis",
+   "status": "resolved",
+   "date": "2017-06-14"
+  },
+  {
+   "name": "iron deficiency anemia",
+   "status": "active",
+   "date": "2021-12-04"
+  }
+ ],
+ "procedures": [],
+ "tests": [
+  {
+   "name": "vitamin d level",
+   "date": "2023-03-28"
+  },
+  {
+   "name": "ferritin",
+   "date": "2022-12-28"
+  }
+ ],
+ "allergies": []
+}

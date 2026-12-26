@@ -1,0 +1,80 @@
+{
+ "patient_id": "pt_9cdbe01f",
+ "visit_date": "2024-06-01",
+ "medications": [
+  {
+   "name": "scalacort",
+   "status": "active"
+  },
+  {
+   "name": "thera d",
+   "status": "active",
+   "dose_text": "take as directed"
+  },
+  {
+   "name": "sumatriptan",
+   "status": "active",
+   "dose_text": "1 po qhs"
+  },
+  {
+   "name": "hydrocortisone",
+   "status": "active"
+  }
+ ],
+ "conditions": [
+  {
+   "name": "migraine",
+   "status": "active",
+   "date": "2016-09-15"
+  },
+  {
+   "name": "RECURRENT TONSILLITIS",
+   "status": "resolved",
+   "date": "2017-08-21"
+  },
+  {
+   "name": "eczema",
+   "status": "active"
+  },
+  {
+   "name": "vitamin d defciency",
+   "status": "active",
+   "date": "2017-04-01"
+  },
+  {
+   "name": "IMPACTED WISDOM TEETH",
+   "status": "resolved",
+   "date": "2017-06-08"
+  }
+ ],
+ "procedures": [
+  {
+   "name": "TONSILLECTOMY"
+  },
+  {
+   "name": "WISDOM TOOTH EXTRACTION",
+   "date": "2020-11-05"
+  }
+ ],
+ "tests": [
+  {
+   "name": "vitamin d level"
+  },
+  {
+   "name": "vitamin d level"
+  },
+  {
+   "name": "THROAT CULTURE",
+   "date": "2022-08-20"
+  },
+  {
+   "name": "DENTAL X RAY"
+  }
+ ],
+ "allergies": [
+  {
+   "name": "CEPHALEXIN",
+   "date": "2015-02-27"
+  }
+ ]
+}

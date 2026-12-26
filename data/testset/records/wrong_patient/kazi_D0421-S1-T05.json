@@ -1,0 +1,77 @@
+{
+ "patient_id": "pt_5db68377",
+ "visit_date": "2024-06-01",
+ "medications": [
+  {
+   "name": "hydrocortisone",
+   "status": "active",
+   "authored_on": "2020-06-08"
+  },
+  {
+   "name": "ferrous sulfate",
+   "status": "active",
+   "authored_on": "2020-11-28"
+  },
+  {
+   "name": "cetirizine",
+   "status": "active",
+   "authored_on": "2023-12-03"
+  }
+ ],
+ "conditions": [
+  {
+   "name": "eczema",
+   "status": "active",
+   "date": "2015-06-29"
+  },
+  {
+   "name": "iron deficiency anemia",
+   "status": "active",
+   "date": "2017-12-30"
+  },
+  {
+   "name": "appendicitis",
+   "status": "resolved",
+   "date": "2019-02-10"
+  },
+  {
+   "name": "seasonal allergic rhinitis",
+   "status": "active",
+   "date": "2015-02-28"
+  },
+  {
+   "name": "recurrent tonsillitis",
+   "status": "resolved",
+   "date": "2018-05-13"
+  }
+ ],
+ "procedures": [
+  {
+   "name": "appendectomy",
+   "date": "2016-05-25"
+  },
+  {
+   "name": "tonsillectomy",
+   "date": "2019-05-15"
+  }
+ ],
+ "tests": [
+  {
+   "name": "ferritin",
+   "date": "2024-02-21"
+  },
+  {
+   "name": "abdominal ultrasound",
+   "date": "2021-12-18"
+  },
+  {
+   "name": "allergy skin test",
+   "date": "2022-07-28"
+  },
+  {
+   "name": "throat culture",
+   "date": "2023-06-28"
+  }
+ ],
+ "allergies": []
+}

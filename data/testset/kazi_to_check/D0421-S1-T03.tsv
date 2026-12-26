@@ -1,0 +1,94 @@
+row	start	end	speaker	priority	checked	text	google_differs
+0	2.22	3.14	doctor	low		Hello.	
+1	3.66	4.50	patient	low		Good morning.	
+2	5.10	11.62	doctor	medium		So we started couples counseling last week, but we're still feeling out doctor Janice to figure out if he's the right person or not.	filling > feeling | doctor > dr
+3	12.88	40.60	patient	medium		That session actually started with a recount of what's going on, why we're here, you know, as it might reasonably start with. I guess how we got there isn't really the issue, but at some point, Tanya disclosed that she was still suicidal on a regular basis, like, multiple times a week, and suggested that that had been true for that it had never not been true. You know, it sounds sort of ridiculous,	disclosed > disclose | and > i | had > have | sort of > -
+4	40.72	63.43	patient	medium		but I think I don't think she's correct about that. I think there was a period of time where it certainly was not every couple or three days or something. I'm not sure that's really the important point, though. Yet I don't know exactly what to say about that other than that happened. So	period > - | yet > -
+5	64.16	66.60	doctor	low		Well, clearly, it was deeply upsetting.	
+6	67.48	76.72	patient	low		Yeah. I mean, I've been living with her for a while. You know, on the one hand, I'm not surprised in the context of the last several weeks.	
+7	78.09	101.85	patient	medium		I think I mentioned that I had I think I mentioned that I thought she had not been doing that well while I was gone. So, I mean, that's not such big of a surprise. They claim that it's like an unbroken string back to March or whatever. I'm not sure it really matters, but it's I think I feel like	so > - | it s > -
+8	102.14	119.86	patient	medium		I should have a general sense of that, And often, I do without her saying anything, just living with her. I guess I also feel like her not telling me is a sign of her not trusting me to do something or handle something. Just is what it is.	anything > anyting | her > you re
+9	120.75	124.78	doctor	low		It could be that. It could also be that she doesn't want to further burden you.	
+10	125.82	138.16	patient	medium		Yeah. Or it could be she suggested that she thought she'd told me or that I knew. I'm not really sure that that's not reasonable, but, yeah, I don't know.	d > -
+11	138.28	140.08	doctor	low		Did it make you feel discouraged?	
+12	140.68	142.80	patient	low		I sure sound discouraged, don't I?	
+13	142.97	143.74	doctor	low		You do.	
+14	144.46	167.15	patient	medium		Yeah. Talking about it's making me feel discouraged. Or at least it's that's the emotion that's bubbling up. Yeah. I think probably that sounds about right. Just in the sense of, like, here we go again. Yeah. I think on any particular day when she's not well, I can either handle it just fine,	s > - | just in the sense of > this incentive
+15	167.59	191.87	patient	medium		or I feel like there's nothing in that we're going to do today that's any different from the last time we did exactly the same day, and nothing's changed. So, realistically, I think she's coping with it better in the sense that if the claim is true, she's been off and on suicidal for several months without being hospitalized, so that's probably good.	
+16	192.39	202.04	patient	medium	c	Certainly, her mood has not been as dire as it has been in most of the hospitalization circumstances because it's obvious when her mood is that bad.	because > cuz
+17	203.68	223.07	patient	medium		Yeah. I think discouraged is right. I don't have a very clear sense of here's a strategy that will win out in the end. Just keep doing this. I'll come here. She'll see Josh. Go to couples counseling. She'll still be suicidal. Yeah. I think discouraged is right.	is > it s
+18	223.53	248.60	doctor	medium		Well, ultimately, for you to feel, I don't know if okay is the right word. I'll use okay. It's more than just okay, but is one of two options. And I'm talking about not tomorrow, but sort of ultimately that you feel like your vows to her are the thing that's most important to you because that's who you are, and you do love her. And you'll see what needs in this marriage can be met and the needs you can't get met, you'll, in some way,	it s > - | met > mad at | ll > -
+19	248.72	276.58	doctor	medium		and find satisfaction in your life the best you can or not the best you can, but in other areas and sort of acknowledge the limitations of your marriage or you decide to leave her. And even though your vows are extremely important as does she, you want a better life with somebody else, with more potential, and a less angst ridden existence that just builds resentment. And those are one of the two options that will ultimately make you happier to put it in a nutshell.	your vows are > you re | does > the | a less > ls
+20	277.28	278.53	patient	low		Fair enough.	
+21	278.61	279.70	doctor	low		What are you thinking?	
+22	281.20	293.98	patient	medium		I would just say that was a really good thing to say. Yeah. I think it's right. There are two fairly obvious endpoints that none of which is ideal necessary.	endpoints > and points
+23	297.63	299.92	patient	low		But this is the real world. Whatever.	
+24	300.95	305.88	doctor	low		No. Neither is ideal, and both have unpleasant and disappointing aspects to them for sure.	
+25	306.67	312.99	patient	medium		Yeah. And the path to neither is necessarily smooth or happy. But	path to > pasta
+26	313.45	330.50	doctor	medium		Right. The former is a more internal process. The path is more internal, and the latter is internal but more external as well. My saying that comes from feeling that that's true. But, also, what's framing it is that you're not trapped. You have a choice. You have choices.	right > write | latter > ladder | but > - | what s > wets
+27	330.54	345.95	doctor	medium		The third option is to go on the way you're going on, and I'm not suggesting that you should ultimately That you should choose tomorrow, pick a path, but sort of in the long run is to feel angry and trapped and maybe over time resentful. That's an option. It would be an unfortunate one for you.	a path but > up the | resentful > is that
+28	346.96	359.48	patient	medium		Yeah. I want the framing that you gave because it So that's not really an option in the original setup. Right? You said, eventually, you will feel okay in one of these two setups.	setups > set
+29	359.36	360.53	doctor	low		Right. Exactly.	
+30	361.51	386.05	patient	medium		I thought you framed the entire thing very, very carefully, and there was a whole lot packed into it, and I liked it. Yeah. There was a great deal about acceptance and loss built into the two paths. Circling around, repeating what you said, sort of. So it was very freeing to hear the first time.	loss > lost
+31	386.16	415.06	patient	medium		You know? Some things just ring very, very true, and that was one of them. Like I said, it was very well framed, and I'm just, yeah, those are the, I don't know, points in the distance and some sense. So then I think something like that and how it's helpful and freeing. And then I think about the question or the it will occur to me that that was the right thing to say if such a thing exists.	some things > something s | ring > rang | framed > trained | sense > cents | freeing > free
+32	415.67	440.13	patient	medium		So then it's, well, how did you know it was this the right thing to say right then? Then I will think about this moment when you asked me, what are you thinking about? And I say that. And then you would usually then respond something like, you wonder how I came to this? And I say, yes. And then we talk about something else. That's our pattern.	this > - | say > said
+33	440.68	444.88	doctor	low		I see. Right. Right. Got it.	
+34	446.93	453.93	patient	medium		And then I try to think about the other things since that's not going to go anywhere, so I want to think about something else.	- > it s
+35	455.94	471.00	patient	low		Yeah. I think I'd like uncertainty to be bounded, and I think that's more or less the correct bounding on uncertainty. I certainly don't know where we'll end up or where I will end up, but, yeah, the space is marked in some way or something.	
+36	472.40	497.55	patient	high	c	So I'm going to a conference next week and making a poster. I finished the poster last night. The making process is so anxiety inducing for me because I don't like making mistakes, and I don't like correcting it in large letters when there are mistakes. So I'm very careful not to make mistakes. But there's also, like, oh, I don't know, some not well defined apprehension about the experience of presenting the poster.	the > - | anxiety inducing > exciting to sing
+37	498.12	525.16	patient	medium		So one of the main ways I combat that is to think about the other conference that I went to where the things I was talking about, I was not particularly pleased with the work. I mean, I was pleased when they got to the point they had gotten to, but, like, it was mostly the things we were trying really don't work, and they don't work for these reasons, which is a vaguely depressing experience.	that is > guys | which > what
+38	525.36	547.46	patient	medium		A very depressing experience, but vaguely satisfying to be able to bury it in that way. But I found that it was well received. The experience was vaguely awkward because you don't know anybody, but it's fine. So I can fairly well predict what it's going to be like even though I've never been to this particular conference.	a > - | vaguely > big least | the > -
+39	549.33	574.43	patient	medium		I guess I'm amused to have you do the same thing that I would do if I were trying to manage the emotion or deal with it or something. It was nice. Although And then I hadn't really You know, we get to these points in the sessions, and they happen sort of randomly distributed across sessions and in the time space of a session break. One of us will hit on something true.	amused > am used | these points in > this point to | happen > have been | hit > get
+40	574.94	583.43	patient	medium		Usually, it's you. We'll reformulate everything into a concise whole very nicely, And then I don't have much more to say than yes.	we ll reformulate > will refer formulate | than > then
+41	585.27	591.22	doctor	low		And how do you feel about that? I mean, you're saying, yes. You agree. But then what are the feelings attached?	
+42	592.82	620.58	patient	low		Strangely, comfort and joy. Like, delighted by the process that we went through there. I find it amusing that that was how it went, but I'm also really pleased that that was very nice, and I really appreciate you doing what you do and saying what you said. Yeah. I think it's comforting to have the problem understood thoroughly and the long range answer to it described in careful detail.	
+43	621.32	650.15	patient	medium		You're not painting rosy pictures in any sense, but other pictures where things are okay, and they'll descriptions were how to get there in a long term scale sense, I think. How does that make me feel? So then I can sort of dwell on what it might look like to go along the path, you know, to think about the intervening time between here and there and where everything either stands up being and none of it is.	rosy > rosie | in > and | then > that | up being > a beam
+44	651.47	659.11	patient	medium		And I know that it has sorrow and hardship and all of that attached, but, yeah, it's okay because it's going somewhere.	has > had
+45	659.80	687.61	doctor	medium		I've had a couple of other thoughts, and one is And we've talked about this before, all of your experiences, disillusionment in your life and how just deeply disturbing that is and has been for you. The other thought I had that maybe as part of I could see why what I said could be comforting for several reasons, but that you know, you so hope for ideal situations in so many ways. The idea that things could be good even if they're not ideal, I think, is a very nice	and > in | ve > - | - > you | in > and | the > that | is > it s
+46	687.73	690.81	doctor	medium		for you to feel that would be very, very nice.	
+47	692.79	697.31	patient	low		Yeah. Yeah. Was that meant as a recommendation?	
+48	698.14	699.78	doctor	low		What? What I said?	
+49	700.29	701.22	patient	low		Yeah.	
+50	701.82	704.34	doctor	low		Well, I guess how do you define recommendation?	
+51	705.57	719.60	patient	low		Yeah. I guess the question is something like, was that a more prescriptive or more a descriptive statement that it would be really nice for me to feel things that are good even if not ideal?	
+52	720.35	724.78	doctor	low		It was a descriptive statement that implicitly it was prescriptive.	
+53	725.41	727.06	patient	low		Okay. Okay.	
+54	727.14	728.71	doctor	low		It was certainly descriptive.	
+55	729.98	730.58	patient	low		Okay.	
+56	731.80	744.16	doctor	medium		And I think when I think of prescriptive, I think of this is what you should do. But I think it would be more accurate by saying, this is what I want for you because I think this would be good, which is a little bit different.	by > my
+57	744.87	755.13	patient	medium		Yeah. Yeah. So people often use They describe situations as nonideal that are really bad. Do you mean those also?	so > some | nonideal > non ideal
+58	755.31	759.68	doctor	low		I'm not sure. I understand what you're saying, but I'm not sure what you're referring to.	
+59	761.10	768.68	patient	low		Yeah. So you you suggested that you would want for me to feel good about situations that are not ideal.	
+60	769.33	769.93	doctor	medium		Mhmm.	mhmm > -
+61	771.04	774.92	patient	medium		Is the non ideal intentionally unbounded there?	
+62	775.35	786.43	doctor	medium		Yes. Seeing equating nonideal descriptions with situations that are bad is exactly the problem I'm trying to address. I want to decouple that association.	nonideal > non ideal | i m > of
+63	787.85	789.80	patient	low		Because Look.	
+64	790.57	791.17	doctor	low		Hey.	
+65	792.64	797.88	patient	low		No. I hadn't appreciated having that quick insight. I think	
+66	799.52	801.32	patient	low		I think that's a hard problem.	
+67	801.83	815.39	doctor	medium		Yeah. And it shows up in so many areas of your life. You talked about it with respect to your career and how the options seemed bad because there were some, I don't wanna say fundamental flaws, but flaws. Yeah. Flaws and problems in them. They were not ideal.	options seemed > option seems | wanna > want to | flaws > flies | flaws > well as in problem | problems in them > that
+68	816.78	829.30	patient	low		Yeah. We dealt with this in several different conversations also in the sense that, like, this is definitely related to the Of something in the sense that	
+69	828.51	829.03	doctor	low		Yes.	
+70	830.08	856.37	patient	medium	c	we're all going to die. What does ideal even mean in that context? We're bounded in the vastness of time and space. In what sense does a small concept of ideal, how does that fit there? But I think I normally make a distinction between ideal and, like, some range of okay and then some other range of really not okay. So, like,	we re > or | in > and | there > their
+71	857.79	880.47	patient	medium		then I guess I don't know. I'm not sure it's a Yeah. I guess I need some argumentation that it is a reasonable task to try to get rid of the category of not okay. Like, I don't really think that you would argue that you know using chemical weapons in Syria was a good thing or an okay thing.	that > - | - > with
+72	881.36	887.56	doctor	medium		Oh, I don't wanna get rid of the category not okay. I certainly hope I didn't mean to imply that at all.	wanna > want to | all mhmm right > alright
+73	888.50	895.82	patient	low		No. I didn't really take you to be, but that was what I was asking you if you left	
+74	897.55	899.75	patient	low		not ideal unbounded.	
+75	899.85	900.45	doctor	low		Mhmm.	
+76	899.95	901.19	patient	low		Although,	
+77	902.51	906.39	patient	medium		the bottom floor of not ideal is really bad.	of > -
+78	906.99	915.50	doctor	medium		Right. And I think I was more commenting that in listening to you. Not ideal is often equivalent with not okay or not encompassing a broader range.	in > and | often > off an | with > was | encompassing > come sing
+79	916.73	921.49	patient	low		You may be right. You listen to me, and you listen very, very well.	
+80	923.25	932.65	patient	low		In some circumstances, I feel like I'm drawing a line where this is okay and this is not okay. Like any use of chemical warfare, not okay.	
+81	933.99	945.87	patient	low		But then I might say something as ideally in order to use chemical weapons, which I don't think you really disagree with. But	
+82	944.89	955.65	doctor	low		Well, ideally, you would have married the person that you thought you married, and she wouldn't be suicidal, and she would embrace the same values that you have. And that's ideal. That's not going to happen.	
+83	957.40	983.02	doctor	medium		So within that, what are the possibilities for you? That's the So, I guess, the equivalent of if nobody's going to use chemical weapons, then what can you do within those options? People feel trapped when they feel that none of their options are okay. Then you're trapped. So the question is, how can we make the options available to you okay? And then in that, you actually probably could see more good in each of them than is apparent right now.	within > with in | in > at | than is apparent > then if a parent
+84	984.35	992.06	doctor	medium		You know, I'd like to know more about what you're thinking, but I'm going to need to wait two weeks to I didn't mean to disturb your reverie.	reverie > referee
+85	993.00	995.76	patient	low		No. That's okay. Thanks very much.	
+86	996.12	998.48	doctor	low		Okay. So I will see you in two weeks.	
+87	998.67	999.59	patient	low		Okay.	
+88	999.80	1001.92	doctor	low		Good luck next week at your conference.	
+89	1001.95	1003.35	patient	low		It'll go fine.	
+90	1003.80	1005.76	doctor	low		I'm sure it will. Alright.	
+91	1005.87	1006.47	patient	low		Bye.	
+92	1007.08	1007.76	doctor	low		Sure.	

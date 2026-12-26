@@ -1,0 +1,92 @@
+{
+ "patient_id": "pt_bf19fe4b",
+ "visit_date": "2024-06-01",
+ "medications": [
+  {
+   "name": "aspirin",
+   "status": "active",
+   "authored_on": "2022-11-24"
+  },
+  {
+   "name": "furosemide",
+   "status": "active",
+   "authored_on": "2022-07-15"
+  },
+  {
+   "name": "cetirizine",
+   "status": "stopped",
+   "authored_on": "2021-06-10",
+   "stopped_on": "2023-04-04"
+  },
+  {
+   "name": "cholecalciferol",
+   "status": "stopped",
+   "authored_on": "2019-08-14",
+   "stopped_on": "2023-03-26"
+  }
+ ],
+ "conditions": [
+  {
+   "name": "seasonal allergic rhinitis",
+   "status": "active",
+   "date": "2021-02-20"
+  },
+  {
+   "name": "recurrent tonsillitis",
+   "status": "resolved",
+   "date": "2017-01-24"
+  },
+  {
+   "name": "impacted wisdom teeth",
+   "status": "resolved",
+   "date": "2018-05-16"
+  },
+  {
+   "name": "appendicitis",
+   "status": "resolved",
+   "date": "2019-07-14"
+  },
+  {
+   "name": "vitamin d deficiency",
+   "status": "active",
+   "date": "2015-05-10"
+  }
+ ],
+ "procedures": [
+  {
+   "name": "tonsillectomy",
+   "date": "2020-03-31"
+  },
+  {
+   "name": "wisdom tooth extraction",
+   "date": "2017-11-02"
+  },
+  {
+   "name": "appendectomy",
+   "date": "2017-06-19"
+  }
+ ],
+ "tests": [
+  {
+   "name": "allergy skin test",
+   "date": "2022-07-20"
+  },
+  {
+   "name": "throat culture",
+   "date": "2024-01-23"
+  },
+  {
+   "name": "dental x ray",
+   "date": "2023-07-10"
+  },
+  {
+   "name": "abdominal ultrasound",
+   "date": "2024-02-03"
+  },
+  {
+   "name": "vitamin d level",
+   "date": "2023-09-30"
+  }
+ ],
+ "allergies": []
+}

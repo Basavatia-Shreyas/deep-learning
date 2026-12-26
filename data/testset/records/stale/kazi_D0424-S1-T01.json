@@ -1,0 +1,46 @@
+{
+ "patient_id": "pt_8198bf5f",
+ "visit_date": "2024-06-01",
+ "medications": [
+  {
+   "name": "hydrocortisone",
+   "status": "active",
+   "authored_on": "2021-05-09"
+  },
+  {
+   "name": "cetirizine",
+   "status": "active",
+   "authored_on": "2021-10-03"
+  }
+ ],
+ "conditions": [
+  {
+   "name": "depressions",
+   "status": "active",
+   "date": "2019-10-27"
+  },
+  {
+   "name": "eczema",
+   "status": "active",
+   "date": "2017-10-30"
+  },
+  {
+   "name": "iron deficiency anemia",
+   "status": "active",
+   "date": "2020-04-24"
+  },
+  {
+   "name": "acne vulgaris",
+   "status": "active",
+   "date": "2016-02-15"
+  },
+  {
+   "name": "seasonal allergic rhinitis",
+   "status": "active",
+   "date": "2015-09-10"
+  }
+ ],
+ "procedures": [],
+ "tests": [],
+ "allergies": []
+}

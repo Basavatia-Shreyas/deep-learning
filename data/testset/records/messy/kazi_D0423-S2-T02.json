@@ -1,0 +1,79 @@
+{
+ "patient_id": "pt_55f49d2c",
+ "visit_date": "2024-06-01",
+ "medications": [
+  {
+   "name": "thera d",
+   "status": "active",
+   "authored_on": "2020-09-06"
+  },
+  {
+   "name": "aquaphor itch relief",
+   "status": "active",
+   "dose_text": "1 po qhs"
+  },
+  {
+   "name": "zerviate",
+   "status": "active",
+   "authored_on": "2021-03-30",
+   "dose_text": "bid prn"
+  },
+  {
+   "name": "ferrous sulfate",
+   "status": "active"
+  }
+ ],
+ "conditions": [
+  {
+   "name": "impacted wisdom teeth",
+   "status": "resolved",
+   "date": "2015-11-07"
+  },
+  {
+   "name": "SEASONAL ALLERGIC RHINITIS",
+   "status": "active"
+  },
+  {
+   "name": "IRON DEFICIENCY ANEMIA",
+   "status": "active",
+   "date": "2018-12-08"
+  },
+  {
+   "name": "ECZEMA",
+   "status": "active",
+   "date": "2015-08-13"
+  },
+  {
+   "name": "VITAMIN D DEFICIENCY",
+   "status": "active"
+  }
+ ],
+ "procedures": [
+  {
+   "name": "wisdom tooth extraction"
+  }
+ ],
+ "tests": [
+  {
+   "name": "VITAMIN D LEVEL",
+   "date": "2022-05-31"
+  },
+  {
+   "name": "allergy skin test",
+   "date": "2023-07-05"
+  },
+  {
+   "name": "DENTAL X RAY",
+   "date": "2022-06-14"
+  },
+  {
+   "name": "ferritin"
+  }
+ ],
+ "allergies": [
+  {
+   "name": "iburofen",
+   "date": "2019-07-07"
+  }
+ ]
+}

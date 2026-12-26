@@ -1,0 +1,138 @@
+{"speaker": "doctor", "text": ""}
+{"speaker": "doctor", "text": "Ah."}
+{"speaker": "doctor", "text": "Hello."}
+{"speaker": "patient", "text": "Hello."}
+{"speaker": "doctor", "text": "Hi, uh, my name is Doctor Kumar. I'm one of the GPs here. Can I just get you to confirm your name and date of birth for me, please?"}
+{"speaker": "patient", "text": "Uh, yeah, I'm Maria."}
+{"speaker": "doctor", "text": ""}
+{"speaker": "patient", "text": "Yeah."}
+{"speaker": "doctor", "text": "Date of birth?"}
+{"speaker": "patient", "text": "Sorry?"}
+{"speaker": "doctor", "text": "And your date of birth?"}
+{"speaker": "patient", "text": "Um, twenty second uh, of March, of um, ninety."}
+{"speaker": "doctor", "text": ""}
+{"speaker": "doctor", "text": "Again, how can I help today?"}
+{"speaker": "patient", "text": "Um, so, I'm having like a really, really strong headache. I don't know what is happening. I'm, quite concerned."}
+{"speaker": "patient", "text": "So, it started in the morning. Um, I feel like um, uh, dizzy. Uh, my vision is a little bit blurred. Um, like, it's, it's really painful, and I'm getting really concerned. Especially because I'm having like these, uh, changes in the vision."}
+{"speaker": "doctor", "text": "OK. So, it started this morning, was it a sudden onset headache, did it come on suddenly?"}
+{"speaker": "patient", "text": "Yeah, yeah, yeah."}
+{"speaker": "doctor", "text": "OK. And did it come on really bad or did it start off, uh, like a slight headache and build up to a, a severe headache?"}
+{"speaker": "patient", "text": "Uh, it came like, kind of suddenly."}
+{"speaker": "doctor", "text": "And if, if ten is the worst pain you've ever felt in your life, how bad would you say the pain was between one and ten?"}
+{"speaker": "patient", "text": "Well, I had the kidney stone, so let's say that that's ten. Um, I have now,, maybe five, well, six, six probably."}
+{"speaker": "doctor", "text": "It's not ten. Great!"}
+{"speaker": "patient", "text": "But, it's more about me being really concerned, because this is very weird."}
+{"speaker": "doctor", "text": "OK. No, that's fine. Have you ever had a headache before?"}
+{"speaker": "patient", "text": "Sorry?"}
+{"speaker": "doctor", "text": "Have you ever had a headache like this in the past?"}
+{"speaker": "patient", "text": "Um, well not, really."}
+{"speaker": "doctor", "text": "OK. So, it's a first."}
+{"speaker": "patient", "text": "Like this, I, yeah, like this, no, definitely. It's something new."}
+{"speaker": "doctor", "text": "OK. OK. If you had to say where uh, uh, across the head, uh, the headache is, is it across the front, around the back?"}
+{"speaker": "patient", "text": "It's in uh, one side, uh, the left side, only."}
+{"speaker": "doctor", "text": "And tell me what visual problems are you getting?"}
+{"speaker": "patient", "text": "My vision is quite blurred. Um, it, it's, it's really weird, like some zigzag lines."}
+{"speaker": "doctor", "text": "OK."}
+{"speaker": "patient", "text": "Kind of. I don't know how to describe it properly."}
+{"speaker": "doctor", "text": "OK. And, um, have you tried any painkillers for this already?"}
+{"speaker": "patient", "text": "Yeah, I tried Paracetemol, but uh, didn't work. To be honest, I feel exactly the same."}
+{"speaker": "doctor", "text": "OK. Um, OK. Um, what time did you take the paracetamol? How long ago was it you'd taken it?"}
+{"speaker": "patient", "text": "Uh, well, uh, the headache started like four year, four hours ago. So, I would say like, maybe three hours ago, because I couldn't stand it."}
+{"speaker": "doctor", "text": "OK. Um, and your visual problem is still ongoing now?"}
+{"speaker": "patient", "text": "Yeah, yeah, yeah. I feel a little bit, a little bit better., I cannot stand screens."}
+{"speaker": "patient", "text": "Um, but, yeah, definitely. And, when I move, like the thing is that if I, if I leave bed, I start to feel like, even worse if I move."}
+{"speaker": "patient", "text": "So, I just want to have my hay, my head like really, uh, not moving."}
+{"speaker": "doctor", "text": "OK. OK, Um, so, what about,, have you felt sort of nauseous or like you want to vomit?"}
+{"speaker": "patient", "text": "Ohh yeah. Ohh, I forgot to mention, definitely, I vomit twice."}
+{"speaker": "patient", "text": "Actually, as soon as the, the headache started, I also vomited. So, initially, I thought it was something that I ate, but then the headache started to be really bad, and I still feel nausea."}
+{"speaker": "doctor", "text": "Still feel."}
+{"speaker": "patient", "text": "To be honest, I'm about to vomit, very soon, I think."}
+{"speaker": "doctor", "text": "All right. OK. You've mentioned, in the past, you've had kidney stones, any other medical problems?"}
+{"speaker": "patient", "text": "Sorry?"}
+{"speaker": "doctor", "text": "Uh, you've mentioned that in the past, you've had kidney stones. Have you had any other medical problems in the past?"}
+{"speaker": "patient", "text": "Yes."}
+{"speaker": "patient", "text": "Uh, so, uh, uh, not actually. Uh, my mother has migraines. I'm not sure if that's relevant?"}
+{"speaker": "patient", "text": "And uh, also, I have hypothyroidism in the family."}
+{"speaker": "patient", "text": "So, it might be. I don't know, uh, I've, I don't know."}
+{"speaker": "doctor", "text": ", what else do you have in the family?"}
+{"speaker": "patient", "text": "I think we are losing connection. Sorry, I, I think we lost connection."}
+{"speaker": "doctor", "text": "Ohh, can you still hear me? Ohh, it's gone. You can hear me. Um, you said, you mentioned your mother has migraines. What else do you have in the family?"}
+{"speaker": "patient", "text": "Yeah. Yeah, yeah."}
+{"speaker": "patient", "text": "Hypothyroidism."}
+{"speaker": "doctor", "text": "Hyperthyroid"}
+{"speaker": "patient", "text": ". She also has Hypothyroidism."}
+{"speaker": "doctor", "text": "OK. Bye. OK. Um, and no other relevant family history?"}
+{"speaker": "patient", "text": "Uh, no, not that I'm aware."}
+{"speaker": "doctor", "text": "And do you take any regular medications?"}
+{"speaker": "patient", "text": "Uh, no."}
+{"speaker": "doctor", "text": "Are you allergic to any medications?"}
+{"speaker": "patient", "text": "Not that I'm aware, uh."}
+{"speaker": "patient", "text": "Yeah, not that I'm aware."}
+{"speaker": "doctor", "text": "OK. Is there any chance you could be pregnant?"}
+{"speaker": "patient", "text": "Uh, I really doubt it."}
+{"speaker": "doctor", "text": "Fine. And so, you're not allergic to any medications. Fine from."}
+{"speaker": "doctor", "text": "And what, what were you thinking might be going on? I know you seemed quite worried about it. Was there anything in particular you were worried about?"}
+{"speaker": "patient", "text": "Well, I'm a little bit hypochondriac. So, I feel that this can be some kind of brain tumour, tumour or something? Because, I'm like this is,, really, the pain is so horrible that, or maybe a stroke. I don't know, it's, it's just like you know, you hear so many stories."}
+{"speaker": "patient", "text": "That, you definitely start wonder, if i should go to A and E urgently, because, I might really have something serious."}
+{"speaker": "doctor", "text": "OK. OK, fine. Um, now just, uh, another, uh, question, have you noticed any weakness in your arms or legs, anything like that?"}
+{"speaker": "patient", "text": "No, no, no, no."}
+{"speaker": "doctor", "text": "Uh, and when you're walking, you're able to walk fine in a straight line or is your, your uh walk, are you walking a bit funny?"}
+{"speaker": "patient", "text": "Uh, not really."}
+{"speaker": "doctor", "text": "OK."}
+{"speaker": "patient", "text": "It's really about the head. That's why I find it very weird."}
+{"speaker": "doctor", "text": "OK. So, just, just to clarify what, what you said. This morning, uh, you woke up and then later on in the, in the morning, about four hours ago, you've developed a headache?"}
+{"speaker": "doctor", "text": "Um, on the left side of the head?"}
+{"speaker": "patient", "text": "Yep."}
+{"speaker": "patient", "text": "Yeah."}
+{"speaker": "doctor", "text": "Left side of the head, is it behind the eye?"}
+{"speaker": "patient", "text": "Exactly."}
+{"speaker": "patient", "text": "Sorry?"}
+{"speaker": "doctor", "text": "Is it behind the eye? Is that where the pain is?"}
+{"speaker": "patient", "text": "Uh, no, no it's, ugh, I don't know how to describe it. But it's, just like,, kind of."}
+{"speaker": "doctor", "text": "Um, you've."}
+{"speaker": "doctor", "text": "OK. That's fine. You've noticed that your vision is blurry, there's funny lines, you feel a bit nauseous, you vomited twice."}
+{"speaker": "doctor", "text": "Um, and, uh, you feeling dizzy as well, but your, you've got no neurological symptoms. You're walking fine."}
+{"speaker": "patient", "text": "Yes."}
+{"speaker": "doctor", "text": "Um, and, and you've taken paracetamol and it hasn't helped. Is that all? OK."}
+{"speaker": "patient", "text": "No."}
+{"speaker": "doctor", "text": "So, it sounds like what you're suffering from is what's known as a migraine. Is that something you've heard of before?"}
+{"speaker": "patient", "text": "Yeah."}
+{"speaker": "patient", "text": "Uh. Uh, no, it's the first time."}
+{"speaker": "doctor", "text": "OK."}
+{"speaker": "patient", "text": "But, to be honest, I'm very familiar with the disease, because my mother has it, so."}
+{"speaker": "patient", "text": "Uh, well, but I never had it, and I thought that the onset of migraine will be, you know, in much, uh, early ages. So, that's why I'm not sure, if migraine makes sense.."}
+{"speaker": "doctor", "text": "OK. So, um, usually with, with migraines they can present at different times in people's lives, so, sometimes they can present as a child, sometimes they can present when they're older."}
+{"speaker": "doctor", "text": "Um, and sometimes they can present, you know, even postmenopausally."}
+{"speaker": "doctor", "text": "So, there's different, there's different ways you can get migraines. Uh, and the reason why this sounds like migraines is because it's on one side of the head."}
+{"speaker": "doctor", "text": "typical of a migraine, you've got blurry vision, again which is very typical, with the nausea and vomiting, that's also typical of a migraine."}
+{"speaker": "patient", "text": "Mm-hmm."}
+{"speaker": "doctor", "text": "Now, um, uh, obviously, if the headache is really severe, and I'll suggest some medications you can try, if that doesn't work, we would want to see you, um, as soon as possible, to do like a full neurological exam as well."}
+{"speaker": "doctor", "text": "to make sure that, you know, there's, you know, when we do a more specific examination that, um, everything all seems fine."}
+{"speaker": "patient", "text": "Ohh, that's great."}
+{"speaker": "doctor", "text": "Um, I I would recommend in the time between now and when we can see you, uh, if you take some medications, maybe something like ibuprofen?"}
+{"speaker": "patient", "text": ""}
+{"speaker": "patient", "text": "Yeah."}
+{"speaker": "patient", "text": "OK. So, and, uh, you're, you're saying that if this is a migraine, and if I try that medication. This should go away, kind of, today?"}
+{"speaker": "doctor", "text": "So, yes, a migraine, yeah, no, you know, even sooner than that, we can look at maybe half an hour to forty minutes, depending on what your response to it is, for some people,"}
+{"speaker": "doctor", "text": "Uh, whatever medications they take the migraine doesn't improve, um, and they can last from anywhere from four hours to seventy two hours, migraines can last. Um, but."}
+{"speaker": "patient", "text": "Ugh. OK. That doesn't sound good."}
+{"speaker": "doctor", "text": ""}
+{"speaker": "doctor", "text": "No. So, what, there's lots of medication treatments so, there's, it can be ibuprofen with an anti-sickness, um, so and, which you can get from the pharmacy."}
+{"speaker": "doctor", "text": "Um, and you also to drink, uh, sugary and carbonated drinks, something like Coke."}
+{"speaker": "patient", "text": "OK."}
+{"speaker": "doctor", "text": "For the three of them is, uh, is a good sort of cocktail to start them, then we can go up the treatment ladder, you can get specific migraine relief medication."}
+{"speaker": "doctor", "text": "And that should be something to try between now and when we see you to do the, um, to do the assessment."}
+{"speaker": "patient", "text": "OK."}
+{"speaker": "patient", "text": "OK. Sounds."}
+{"speaker": "doctor", "text": "assessment to where we can see you today at some point."}
+{"speaker": "patient", "text": "OK."}
+{"speaker": "doctor", "text": "And, but however, if you do take these medications and, you know, by the time your appointment time comes in and you feel much better in yourself, you can cancel it, um, you can give us a call and cancel it."}
+{"speaker": "patient", "text": "OK, sounds good, yeah. Sounds, sounds a good plan."}
+{"speaker": "doctor", "text": "OK."}
+{"speaker": "doctor", "text": "Uh, any, any questions for me?"}
+{"speaker": "patient", "text": "Uh, no, thank you very much. You were very helpful."}
+{"speaker": "doctor", "text": "All right. OK. Um, any, any further problems between now and your appointment, please do let us know."}
+{"speaker": "patient", "text": "OK, yeah. Thank you very much."}
+{"speaker": "doctor", "text": "OK. Bye."}
+{"speaker": "patient", "text": ""}
+{"speaker": "patient", "text": "Should I disconnect?"}

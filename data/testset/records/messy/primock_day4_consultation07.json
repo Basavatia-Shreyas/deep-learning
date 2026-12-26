@@ -1,0 +1,88 @@
+{
+ "patient_id": "pt_b24713cb",
+ "visit_date": "2024-06-01",
+ "medications": [
+  {
+   "name": "benzoyl peroxide",
+   "status": "stopped",
+   "authored_on": "2020-01-31",
+   "stopped_on": "2022-09-05"
+  },
+  {
+   "name": "sumatriptan",
+   "status": "stopped",
+   "authored_on": "2020-06-22",
+   "stopped_on": "2023-02-17",
+   "dose_text": "bid prn"
+  },
+  {
+   "name": "zerviate",
+   "status": "stopped",
+   "stopped_on": "2024-01-27"
+  },
+  {
+   "name": "decara",
+   "status": "stopped",
+   "authored_on": "2020-07-13",
+   "stopped_on": "2023-06-25"
+  }
+ ],
+ "conditions": [
+  {
+   "name": "vitamin d deficiency",
+   "status": "resolved",
+   "date": "2015-04-05"
+  },
+  {
+   "name": "migraine",
+   "status": "resolved"
+  },
+  {
+   "name": "seasonal allergic rhinitis",
+   "status": "resolved"
+  },
+  {
+   "name": "vitamin d deficiency",
+   "status": "resolved",
+   "date": "2015-04-05"
+  },
+  {
+   "name": "RECURRENT TONSILLITIS",
+   "status": "resolved"
+  },
+  {
+   "name": "migraine",
+   "status": "resolved"
+  },
+  {
+   "name": "ACNE VULGARIS",
+   "status": "resolved",
+   "date": "2017-08-21"
+  }
+ ],
+ "procedures": [
+  {
+   "name": "TONSILLECTOMY",
+   "date": "2020-12-24"
+  }
+ ],
+ "tests": [
+  {
+   "name": "THROAT CULTURE",
+   "date": "2022-02-09"
+  },
+  {
+   "name": "allergy skin test",
+   "date": "2023-02-16"
+  },
+  {
+   "name": "allergy skin test",
+   "date": "2023-02-16"
+  },
+  {
+   "name": "VITAMIN D LEVEL",
+   "date": "2021-12-26"
+  }
+ ],
+ "allergies": []
+}

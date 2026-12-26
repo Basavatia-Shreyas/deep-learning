@@ -1,0 +1,103 @@
+{
+ "patient_id": "pt_8f1739a8",
+ "visit_date": "2024-06-01",
+ "medications": [
+  {
+   "name": "BENZOYL PEROXIDE",
+   "status": "active",
+   "authored_on": "2022-06-12"
+  },
+  {
+   "name": "zyrtec",
+   "status": "active",
+   "authored_on": "2023-12-06"
+  },
+  {
+   "name": "fer in sol",
+   "status": "active",
+   "authored_on": "2020-08-06",
+   "dose_text": "bid prn"
+  },
+  {
+   "name": "hydocortisone",
+   "status": "active"
+  },
+  {
+   "name": "cetirizine",
+   "status": "active",
+   "authored_on": "2023-12-06"
+  }
+ ],
+ "conditions": [
+  {
+   "name": "acne vulgaris",
+   "status": "active",
+   "date": "2015-04-01"
+  },
+  {
+   "name": "SEASONAL ALLERGIC RHINITIS",
+   "status": "active",
+   "date": "2017-08-02"
+  },
+  {
+   "name": "APPENDICITIS",
+   "status": "resolved",
+   "date": "2018-10-01"
+  },
+  {
+   "name": "ECZEMA",
+   "status": "active",
+   "date": "2015-12-07"
+  },
+  {
+   "name": "IRON DEFICIENCY ANEMIA",
+   "status": "active"
+  },
+  {
+   "name": "seasonal allergic rhinitis",
+   "status": "active",
+   "date": "2017-08-02"
+  },
+  {
+   "name": "iron deficiency anemia",
+   "status": "active"
+  }
+ ],
+ "procedures": [
+  {
+   "name": "APPENDECTOMY"
+  }
+ ],
+ "tests": [
+  {
+   "name": "ABDOMINAL ULTRASOUND",
+   "date": "2022-02-04"
+  },
+  {
+   "name": "ALLERGY SKIN TEST",
+   "date": "2022-01-22"
+  },
+  {
+   "name": "FERRITIN",
+   "date": "2024-02-09"
+  },
+  {
+   "name": "abdominal ultrasound",
+   "date": "2022-02-04"
+  },
+  {
+   "name": "ferritin",
+   "date": "2024-02-09"
+  }
+ ],
+ "allergies": [
+  {
+   "name": "SULFAMETHOXAZOLE",
+   "date": "2015-11-07"
+  },
+  {
+   "name": "sulfamethoxazole",
+   "date": "2015-11-07"
+  }
+ ]
+}

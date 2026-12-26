@@ -1,0 +1,80 @@
+{"speaker": "doctor", "text": "How may I help you?"}
+{"speaker": "patient", "text": "So, I just came in here because for the last day I've been just getting shortness of breath. I recently, yesterday actually, was just busy at home, cleaning out my basement. And, like that was yesterday afternoon, I did that for a couple hours and then at night I just started to get the shortness of breath. It's continued until today. I'm also getting some wheezing and tightness in my chest as well as some cough. So yeah, that's all just been happening over the last day."}
+{"speaker": "doctor", "text": "OK, and uh, is the shortness of breath here now? is it, is at rest? Or are you having that when you're exerting yourself?"}
+{"speaker": "patient", "text": "More so when I'm like exerting myself, if I'm sitting down it's better, but I still have, I would say, like my breathing is not normal right now, like it's, I still have to take deeper breaths. And I do have that chest tightness when I take those deep breaths."}
+{"speaker": "doctor", "text": "OK, do you have any chest pain?"}
+{"speaker": "patient", "text": "No, it's more so just the tightness. I wouldn't call it pain, but I do still have a little bit of wheezing."}
+{"speaker": "doctor", "text": "OK."}
+{"speaker": "patient", "text": "So yeah, that's, that's that."}
+{"speaker": "doctor", "text": "And you mentioned a cough as well. With the cough is it, has it been dry, or have you been bringing up sputum?"}
+{"speaker": "patient", "text": "Uhm, it was, it was mainly dry yesterday, like, like the cough has kind of gone away, but yesterday night I was coughing a lot and it was mostly dry."}
+{"speaker": "doctor", "text": "OK, have you brought up any blood?"}
+{"speaker": "patient", "text": "No."}
+{"speaker": "doctor", "text": "OK, and have you had any infectious symptoms like, eye tearing or red eyes, maybe a runny nose or sore throat?"}
+{"speaker": "patient", "text": "Uhm, not a sore throat, but it does feel like it, it's kind of like just constricted in there like, uhm, I don't know if it's relevant, but I, I do have asthma. Uh, like I was diagnosed ten years ago, but it's been pretty stable, like it's, like just right now. I haven't had shortness of breath for a pretty long time."}
+{"speaker": "doctor", "text": "OK, uh, and, uh, we'll get back to the past medical history shortly, I just wanted to ask a few more symptoms, but certainly could be relevant today. Uhm, so uhm, so you mentioned that you have had some throat tightness. Have you had any loss of smell or, or loss of taste?"}
+{"speaker": "patient", "text": "No, nothing like that."}
+{"speaker": "doctor", "text": "OK, and have you had any fevers or chills?"}
+{"speaker": "patient", "text": "No."}
+{"speaker": "doctor", "text": "OK, have you had any nausea or vomiting?"}
+{"speaker": "patient", "text": "No, no nausea or vomitting."}
+{"speaker": "doctor", "text": "How about, any diarrhea or Constipation?"}
+{"speaker": "patient", "text": "No."}
+{"speaker": "doctor", "text": "And have you had any urinary problems like painful or frequency?"}
+{"speaker": "patient", "text": "No."}
+{"speaker": "doctor", "text": "OK and have you had any night sweats over the last several weeks to months?"}
+{"speaker": "patient", "text": "No, nothing like that."}
+{"speaker": "doctor", "text": "And, uhm, have you had any weight changes over the last little while?"}
+{"speaker": "patient", "text": "No."}
+{"speaker": "doctor", "text": "OK. And have you noticed any skin changes or rashes?"}
+{"speaker": "patient", "text": "Uh, no, I, I do have just like the general, like, eczema, that I use a cream for, but that's just normal for me."}
+{"speaker": "doctor", "text": "OK. And any muscle aches or, or joint pains?"}
+{"speaker": "patient", "text": "No."}
+{"speaker": "doctor", "text": "Have you had any fatigue?"}
+{"speaker": "patient", "text": "No."}
+{"speaker": "doctor", "text": "OK, alright you mentioned asthma as part of your past medical history. Have you been diagnosed with any other conditions?"}
+{"speaker": "patient", "text": "No, it's just asthma and it was diagnosed, I think when I was like, probably 11 or 12 years old."}
+{"speaker": "doctor", "text": "OK, and do you use inhalers for that?"}
+{"speaker": "patient", "text": "Yeah, I have two inhalers, uh, like one, one is like a blue one, one is like an, like an orange one, uh, it's, so I think it's one of them is just like, I take whenever I really need to and the other one I take every day. Uhm, and I haven't been taking the one, uh, I think it's called Ventolin. But I took it like, uh, had to take it like three or four times last night and like, throughout the day yesterday. And it, it did help, but it didn't really relieve some of my symptoms."}
+{"speaker": "doctor", "text": "OK, and prior to that, how often have you been using, uhm, the blue one."}
+{"speaker": "patient", "text": "The blue one before yesterday, probably the last time I used it was probably like a month ago."}
+{"speaker": "doctor", "text": "OK, so you don't need it that that often then?"}
+{"speaker": "patient", "text": "No."}
+{"speaker": "doctor", "text": "Do you have any triggers for asthma that you're aware of, like exercising or going out into the cold or even like allergies like dust or, or, or pollen?"}
+{"speaker": "patient", "text": "Uhm, I do have allergies in the spring. I think it's to pollen and in the winter, it does, like my symptoms do get a bit worse and I have to use the ventil more. But recently for the last few months at least, it's been pretty stable. I haven't really had to use, use it too much."}
+{"speaker": "doctor", "text": "OK, and, and do you use any other medications?"}
+{"speaker": "patient", "text": "Uh, just when I have allergies. I, I just use over the counter allergy meds."}
+{"speaker": "doctor", "text": "OK, and you use a cream for, for your skin too like, yeah?"}
+{"speaker": "patient", "text": "Yeah, I use, like it's, it's, I think it's like a mixture of like a steroid cream."}
+{"speaker": "doctor", "text": "OK, and do you have any allergies to medications?"}
+{"speaker": "patient", "text": "Not that I know of."}
+{"speaker": "doctor", "text": "OK, and are your immunizations up to date?"}
+{"speaker": "patient", "text": "Yeah."}
+{"speaker": "doctor", "text": "Alright, and right now, who are you living with, and whereabouts are you living?"}
+{"speaker": "patient", "text": "Yeah, so I'm just living with a couple roommates. I just go to college and I'm living with three other roommates."}
+{"speaker": "doctor", "text": "OK, and has anybody been sick?"}
+{"speaker": "patient", "text": "No, everyone's been fine."}
+{"speaker": "doctor", "text": "And have you traveled anywhere?"}
+{"speaker": "patient", "text": "Uhm, I decided, like, I, yesterday I went home like, to my parents house and helped my dad, that's where I was cleaning the basement. But besides that, that was, that was uh, that was it?"}
+{"speaker": "doctor", "text": "OK, and sorry, just had to backtrack a little bit. Have you had any hospitalizations, either due to asthma or for any other reason?"}
+{"speaker": "patient", "text": "Uhm, I think when I was 15, I, I had to go to the emergency department, but I, I wasn't hospitalized."}
+{"speaker": "doctor", "text": "OK, and was this, uh, did you have similar symptoms at that time?"}
+{"speaker": "patient", "text": "Yeah, it was, uh, it was for asthma and like, uh, that time it was definitely much much worse and I remember like I was breathing a lot, uh, the shortness of breath was really bad and the ventolin like puffers weren't even helping me at that time."}
+{"speaker": "doctor", "text": "OK yeah, OK, and have you had any surgeries before?"}
+{"speaker": "patient", "text": "No."}
+{"speaker": "doctor", "text": "Alright, so yeah, you mentioned that you're, you're cleaning up the basement yesterday? Was there a lot of dust down there or anything like that, that might have triggered it?"}
+{"speaker": "patient", "text": "Yeah, we were like just moving boxes. There were books here and there that definitely there would have been dust. I should have been more careful, like wore a mask, but I didn't think about it at that time."}
+{"speaker": "doctor", "text": "OK yeah for sure, uh, and do you smoke cigarettes?"}
+{"speaker": "patient", "text": "No, like I can't even stand cigarette smoke."}
+{"speaker": "doctor", "text": "OK, that's good. And do you smoke marijuana or use any cannabis products?"}
+{"speaker": "patient", "text": "Uh, no if I, if I really want marijuana, I would have to go with edibles, I, I can't take the smoke."}
+{"speaker": "doctor", "text": "OK, I see and, do you drink alcohol?"}
+{"speaker": "patient", "text": "Uh just, I would say probably on the weekends I might have four or five beers."}
+{"speaker": "doctor", "text": "OK, and, anybody else in the family have asthma or skin irritation like, like you have?"}
+{"speaker": "patient", "text": "Yeah so my, my older sister actually also was diagnosed with asthma. She also has the eczema that I have and my mom was also diagnosed with asthma when she was a child, but she's been completely fine since then."}
+{"speaker": "doctor", "text": "OK, well that's good that, that she's been OK. Does anybody in the family have any heart or, or lung conditions or any cancers that run in the family?"}
+{"speaker": "patient", "text": "My grandfather died of lung cancer, but he was just, just smoked all throughout his life."}
+{"speaker": "doctor", "text": "OK, uhm, alright, so that was all of the questions that I wanted to ask today. So the next part we'll go on to do a physical exam, but did you have any thing else that maybe I forgot to ask about today?"}
+{"speaker": "patient", "text": "Uh, no, I, I, I think I know what this was caused by, but yeah, let's, let's see. Thanks for your help."}
+{"speaker": "doctor", "text": "Oh you're welcome, so yeah, we'll, we'll, uhm,trial some more puffers and see what we could do, cause certainly it's sounding like an asthma exacerbation, and so definitely let somebody know if your, your breathing is getting more difficult."}
+{"speaker": "patient", "text": "Yep, sounds good."}

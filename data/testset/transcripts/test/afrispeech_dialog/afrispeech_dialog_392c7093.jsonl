@@ -1,0 +1,149 @@
+{"speaker": "doctor", "text": "Good afternoon Mr. Ade"}
+{"speaker": "patient", "text": "Good afternoon doctor"}
+{"speaker": "doctor", "text": "Okay. Please what brought you to the hospital today?"}
+{"speaker": "patient", "text": "Okay. I've been having pain in my abdomen, lower abdomen area"}
+{"speaker": "doctor", "text": "Okay. Sorry. First of all, please, you said your name is Ade?"}
+{"speaker": "patient", "text": "Yes ma"}
+{"speaker": "doctor", "text": "Okay. Please, how old are you?"}
+{"speaker": "patient", "text": "I am 35 years old"}
+{"speaker": "doctor", "text": "Okay. And what tribe are you?"}
+{"speaker": "patient", "text": "I am Yoruba by tribe"}
+{"speaker": "doctor", "text": "Okay. What of your religion?"}
+{"speaker": "patient", "text": "I'm a Christian"}
+{"speaker": "doctor", "text": "Okay. Are you married sir?"}
+{"speaker": "patient", "text": "No. I'm not married"}
+{"speaker": "doctor", "text": "Okay. What do you do for a living? Your occupation"}
+{"speaker": "patient", "text": "I'm a trader"}
+{"speaker": "doctor", "text": "Okay. And where do you live?"}
+{"speaker": "patient", "text": "I live in Ekiti"}
+{"speaker": "doctor", "text": "Okay. Alright Mr. Ade, you said you, you have right, is it what abdominal pain?"}
+{"speaker": "patient", "text": "Yes, lower abdominal pain"}
+{"speaker": "doctor", "text": "Okay. Which side of the abdomen? The right or the left?"}
+{"speaker": "patient", "text": "I think it's on the right side"}
+{"speaker": "doctor", "text": "On the right side"}
+{"speaker": "patient", "text": "Yes, ma"}
+{"speaker": "doctor", "text": "Okay. Please when did you notice this pain?"}
+{"speaker": "patient", "text": "I think I started noticing the pain like two days ago"}
+{"speaker": "doctor", "text": "Okay. And"}
+{"speaker": "patient", "text": "Two days ago"}
+{"speaker": "doctor", "text": "Okay. Please how, how would you describe the character of this pain? Is it sharp? Is it burning? Is it dull?"}
+{"speaker": "patient", "text": "I think the pain is sharp in nature"}
+{"speaker": "doctor", "text": "Okay. Does it, does it move?, like does it radiate to anywhere? Do you feel the pain maybe at the other side, maybe at the left or does it move to your upper abdomen or to your back or the pain is just in one particular position"}
+{"speaker": "patient", "text": "The pain is, it doesn't move anywhere. It's just in one particular position"}
+{"speaker": "doctor", "text": "Okay. It doesn't radiate. Okay"}
+{"speaker": "patient", "text": "Yes"}
+{"speaker": "doctor", "text": "And, have you taken anything since you started experiencing this pain. Have you taken anything to relieve the pain?"}
+{"speaker": "patient", "text": "Okay. Yes, I've, I've taken some medications but the pain is still not going away"}
+{"speaker": "doctor", "text": "Okay. So, is there anything that makes the pain worse? Let's say if, if you're moving or if you lie down or if you sit up, does it make the pain worse or does it relieve the pain. Is there anything you'll do that'll make the pain worse?"}
+{"speaker": "patient", "text": "Not really."}
+{"speaker": "doctor", "text": "Okay. The pain is always there?"}
+{"speaker": "patient", "text": "Not really. I can't, Yes, just, just there"}
+{"speaker": "doctor", "text": "Okay. And, okay, let's say on a scale of 1 to 10, with ten being the worst pain ever, how would you grade your pain? On a scale of 1 to 10, how severe is it?"}
+{"speaker": "patient", "text": "I think I'll give it an 8/10."}
+{"speaker": "doctor", "text": "Okay. I'm very sorry about that sir."}
+{"speaker": "patient", "text": "Thank you."}
+{"speaker": "doctor", "text": "Does the pain worsen when you, let's say when you cough?"}
+{"speaker": "patient", "text": "Yes, yes, it worsens when I cough or when I'm moving"}
+{"speaker": "doctor", "text": "Okay. Is there any associated swelling at that site where you're feeling the pain"}
+{"speaker": "patient", "text": "Sorry. I didn't get you"}
+{"speaker": "doctor", "text": "Is there any swelling at the site of the pain? Where you're feeling the pain, is there a swelling there?"}
+{"speaker": "patient", "text": "No. There's no, there's no swelling at the site of the pain."}
+{"speaker": "doctor", "text": "Okay. And, did you have, were you involved in any let's say accident? Did you fall before you started feeling the pain, did you fall, did someone hit you at that site? Or blow you?"}
+{"speaker": "patient", "text": "No. I wasn't, I didn't experience any fall or there's no, nobody hit me at that site of the pain."}
+{"speaker": "doctor", "text": "Okay. This pain, is it constant or does it change, let's say is it bad in the morning and better in the afternoon or, or worse at night or it's just constant?"}
+{"speaker": "doctor", "text": "You said..."}
+{"speaker": "patient", "text": "Okay, whether the pain is constant. No it's not, it's not constant"}
+{"speaker": "doctor", "text": "Okay it's not constant?"}
+{"speaker": "patient", "text": "Oh sorry, the pain is actually constant"}
+{"speaker": "doctor", "text": "Okay."}
+{"speaker": "patient", "text": "And like it doesn't go away. It just stays, I don't feel ..."}
+{"speaker": "doctor", "text": "It doesn't change with time?"}
+{"speaker": "patient", "text": "Yes, yes it doesn't change with time"}
+{"speaker": "doctor", "text": "Okay, okay, do you have loss of...I'm coming. Do you experience any headache?"}
+{"speaker": "patient", "text": "No. I don't experience any headache"}
+{"speaker": "doctor", "text": "Okay, how about dizziness or fainting?"}
+{"speaker": "patient", "text": "I also do not, I don't, I've not experienced fainting or dizziness"}
+{"speaker": "doctor", "text": "Okay, and how about chest pain? Is there any chest pain?"}
+{"speaker": "patient", "text": "No. I also do not experience chest pain"}
+{"speaker": "doctor", "text": "Okay, how about coughing"}
+{"speaker": "patient", "text": "Yes, I use to, I do cough and anytime I cough, the pain worsens"}
+{"speaker": "doctor", "text": "Okay. When you cough, do you see blood in your cough"}
+{"speaker": "patient", "text": "No. There's no, no blood. I don't use to see blood when I cough"}
+{"speaker": "doctor", "text": "Okay. But do you have difficulty in breathing or you're breathing normal"}
+{"speaker": "patient", "text": "No. I just don't have difficulty in breathing"}
+{"speaker": "doctor", "text": "Okay, what of loss of appetite? Do you have loss of appetite?"}
+{"speaker": "patient", "text": "Yeah, I used to experience loss of appetite"}
+{"speaker": "doctor", "text": "Okay, what of, what of nausea? Were you feeling nauseous? Or vomiting?"}
+{"speaker": "patient", "text": "Yeah, I usually feel nauseous also"}
+{"speaker": "doctor", "text": "Do you vomit? Did you ever vomit since this started?"}
+{"speaker": "patient", "text": "Yes. I think I've vomited like twice now"}
+{"speaker": "doctor", "text": "Okay. Twice? Was it on the same day?"}
+{"speaker": "patient", "text": "No. It wasn't on the same day"}
+{"speaker": "doctor", "text": "Okay. Please do you remember the colour of the, of the content you vomited? Was it yellowish or greenish? Or just?"}
+{"speaker": "patient", "text": "It was yellowish"}
+{"speaker": "doctor", "text": "Okay. Was it plenty? Was, was the volume, how would you say, was it small quantity or was it a lot?"}
+{"speaker": "patient", "text": "It was just, it wasn't a lot and it wasn't too small. Just somewhere around the middle."}
+{"speaker": "doctor", "text": "Okay and how about your bowel movement? Have you been going to the toilet the way you usually go or are you having diarrhoea?"}
+{"speaker": "patient", "text": "No, I think I don't notice...No, I don't, I don't experience diarrhoea"}
+{"speaker": "doctor", "text": "Okay. And no, is there blood or mucus in your stool?"}
+{"speaker": "patient", "text": "No. There's no blood and there's no mucus also"}
+{"speaker": "doctor", "text": "Okay. Are you experiencing groin pain? Pain around your groin?"}
+{"speaker": "patient", "text": "No, no groin pain"}
+{"speaker": "doctor", "text": "Okay. Do you urinate more at night?"}
+{"speaker": "patient", "text": "No, my urine is normal"}
+{"speaker": "doctor", "text": "Do you, okay, do you think, have you been urinating less than usual or more than usual or your urine volume is still normal?"}
+{"speaker": "patient", "text": "No, I think my urine is just fine, it's just, it's normal"}
+{"speaker": "doctor", "text": "Okay. And have you seen blood in your urine? Since you started experiencing this"}
+{"speaker": "patient", "text": "No, there's no blood in my urine."}
+{"speaker": "doctor", "text": "Okay. Have you had fever?"}
+{"speaker": "patient", "text": "No fever also. I've not experienced fever."}
+{"speaker": "doctor", "text": "Have you had fever? Okay, and have you lost weight?"}
+{"speaker": "patient", "text": "No fever. I think my weight is just fine, just normal"}
+{"speaker": "doctor", "text": "Okay. And, were you in contact with any, anybody who was ill or coughing before you started experiencing this pain?"}
+{"speaker": "patient", "text": "No I don't, I can't remember being in contact with anybody of such"}
+{"speaker": "doctor", "text": "Okay, Alright, Do you have, do you experience pain when you want to swallow food"}
+{"speaker": "patient", "text": "No, I don't experience pain when I'm swallowing"}
+{"speaker": "doctor", "text": "Okay, and have you noticed, when you look in the mirror, have you noticed yellowish colouration of your eye?"}
+{"speaker": "patient", "text": "No, I've not noticed any of such colouration"}
+{"speaker": "doctor", "text": "Okay. Do you have joint pain? Or swelling? Joint swelling?"}
+{"speaker": "patient", "text": "Joint pain?"}
+{"speaker": "doctor", "text": "Yes"}
+{"speaker": "patient", "text": "No. I also do not have those."}
+{"speaker": "doctor", "text": "Okay. And, okay, have you experienced this before, before now? This pain"}
+{"speaker": "patient", "text": "Okay. No I've not experienced this before. This is the first time I'm experiencing it."}
+{"speaker": "doctor", "text": "Okay. Do you have? Have you had diabetes before?"}
+{"speaker": "patient", "text": "No"}
+{"speaker": "doctor", "text": "Okay. How about tuberculosis?"}
+{"speaker": "patient", "text": "No. I've not had tuberculosis"}
+{"speaker": "doctor", "text": "Okay. Or any kidney disease before?"}
+{"speaker": "patient", "text": "No, no kidney disease also"}
+{"speaker": "doctor", "text": "How about hypertension?"}
+{"speaker": "patient", "text": "No. I've not had hypertension"}
+{"speaker": "doctor", "text": "Okay. But does anyone in your family has, have any of these issues?"}
+{"speaker": "patient", "text": "No, there's no one in my family that's had any of these issues you mentioned"}
+{"speaker": "doctor", "text": "Okay. Have you had any surgery before?"}
+{"speaker": "patient", "text": "No. I've not had surgery before. I've not had any surgery."}
+{"speaker": "doctor", "text": "Okay. Do you smoke cigarettes?"}
+{"speaker": "patient", "text": "No. I do not smoke cigarettes"}
+{"speaker": "doctor", "text": "How about alcohol? Do you take alcohol"}
+{"speaker": "patient", "text": "Occasionally, I take alcohol"}
+{"speaker": "doctor", "text": "Okay. Let's say in a week, how many bottles of alcohol would you say you consume?"}
+{"speaker": "patient", "text": "Sorry?"}
+{"speaker": "doctor", "text": "In a week, how many bottles of alcohol would you say you, you consume?"}
+{"speaker": "patient", "text": "In a week, maybe just one or two"}
+{"speaker": "doctor", "text": "Okay. Do you take any of these drugs like cocaine or the rest?"}
+{"speaker": "patient", "text": "No, I don't"}
+{"speaker": "doctor", "text": "Okay. So, currently, are you on any medication? Are you taking drugs? Are you treating anything right now?"}
+{"speaker": "patient", "text": "No, I'm not taking any medication currently"}
+{"speaker": "doctor", "text": "Okay. And, do you have any allergy or is there any drug or food that you're allergic to?"}
+{"speaker": "patient", "text": "No, I'm not allergic to any drug or food I'm aware of"}
+{"speaker": "doctor", "text": "Okay, alright. I'm really sorry about your... the symptoms you're experiencing"}
+{"speaker": "patient", "text": "Thank you"}
+{"speaker": "doctor", "text": "Yes, so we'll do some tests so that we'll know what's going on and start treatment immediately"}
+{"speaker": "patient", "text": "Okay"}
+{"speaker": "doctor", "text": "Okay"}
+{"speaker": "patient", "text": "Thank you"}
+{"speaker": "doctor", "text": "Thank you, yes. I'll see you next time"}
+{"speaker": "patient", "text": "Alright, see you next time ma"}
+{"speaker": "doctor", "text": "Okay, alright, have a good day Mr. Ade"}
+{"speaker": "patient", "text": "Thank you"}

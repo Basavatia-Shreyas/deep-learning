@@ -1,0 +1,63 @@
+{
+ "patient_id": "pt_31cb5148",
+ "visit_date": "2024-06-01",
+ "medications": [
+  {
+   "name": "ferrous sulfate",
+   "status": "active"
+  },
+  {
+   "name": "sumatriptan",
+   "status": "active",
+   "dose_text": "bid prn"
+  },
+  {
+   "name": "ferrous sulfate",
+   "status": "active"
+  }
+ ],
+ "conditions": [
+  {
+   "name": "WRIST FRACTURE",
+   "status": "resolved",
+   "date": "2018-04-26"
+  },
+  {
+   "name": "migraines NOS",
+   "status": "active",
+   "date": "2020-03-16"
+  },
+  {
+   "name": "APPENDICITIS",
+   "status": "resolved"
+  },
+  {
+   "name": "IRON DEFICIENCY ANEMIA",
+   "status": "active",
+   "date": "2018-10-17"
+  }
+ ],
+ "procedures": [
+  {
+   "name": "CLOSED REDUCTION"
+  },
+  {
+   "name": "APPENDECTOMY",
+   "date": "2016-10-02"
+  }
+ ],
+ "tests": [
+  {
+   "name": "FERRITIN",
+   "date": "2023-11-26"
+  },
+  {
+   "name": "abdominal ultrasound",
+   "date": "2022-06-26"
+  },
+  {
+   "name": "WRIST X RAY"
+  }
+ ],
+ "allergies": []
+}

@@ -1,0 +1,74 @@
+{
+ "patient_id": "pt_0fd061de",
+ "visit_date": "2024-06-01",
+ "medications": [
+  {
+   "name": "CETIRIZINE",
+   "status": "active",
+   "authored_on": "2021-05-10",
+   "dose_text": "1 tab po qd"
+  },
+  {
+   "name": "HYDROCORTISONE",
+   "status": "active",
+   "dose_text": "take as directed"
+  }
+ ],
+ "conditions": [
+  {
+   "name": "seasonal allergic rhinitis",
+   "status": "active",
+   "date": "2015-06-26"
+  },
+  {
+   "name": "seaonal allergic rhinitis",
+   "status": "active",
+   "date": "2015-06-26"
+  },
+  {
+   "name": "ECZEMA",
+   "status": "active",
+   "date": "2018-06-07"
+  },
+  {
+   "name": "APPENDICITIS",
+   "status": "resolved",
+   "date": "2019-01-27"
+  },
+  {
+   "name": "RECURRENT TONSILLITIS",
+   "status": "resolved"
+  }
+ ],
+ "procedures": [
+  {
+   "name": "appendectomy"
+  },
+  {
+   "name": "appendecomy"
+  },
+  {
+   "name": "tonsillectomy",
+   "date": "2021-11-27"
+  },
+  {
+   "name": "TONSILLECTOMY",
+   "date": "2021-11-27"
+  }
+ ],
+ "tests": [
+  {
+   "name": "abdominal ultasound",
+   "date": "2023-01-01"
+  },
+  {
+   "name": "throat culture",
+   "date": "2023-06-13"
+  },
+  {
+   "name": "ALLERGY SKIN TEST",
+   "date": "2022-05-20"
+  }
+ ],
+ "allergies": []
+}

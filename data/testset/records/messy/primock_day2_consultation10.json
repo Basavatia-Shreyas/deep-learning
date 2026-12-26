@@ -1,0 +1,87 @@
+{
+ "patient_id": "pt_66a9decd",
+ "visit_date": "2024-06-01",
+ "medications": [
+  {
+   "name": "benzoyl peroxide",
+   "status": "stopped",
+   "authored_on": "2020-08-22",
+   "stopped_on": "2023-12-25",
+   "dose_text": "1 po qhs"
+  },
+  {
+   "name": "PARACETAMOL",
+   "status": "active",
+   "authored_on": "2023-03-21"
+  },
+  {
+   "name": "hydrocortisne",
+   "status": "stopped",
+   "authored_on": "2020-09-21",
+   "stopped_on": "2023-02-06",
+   "dose_text": "1 tab po qd"
+  },
+  {
+   "name": "sertraline",
+   "status": "active",
+   "authored_on": "2024-03-07",
+   "dose_text": "1 po qhs"
+  },
+  {
+   "name": "benzoyl peroxide",
+   "status": "stopped",
+   "authored_on": "2020-08-22",
+   "stopped_on": "2023-12-25",
+   "dose_text": "1 po qhs"
+  },
+  {
+   "name": "feosol",
+   "status": "stopped",
+   "stopped_on": "2022-06-28",
+   "dose_text": "1 po qhs"
+  }
+ ],
+ "conditions": [
+  {
+   "name": "IRON DEFICIENCY ANEMIA",
+   "status": "active",
+   "date": "2016-06-07"
+  },
+  {
+   "name": "eczema",
+   "status": "active"
+  },
+  {
+   "name": "ACNE VULGARIS",
+   "status": "active",
+   "date": "2018-08-07"
+  },
+  {
+   "name": "appendicitis",
+   "status": "resolved"
+  },
+  {
+   "name": "eczema",
+   "status": "active"
+  }
+ ],
+ "procedures": [
+  {
+   "name": "APPENDECTOMY"
+  },
+  {
+   "name": "appendectomy"
+  }
+ ],
+ "tests": [
+  {
+   "name": "ABDOMINAL ULTRASOUND",
+   "date": "2024-01-13"
+  },
+  {
+   "name": "feritin",
+   "date": "2024-01-05"
+  }
+ ],
+ "allergies": []
+}

@@ -1,0 +1,66 @@
+{
+ "patient_id": "pt_0b3971a9",
+ "visit_date": "2024-06-01",
+ "medications": [
+  {
+   "name": "fer in sol",
+   "status": "stopped",
+   "authored_on": "2018-01-13",
+   "stopped_on": "2022-06-21",
+   "dose_text": "1 tab po qd"
+  },
+  {
+   "name": "ferrous sulfate",
+   "status": "stopped",
+   "authored_on": "2018-01-13",
+   "stopped_on": "2022-06-21",
+   "dose_text": "1 tab po qd"
+  },
+  {
+   "name": "ramipril",
+   "status": "active",
+   "dose_text": "take as directed"
+  }
+ ],
+ "conditions": [
+  {
+   "name": "appendicitis",
+   "status": "resolved",
+   "date": "2018-10-27"
+  },
+  {
+   "name": "recurrent tnsillitis",
+   "status": "resolved"
+  },
+  {
+   "name": "IRON DEFICIENCY ANEMIA",
+   "status": "active"
+  }
+ ],
+ "procedures": [
+  {
+   "name": "tonsillectomy",
+   "date": "2017-01-09"
+  },
+  {
+   "name": "tonsillectomy",
+   "date": "2017-01-09"
+  },
+  {
+   "name": "APPENDECTOMY"
+  }
+ ],
+ "tests": [
+  {
+   "name": "ABDOMINAL ULTRASOUND"
+  },
+  {
+   "name": "throat culture",
+   "date": "2023-04-06"
+  },
+  {
+   "name": "FERRITIN"
+  }
+ ],
+ "allergies": []
+}

@@ -1,0 +1,72 @@
+{
+ "patient_id": "pt_c978b13b",
+ "visit_date": "2024-06-01",
+ "medications": [
+  {
+   "name": "desquam",
+   "status": "active",
+   "dose_text": "1 tab po qd"
+  },
+  {
+   "name": "forfivo",
+   "status": "stopped",
+   "stopped_on": "2023-07-23",
+   "dose_text": "1 po qhs"
+  },
+  {
+   "name": "serouel",
+   "status": "active",
+   "authored_on": "2023-01-20",
+   "dose_text": "bid prn"
+  },
+  {
+   "name": "benzoyl peroxide",
+   "status": "active",
+   "dose_text": "1 tab po qd"
+  }
+ ],
+ "conditions": [
+  {
+   "name": "WRIST FRACTURE",
+   "status": "resolved"
+  },
+  {
+   "name": "ACNE VULGARIS",
+   "status": "active"
+  },
+  {
+   "name": "RECURRENT TONSILLITIS",
+   "status": "resolved",
+   "date": "2019-12-08"
+  }
+ ],
+ "procedures": [
+  {
+   "name": "CLOSED REDUCTION",
+   "date": "2020-09-25"
+  },
+  {
+   "name": "tonsillectmy"
+  }
+ ],
+ "tests": [
+  {
+   "name": "wrst x ray",
+   "date": "2023-02-23"
+  },
+  {
+   "name": "THROAT CULTURE",
+   "date": "2023-04-02"
+  }
+ ],
+ "allergies": [
+  {
+   "name": "cephalexin",
+   "date": "2010-10-29"
+  },
+  {
+   "name": "cephalexin",
+   "date": "2010-10-29"
+  }
+ ]
+}

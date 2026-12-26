@@ -1,0 +1,107 @@
+row	start	end	speaker	priority	checked	text	google_differs
+0	3.26	5.06	doctor	low		Hi. How are you today?	
+1	5.42	7.70	patient	low		I figured you were running late.	
+2	7.34	10.34	doctor	low		I just had to run for something quick. Sorry about that.	
+3	11.26	20.20	patient	medium		Good. It's chilly out. I didn't get coffee. So if I seem slow and unable to think, I have closing today,	good > -
+4	20.07	20.92	doctor	low		Oh, good.	
+5	22.47	34.96	patient	medium		which I've gotten to squeeze. I just got another day with all kinds of stuff. It kinda stresses me out to have to have things all lined up throughout the day.	gotten > gone | kinda > kind of
+6	37.40	65.37	patient	medium		The club got to meet Jess's mom to put the car seat in the car so she can go pick up Lucille. She wants to take Ian, so it's not as shocking for Lucille. So they need both car seats, then I've got to go back and get Ian for Cub Scouts. It's the big PAC meeting. I've never been to a PAC meeting, so I don't know what we're going to do there. Ian's sleeping over.	car seat > carseat | as > a | ian > eaten | club > cub | pac > pack | pac > pack | ian s > and
+7	65.87	68.86	doctor	medium		Are you, like, a den dad or something, or are you just going?	dad > - | are > -
+8	69.43	88.19	patient	medium		No. I'm just a adult in the Cub Scouts. You've got to go with your kid. You don't just drop them off, which I imagine maybe the older kids just get dropped off. I don't know. He's going to sleep over. Did I tell you how I lost a bedroom?	adult > dull | he > it | to sleep over did > good | a > my
+9	88.06	88.66	doctor	low		Yes.	
+10	88.15	114.89	patient	medium		Yes. He's going to sleep in my bed tonight. He's going to learn to skate tomorrow. It's going through March. That seems like an awful long time to teach kids to skate. I would think that at some point, they'd give them a stick and a puck, and I don't know. So I gotta do that tomorrow. His Cub Scouts are visiting a fire station at ten. Neat. I	yes > - | skate > ski | d > - | gotta > got to | his > is | neat > meet
+11	116.53	127.32	patient	low		really got the winner's share of the farm. All male players on my team are going out Saturday night, and Sunday, I have a football game.	
+12	127.62	129.66	doctor	low		What are you going to do with all your free time?	
+13	131.76	155.94	patient	medium		Well, hopefully, Ian will go to bed early. Sunday morning, I'll probably end up sleeping late. I'll probably be a little hungover. The whole thing just makes me anxious. I don't know if it's just the closing that makes me anxious or if it's having all of these things to do at a week of a week of a kind of coming home and just doing	ian will > and we ll | hungover > hung over
+14	155.90	184.27	patient	medium		titles and working from home. I've been going to the office, but going home in the afternoon, there's no real pressure or stress on me to get things done. Where today, I've got I mean, I have got plenty of time. I've already got documents I had to order and uploaded Updated play Payoff. So I've been waiting on that. I went and saw Doctor Mica on Tuesday.	where today > or should | ve > have | documents > - | and > an | play payoff > playoff | went and saw doctor mica > want to tell dr micah
+15	184.15	206.12	patient	medium	c	At first, she was cutting back my Wellbutrin. And then in the very end, she asked me, are you depressed? And I go, a little bit. She was like, oh, we don't want to go down on the Wellbutrin if you're depressed. So I have to lie to her next time. No. I'm not depressed. I'm feeling great.	at first > apps for | welborn > well room | well burn > wellborn
+16	206.69	214.01	doctor	medium	c	You wanna go down, and I guess your concern is making you more anxious. Could you tell her that that that's more of an issue than your depression?	wanna > want to
+17	215.62	218.46	patient	medium		I guess I could. I see her after Thanksgiving.	guess i could > just wake up | her > you re
+18	218.95	236.94	doctor	medium		I don't know. It seems to me sort of characteristic that the actual story is a perfect Perfectly reasonable story. But you're thinking you better tell her a different story because somehow that seems more like it could get you what you want even though the actual story is, like I said, not only pretty reasonable, but would serve you just as well.	- > d
+19	238.44	242.56	patient	low		I'll try it then. I'm glad you're picking up on these things.	
+20	242.91	243.50	doctor	low		Good.	
+21	245.86	263.91	patient	high	c	I couldn't remember. She said to go up on the Prozac, and I can't remember if she told me not to go up on the Prozac, but I'm going up on it anyways. I'm now taking twenty five milligrams of the lamotrigine in the morning.	i m > - | latimeprine > laundry a lot of my green
+22	263.91	264.84	doctor	low		What's that?	
+23	265.94	270.39	patient	high	x	Um, the lysine more.	lysine > west series cast
+24	269.45	270.77	doctor	low		Less than or more?	
+25	272.83	294.17	patient	high	c	So I'm taking a hundred at night and twenty five in the morning. I think she's trying to get me on that and the Prozac, and that's it. Maybe the Klonopin. I don't know. As needed, which is all the time. I don't seem anxious when I go to bed because I fall asleep on the couch, and I wake up all discombobulated.	copaplane > copper play
+26	294.30	295.22	doctor	low		Good.	
+27	295.65	296.33	patient	medium		Uh-huh.	huh > -
+28	296.86	299.70	doctor	low		I mean, not the discombobulated part, but	
+29	300.46	302.18	patient	low		But not being anxious. Yeah.	
+30	302.46	323.91	doctor	medium		And it sounds like it has something to do with having all this stuff to do. I guess my impression is that most of it isn't stuff that in itself is hard or worrisome in terms of what it involves. It's more like things have kind of gotta go right. You're not going to have a lot of time to be worried or be down or be distracted. So maybe you're kind of worried of what will happen if you're feeling one of those ways.	in > and | it s > - | gotta > got to
+31	326.09	352.92	patient	medium		Or just if there is some hiccup somewhere, I'm always wary of hiccups. You know? Like, they just got to get a big A bank check. Are they going to be able to get a bank check? They've got to bring, like, six thousand to closing. So is she going to have time to do that? Maybe she will. Maybe she won't. I don't know. I'm not going to risk	hiccup > pick up | got > forgot | big a bank check > baby at banks | bank check > big truck | to > -
+32	353.89	364.01	patient	medium		the Of a personal check for six thousand dollars. I guess you have to. The only way to be safe on a deposit in ten day Is ten days.	dollars > - | day > days
+33	364.12	365.05	doctor	low		Oh, really?	
+34	366.38	373.39	patient	medium		Yeah. I guess maybe at that point, a bank can't dispute it against another bank.	a bank > you
+35	373.69	376.69	doctor	low		You mean if it hasn't been returned in ten days, it's good?	
+36	378.20	399.27	patient	medium		Right. So Bank of America, if you depart Deposit large amounts of money, will hold it for ten days, which I tell people they should get it Get wire. First, I tell them they shouldn't do Bank of America, but they should do They should get the money wired because the bank takes too long.	
+37	400.98	410.39	patient	medium		I didn't have anyone to go to the game, so I sent out an email. I'm now going to get I'm now getting all of these emails.	i m > -
+38	412.27	413.83	patient	low		Is it time? Are we done?	
+39	414.32	415.17	doctor	low		Not yet.	
+40	419.71	421.92	patient	medium		There was a lot of traffic too.	too > to
+41	422.51	426.15	doctor	low		Does this feel like just something else you just had to do this morning?	
+42	427.87	453.42	patient	medium		No. Not really. It's like I did some work this morning, taking a shower. I don't know why. I just always feel it's a chore. But I had to take one today. After two weeks, I've gone to take a shower. I need a haircut. I should have gotten one today. I always buy Supercuts. Do you get a Supercuts? I think you get a hundred dollar haircut.	it s > is | ve gone > m going | buy supercuts do you get a > by | dollar > -
+43	453.50	455.54	doctor	medium		It's fifty dollars, I think.	dollars > -
+44	453.94	457.81	patient	medium		It's gone up.	it s gone up > is ghana
+45	458.46	460.42	doctor	low		Just after my Pilates class.	
+46	463.58	492.50	patient	medium	c	It's always a roll of the dice when you go to Supercuts. You never know if you're going to get, shockingly, my hair is not easy to cut. They're afraid of me being bald. And then on the top, if it's too short, it sticks straight up. I'm like, just cut it short. It'll grow back. It saves me money because it's the less I have to get my haircut. Cut it short, and I'll let it grow long. I grow, like, four times a year.	cut > 10 | ll > will | and > - | i grow > a girl
+47	493.02	496.74	patient	medium		The break depends on the year.	depends > defends
+48	498.86	525.00	patient	medium		Was hoping we were somehow going to avoid Ian playing hockey. It's just very expensive. You've gotta buy him equipment every year. They can get used equipment, but there weren't any used helmets. He had to buy a new helmet. Just bought it. So I don't care as much. At some point, it gets expensive. It should be entertaining, though. Him learning to skate,	- > i | ian > and | gotta > got to | he > - | it > them
+49	525.12	535.00	patient	medium		falling over all over the place, those little kids, he hasn't signed up. So I'm anxious about that. I've got to sign him up, and we're bringing the check.	ve got > forgot
+50	535.39	536.31	doctor	low		Where is it?	
+51	537.13	546.93	patient	medium		You know the y You know where the y m c YMCA is? There's a rink two blocks from the house. He's already been to the firehouse, but	y > 1 | y m c > ymca | s > is | rink > rank
+52	546.89	549.25	doctor	low		Can't take too many trips to the firehouse.	
+53	550.31	564.19	patient	high	c	I guess not. This Cub Scout stuff is kinda frequent. There's lots of things to do. There's another meeting. There's a den meeting. I'm trying to get all straight between den slash pack.	cubs gout > cub scout | kinda > kind of | - > a | den meeting > dead meaning | den slash pack he is soccer s > dens last pass yes stalkers
+54	564.57	566.37	doctor	low		He is a busy fellow.	
+55	566.50	567.58	patient	low		He is.	
+56	567.85	570.37	doctor	low		Soccer and hockey and Cub Scouts?	
+57	570.65	572.05	patient	low		Soccer's gone.	
+58	572.08	572.69	doctor	low		Right.	
+59	573.69	599.81	patient	medium		But, yeah, he's got a lot of energy. You know? If he just sit around the house, he just bounces. He doesn't do it when he comes over to my place. He just kinda sits, hangs out, and watches TV. He's pretty mellow. We go out to dinner, and he's mellow. But when he's home with Jess, he pushes her out a lot more than he pushes me. In fact, he doesn't really push me at all.	kinda > kind of | hangs > things | tv he s pretty mellow > cheap | he s > his | jess he > jesse | in fact he > and talk to you
+60	599.87	601.99	doctor	medium		In what ways does he push her?	push her > pressure
+61	602.00	603.09	patient	low		Just not listening.	
+62	603.71	605.51	doctor	low		Bouncing around, not listening.	
+63	607.94	614.86	patient	medium		Don't bring food in here, and he brings the food in here. Don't bring food in here, and he brings the food in here.	food > stuff
+64	614.89	616.06	doctor	low		Up on the couch.	
+65	617.06	628.00	patient	medium		Right. So I don't know why he acts really different with me. Just probably because he's around her enough that he knows her buttons. He hasn't figured out mine yet, or maybe he hears me. I tickle him.	buttons > buns | he hears > sears | tickle him > took am
+66	628.27	636.39	doctor	medium		You know, there could be any number of reasons. I don't think that he It's that he's not around you enough not to know your buttons. He would learn those pretty fast.	he > - | buttons > buns
+67	640.30	647.54	patient	medium		When he does come over, he does spend a lot of time downstairs running around, so he gets a lot of his energy out. They're so loud.	- > and | they re > there
+68	648.17	658.35	doctor	medium		I don't know. I'm very much speculating here, but it sounds like Jess is sort of on him a fair amount and worries about him a lot. And he could be kind of pushing back.	jess is > jesse s | worries > worried
+69	659.87	662.62	patient	low		That's probably it. It sounds more like Jess.	
+70	663.03	681.27	doctor	medium		That's why I'm careful to say that I don't really know, but he just doesn't do the same thing with you. There could be some of that on his side too where he feels a little needier for her in a way. You know, mom comforting stuff like that. He kind of gives her a hard time because of that, which sometimes kids do.	too > to | needier > meteor
+71	682.91	685.36	patient	low		Or is it just trying to get attention?	
+72	686.29	690.25	doctor	medium		Maybe it's to compete more with Lucille if it's around her. Sure.	with > was
+73	692.53	694.89	patient	medium		He's used to me ignoring him.	he s used > easiest
+74	695.26	701.95	doctor	low		No. It's probably not that. I mean, I don't know how much you ignore him, but it's not something kids get used to.	
+75	703.42	707.38	patient	medium		I don't know. Ignore him that much. He has so many damned questions.	ignore > - | he has > yes
+76	708.00	712.20	doctor	low		He sounds like a very energetic, vigorous, curious, active kid.	
+77	712.56	713.16	patient	low		Yeah.	
+78	713.68	725.02	doctor	low		That's great. I mean, it's especially tough for the people who have to look after him all the time. I mean, those are very nice qualities. I'm not saying it's not the easiest one for you, but it's pretty nice.	
+79	726.74	753.15	patient	medium		It'll be interesting. He doesn't seem I don't know. He's kind of skinny, so it's like, I don't know how he would get do getting banged around in hockey. When they're little, they don't go flying into each other. They just kind of bang into each other and fall down. They don't know what they're doing unless they have another brother, and then they dominate. I noticed that with soccer.	bang into > bingen to
+80	753.35	762.99	patient	medium		All the kids with older brothers were much better. I had a kid who scored seven goals, who had Who has two older brothers.	older > all her | - > all
+81	763.58	766.74	doctor	low		They play with them more, and they have to play up to their brothers.	
+82	767.93	796.05	patient	medium		Like Lucille, when she starts soccer, she'll be much better than when Ian started because she already been kicking around a ball. Lucille's another year and a half. It'll be two and a half years before she can play. Instead of being cranky sitting in her little stroller, at some point, she'll become more wanting to play and run around. She does that some too, but sometimes she just wants to sit in the stroller and being cranky.	when ian > 1 even | ll > will | her > our | some too > sum to
+83	795.85	804.53	patient	medium		She doesn't want anything else. It starts early. You'll see. You see, you're choosing your words carefully.	anything > anyting | it > -
+84	804.92	806.80	doctor	low		How to respond to that one?	
+85	810.26	833.99	patient	medium	c	I need coffee. I'll go home and make coffee. It's such a pain, though. Go home. The three or four minutes, it takes it takes a while. You gotta go You got to wash the pot out, empty the thing, put in the filter, and put the coffee in. I don't know why. These little things in life just get in my way, the hiccups.	i need > are you | and > to | gotta > got to | these > he s a | - > should
+86	835.47	841.11	patient	low		I wonder if Lucille is going to go with her grandmother when she picks her up today.	
+87	841.55	843.67	doctor	low		You mean she might get cranky?	
+88	846.02	854.84	patient	medium		I'm hoping I'll be upset if she doesn't if she doesn't go, mama, mama, mama, mama, stand up in the car seat and go, no.	if > -
+89	854.70	856.59	doctor	medium		Mhmm. Is that what she does?	mhmm > -
+90	857.76	859.72	patient	medium		That's what she did to me.	she > you
+91	860.05	860.65	doctor	low		Wow.	
+92	862.90	881.80	patient	medium		She did not wanna go with me. When we got home, she literally stood in the driveway and was going, mama, mama, mama, mama. Don't you wanna play? She went, mama, mama, mama. So I just sat down and waited it out. Luckily, Jess was only ten minutes.	she did > i do | wanna > want to | and > - | wanna > want to | jess > just
+93	881.66	883.23	doctor	low		It's hard being the daddy.	
+94	884.16	886.84	patient	low		Yeah. She doesn't see me often enough.	
+95	887.12	888.92	doctor	low		How often do you see her?	
+96	889.22	891.25	patient	low		I haven't seen her since Saturday.	
+97	891.68	893.00	doctor	low		Once or twice a week.	
+98	894.98	911.81	patient	medium		Yeah. And not always for long periods of time. Sometimes she won't interact with me if she's cranky. There should be a coffee shop in this little square. You can never have too too many coffee shops. I guess at some point, I'm supposed to feed Ian.	not > i | i guess > - | ian > him
+99	913.07	915.11	doctor	low		You're going to need to feed him, I think.	
+100	916.90	921.02	patient	high	c	I gotta figure out what to do. It's such a pain in the ass.	gotta > got to
+101	921.00	925.05	doctor	low		We should stop for now. I'll see you on Tuesday next week, but I'm out on Friday.	
+102	926.66	932.07	patient	low		Okay. That's right. Next week. I hope you weren't worried	
+103	931.11	932.03	doctor	low		No.	
+104	933.04	934.76	patient	low		that I do it enough.	
+105	935.35	937.47	doctor	medium		No. You did that often.	no > -

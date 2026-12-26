@@ -1,0 +1,84 @@
+{
+ "patient_id": "pt_a806c6b9",
+ "visit_date": "2024-06-01",
+ "medications": [
+  {
+   "name": "cetirizine",
+   "status": "stopped",
+   "stopped_on": "2022-11-07",
+   "dose_text": "1 tab po qd"
+  },
+  {
+   "name": "cetirzine",
+   "status": "stopped",
+   "stopped_on": "2022-11-07",
+   "dose_text": "1 tab po qd"
+  },
+  {
+   "name": "IBUPROFEN",
+   "status": "active",
+   "authored_on": "2023-10-02"
+  },
+  {
+   "name": "BENZOYL PEROXIDE",
+   "status": "stopped",
+   "stopped_on": "2023-09-18"
+  },
+  {
+   "name": "locoid",
+   "status": "stopped",
+   "authored_on": "2018-05-25",
+   "stopped_on": "2023-04-15",
+   "dose_text": "take as directed"
+  }
+ ],
+ "conditions": [
+  {
+   "name": "IMPACTED WISDOM TEETH",
+   "status": "resolved"
+  },
+  {
+   "name": "SEASONAL ALLERGIC RHINITIS",
+   "status": "active",
+   "date": "2021-06-12"
+  },
+  {
+   "name": "ACNE VULGARIS",
+   "status": "active",
+   "date": "2015-05-05"
+  },
+  {
+   "name": "impacted wisdom teeth",
+   "status": "resolved"
+  },
+  {
+   "name": "ECZEMA",
+   "status": "active",
+   "date": "2021-08-30"
+  }
+ ],
+ "procedures": [
+  {
+   "name": "wisdom tooth extraction"
+  },
+  {
+   "name": "wisdom tooth extraction"
+  }
+ ],
+ "tests": [
+  {
+   "name": "DENTAL X RAY",
+   "date": "2023-01-17"
+  },
+  {
+   "name": "ALLERGY SKIN TEST",
+   "date": "2024-04-07"
+  }
+ ],
+ "allergies": [
+  {
+   "name": "latex",
+   "date": "2016-06-29"
+  }
+ ]
+}

@@ -1,0 +1,80 @@
+{
+ "patient_id": "pt_55ff3ecc",
+ "visit_date": "2024-06-01",
+ "medications": [
+  {
+   "name": "sumatriptan",
+   "status": "active",
+   "dose_text": "take as directed"
+  },
+  {
+   "name": "salbutamol",
+   "status": "active",
+   "authored_on": "2023-03-21",
+   "dose_text": "bid prn"
+  },
+  {
+   "name": "BENZOYL PEROXIDE",
+   "status": "active",
+   "authored_on": "2023-10-12"
+  }
+ ],
+ "conditions": [
+  {
+   "name": "migraine",
+   "status": "active",
+   "date": "2015-05-13"
+  },
+  {
+   "name": "wrist fracture",
+   "status": "resolved",
+   "date": "2020-05-17"
+  },
+  {
+   "name": "hayfever",
+   "status": "active",
+   "date": "2019-05-08"
+  },
+  {
+   "name": "acne vlgaris",
+   "status": "active",
+   "date": "2018-09-26"
+  },
+  {
+   "name": "hayfever",
+   "status": "active",
+   "date": "2019-05-08"
+  },
+  {
+   "name": "WRIST FRACTURE",
+   "status": "resolved",
+   "date": "2020-05-17"
+  },
+  {
+   "name": "appendicitis",
+   "status": "resolved",
+   "date": "2022-03-03"
+  }
+ ],
+ "procedures": [
+  {
+   "name": "APPENDECTOMY",
+   "date": "2018-03-22"
+  },
+  {
+   "name": "closed reduction",
+   "date": "2022-03-25"
+  }
+ ],
+ "tests": [
+  {
+   "name": "abdominal ultrasound",
+   "date": "2022-05-28"
+  },
+  {
+   "name": "WRIST X RAY",
+   "date": "2023-03-17"
+  }
+ ],
+ "allergies": []
+}

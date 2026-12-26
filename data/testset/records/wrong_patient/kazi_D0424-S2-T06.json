@@ -1,0 +1,50 @@
+{
+ "patient_id": "pt_309f28b8",
+ "visit_date": "2024-06-01",
+ "medications": [
+  {
+   "name": "ferrous sulfate",
+   "status": "active",
+   "authored_on": "2022-11-27"
+  },
+  {
+   "name": "sumatriptan",
+   "status": "active",
+   "authored_on": "2020-08-14"
+  }
+ ],
+ "conditions": [
+  {
+   "name": "iron deficiency anemia",
+   "status": "active",
+   "date": "2020-11-25"
+  },
+  {
+   "name": "migraine",
+   "status": "active",
+   "date": "2014-12-28"
+  },
+  {
+   "name": "appendicitis",
+   "status": "resolved",
+   "date": "2018-12-30"
+  }
+ ],
+ "procedures": [
+  {
+   "name": "appendectomy",
+   "date": "2021-01-05"
+  }
+ ],
+ "tests": [
+  {
+   "name": "ferritin",
+   "date": "2022-04-05"
+  },
+  {
+   "name": "abdominal ultrasound",
+   "date": "2024-02-24"
+  }
+ ],
+ "allergies": []
+}

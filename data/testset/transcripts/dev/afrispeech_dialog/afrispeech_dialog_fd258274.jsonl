@@ -1,0 +1,117 @@
+{"speaker": "doctor", "text": "Ok. Gift good morning and welcome to the hospital."}
+{"speaker": "patient", "text": "Thank you."}
+{"speaker": "doctor", "text": "So I will be asking you few questions about yourself and I would love to get honest responses so that I can properly access you. Ok. What's your full name?"}
+{"speaker": "patient", "text": "Ok. I'm Gift Joseph."}
+{"speaker": "doctor", "text": "Gift Joseph welcome to the hospital this morning."}
+{"speaker": "patient", "text": "Thank you."}
+{"speaker": "doctor", "text": "How old are you?"}
+{"speaker": "patient", "text": "I'm 32 years old."}
+{"speaker": "doctor", "text": "Alright tell me about your tribe and religion."}
+{"speaker": "patient", "text": "Ok. I'm Igala by tribe and I'm a Christian."}
+{"speaker": "doctor", "text": "Alright. So what do you do for a living?"}
+{"speaker": "patient", "text": "I'm a farmer. I farm."}
+{"speaker": "doctor", "text": "Ok. Are you married?"}
+{"speaker": "patient", "text": "Yes. I am."}
+{"speaker": "doctor", "text": "How many children do you have?"}
+{"speaker": "patient", "text": "I have two children."}
+{"speaker": "doctor", "text": "Ok. Where do you stay?"}
+{"speaker": "patient", "text": "I stay in the village in Kogi state."}
+{"speaker": "doctor", "text": "Ok. You stay in the village in Kogi state?"}
+{"speaker": "patient", "text": "Yes."}
+{"speaker": "doctor", "text": "Alright. So what brought you to the hospital this morning?"}
+{"speaker": "patient", "text": "Fever, I've had fever for some days now."}
+{"speaker": "doctor", "text": "Ok. How many days is that?"}
+{"speaker": "patient", "text": "About two days now."}
+{"speaker": "doctor", "text": "Ok. Can you tell me about the fever? And did it start suddenly or it comes in gradually?"}
+{"speaker": "patient", "text": "It started suddenly actually."}
+{"speaker": "doctor", "text": "Ok. What kind of fever was it? Was it high grade fever or low grade fever?"}
+{"speaker": "patient", "text": "It is a high grade fever."}
+{"speaker": "doctor", "text": "Was this fever constant occurring all through the day or was it intermittent. Did it come and go?"}
+{"speaker": "patient", "text": "Yes, constant."}
+{"speaker": "doctor", "text": "Ok. Was this fever associated with any form of chills or rigors like and by that time you need any form of severe cold while you were feeling hot. Was there any point that you were shaking?"}
+{"speaker": "patient", "text": "Yes. actually."}
+{"speaker": "doctor", "text": "Ok. Alright. So when this fever started what did you do about it?"}
+{"speaker": "patient", "text": "I took a piece of cloth and I got it wet with cold water and I apply it all over my body, used it to massage my body."}
+{"speaker": "doctor", "text": "Did it work?"}
+{"speaker": "patient", "text": "No. It didn't."}
+{"speaker": "doctor", "text": "Ok. What did you do next? Did you do something else?"}
+{"speaker": "patient", "text": "Yes. I took paracetamol."}
+{"speaker": "doctor", "text": "Ok. Did that relieve you?"}
+{"speaker": "patient", "text": "No. It didn't relieve me."}
+{"speaker": "doctor", "text": "Ok. So for the chills that you said you experienced. When did it start?"}
+{"speaker": "patient", "text": "It started a day after the fever."}
+{"speaker": "doctor", "text": "Alright. So was it severe? Or was it mild or moderate?"}
+{"speaker": "patient", "text": "It was severe."}
+{"speaker": "doctor", "text": "Was severe? Ok. Was it associated with any form of sweating?"}
+{"speaker": "patient", "text": "Yeah it was."}
+{"speaker": "doctor", "text": "How profuse was it? Was it a very very serious form of sweating?"}
+{"speaker": "patient", "text": "Yes. It was a profuse sweating."}
+{"speaker": "doctor", "text": "Alright. Ok, so since this started, have you noticed any form of headache?"}
+{"speaker": "patient", "text": "Yes."}
+{"speaker": "doctor", "text": "Is it generalized all around your head?"}
+{"speaker": "patient", "text": "Yes, It is."}
+{"speaker": "doctor", "text": "Ok. Also have you noticed any form of body weakness since you started complaining of the fever?"}
+{"speaker": "patient", "text": "Yes."}
+{"speaker": "doctor", "text": "How about loss of appetite? Have you lost appetite recently?"}
+{"speaker": "patient", "text": "Yes."}
+{"speaker": "doctor", "text": "How about nausea? Do you feel nauseous?"}
+{"speaker": "patient", "text": "Yes."}
+{"speaker": "doctor", "text": "Have you had any bouts of vomiting since it started?"}
+{"speaker": "patient", "text": "No, I haven't."}
+{"speaker": "doctor", "text": "Ok, what about cough? Have you coughed since this complaint started?"}
+{"speaker": "patient", "text": "No."}
+{"speaker": "doctor", "text": "Any history of chest pain?"}
+{"speaker": "patient", "text": "No."}
+{"speaker": "doctor", "text": "How about abdominal pain?"}
+{"speaker": "patient", "text": "No."}
+{"speaker": "doctor", "text": "Change in bowel movement? Have you had any form of diarrhea or constipation?"}
+{"speaker": "patient", "text": "No. I haven't."}
+{"speaker": "doctor", "text": "Alright. So have you traveled recently outside your local area where you stay?"}
+{"speaker": "patient", "text": "No. I haven't."}
+{"speaker": "doctor", "text": "Ok. So have you had any form of convulsions or seizures or loss of consciousness in the past?"}
+{"speaker": "patient", "text": "No. I haven't."}
+{"speaker": "doctor", "text": "Alright. So, how about your urinary system? Do you urinate normally as before?"}
+{"speaker": "patient", "text": "Yes. I do."}
+{"speaker": "doctor", "text": "Ok. Any form of difficulty in urine?"}
+{"speaker": "patient", "text": "No."}
+{"speaker": "doctor", "text": "Any blood in your urine?"}
+{"speaker": "patient", "text": "No."}
+{"speaker": "doctor", "text": "Alright. So, have you noticed any form of palpitations, where your heart is beating faster and you could hear it loudly?"}
+{"speaker": "patient", "text": "No."}
+{"speaker": "doctor", "text": "Any leg swelling?"}
+{"speaker": "patient", "text": "No."}
+{"speaker": "doctor", "text": "Ok. Any swelling in any other part of your body? Or joint pain?"}
+{"speaker": "patient", "text": "No."}
+{"speaker": "doctor", "text": "Alright. Ok so, do you have any previous history of been admitted in the hospital?"}
+{"speaker": "patient", "text": "No."}
+{"speaker": "doctor", "text": "Have you had any case of hypertension, diabetes, sickle cell disease, epilepsy?"}
+{"speaker": "patient", "text": "No."}
+{"speaker": "doctor", "text": "How about asthma?"}
+{"speaker": "patient", "text": "No."}
+{"speaker": "doctor", "text": "Have you had any surgeries before?"}
+{"speaker": "patient", "text": "No."}
+{"speaker": "doctor", "text": "Have you had any form of blood transfusion in the past?"}
+{"speaker": "patient", "text": "No. I haven't."}
+{"speaker": "doctor", "text": "How about your family? Your immediate family from your mom and your dad, Is there anyone with any of the conditions I mentioned earlier? Like hypertension, diabetes?"}
+{"speaker": "patient", "text": "No."}
+{"speaker": "doctor", "text": "Ok. So tell me about your family. Where do you live? What, Where do you stay?"}
+{"speaker": "patient", "text": "I stay in Kogi state like I said earlier. I live with my husband and two children in a rural area that is near a swampy region."}
+{"speaker": "doctor", "text": "Ok. Ok. Ok. Ok, Do you sleep under insecticide treated net?"}
+{"speaker": "patient", "text": "No. I don't."}
+{"speaker": "doctor", "text": "You don't sleep under insecticide treated net?"}
+{"speaker": "patient", "text": "No."}
+{"speaker": "doctor", "text": "Ok. But do many people in where you, around where you stay come down with malaria?"}
+{"speaker": "patient", "text": "Yes."}
+{"speaker": "doctor", "text": "Ok. Do you use any form of insect repellent for mosquitoes?"}
+{"speaker": "patient", "text": "No. I don't."}
+{"speaker": "doctor", "text": "Alright. Ok, so do you drink alcohol or smoke cigarette?"}
+{"speaker": "patient", "text": "No. I don't drink alcohol neither do I smoke cigarette."}
+{"speaker": "doctor", "text": "Ok. Are you on any prescription drug?"}
+{"speaker": "patient", "text": "No."}
+{"speaker": "doctor", "text": "So apart from the paracetamol you took for the fever. Have you had any drugs since this problem started?"}
+{"speaker": "patient", "text": "No. I haven't."}
+{"speaker": "doctor", "text": "Ok. Is there any food or drug allergy you have? Any drug or food that makes you react?"}
+{"speaker": "patient", "text": "No. Not any."}
+{"speaker": "doctor", "text": "Ok. So I, I am grateful for your responses so far. In order to complete my assessment I would love to investigate, but before investigation I would love to examine you properly. I want to do a general examination and then I want to examine parts of your body and then afterwards I would like to run some investigation. I am really suspecting that you might be having some form of malaria since you stay in a malaria endemic area and you do not sleep under mosquito net or insect repellent. In your family do you have anyone with this same problems? Your children or your husband, is there anyone with this form of, with a similar problem as this?"}
+{"speaker": "patient", "text": "No. Not really"}
+{"speaker": "doctor", "text": "Alright then. So like I said we are going to run some investigations and that will direct us and guide us towards making a good diagnosis and to know the proper treatment to implement. Alright thank you very much for you responses. Alright. Thank you"}

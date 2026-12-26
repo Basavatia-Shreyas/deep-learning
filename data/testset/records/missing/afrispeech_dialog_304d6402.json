@@ -1,0 +1,67 @@
+{
+ "patient_id": "pt_0c4aadf8",
+ "visit_date": "2024-06-01",
+ "medications": [
+  {
+   "name": "cetirizine",
+   "status": "active",
+   "authored_on": "2020-07-11"
+  },
+  {
+   "name": "cholecalciferol",
+   "status": "active",
+   "authored_on": "2023-11-15"
+  }
+ ],
+ "conditions": [
+  {
+   "name": "seasonal allergic rhinitis",
+   "status": "active",
+   "date": "2020-10-21"
+  },
+  {
+   "name": "recurrent tonsillitis",
+   "status": "resolved",
+   "date": "2019-04-13"
+  },
+  {
+   "name": "wrist fracture",
+   "status": "resolved",
+   "date": "2021-10-02"
+  },
+  {
+   "name": "vitamin d deficiency",
+   "status": "active",
+   "date": "2021-10-17"
+  },
+  {
+   "name": "appendicitis",
+   "status": "resolved",
+   "date": "2020-08-18"
+  }
+ ],
+ "procedures": [],
+ "tests": [
+  {
+   "name": "allergy skin test",
+   "date": "2022-06-07"
+  },
+  {
+   "name": "throat culture",
+   "date": "2022-06-10"
+  },
+  {
+   "name": "wrist x ray",
+   "date": "2023-01-31"
+  },
+  {
+   "name": "vitamin d level",
+   "date": "2022-07-19"
+  },
+  {
+   "name": "abdominal ultrasound",
+   "date": "2023-08-17"
+  }
+ ],
+ "allergies": []
+}

@@ -1,0 +1,48 @@
+{
+ "patient_id": "pt_6251bd85",
+ "visit_date": "2024-06-01",
+ "medications": [
+  {
+   "name": "scalacort",
+   "status": "active"
+  },
+  {
+   "name": "benzoyl peroxde",
+   "status": "active",
+   "dose_text": "1 po qhs"
+  }
+ ],
+ "conditions": [
+  {
+   "name": "acne vulgaris",
+   "status": "active",
+   "date": "2021-07-18"
+  },
+  {
+   "name": "ECZEMA",
+   "status": "active",
+   "date": "2016-09-25"
+  },
+  {
+   "name": "APPENDICITIS",
+   "status": "resolved"
+  }
+ ],
+ "procedures": [
+  {
+   "name": "appendectomy",
+   "date": "2021-08-18"
+  }
+ ],
+ "tests": [
+  {
+   "name": "abdominal ultrasound",
+   "date": "2022-08-27"
+  }
+ ],
+ "allergies": [
+  {
+   "name": "PENICILLIN"
+  }
+ ]
+}

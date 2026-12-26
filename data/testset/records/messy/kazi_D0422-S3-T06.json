@@ -1,0 +1,73 @@
+{
+ "patient_id": "pt_a353701b",
+ "visit_date": "2024-06-01",
+ "medications": [
+  {
+   "name": "hydrocortisone",
+   "status": "active",
+   "dose_text": "take as directed"
+  },
+  {
+   "name": "sumatriptan",
+   "status": "active",
+   "authored_on": "2023-02-20"
+  },
+  {
+   "name": "sumatriptan",
+   "status": "active",
+   "authored_on": "2023-02-20"
+  },
+  {
+   "name": "sarnol hc",
+   "status": "active",
+   "dose_text": "take as directed"
+  }
+ ],
+ "conditions": [
+  {
+   "name": "ANXIETY",
+   "status": "active"
+  },
+  {
+   "name": "IMPACTED WISDOM TEETH",
+   "status": "resolved"
+  },
+  {
+   "name": "migraines NOS",
+   "status": "active",
+   "date": "2016-05-31"
+  },
+  {
+   "name": "wrist fracture",
+   "status": "resolved"
+  },
+  {
+   "name": "anxiety",
+   "status": "active"
+  },
+  {
+   "name": "ECZEMA",
+   "status": "active"
+  }
+ ],
+ "procedures": [
+  {
+   "name": "WISDOM TOOTH EXTRACTION",
+   "date": "2022-04-19"
+  },
+  {
+   "name": "CLOSED REDUCTION"
+  }
+ ],
+ "tests": [
+  {
+   "name": "wrist x ray",
+   "date": "2023-03-18"
+  },
+  {
+   "name": "dental x ray",
+   "date": "2023-10-13"
+  }
+ ],
+ "allergies": []
+}

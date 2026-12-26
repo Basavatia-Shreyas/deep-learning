@@ -1,0 +1,76 @@
+{
+ "patient_id": "pt_defee762",
+ "visit_date": "2024-06-01",
+ "medications": [
+  {
+   "name": "CETIRIZINE",
+   "status": "active",
+   "authored_on": "2021-06-11",
+   "dose_text": "1 po qhs"
+  },
+  {
+   "name": "FERROUS SULFATE",
+   "status": "active",
+   "authored_on": "2023-09-03",
+   "dose_text": "1 tab po qd"
+  }
+ ],
+ "conditions": [
+  {
+   "name": "seasonal allergic rhinitis",
+   "status": "active",
+   "date": "2019-01-05"
+  },
+  {
+   "name": "iron deficiency anemia",
+   "status": "active",
+   "date": "2018-08-30"
+  },
+  {
+   "name": "SEASONAL ALLERGIC RHINITIS",
+   "status": "active",
+   "date": "2019-01-05"
+  },
+  {
+   "name": "RECURRENT TONSILLITIS",
+   "status": "resolved",
+   "date": "2017-03-21"
+  },
+  {
+   "name": "WRIST FRACTURE",
+   "status": "resolved"
+  }
+ ],
+ "procedures": [
+  {
+   "name": "closed reduction",
+   "date": "2018-11-14"
+  },
+  {
+   "name": "tonsillectomy",
+   "date": "2018-11-26"
+  }
+ ],
+ "tests": [
+  {
+   "name": "wrist x ray"
+  },
+  {
+   "name": "ferritin",
+   "date": "2023-07-06"
+  },
+  {
+   "name": "FERRITIN",
+   "date": "2023-07-06"
+  },
+  {
+   "name": "ALLERGY SKIN TEST",
+   "date": "2024-02-04"
+  },
+  {
+   "name": "THROAT CULTURE",
+   "date": "2023-03-07"
+  }
+ ],
+ "allergies": []
+}

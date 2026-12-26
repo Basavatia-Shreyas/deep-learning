@@ -1,0 +1,100 @@
+{"speaker": "doctor", "text": "Hello there. I'm one of the new physicians in the practice. First of all, what would you like me to call you?", "verified": false}
+{"speaker": "patient", "text": "Oh, June's fine. Yeah.", "verified": false}
+{"speaker": "doctor", "text": "Okay. Right. So what is it about that brought you to see me today?", "verified": false}
+{"speaker": "patient", "text": "Well, it's the same thing that I've seen Doctor Jones about. It's my heart.", "verified": false}
+{"speaker": "doctor", "text": "Yeah. Yeah. I understand that you've been in to see him a few times over the last few months. Would you mind if I ask you to go over again what the problem is, perhaps in your own words, so that I can get an understanding of it?", "verified": false}
+{"speaker": "patient", "text": "No. Not at all. It's just I keep getting these situations where my heart starts to really, really race. Like, boom. Boom. Right? I get chest pain. I can't catch my breath. It's making me feel feel funny talking to you about it. Right? And so my heart starts to race. I can't get my breath, and then I get chest pains, and I get very afraid that I'm going to have a heart attack.", "verified": true}
+{"speaker": "doctor", "text": "Right. And you're feeling a little bit anxious just here with me.", "verified": false}
+{"speaker": "patient", "text": "I am. Okay. Yeah. Just talking about it. I can feel it starting to come up.", "verified": false}
+{"speaker": "doctor", "text": "Right. Take your time. So your heart starts to race. It really beats fast, and you feel like you can't catch your breath. Is that right?", "verified": true}
+{"speaker": "patient", "text": "Yeah. That's exactly it.", "verified": false}
+{"speaker": "doctor", "text": "How long has this been going on for?", "verified": false}
+{"speaker": "patient", "text": "I think it's probably about six months, basically. Yeah.", "verified": false}
+{"speaker": "doctor", "text": "Right. Okay. And can you remember what happened to start it all off?", "verified": false}
+{"speaker": "patient", "text": "Well, I think we've had some problems at work. I've felt more stressed about work than I normally do. And, basically,", "verified": false}
+{"speaker": "patient", "text": "I was just trying to get into town one day on a off day, and it was very hot. One of those funny hot days. It just happened. My heart started to race and race and race, and I couldn't get my couldn't get my breath. I was just, like, gasping for breath. Then I started to get chest pains, and it was just awful. And I man Managed to sit down and call my husband, and he came out. He actually left work to come and get me.", "verified": true}
+{"speaker": "doctor", "text": "So that sounds like quite an unpleasant experience for you at the time.", "verified": false}
+{"speaker": "patient", "text": "It was awful. It real It was really, really frightening.", "verified": false}
+{"speaker": "doctor", "text": "And when was that happening to you?", "verified": false}
+{"speaker": "doctor", "text": "Oh, and when that was happening to you, when you were in the middle of town, what was it that you thought was going on?", "verified": false}
+{"speaker": "patient", "text": "I thought I was having a heart attack. I am only twenty five.", "verified": true}
+{"speaker": "doctor", "text": "You thought you were having a heart attack?", "verified": true}
+{"speaker": "patient", "text": "I really did. Yeah. And each time it happens, I'm so afraid that that it is that is what's happening.", "verified": false}
+{"speaker": "doctor", "text": "Okay.", "verified": false}
+{"speaker": "patient", "text": "So, you know, I started to try and avoid situations where I might get like that, basically.", "verified": false}
+{"speaker": "doctor", "text": "Right. So what kind of things are you finding yourself avoiding?", "verified": true}
+{"speaker": "patient", "text": "I can't get into town now without my husband taking me because because my husband has to take me to and from work. And I also thought I shouldn't do anything to put any strain on my heart at all. So I don't do much exercise or anything at the moment and other things as well.", "verified": false}
+{"speaker": "doctor", "text": "And other things. What sort of other things are you not doing?", "verified": false}
+{"speaker": "patient", "text": "Well, just some personal things.", "verified": false}
+{"speaker": "doctor", "text": "Personal things. Okay. I guess I'm wondering if you're talking about your sex life there.", "verified": false}
+{"speaker": "patient", "text": "Yeah. Right. I just feel that I shouldn't, you know, do anything like that because it might put too much strain on me.", "verified": false}
+{"speaker": "doctor", "text": "Right. So you're avoiding sex in the case that it puts your heart rate up?", "verified": false}
+{"speaker": "patient", "text": "Yeah. Yeah.", "verified": false}
+{"speaker": "doctor", "text": "Okay. Okay. How's that affecting things between you and your husband?", "verified": false}
+{"speaker": "patient", "text": "It's not. I mean, yeah, my husband's getting really fed up with it, to be honest, doctor. He's been really, really kind and really supportive, but I think it's starting to affect his life quite a lot now. He wanted me to go to the pub last week, and I absolutely promised that I would because I'd begun to stop wanting", "verified": false}
+{"speaker": "patient", "text": "to go out because I'm so afraid it's going to happen. And I promised and promised him I go to the pub. And then when I came to to it, I just couldn't. I just sat on the sofa and it started happening to to happen again. Right. And then I was worried if I went to the pub, I'd actually get ill in the pub, and then it'd be really embarrassing for everyone. So I just", "verified": true}
+{"speaker": "patient", "text": "said I couldn't go. And I think he's getting a bit to the end of his tether now because it just seems to have come out of the blue, and I've never suffered from anything like this before.", "verified": false}
+{"speaker": "doctor", "text": "So it sounds like he's getting to the end of his tether, but it also sounds like you're pretty fed up with the whole thing as well. Is that right?", "verified": false}
+{"speaker": "patient", "text": "Yeah. I am, actually. Yeah. Yeah.", "verified": false}
+{"speaker": "doctor", "text": "Okay. So just so that I've got the story straight, this all began about six months ago. Before that, had you had anything like this?", "verified": false}
+{"speaker": "patient", "text": "No. Not at all. I mean, I think we had a new manager at work. I work in a bank, actually. And then we had a new computer system put in, so it became much more stress Stressful for all the staff, not just me. And I can sort of see I was under a lot of pressure. Right. That could be affecting me.", "verified": false}
+{"speaker": "doctor", "text": "So just to make sure I've got the right way around it, it began six months ago pressure at work.", "verified": false}
+{"speaker": "patient", "text": "Yeah.", "verified": false}
+{"speaker": "doctor", "text": "You went to town, you had the first of these attacks, and then since then, you've had some more of them.", "verified": false}
+{"speaker": "patient", "text": "Yeah. Yeah.", "verified": false}
+{"speaker": "doctor", "text": "And now it's kind of got to the point where you don't wanna go out.", "verified": false}
+{"speaker": "patient", "text": "I don't. No.", "verified": false}
+{"speaker": "doctor", "text": "You don't go out to town by yourself.", "verified": false}
+{"speaker": "patient", "text": "No. I don't want to risk it, to be honest.", "verified": false}
+{"speaker": "doctor", "text": "Right. You're not going to the pub. You're not socializing like you used to.", "verified": false}
+{"speaker": "patient", "text": "No. No.", "verified": false}
+{"speaker": "doctor", "text": "And you're avoiding things like exercise and things like sex, and that's having a bit of a taking its toll on your relationship.", "verified": false}
+{"speaker": "patient", "text": "It is a bit. Yeah.", "verified": false}
+{"speaker": "doctor", "text": "Okay. Okay. I'm looking at you. I know you've had an ECG.", "verified": true}
+{"speaker": "patient", "text": "Yeah. Yeah.", "verified": false}
+{"speaker": "doctor", "text": "What have you been told about the results of that?", "verified": false}
+{"speaker": "patient", "text": "Well, I was told that it was okay, and there was no problems. And, you know, I did feel relief, you know, because, obviously, there has been heart attacks in my family. My dad died of one, you know, at seventy two.", "verified": true}
+{"speaker": "patient", "text": "So I'm thinking it must be my heart. There must be something wrong with it. Right? And I did feel pleased when the doctor said that. But on the other hand, nothing's changed. You know? I'm still getting exactly the same problems. Right? Nothing. You know? I'm not getting any help with it. I just feel a bit like, well, I So I haven't got a bad heart according to the experts, but I'm still getting all the symptoms, and they're getting worse and worse.", "verified": false}
+{"speaker": "doctor", "text": "So even though the doctor told you there's nothing to worry about with your heart, do you still worry that there might be something wrong with your heart?", "verified": false}
+{"speaker": "patient", "text": "I do. I just can't understand it. What do you think it is, doctor?", "verified": false}
+{"speaker": "doctor", "text": "Well, I think I'd agree with the doctor. I don't think there is anything wrong with your heart. The reason I say this is that you had an ECG,", "verified": true}
+{"speaker": "doctor", "text": "which has come back perfectly normal. And, usually, if there was a problem with the heart, the ECG would pick something up. Also, you've got none of the risk factors, really, for heart disease. Because you don't smoke, your blood pressure, from what I gather from your notes, has always been fine. You're fairly young. Before this, you were pretty fit and active. And, also,", "verified": true}
+{"speaker": "doctor", "text": "I know you're worried about your dad having had a heart attack, but, actually, he was a lot older than you are. And so you're not really in the same risk bracket as he would have been. So I don't think that there's a problem with your heart. I guess what I'm wondering is whether actually what's going on is a little bit more what the doctor thought. Whether actually", "verified": true}
+{"speaker": "doctor", "text": "this might be the anxiety that's giving you a lot of these symptoms. Have you ever thought it might be something else rather than a heart problem?", "verified": true}
+{"speaker": "patient", "text": "I think I've been thinking more recently. It could be because my friend has panic attacks, and I've discussed it with her. And she said, to be honest, it just sounds like that. I've always thought it was my heart, and what I can't understand is how my brain is making my heart start racing like it is.", "verified": true}
+{"speaker": "doctor", "text": "Right. Okay. Has anyone explained to you about anxiety and panic attacks?", "verified": true}
+{"speaker": "doctor", "text": "What we have on top of our kidneys is two little glands, and they're called our adrenal glands. Right? And they produce a hormone called adrenaline. Have you heard of that?", "verified": true}
+{"speaker": "patient", "text": "Yes. I have heard of that.", "verified": false}
+{"speaker": "doctor", "text": "Okay. And what adrenaline does is it prepares us for situations of fight or flight. Is that a term you perhaps remember from biology at school?", "verified": true}
+{"speaker": "patient", "text": "I do. I do. Yeah. I do remember that.", "verified": false}
+{"speaker": "doctor", "text": "Do you remember what we mean by fight or flight?", "verified": false}
+{"speaker": "patient", "text": "I think, like, if you're in a scary situation, you either fight or run away, basically.", "verified": false}
+{"speaker": "doctor", "text": "Yeah. Your body starts Triggers that to do it. That's exactly it. And what's released to allow you to do the fight or flight response is the adrenaline. Right? So when your body needs you to get ready to do something, it surges out of a lot of adrenaline.", "verified": true}
+{"speaker": "doctor", "text": "And the adrenaline basically gets you ready for action. Right? So it does things like it gets your heart rate up. It gets your breathing speed up so that you're ready to run. It can sometimes make people feel as though their mouth is dry. It can sometimes make people feel a little bit lightheaded. Are those the kind of symptoms that you get?", "verified": true}
+{"speaker": "patient", "text": "Yeah. Definitely. Yeah. Definitely. All of those, actually.", "verified": false}
+{"speaker": "doctor", "text": "Okay. What often happens with people with panic is that the first time it happens, the first adrenaline release occurs out of the blue and perhaps at times of stress. And you mentioned that there was stuff going on at work. You're feeling a bit stressed out, and in town, it was a bit hot. So that may have been what it was behind that first panic attack. What happens to people is that once they've had one panic attack, they're going to have more. And the reason that is is that once you've had something like that happen to you, you're kind of there thinking,", "verified": true}
+{"speaker": "doctor", "text": "oh, will this happen again? Is that something that you do?", "verified": false}
+{"speaker": "patient", "text": "Oh, absolutely. I've started to really monitor my heart. And when it starts to race, I start to get worried. And then it starts getting faster and faster. So it does feel.", "verified": true}
+{"speaker": "doctor", "text": "You're describing it exactly. That's what we call hypervigilance. So you're there kinda keeping a bit of an eye on your heart.", "verified": false}
+{"speaker": "patient", "text": "Yeah. Definitely.", "verified": false}
+{"speaker": "doctor", "text": "And for most of us, our heart rate will go up and down all throughout the day. But most of us don't worry about it because we don't notice it. But because you've had a panic attack, you're there thinking, oh, what's my heart doing?", "verified": false}
+{"speaker": "patient", "text": "Yeah.", "verified": false}
+{"speaker": "doctor", "text": "And then there The minute it starts to change, you clock it. You notice it, and then you start to get anxious thoughts. So you might start worrying.", "verified": false}
+{"speaker": "doctor", "text": "Right. So you get these kind of anxious thoughts,", "verified": false}
+{"speaker": "patient", "text": "Yeah. Yeah.", "verified": false}
+{"speaker": "doctor", "text": "and they're very frightening. And because you're thinking, goodness me, could my heart stop? That's making you more anxious, and that causes even more adrenaline to be released. And that makes the symptoms even more pronounced, And that makes you believe even more that there's something wrong with you. Does that make sense as to what that might be happening?", "verified": true}
+{"speaker": "patient", "text": "It does make sense, doctor.", "verified": false}
+{"speaker": "doctor", "text": "One of the things that you have been doing, which is something a lot of people do with anxiety, is that you've started to avoid doing things that trigger it off.", "verified": true}
+{"speaker": "patient", "text": "I have. Yeah. Like, not walking to town or anything. I just won't do it anymore.", "verified": false}
+{"speaker": "doctor", "text": "Exactly. And, whilst in the short term, that alleviates your symptoms because you don't have to get panicky. What's happening is that the more you avoid to do things, the less likely you are to ever get around to ever finding out whether or not anything awful really happened.", "verified": true}
+{"speaker": "patient", "text": "Right. Yeah. Right.", "verified": false}
+{"speaker": "doctor", "text": "Does that make sense?", "verified": false}
+{"speaker": "patient", "text": "It does. It does make sense.", "verified": false}
+{"speaker": "doctor", "text": "Well, if we are struggling to tackle this as if it were an anxiety problem, there are a number of approaches. We can think about tables. We can think about other kind of talking approaches. There are pros and cons to those and side effects that we need to discuss. So I'm just slightly watchful of the time. We seem to be coming to the end of today's discussion for the appointment.", "verified": true}
+{"speaker": "patient", "text": "Oh, right. Okay.", "verified": false}
+{"speaker": "doctor", "text": "But what I wonder is whether we should meet again, perhaps next week, and look again more carefully at some of the treatment options and think together about which might suit you best. How would that sound?", "verified": false}
+{"speaker": "patient", "text": "Oh, that's fine. That's fine.", "verified": false}
+{"speaker": "doctor", "text": "Any other questions before we finish?", "verified": false}
+{"speaker": "patient", "text": "No. I'll make an appointment to see you next week.", "verified": false}
+{"speaker": "doctor", "text": "That's fine. I'll see you next week.", "verified": false}
+{"speaker": "patient", "text": "Okay. Thank you, doctor.", "verified": false}

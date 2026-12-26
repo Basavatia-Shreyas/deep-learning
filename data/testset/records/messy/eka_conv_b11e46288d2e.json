@@ -1,0 +1,54 @@
+{
+ "patient_id": "pt_6cffd33c",
+ "visit_date": "2024-06-01",
+ "medications": [
+  {
+   "name": "CHOLECALCIFEROL",
+   "status": "active",
+   "dose_text": "bid prn"
+  }
+ ],
+ "conditions": [
+  {
+   "name": "VITAMIN D DEFICIENCY",
+   "status": "active",
+   "date": "2016-04-21"
+  },
+  {
+   "name": "appendicitis",
+   "status": "resolved"
+  },
+  {
+   "name": "WRIST FRACTURE",
+   "status": "resolved",
+   "date": "2019-04-13"
+  }
+ ],
+ "procedures": [
+  {
+   "name": "CLOSED REDUCTION",
+   "date": "2019-08-04"
+  },
+  {
+   "name": "APPENDECTOMY",
+   "date": "2020-06-19"
+  }
+ ],
+ "tests": [
+  {
+   "name": "WRIST X RAY"
+  },
+  {
+   "name": "VITAMIN D LEVEL"
+  },
+  {
+   "name": "abdominal ultrasound",
+   "date": "2022-06-14"
+  },
+  {
+   "name": "abdominal ultrasound",
+   "date": "2022-06-14"
+  }
+ ],
+ "allergies": []
+}

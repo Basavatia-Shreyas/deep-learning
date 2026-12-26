@@ -1,0 +1,64 @@
+{
+ "patient_id": "pt_d8a93fff",
+ "visit_date": "2024-06-01",
+ "medications": [
+  {
+   "name": "benzoyl peroxide",
+   "status": "active",
+   "authored_on": "2022-09-23"
+  },
+  {
+   "name": "ferrous sulfate",
+   "status": "active",
+   "authored_on": "2023-05-18"
+  },
+  {
+   "name": "cetirizine",
+   "status": "active",
+   "authored_on": "2023-03-01"
+  }
+ ],
+ "conditions": [
+  {
+   "name": "acne vulgaris",
+   "status": "active",
+   "date": "2015-05-13"
+  },
+  {
+   "name": "iron deficiency anemia",
+   "status": "active",
+   "date": "2019-08-25"
+  },
+  {
+   "name": "seasonal allergic rhinitis",
+   "status": "active",
+   "date": "2021-06-17"
+  },
+  {
+   "name": "wrist fracture",
+   "status": "resolved",
+   "date": "2022-03-20"
+  }
+ ],
+ "procedures": [
+  {
+   "name": "closed reduction",
+   "date": "2020-03-12"
+  }
+ ],
+ "tests": [
+  {
+   "name": "ferritin",
+   "date": "2023-02-04"
+  },
+  {
+   "name": "allergy skin test",
+   "date": "2023-05-04"
+  },
+  {
+   "name": "wrist x ray",
+   "date": "2023-10-20"
+  }
+ ],
+ "allergies": []
+}

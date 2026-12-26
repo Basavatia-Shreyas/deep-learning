@@ -1,0 +1,21 @@
+{"speaker": "doctor", "text": "Please have a seat, Meg. Thank you for coming in today. Your nutritionist referred you. It seems that she and your mother have some concerns. Can you sit down, and we will take your blood pressure and do some vitals?", "verified": false}
+{"speaker": "patient", "text": "I guess. I do need to get back to my dorm to study. I have a track meet coming up also that I'm training for. I am a runner.", "verified": false}
+{"speaker": "doctor", "text": "How many credits are you taking, and how are classes going?", "verified": false}
+{"speaker": "patient", "text": "Twenty one credits. I am at the top of my class. Can we get this done? I need to get back.", "verified": false}
+{"speaker": "doctor", "text": "How often and far do you run for training now? You are twenty. Correct?", "verified": false}
+{"speaker": "patient", "text": "Yes. I run nine miles every day.", "verified": false}
+{"speaker": "doctor", "text": "Your blood pressure is one hundred over fifty, and your pulse is fifty two. Meg, how much have you been eating?", "verified": false}
+{"speaker": "patient", "text": "I have been eating fine. I talked to the nutritionist about this earlier.", "verified": false}
+{"speaker": "doctor", "text": "Let's have you stand up and face me, and I will back you onto the scale. Eyes on me, please. Thank you. And now for a height. Okay. Looks like five five. Go ahead and have a seat.", "verified": true}
+{"speaker": "patient", "text": "How much? Can I please see what the scale says? I'm fat.", "verified": true}
+{"speaker": "doctor", "text": "Please sit up, and I will listen to your heart and lungs.", "verified": true}
+{"speaker": "patient", "text": "Fine.", "verified": false}
+{"speaker": "doctor", "text": "You know that this is not a positive part of your treatment. We have discussed this before. You are here today because your nutritionist and your mom are both very concerned about you. You're very ill, Meg.", "verified": true}
+{"speaker": "patient", "text": "I am fine. I am eating. I tell my mom what I eat just because I am not fat like she is.", "verified": true}
+{"speaker": "doctor", "text": "How have you felt? Are you feeling sad or depressed? Last time we talked, you were quite unhappy. Are you feeling suicidal?", "verified": false}
+{"speaker": "patient", "text": "I am busy and not concerned about happiness. I need to train, and I am tired of everyone nagging me about what I eat and how much I exercise. I am the smartest in my class and one of the best runners on the team. I don't have time for all of this. I'm only here to keep my mom off my back.", "verified": true}
+{"speaker": "patient", "text": "I will work with all of you. I know. I don't want to be like this. I need to run, though. It helps me.", "verified": false}
+{"speaker": "doctor", "text": "When you were in treatment, we were working towards some goals with your cognitive behavioral therapy. We need to revisit these goals. First, though, we need to bring your mom in and have a discussion about the next steps to help you get well. I would like to do more tests to check your electrolytes and your blood count.", "verified": true}
+{"speaker": "patient", "text": "Okay. I do want to be better.", "verified": false}
+{"speaker": "doctor", "text": "I want you to feel better and be healthy. Let's have your mom come in. Okay?", "verified": false}
+{"speaker": "patient", "text": "Yeah.", "verified": false}

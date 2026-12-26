@@ -1,0 +1,64 @@
+{
+ "patient_id": "pt_b6523100",
+ "visit_date": "2024-06-01",
+ "medications": [
+  {
+   "name": "aller tec",
+   "status": "active",
+   "authored_on": "2021-05-07"
+  },
+  {
+   "name": "cholealciferol",
+   "status": "active",
+   "authored_on": "2023-11-11",
+   "dose_text": "take as directed"
+  }
+ ],
+ "conditions": [
+  {
+   "name": "SEASONAL ALLERGIC RHINITIS",
+   "status": "active",
+   "date": "2018-01-22"
+  },
+  {
+   "name": "vitamin d deficiency",
+   "status": "active",
+   "date": "2017-03-31"
+  },
+  {
+   "name": "WRIST FRACTURE",
+   "status": "resolved",
+   "date": "2018-04-05"
+  },
+  {
+   "name": "VITAMIN D DEFICIENCY",
+   "status": "active",
+   "date": "2017-03-31"
+  }
+ ],
+ "procedures": [
+  {
+   "name": "CLOSED REDUCTION",
+   "date": "2020-04-20"
+  }
+ ],
+ "tests": [
+  {
+   "name": "VITAMIN D LEVEL",
+   "date": "2024-02-13"
+  },
+  {
+   "name": "wrist x ray",
+   "date": "2024-03-21"
+  },
+  {
+   "name": "WRIST X RAY",
+   "date": "2024-03-21"
+  },
+  {
+   "name": "ALLERGY SKIN TEST",
+   "date": "2023-09-14"
+  }
+ ],
+ "allergies": []
+}

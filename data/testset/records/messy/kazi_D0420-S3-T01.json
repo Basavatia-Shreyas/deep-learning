@@ -1,0 +1,64 @@
+{
+ "patient_id": "pt_7f12e2c5",
+ "visit_date": "2024-06-01",
+ "medications": [
+  {
+   "name": "hydrocortisone",
+   "status": "stopped",
+   "authored_on": "2020-04-02",
+   "stopped_on": "2022-09-26"
+  },
+  {
+   "name": "scalpicin itch relief",
+   "status": "stopped",
+   "authored_on": "2020-04-02",
+   "stopped_on": "2022-09-26"
+  }
+ ],
+ "conditions": [
+  {
+   "name": "APPENDICITIS",
+   "status": "resolved"
+  },
+  {
+   "name": "ECZEMA",
+   "status": "active",
+   "date": "2021-02-07"
+  },
+  {
+   "name": "wris fracture",
+   "status": "resolved",
+   "date": "2015-01-22"
+  }
+ ],
+ "procedures": [
+  {
+   "name": "closed reduction",
+   "date": "2021-01-21"
+  },
+  {
+   "name": "APPENDECTOMY",
+   "date": "2020-07-23"
+  }
+ ],
+ "tests": [
+  {
+   "name": "abdominal ultrasound",
+   "date": "2022-10-30"
+  },
+  {
+   "name": "WRIST X RAY",
+   "date": "2023-03-27"
+  },
+  {
+   "name": "wrist x ray",
+   "date": "2023-03-27"
+  }
+ ],
+ "allergies": [
+  {
+   "name": "genpril",
+   "date": "2021-06-16"
+  }
+ ]
+}

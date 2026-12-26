@@ -1,0 +1,57 @@
+{
+ "patient_id": "pt_f54c276f",
+ "visit_date": "2024-06-01",
+ "medications": [
+  {
+   "name": "decara",
+   "status": "stopped",
+   "authored_on": "2019-04-24",
+   "stopped_on": "2021-12-18"
+  },
+  {
+   "name": "MICROGYNON",
+   "status": "active",
+   "authored_on": "2023-03-25",
+   "dose_text": "1 po qhs"
+  },
+  {
+   "name": "hydroortisone",
+   "status": "stopped",
+   "authored_on": "2018-05-19",
+   "stopped_on": "2022-11-01"
+  }
+ ],
+ "conditions": [
+  {
+   "name": "ECZEMA",
+   "status": "resolved",
+   "date": "2021-07-25"
+  },
+  {
+   "name": "VITAMIN D DEFICIENCY",
+   "status": "resolved"
+  },
+  {
+   "name": "IMPACTED WISDOM TEETH",
+   "status": "resolved",
+   "date": "2018-05-09"
+  }
+ ],
+ "procedures": [],
+ "tests": [
+  {
+   "name": "detal x ray",
+   "date": "2023-07-11"
+  },
+  {
+   "name": "vitamin d level",
+   "date": "2021-12-26"
+  }
+ ],
+ "allergies": [
+  {
+   "name": "ASPIRIN",
+   "date": "2022-02-15"
+  }
+ ]
+}

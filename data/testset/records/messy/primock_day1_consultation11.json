@@ -1,0 +1,68 @@
+{
+ "patient_id": "pt_38665aa9",
+ "visit_date": "2024-06-01",
+ "medications": [
+  {
+   "name": "decara",
+   "status": "stopped",
+   "authored_on": "2018-01-28",
+   "stopped_on": "2022-03-23"
+  },
+  {
+   "name": "ceirizine",
+   "status": "stopped",
+   "stopped_on": "2023-05-20"
+  },
+  {
+   "name": "sumtriptan",
+   "status": "stopped",
+   "authored_on": "2019-02-10",
+   "stopped_on": "2023-03-21",
+   "dose_text": "bid prn"
+  }
+ ],
+ "conditions": [
+  {
+   "name": "appendictis",
+   "status": "resolved",
+   "date": "2018-03-01"
+  },
+  {
+   "name": "VITAMIN D DEFICIENCY",
+   "status": "active"
+  },
+  {
+   "name": "migraine",
+   "status": "active",
+   "date": "2017-10-22"
+  },
+  {
+   "name": "SEASONAL ALLERGIC RHINITIS",
+   "status": "active",
+   "date": "2020-11-25"
+  }
+ ],
+ "procedures": [
+  {
+   "name": "APPENDECTOMY"
+  }
+ ],
+ "tests": [
+  {
+   "name": "vitamin d level"
+  },
+  {
+   "name": "abdominal ultrasound",
+   "date": "2023-02-09"
+  },
+  {
+   "name": "ALLERGY SKIN TEST",
+   "date": "2023-05-16"
+  },
+  {
+   "name": "abdominal ultrasound",
+   "date": "2023-02-09"
+  }
+ ],
+ "allergies": []
+}

@@ -1,0 +1,61 @@
+{
+ "patient_id": "pt_30c59a1c",
+ "visit_date": "2024-06-01",
+ "medications": [
+  {
+   "name": "decara",
+   "status": "active",
+   "authored_on": "2020-10-03",
+   "dose_text": "1 po qhs"
+  },
+  {
+   "name": "zembrace",
+   "status": "active",
+   "authored_on": "2022-07-21",
+   "dose_text": "1 tab po qd"
+  },
+  {
+   "name": "HYDROCORTISONE",
+   "status": "active",
+   "dose_text": "take as directed"
+  }
+ ],
+ "conditions": [
+  {
+   "name": "vitamin d deficiency",
+   "status": "active",
+   "date": "2020-10-31"
+  },
+  {
+   "name": "ECZEMA",
+   "status": "active",
+   "date": "2021-05-29"
+  },
+  {
+   "name": "VITAMIN D DEFICIENCY",
+   "status": "active",
+   "date": "2020-10-31"
+  },
+  {
+   "name": "migraines NOS",
+   "status": "active"
+  }
+ ],
+ "procedures": [],
+ "tests": [
+  {
+   "name": "vitamin d level",
+   "date": "2022-08-27"
+  }
+ ],
+ "allergies": [
+  {
+   "name": "ibuprofen",
+   "date": "2015-08-09"
+  },
+  {
+   "name": "IBUPROFEN",
+   "date": "2015-08-09"
+  }
+ ]
+}

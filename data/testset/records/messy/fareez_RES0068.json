@@ -1,0 +1,84 @@
+{
+ "patient_id": "pt_a0441e07",
+ "visit_date": "2024-06-01",
+ "medications": [
+  {
+   "name": "MULTIVITAMIN",
+   "status": "active",
+   "authored_on": "2024-03-14",
+   "dose_text": "take as directed"
+  },
+  {
+   "name": "choleclciferol",
+   "status": "stopped",
+   "authored_on": "2017-12-31",
+   "stopped_on": "2024-01-24",
+   "dose_text": "bid prn"
+  },
+  {
+   "name": "feosol",
+   "status": "stopped",
+   "authored_on": "2020-02-24",
+   "stopped_on": "2023-10-22",
+   "dose_text": "bid prn"
+  },
+  {
+   "name": "CETIRIZINE",
+   "status": "stopped",
+   "authored_on": "2021-01-24",
+   "stopped_on": "2023-06-11",
+   "dose_text": "bid prn"
+  }
+ ],
+ "conditions": [
+  {
+   "name": "SEASONAL ALLERGIC RHINITIS",
+   "status": "resolved",
+   "date": "2021-05-13"
+  },
+  {
+   "name": "IMPACTED WISDOM TEETH",
+   "status": "resolved"
+  },
+  {
+   "name": "iron deficiency anemia",
+   "status": "resolved",
+   "date": "2015-02-07"
+  },
+  {
+   "name": "APPENDICITIS",
+   "status": "resolved"
+  },
+  {
+   "name": "VITAMIN D DEFICIENCY",
+   "status": "resolved",
+   "date": "2021-05-05"
+  }
+ ],
+ "procedures": [],
+ "tests": [
+  {
+   "name": "DENTAL X RAY"
+  },
+  {
+   "name": "VITAMIN D LEVEL",
+   "date": "2022-11-06"
+  },
+  {
+   "name": "ferritin",
+   "date": "2022-01-25"
+  },
+  {
+   "name": "ALLERGY SKIN TEST"
+  },
+  {
+   "name": "FERRITIN",
+   "date": "2022-01-25"
+  },
+  {
+   "name": "ABDOMINAL ULTRASOUND",
+   "date": "2022-05-12"
+  }
+ ],
+ "allergies": []
+}

@@ -1,0 +1,214 @@
+{"speaker": "doctor", "text": "Ok. And how old are you chidinma?"}
+{"speaker": "patient", "text": "I am 25 years old"}
+{"speaker": "doctor", "text": "What tribe are you?"}
+{"speaker": "patient", "text": "I am igbo"}
+{"speaker": "doctor", "text": "Your religion please?"}
+{"speaker": "patient", "text": "Christianity"}
+{"speaker": "doctor", "text": "Ok. And what did you for a living? Your occupation"}
+{"speaker": "patient", "text": "I am a student"}
+{"speaker": "doctor", "text": "Ok. Are you married?"}
+{"speaker": "patient", "text": "No. I am not"}
+{"speaker": "doctor", "text": "Ok. Where do you live?"}
+{"speaker": "patient", "text": "I live in enugu"}
+{"speaker": "doctor", "text": "So what brought you in to the hospital this morning? What happened?"}
+{"speaker": "patient", "text": "I have been having pain in my throat and really uncomfortable. So i decided to come to the hospital"}
+{"speaker": "doctor", "text": "Ok. I am sorry about that"}
+{"speaker": "patient", "text": "Thank you."}
+{"speaker": "doctor", "text": "When did this pain, when did it start?"}
+{"speaker": "patient", "text": "About two days ago"}
+{"speaker": "doctor", "text": "Ok. Was it gradually? or did you just notice it suddenly? Did it start suddenly?"}
+{"speaker": "patient", "text": "No. It was sudden"}
+{"speaker": "doctor", "text": "Ok. And how would you characterize the pain? Is it sharp? Is it burning pain? Or is it dull?"}
+{"speaker": "patient", "text": "It is dull"}
+{"speaker": "doctor", "text": "Ok. Does it radiate to anywhere? Does it move? Or you are just feeling it at your throat? Or in your throat?"}
+{"speaker": "patient", "text": "Sometimes i feel it around my ears"}
+{"speaker": "doctor", "text": "Ok. And is there anything that makes the pain better? Is there anything that relieves you of the pain?"}
+{"speaker": "patient", "text": "When i am not talking or trying to swallow anything. I feel relief a bit"}
+{"speaker": "doctor", "text": "Ok. Did you take any sort of pain killers for the pain?"}
+{"speaker": "patient", "text": "Well, i just visited to nearby pharmacy and got some"}
+{"speaker": "doctor", "text": "Ok. And when you take it, Does it relieve the pain?"}
+{"speaker": "patient", "text": "Temporarily"}
+{"speaker": "doctor", "text": "Ok. So is there anything that makes the pain worse?"}
+{"speaker": "patient", "text": "Trying to swallow or sometimes trying to talk"}
+{"speaker": "doctor", "text": "Ok. How about loud sounds? Loud music?"}
+{"speaker": "patient", "text": "Yes. It makes it painful"}
+{"speaker": "doctor", "text": "Ok. And the pain, is it constant throughout the day? Like when you wake up in the morning compare to night. Is there any difference? Is it worse at night or is it worse in the morning? Or is it just constant? Throughout the day"}
+{"speaker": "patient", "text": "It is constant"}
+{"speaker": "doctor", "text": "Ok. And on a scale of 1-10 with 10 been the worst pain imaginable for you. How would you rate the pain you are given?"}
+{"speaker": "patient", "text": "I will tell 8"}
+{"speaker": "doctor", "text": "Ok. Is it associated with any swelling? Did you notice any swelling at the base of pain?"}
+{"speaker": "patient", "text": "No. I have not noticed any swelling"}
+{"speaker": "doctor", "text": "Ok. Is the, please is it it warm to touch?"}
+{"speaker": "patient", "text": "Yes. It is"}
+{"speaker": "doctor", "text": "Ok. What side of your throat? Is it everywhere? Or is it just at the back or at the front?"}
+{"speaker": "patient", "text": "At the front"}
+{"speaker": "doctor", "text": "Ok. Ok. i am really sorry about that"}
+{"speaker": "patient", "text": "Thank you doctor"}
+{"speaker": "doctor", "text": "So have you had any discharges from your ears?"}
+{"speaker": "patient", "text": "No"}
+{"speaker": "doctor", "text": "Ok. How about fever?"}
+{"speaker": "patient", "text": "No"}
+{"speaker": "doctor", "text": "Is your body temperature, is it high?"}
+{"speaker": "patient", "text": "Yes, my body is very hot"}
+{"speaker": "doctor", "text": "Ok. Can you rate it on a scale of 1-10? The 10 like is very high"}
+{"speaker": "patient", "text": "I think like 8"}
+{"speaker": "doctor", "text": "Ok. Ok. Sorry about that. And have you been coughing?"}
+{"speaker": "patient", "text": "No. I have not"}
+{"speaker": "doctor", "text": "Ok. How about, The fever, sorry is it constant? Does it, or was it intermittent like, does it change throughout the cause of the day? Like it is high one minute the next minute your better or is it just constant?"}
+{"speaker": "patient", "text": "It is constant exactly when i shower and a bit better but usually constant"}
+{"speaker": "doctor", "text": "Ok. Ok. And how do you have your appetite. Do you eat normal or the way you have always been?"}
+{"speaker": "patient", "text": "I have not been eating well because it is hard for me to swallow because of the pain. So i haven't been eating"}
+{"speaker": "doctor", "text": "Ok. Ok. I am really sorry"}
+{"speaker": "patient", "text": "Thank you"}
+{"speaker": "doctor", "text": "Have you? Does the pain comes with headache? Does it give you headache?"}
+{"speaker": "patient", "text": "Yes sometimes It does"}
+{"speaker": "doctor", "text": "Is it a sharp headache?"}
+{"speaker": "patient", "text": "It is just dull"}
+{"speaker": "doctor", "text": "And have you had any seizures?"}
+{"speaker": "patient", "text": "No. I haven't"}
+{"speaker": "doctor", "text": "Did you feel dizzy sometimes?"}
+{"speaker": "patient", "text": "No"}
+{"speaker": "doctor", "text": "Have you fainted or collapsed or lost consciousness since you started?"}
+{"speaker": "patient", "text": "No"}
+{"speaker": "doctor", "text": "Ok. And you scent to touch, you still"}
+{"speaker": "patient", "text": "Yes"}
+{"speaker": "doctor", "text": "Have you been having chest pain?"}
+{"speaker": "patient", "text": "No. No chest pain"}
+{"speaker": "doctor", "text": "Ok. How about difficulty in breathing?"}
+{"speaker": "patient", "text": "No"}
+{"speaker": "doctor", "text": "Do you have palpitations? Like can you feel your heart, like do you feel like you can hear your heart beating?"}
+{"speaker": "patient", "text": "No. Nothing like that"}
+{"speaker": "doctor", "text": "Ok. And how about, and you earlier say there's no cough"}
+{"speaker": "patient", "text": "Yeah"}
+{"speaker": "doctor", "text": "Have you had ankle swelling?"}
+{"speaker": "patient", "text": "No"}
+{"speaker": "doctor", "text": "Ok. And have you been vomiting?"}
+{"speaker": "patient", "text": "No. I haven't"}
+{"speaker": "doctor", "text": "Ok. But do you feel nauseous sometimes? Like you want to vomit"}
+{"speaker": "patient", "text": "No"}
+{"speaker": "doctor", "text": "Ok. And how about abdominal pain? Have you had any pain?"}
+{"speaker": "patient", "text": "No"}
+{"speaker": "doctor", "text": "Ok. Would you say, do you think you lost weight?"}
+{"speaker": "patient", "text": "Yeah! I think i have because i have not been eating well almost a week"}
+{"speaker": "doctor", "text": "Ok. How about change in bowel habit?"}
+{"speaker": "patient", "text": "Well, nothing much to say"}
+{"speaker": "doctor", "text": "Ok. Rectal bleeding. Any rectal bleeding occur?"}
+{"speaker": "patient", "text": "What's rectal bleeding?"}
+{"speaker": "doctor", "text": "Do you see blood in your stool?"}
+{"speaker": "patient", "text": "Ok. No"}
+{"speaker": "doctor", "text": "Ok. Have you, your urination like when you are urinating do you feel the volume of your urine has increase? You urinate more than you used to before?"}
+{"speaker": "patient", "text": "No"}
+{"speaker": "doctor", "text": "Ok. Still normal?"}
+{"speaker": "patient", "text": "Yes"}
+{"speaker": "doctor", "text": "And do you see blood in your urine? When you pass your urine?"}
+{"speaker": "patient", "text": "No. I don't"}
+{"speaker": "doctor", "text": "Ok. Do you urinate more at night?"}
+{"speaker": "patient", "text": "No"}
+{"speaker": "doctor", "text": "Ok. And have you been having groin pain?"}
+{"speaker": "patient", "text": "No. It is just the throat pain"}
+{"speaker": "doctor", "text": "Ok. Just the throat pain"}
+{"speaker": "patient", "text": "Yes"}
+{"speaker": "doctor", "text": "This questions are necessary. We need to ask them so that we will make diagnosis. Sorry"}
+{"speaker": "patient", "text": "Thank you doctor"}
+{"speaker": "doctor", "text": "Have you had any menstrual irregularities?"}
+{"speaker": "patient", "text": "No. My period has been normal"}
+{"speaker": "doctor", "text": "Ok. When was your last menstrual period?"}
+{"speaker": "patient", "text": "Like two weeks ago"}
+{"speaker": "doctor", "text": "Ok. Any abnormal vaginal discharge?"}
+{"speaker": "patient", "text": "No doctor"}
+{"speaker": "doctor", "text": "Ok. Do you have joint pain?"}
+{"speaker": "patient", "text": "No. I don't"}
+{"speaker": "doctor", "text": "Or joint swelling?"}
+{"speaker": "patient", "text": "No. No"}
+{"speaker": "doctor", "text": "Ok. Have you, have you experienced something like this before? Or is this the first time?"}
+{"speaker": "patient", "text": "No. This is the first time is happening"}
+{"speaker": "doctor", "text": "Ok. And has it happen to anyone in your family before?"}
+{"speaker": "patient", "text": "No"}
+{"speaker": "doctor", "text": "Ok. Are you a sickle cell patient?"}
+{"speaker": "patient", "text": "No. I am not"}
+{"speaker": "doctor", "text": "Ok. Have you had tuberculosis before?"}
+{"speaker": "patient", "text": "No. I haven't"}
+{"speaker": "doctor", "text": "How about diabetes?"}
+{"speaker": "patient", "text": "No"}
+{"speaker": "doctor", "text": "Have you had hypertension before?"}
+{"speaker": "patient", "text": "No"}
+{"speaker": "doctor", "text": "Have you been diagnosed with any kidney disease before?"}
+{"speaker": "patient", "text": "No. I haven't"}
+{"speaker": "doctor", "text": "Ok. Has anyone in your family been diagnosed with hypertension before?"}
+{"speaker": "patient", "text": "My grandpa"}
+{"speaker": "doctor", "text": "Ok. How about diabetes myelitis?"}
+{"speaker": "patient", "text": "No"}
+{"speaker": "doctor", "text": "Anyone in your family?"}
+{"speaker": "patient", "text": "No"}
+{"speaker": "doctor", "text": "Is anyone in your family a sickle cell anemia patient?"}
+{"speaker": "patient", "text": "No"}
+{"speaker": "doctor", "text": "Anyone in your family with tuberculosis, history of tuberculosis?"}
+{"speaker": "patient", "text": "No"}
+{"speaker": "doctor", "text": "Ok. Before now, where you in contact with anybody that was coughing?"}
+{"speaker": "patient", "text": "No"}
+{"speaker": "doctor", "text": "Ok. Do you take pasteurized, like nono which they sell on the street?"}
+{"speaker": "patient", "text": "No. I don't"}
+{"speaker": "doctor", "text": "Ok. Did you travel recently?"}
+{"speaker": "patient", "text": "No"}
+{"speaker": "doctor", "text": "Ok. And, your, where your living environment. Do you live with people?"}
+{"speaker": "patient", "text": "No. I live alone off campus"}
+{"speaker": "doctor", "text": "Ok. And is your place well ventilated?"}
+{"speaker": "patient", "text": "Yes"}
+{"speaker": "doctor", "text": "Ok. How your drinking water. How is the condition?"}
+{"speaker": "patient", "text": "is better than before"}
+{"speaker": "doctor", "text": "Ok. Do you eat it out? Or do you want to eat at home?"}
+{"speaker": "patient", "text": "Sometimes i buy food at the cafeteria but most of times i eat at home"}
+{"speaker": "doctor", "text": "Ok. Do you take alcohol?"}
+{"speaker": "patient", "text": "Occasionally. Sometimes"}
+{"speaker": "doctor", "text": "Ok. In a week, how many bottle you consume? How many bottles of alcohol in a week?"}
+{"speaker": "patient", "text": "Like three"}
+{"speaker": "doctor", "text": "Ok. How about smoking? Do you smoke cigarette?"}
+{"speaker": "patient", "text": "No. I don't smoke"}
+{"speaker": "doctor", "text": "Ok. Do you use any recreational drugs? Like cocaine"}
+{"speaker": "patient", "text": "No"}
+{"speaker": "doctor", "text": "Ok. Are you currently on any medication prescribe by the doctor?"}
+{"speaker": "patient", "text": "Ok. No"}
+{"speaker": "doctor", "text": "But are you taking any drugs?"}
+{"speaker": "patient", "text": "There are drugs that i got from the pharmacy. So i take some when the pain is very bad"}
+{"speaker": "doctor", "text": "Ok. And the pain killers is it prescribed by the doctor or you just"}
+{"speaker": "patient", "text": "No. I just went out and bought"}
+{"speaker": "doctor", "text": "Ok. And do you have any known drug allergies?"}
+{"speaker": "patient", "text": "No. Not that i am aware of"}
+{"speaker": "doctor", "text": "Ok. How about food allergies? Do you have any? Are you react to any kind of food?"}
+{"speaker": "patient", "text": "No"}
+{"speaker": "doctor", "text": "Ok. So miss chidinma have you have this feeling of wellness like, feels like you are sick, weakness, paralyzed body weakness?"}
+{"speaker": "patient", "text": "Yes. I just feel soo sick like i just feel somehow"}
+{"speaker": "doctor", "text": "Ok. Does it affect like your normal daily activities? Like going to school and the rest? Does it keep you at home?"}
+{"speaker": "patient", "text": "Well, i can do all these things is just that i am more tired than just"}
+{"speaker": "doctor", "text": "Ok. And before you started feeling this pain have you invlove in any home accident?"}
+{"speaker": "patient", "text": "No"}
+{"speaker": "doctor", "text": "Did anyone hit your throat?"}
+{"speaker": "patient", "text": "No"}
+{"speaker": "doctor", "text": "Did you fall on anything?"}
+{"speaker": "patient", "text": "No"}
+{"speaker": "doctor", "text": "Or get in contact with anyone that is having?"}
+{"speaker": "patient", "text": "No. No"}
+{"speaker": "doctor", "text": "Ok. And have you had any history of surgery? Have you had any surgical procedure before in the past?"}
+{"speaker": "patient", "text": "No. I haven't"}
+{"speaker": "doctor", "text": "None at all?"}
+{"speaker": "patient", "text": "None at all"}
+{"speaker": "doctor", "text": "Ok. And this pain was it, when, what sort of food that makes the pain worse for you? What kind of food or is it, do you feel thesame pain when you take all sorts of food? Is it worse when you take solids and less painful when it is liquid? Or is generally all kind of food?"}
+{"speaker": "patient", "text": "Is painful whenever i am trying to swallow like swallow anything at all even my saliva. But it is worse when i am like trying to swallow solid food"}
+{"speaker": "doctor", "text": "Ok. I am sorry about how you are feeling"}
+{"speaker": "patient", "text": "Ok. Thank you doctor"}
+{"speaker": "doctor", "text": "Ok. I will write some test for you"}
+{"speaker": "patient", "text": "Ok"}
+{"speaker": "doctor", "text": "And then after the test we will see if you need to have a CT scan or i dunno. I think you are having goiter. How about you solid intake? Do you take alot of solid?"}
+{"speaker": "patient", "text": "Not really. Just normal food when i am cooking"}
+{"speaker": "doctor", "text": "Ok. And do you eat alot of fruits and vegetable?"}
+{"speaker": "patient", "text": "Yes"}
+{"speaker": "doctor", "text": "Ok. So from now i will write down some test for i will also give you some pain killers to help you relieve the pain while we wait for the result"}
+{"speaker": "patient", "text": "Thank you doctor"}
+{"speaker": "doctor", "text": "Once again sorry for experiencing this pain"}
+{"speaker": "patient", "text": "Thank you soo much doctor"}
+{"speaker": "doctor", "text": "It will be handled. You just need to come to. Just need to make a diagnosis for you and everything you carried. Nothing to worry about so don't worry"}
+{"speaker": "patient", "text": "Thank you soo much for your care"}
+{"speaker": "doctor", "text": "You are soo welcome miss chidinma"}
+{"speaker": "patient", "text": "Have a nice day"}
+{"speaker": "doctor", "text": "And you too"}
+{"speaker": "doctor", "text": "alright thank you"}

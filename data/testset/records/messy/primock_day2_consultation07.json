@@ -1,0 +1,71 @@
+{
+ "patient_id": "pt_e1d67a2f",
+ "visit_date": "2024-06-01",
+ "medications": [
+  {
+   "name": "feosol",
+   "status": "active",
+   "authored_on": "2021-09-14"
+  },
+  {
+   "name": "del aqua",
+   "status": "active",
+   "dose_text": "1 po qhs"
+  }
+ ],
+ "conditions": [
+  {
+   "name": "appedicitis",
+   "status": "resolved",
+   "date": "2021-01-10"
+  },
+  {
+   "name": "ACNE VULGARIS",
+   "status": "active",
+   "date": "2021-08-26"
+  },
+  {
+   "name": "recurrent tonsillitis",
+   "status": "resolved",
+   "date": "2016-03-02"
+  },
+  {
+   "name": "iron deficiency anemia",
+   "status": "active",
+   "date": "2017-01-14"
+  }
+ ],
+ "procedures": [
+  {
+   "name": "appendectomy",
+   "date": "2016-08-09"
+  },
+  {
+   "name": "appendectomy",
+   "date": "2016-08-09"
+  },
+  {
+   "name": "TONSILLECTOMY",
+   "date": "2018-03-11"
+  }
+ ],
+ "tests": [
+  {
+   "name": "THROAT CULTURE",
+   "date": "2022-08-25"
+  },
+  {
+   "name": "ABDOMINAL ULTRASOUND",
+   "date": "2023-12-19"
+  },
+  {
+   "name": "ferritin"
+  }
+ ],
+ "allergies": [
+  {
+   "name": "aspirin",
+   "date": "2022-08-25"
+  }
+ ]
+}

@@ -1,0 +1,73 @@
+{"speaker": "patient", "text": "I'm fine and you?"}
+{"speaker": "doctor", "text": "I am very well. Thank you. Peter I will be recording this conversation and I would love to have your consent. May I go on?"}
+{"speaker": "patient", "text": "Sure! Go ahead."}
+{"speaker": "doctor", "text": "Ok. Thank you very much Peter. Peter how old are you?"}
+{"speaker": "patient", "text": "I am 45 years old."}
+{"speaker": "doctor", "text": "45? Are you a male or a female?"}
+{"speaker": "patient", "text": "I'm a male."}
+{"speaker": "doctor", "text": "A male? Ok. So Peter what brought you to the hospital today?"}
+{"speaker": "patient", "text": "So earlier today I had a sudden fainting spell."}
+{"speaker": "doctor", "text": "Today?"}
+{"speaker": "patient", "text": "Yes. I did."}
+{"speaker": "doctor", "text": "Ok. Was it in the morning? Did you lose your consciousness?"}
+{"speaker": "patient", "text": "I just you know had a sudden loss of consciousness earlier today lasted for a few minutes."}
+{"speaker": "doctor", "text": "Only few minutes?"}
+{"speaker": "patient", "text": "Yes."}
+{"speaker": "doctor", "text": "How did you come?"}
+{"speaker": "patient", "text": "After a while I just regain consciousness without any intervention because nobody was around."}
+{"speaker": "doctor", "text": "Oh Ok. Ok. Ok. Did you see any warning signs prior to this episode that happened this morning?"}
+{"speaker": "patient", "text": "No signs that I was aware of. I was very conscious and I didn't see any signs."}
+{"speaker": "doctor", "text": "Ok. Are you having any chest pain associated to this?"}
+{"speaker": "patient", "text": "None of that. No chest pain."}
+{"speaker": "doctor", "text": "No headache too?"}
+{"speaker": "patient", "text": "No."}
+{"speaker": "doctor", "text": "How about palpitations?"}
+{"speaker": "patient", "text": "No."}
+{"speaker": "doctor", "text": "Shortness of breath?"}
+{"speaker": "patient", "text": "No."}
+{"speaker": "doctor", "text": "Nothing of such?"}
+{"speaker": "patient", "text": "No."}
+{"speaker": "doctor", "text": "Ok. Have you had any similar episodes like this in the past?"}
+{"speaker": "patient", "text": "I haven't has any episode. before."}
+{"speaker": "doctor", "text": "Have you traveled recently?"}
+{"speaker": "patient", "text": "No."}
+{"speaker": "doctor", "text": "Have you been exposed to someone with similar symptoms?"}
+{"speaker": "patient", "text": "None I'm aware of."}
+{"speaker": "doctor", "text": "Ok. Are you hypertensive?"}
+{"speaker": "patient", "text": "Actually I was diagnosed with hypertension five years ago."}
+{"speaker": "doctor", "text": "Ok. Are you diabetic?"}
+{"speaker": "patient", "text": "No. I am not."}
+{"speaker": "doctor", "text": "Are you asthmatic?"}
+{"speaker": "patient", "text": "No."}
+{"speaker": "doctor", "text": "Are you a known sickle cell patient?"}
+{"speaker": "patient", "text": "No."}
+{"speaker": "doctor", "text": "Ok. This hypertension you talked about that has been diagnosed five years ago. Was it controlled properly or poorly?"}
+{"speaker": "patient", "text": "Not necessarily properly."}
+{"speaker": "doctor", "text": "Ok. Have you had any previous surgery?"}
+{"speaker": "patient", "text": "No. I have not."}
+{"speaker": "doctor", "text": "Ok. Now, your family do they have any symptoms like this?"}
+{"speaker": "patient", "text": "Actually my father had a stroke at the age of 60, other than that there have been no similar fainting spell or anything."}
+{"speaker": "doctor", "text": "If I heard you clearly your father had a stroke at the age 60."}
+{"speaker": "patient", "text": "Yes, he did."}
+{"speaker": "doctor", "text": "Ok. I am sorry about that."}
+{"speaker": "patient", "text": "Thank you."}
+{"speaker": "doctor", "text": "Ok. So do you smoke? Or drink?"}
+{"speaker": "patient", "text": "Yes. I smoke at least half a packet of cigarettes daily. At least for the past 20 years I have been smoking yes and for drinks I occasionally take alcohol. Its not like a regular thing."}
+{"speaker": "doctor", "text": "So you drink and you smoke?"}
+{"speaker": "patient", "text": "Yes."}
+{"speaker": "doctor", "text": "Ok. Do you use any recreational drug?"}
+{"speaker": "patient", "text": "No. None of that."}
+{"speaker": "doctor", "text": "You don't?"}
+{"speaker": "patient", "text": "Yes."}
+{"speaker": "doctor", "text": "Okay. Are you on any present medication?"}
+{"speaker": "patient", "text": "Currently, I am on anti-hypertensive medication."}
+{"speaker": "doctor", "text": "Do you know the name of the the drug?"}
+{"speaker": "patient", "text": "Amlodipine"}
+{"speaker": "doctor", "text": "Amlodipine?"}
+{"speaker": "patient", "text": "Yes."}
+{"speaker": "doctor", "text": "Oka, okay. Do you take it frequently? Do you take it as prescribed? Or you just"}
+{"speaker": "patient", "text": "Not necessarily i think i take it when it comes to my mind, when it crosses my mind."}
+{"speaker": "doctor", "text": "Ok. Do you know about any food allergy or drugs allergies you are having?"}
+{"speaker": "patient", "text": "No. None of that"}
+{"speaker": "doctor", "text": "None of that? Thank you"}
+{"speaker": "patient", "text": "You're welcome"}

@@ -1,0 +1,49 @@
+{
+ "patient_id": "pt_6553d76a",
+ "visit_date": "2024-06-01",
+ "medications": [
+  {
+   "name": "onzetra",
+   "status": "active",
+   "authored_on": "2023-10-04"
+  },
+  {
+   "name": "aller tec",
+   "status": "active",
+   "authored_on": "2022-12-06"
+  }
+ ],
+ "conditions": [
+  {
+   "name": "migraine",
+   "status": "active",
+   "date": "2016-08-15"
+  },
+  {
+   "name": "SEASONAL ALLERGIC RHINITIS",
+   "status": "active",
+   "date": "2020-09-22"
+  },
+  {
+   "name": "recurrent tonsillitis",
+   "status": "resolved"
+  }
+ ],
+ "procedures": [
+  {
+   "name": "TONSILLECTOMY",
+   "date": "2019-12-22"
+  }
+ ],
+ "tests": [
+  {
+   "name": "throat culture",
+   "date": "2022-11-22"
+  },
+  {
+   "name": "allergy skin est",
+   "date": "2023-12-14"
+  }
+ ],
+ "allergies": []
+}

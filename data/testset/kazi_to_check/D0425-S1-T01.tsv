@@ -1,0 +1,103 @@
+row	start	end	speaker	priority	checked	text	google_differs
+0	2.86	3.86	doctor	low		Hi.	
+1	4.14	8.34	patient	low		Hi. Ran into He's real nice.	
+2	8.78	13.54	doctor	low		Good. I will be meeting with him, like, very occasionally, every four or five weeks or so at this time.	
+3	14.08	14.99	patient	low		Okay.	
+4	14.85	16.33	doctor	medium		At the same time.	
+5	16.31	17.71	patient	low		It doesn't matter.	
+6	17.64	18.96	doctor	low		It doesn't matter.	
+7	19.20	20.68	patient	low		It really doesn't.	
+8	20.60	21.29	doctor	low		Alright.	
+9	22.00	31.13	patient	low		Yeah. I mean, well, I guess it matters a little bit. Like, he sort of makes me cry, but it doesn't I don't care. I don't know.	
+10	31.02	33.06	doctor	low		I'm going with it matters.	
+11	33.01	36.33	patient	low		Yeah. I really wish it didn't matter.	
+12	36.46	37.46	doctor	low		I understand.	
+13	38.55	45.47	patient	low		Yeah. He's a really great person. Yeah. I don't know. I really, really wish it didn't.	
+14	46.47	55.89	doctor	medium		Seeing him as though it An indication of you're, like, not being together somehow or not being able to handle yourself or,	you re > your
+15	56.24	57.80	patient	low		Or Yeah.	
+16	58.33	62.13	doctor	low		like, not being able to get a piece of work done that you wanted to do or something like that.	
+17	62.41	78.87	patient	medium		Yeah. Sort of. Yeah. I sort of just feel like a mess. I mean, there's stuff to do with hardware, and that comes up all the time. So it's not like I feel like I'm just, I don't know, constantly have school stuff coming up. I hate that.	there s > their | just i don t know > -
+18	79.51	86.43	doctor	medium		Do you feel a little more like you can sort of both acknowledge that and hate it and not necessarily look like a fuck up in the process?	hate it > heated
+19	87.15	87.99	patient	low		I don't know.	
+20	88.15	89.55	doctor	low		You seem very frustrated.	
+21	90.02	91.89	patient	low		Yeah. I'm sorry.	
+22	93.70	104.69	patient	medium		I am. Yeah. I don't kind of, like, know what to talk about. Talk about everything. I care.	i > -
+23	104.99	105.99	doctor	medium		What do you mean?	
+24	106.41	127.46	patient	low		I just I guess the You know, I want to talk about Sorry, I guess. I find myself I just Never mind. Sorry. I guess it's okay for me to talk about this.	
+25	127.98	130.50	doctor	low		It is something you have to go through.	
+26	131.36	136.92	patient	low		Just thinking about the way this all gets put in Put into place.	
+27	137.18	141.38	doctor	low		The way what gets put into place. I'm aware that you're struggling with things.	
+28	142.02	144.85	patient	low		Yeah. I I'm sorry.	
+29	147.46	149.74	doctor	low		Like, you can't put the words together.	
+30	149.78	150.45	patient	low		Yeah.	
+31	150.66	171.06	doctor	medium	c	The impression that I get, and maybe this is not what it's like, is sort of like being in one of those states where you kind of Are kind of half asleep or drifting off to sleep, and something wakes you up. And you have all this stuff that was, like, right there on your mind. You can't quite fit it or put into words, or you'd wake up from it dreaming even though you were wishing it was kind of gone. And it feels like it's very present.	this > the | d > - | it > i
+32	171.89	174.09	patient	low		Yeah. That feels about right.	
+33	173.97	174.89	doctor	low		Yeah?	
+34	175.41	176.00	patient	low		Yeah.	
+35	176.22	180.73	doctor	low		You seem to shake your head at first, but that does seem kind of what it is like.	
+36	181.47	182.31	patient	medium		Yeah.	yeah just > yes
+37	182.41	186.69	doctor	medium		And you seem to be left with Does the dream part seem more right?	part seem more > seymour
+38	184.83	185.43	patient	low		Just	
+39	187.13	201.97	doctor	medium		You you seem to have, like, some of that evident and, like, feelings and reactions from the dream even though you don't kind of remember it. Like, you look upset and you look frustrated, and I think you're trying to say something about how you feel the way with the prior, you know, thinking some thoughts about that.	- > have | like > liked | and > -
+40	202.47	203.71	patient	low		I don't know.	
+41	204.00	210.28	doctor	low		You also do seem, like, increasingly connected. You seem closer to being able to say something sort of that you've been.	
+42	211.83	213.39	patient	low		I guess I feel that way.	
+43	214.19	215.91	doctor	medium		Mhmm. Yes.	mhmm > -
+44	216.47	218.59	patient	low		But still, I'm just not there.	
+45	218.99	221.59	doctor	medium		No. It seems like you're not quite there.	no > i know
+46	222.55	225.63	patient	medium		That That's what's striking.	that > -
+47	226.05	227.04	doctor	low		Yeah.	
+48	227.79	230.23	patient	low		I just feel like I'm never quite there.	
+49	230.37	232.97	doctor	low		Never quite able to do the thing that you really need to do.	
+50	233.31	236.71	patient	low		Yeah. Yeah. Yeah.	
+51	237.54	248.06	doctor	medium		I think So the question that then goes through my mind is, well, and so what's the big deal? And I think that the biggest deal about it is your feeling that you always have to be able to do for yourself.	is > as | your > you re
+52	248.53	249.60	patient	medium		How do you mean?	mean > make
+53	250.28	268.22	doctor	medium		Saying something just now or working at Starbucks or showing the apartment or getting schoolwork done, I think you hold on. One of the things that really keeps you together is that feeling of being able to sort of of do for yourself whatever it is that you need to do that you need to do. That's when that's gone. The bottom drops out.	saying > thank | schoolwork > school work | of > -
+54	268.43	269.03	patient	low		Okay.	
+55	269.86	282.72	doctor	medium		Here, I think the way of being played out is if you can't say something, if you can't do for yourself that way, I can't help you. I think that's probably part of it. I can't help you when it's your fault.	when > and
+56	283.40	285.68	patient	low		Yeah. I think that sounds like it.	
+57	286.12	315.11	doctor	medium		Mhmm. Yes. There may be another part of You might feel also a very fond wish to be Put it like, I'm not sure about this, but I wonder if you feel like a kind of countervailing wish to not be able to do anything and be taken care of or helped in any way. I wonder I don't know about this, but I wonder if there's a part of you that And if it's true, I think this is a part of yourself you probably hate vigorously,	mhmm > -
+58	314.90	320.55	doctor	low		but sort of is probing or testing. Well, what if I can talk, you know, kind of still get help?	
+59	321.44	322.77	patient	low		I don't know.	
+60	322.72	323.64	doctor	low		Yeah.	
+61	324.00	325.09	patient	low		Yeah. I mean,	
+62	326.54	329.38	patient	low		seems like a real unclear, don't they?	
+63	329.52	337.90	doctor	medium		Yeah. The place where I can kind of see that kind of, like, gopher, like, popping his head up most visibly is in the relief you can feel being in the hospital.	- > at | gopher > go for | relief > release
+64	339.11	339.64	patient	low		Yeah.	
+65	340.09	349.74	doctor	medium		You know, where there's some You know, that part feels like, okay. Here, I don't have to do anything. Like, I can just, you know, be taken care of, and who's really going to run with that, I would say.	s > is
+66	350.39	375.14	doctor	medium		Look. The food's going to suck in the hospital. There's just no two ways about that. But you tend to be pretty critical of of the hospital. In some ways, I personally have to agree with a lot of things you're critical about, you know, some of the kinds of care they don't provide and get to know you. And this day is so short. You know, like, I think I get it, you know, and I agree. But I wonder if there's something else going on there as well, which is that you're sort of You're directing outward some of the fury that you have towards yourself for wanting to be there.	look > let | food s > booze | in the hospital > and | of > - | this day is > the stay | you re > your | outward > out were | fury that > fiery do | towards yourself > for giselle
+67	376.04	377.60	patient	medium		Mhmm. Yes.	mhmm yes mhmm > -
+68	377.80	392.20	doctor	medium		You know, kind of like, well, I'm not really getting taken care of here, and I wanna be clear about that. And I'm, like, having been totally and, like, having been totally right about them because I couldn't take it if I was just ragging on myself or actually wanting to be here and feeling relief.	wanna > want to | been totally > mental | just ragging > bragging | or > - | wanting > wanted | relief > released
+69	392.38	394.42	patient	low		Mhmm. Yes. Yeah.	
+70	394.95	405.00	doctor	medium		Again, I'm not saying that maybe when it's less true, things get a little tricky with you. It's like if it was me, I agreed with a lot of things, you, but that doesn't necessarily sort of me.	agreed > agree
+71	405.91	410.27	patient	low		Yeah. No. I think I agree with you there. I don't know what to do about it.	
+72	410.77	428.77	doctor	medium		So very effective. Maybe there's, like, a off and we'll say, well, I don't know what to do about it. Which maybe is, again, like, leading with sort of competence and activity in the sense of having to do for yourself. Like, if I just said something I think is difficult for you, your first thought is, okay. Well, I should do something really about this.	leading with > we didn t was | like > - | is > it s
+73	428.90	429.50	patient	low		Yeah.	
+74	429.61	442.12	doctor	medium		And I guess what I'm saying is I think that's I think I said some things you're that are probably are kind of disturbing. And your go to is like, okay. Well, I guess I should do something. You know? I'm not sure what to do. Oh, shit. Like,	some things > something with | re > - | are > it | oh shit > osha
+75	442.75	444.48	patient	medium		Mhmm. Yes.	mhmm yes mhmm > -
+76	444.65	445.90	doctor	low		is that	
+77	446.03	448.00	patient	low		Mhmm. Yes. Yeah.	
+78	448.57	451.90	doctor	medium		Otherwise, you're left in a kind of more helpless, more dependent,	left in > laughing
+79	451.81	452.73	patient	low		Yeah.	
+80	452.73	454.22	doctor	low		much more scary	
+81	454.05	454.65	patient	low		Yeah.	
+82	454.73	455.42	doctor	medium		position.	position > vision
+83	456.75	461.59	doctor	medium		We're going to stop in a couple minutes. I just wanted to check-in about, like, cutting sense.	wanted > want | sense > since
+84	462.38	469.39	patient	low		Yeah. I haven't been cutting. I'm not sure that I'm feeling at my low space, but often so it's fine.	
+85	469.25	470.81	doctor	low		Have you wanted to?	
+86	471.34	476.52	patient	low		Yeah. Yeah. But I haven't. I've been with James, so I think okay.	
+87	476.69	478.56	doctor	low		Probably James has kept you from it.	
+88	478.72	480.60	patient	low		Yeah. I think so.	
+89	481.02	484.58	doctor	medium		Uh-huh. Yes. You've been thinking about suicide?	huh > -
+90	484.72	489.14	patient	low		I haven't been thinking much about suicide, but I	
+91	489.26	492.50	doctor	low		So you're referring to more cutting yourself or	
+92	492.14	493.06	patient	low		Yeah.	
+93	492.88	494.75	doctor	low		that makes sense. I'm just	
+94	494.86	495.70	patient	low		Yeah.	
+95	495.83	499.56	doctor	low		trying to because you haven't been thinking about suicide lately.	
+96	499.33	500.42	patient	low		Not as much.	
+97	500.55	501.16	doctor	low		Yeah.	
+98	501.56	506.64	patient	low		But Yeah. Yeah. And, yeah, I'm okay.	
+99	506.89	507.89	doctor	low		Anything else?	
+100	508.44	509.84	patient	low		I don't think so.	
+101	511.16	511.76	patient	low		Okay.	

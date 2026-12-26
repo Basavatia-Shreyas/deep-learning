@@ -1,0 +1,54 @@
+{
+ "patient_id": "pt_364f50b8",
+ "visit_date": "2024-06-01",
+ "medications": [
+  {
+   "name": "hydrocortisone",
+   "status": "active",
+   "authored_on": "2022-03-15"
+  },
+  {
+   "name": "cetirizine",
+   "status": "active",
+   "authored_on": "2020-06-09"
+  }
+ ],
+ "conditions": [
+  {
+   "name": "eczema",
+   "status": "active",
+   "date": "2015-08-04"
+  },
+  {
+   "name": "impacted wisdom teeth",
+   "status": "resolved",
+   "date": "2018-07-08"
+  },
+  {
+   "name": "seasonal allergic rhinitis",
+   "status": "active",
+   "date": "2018-03-11"
+  },
+  {
+   "name": "recurrent tonsillitis",
+   "status": "resolved",
+   "date": "2020-09-24"
+  }
+ ],
+ "procedures": [],
+ "tests": [
+  {
+   "name": "dental x ray",
+   "date": "2022-01-19"
+  },
+  {
+   "name": "allergy skin test",
+   "date": "2023-04-07"
+  },
+  {
+   "name": "throat culture",
+   "date": "2022-02-12"
+  }
+ ],
+ "allergies": []
+}

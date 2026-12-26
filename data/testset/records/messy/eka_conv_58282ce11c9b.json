@@ -1,0 +1,52 @@
+{
+ "patient_id": "pt_99b5c3d6",
+ "visit_date": "2024-06-01",
+ "medications": [
+  {
+   "name": "sumatriptan",
+   "status": "active",
+   "authored_on": "2020-12-08",
+   "dose_text": "1 po qhs"
+  },
+  {
+   "name": "HYDROCORTISONE",
+   "status": "active",
+   "authored_on": "2020-12-01",
+   "dose_text": "1 tab po qd"
+  },
+  {
+   "name": "soluclenz",
+   "status": "active",
+   "dose_text": "1 po qhs"
+  },
+  {
+   "name": "hydrocortisone",
+   "status": "active",
+   "authored_on": "2020-12-01",
+   "dose_text": "1 tab po qd"
+  }
+ ],
+ "conditions": [
+  {
+   "name": "ACNE VULGARIS",
+   "status": "active"
+  },
+  {
+   "name": "ECZEMA",
+   "status": "active",
+   "date": "2015-05-21"
+  },
+  {
+   "name": "migraines NOS",
+   "status": "active",
+   "date": "2020-11-15"
+  }
+ ],
+ "procedures": [],
+ "tests": [],
+ "allergies": [
+  {
+   "name": "PENICILLIN"
+  }
+ ]
+}

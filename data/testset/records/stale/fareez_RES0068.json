@@ -1,0 +1,72 @@
+{
+ "patient_id": "pt_a0441e07",
+ "visit_date": "2024-06-01",
+ "medications": [
+  {
+   "name": "cetirizine",
+   "status": "active",
+   "authored_on": "2021-01-24"
+  },
+  {
+   "name": "ferrous sulfate",
+   "status": "active",
+   "authored_on": "2020-02-24"
+  },
+  {
+   "name": "cholecalciferol",
+   "status": "active",
+   "authored_on": "2017-12-31"
+  }
+ ],
+ "conditions": [
+  {
+   "name": "seasonal allergic rhinitis",
+   "status": "resolved",
+   "date": "2021-05-13"
+  },
+  {
+   "name": "appendicitis",
+   "status": "resolved",
+   "date": "2017-05-13"
+  },
+  {
+   "name": "impacted wisdom teeth",
+   "status": "resolved",
+   "date": "2022-01-14"
+  },
+  {
+   "name": "iron deficiency anemia",
+   "status": "resolved",
+   "date": "2015-02-07"
+  },
+  {
+   "name": "vitamin d deficiency",
+   "status": "resolved",
+   "date": "2021-05-05"
+  }
+ ],
+ "procedures": [],
+ "tests": [
+  {
+   "name": "allergy skin test",
+   "date": "2023-04-24"
+  },
+  {
+   "name": "abdominal ultrasound",
+   "date": "2022-05-12"
+  },
+  {
+   "name": "dental x ray",
+   "date": "2022-02-03"
+  },
+  {
+   "name": "ferritin",
+   "date": "2022-01-25"
+  },
+  {
+   "name": "vitamin d level",
+   "date": "2022-11-06"
+  }
+ ],
+ "allergies": []
+}

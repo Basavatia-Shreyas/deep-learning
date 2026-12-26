@@ -1,0 +1,59 @@
+{
+ "patient_id": "pt_4d8cf7d3",
+ "visit_date": "2024-06-01",
+ "medications": [
+  {
+   "name": "sumatriptan",
+   "status": "active",
+   "authored_on": "2022-08-15"
+  }
+ ],
+ "conditions": [
+  {
+   "name": "diabetes",
+   "status": "active",
+   "date": "2020-05-15"
+  },
+  {
+   "name": "appendicitis",
+   "status": "resolved",
+   "date": "2019-08-09"
+  },
+  {
+   "name": "impacted wisdom teeth",
+   "status": "resolved",
+   "date": "2020-01-18"
+  },
+  {
+   "name": "migraine",
+   "status": "active",
+   "date": "2015-07-25"
+  },
+  {
+   "name": "wrist fracture",
+   "status": "resolved",
+   "date": "2021-03-24"
+  }
+ ],
+ "procedures": [],
+ "tests": [
+  {
+   "name": "abdominal ultrasound",
+   "date": "2023-01-18"
+  },
+  {
+   "name": "dental x ray",
+   "date": "2022-04-24"
+  },
+  {
+   "name": "wrist x ray",
+   "date": "2024-01-28"
+  }
+ ],
+ "allergies": [
+  {
+   "name": "cephalexin",
+   "date": "2014-04-10"
+  }
+ ]
+}

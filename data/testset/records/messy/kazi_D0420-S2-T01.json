@@ -1,0 +1,97 @@
+{
+ "patient_id": "pt_4272cb75",
+ "visit_date": "2024-06-01",
+ "medications": [
+  {
+   "name": "clearskin",
+   "status": "active",
+   "authored_on": "2023-09-04"
+  },
+  {
+   "name": "klonopin",
+   "status": "active"
+  },
+  {
+   "name": "hydrocortisone",
+   "status": "active",
+   "authored_on": "2020-12-18"
+  },
+  {
+   "name": "zembrace",
+   "status": "active",
+   "authored_on": "2022-03-27"
+  },
+  {
+   "name": "cetirizine",
+   "status": "active",
+   "authored_on": "2023-06-27"
+  },
+  {
+   "name": "VITAMIN D",
+   "status": "active",
+   "authored_on": "2022-12-26"
+  },
+  {
+   "name": "seroquel",
+   "status": "active",
+   "authored_on": "2023-10-14",
+   "dose_text": "1 po qhs"
+  },
+  {
+   "name": "forfivo",
+   "status": "stopped",
+   "authored_on": "2020-12-15",
+   "stopped_on": "2023-06-28"
+  },
+  {
+   "name": "cholecalciferol",
+   "status": "active",
+   "authored_on": "2022-01-19",
+   "dose_text": "bid prn"
+  }
+ ],
+ "conditions": [
+  {
+   "name": "seasonal allergic rhinitis",
+   "status": "active",
+   "date": "2015-03-28"
+  },
+  {
+   "name": "migraine",
+   "status": "active",
+   "date": "2016-12-11"
+  },
+  {
+   "name": "depression",
+   "status": "active",
+   "date": "2019-01-20"
+  },
+  {
+   "name": "eczema",
+   "status": "active",
+   "date": "2016-01-16"
+  },
+  {
+   "name": "vitamin d deficiency",
+   "status": "active",
+   "date": "2021-11-08"
+  },
+  {
+   "name": "acne vulgaris",
+   "status": "active",
+   "date": "2017-08-25"
+  }
+ ],
+ "procedures": [],
+ "tests": [
+  {
+   "name": "vitamin d level",
+   "date": "2022-04-24"
+  },
+  {
+   "name": "allergy skin test",
+   "date": "2022-03-01"
+  }
+ ],
+ "allergies": []
+}

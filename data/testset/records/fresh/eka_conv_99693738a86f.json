@@ -1,0 +1,49 @@
+{
+ "patient_id": "pt_a447b72a",
+ "visit_date": "2024-06-01",
+ "medications": [
+  {
+   "name": "benzoyl peroxide",
+   "status": "active",
+   "authored_on": "2020-06-22"
+  }
+ ],
+ "conditions": [
+  {
+   "name": "recurrent tonsillitis",
+   "status": "resolved",
+   "date": "2019-10-07"
+  },
+  {
+   "name": "acne vulgaris",
+   "status": "active",
+   "date": "2018-08-11"
+  },
+  {
+   "name": "impacted wisdom teeth",
+   "status": "resolved",
+   "date": "2018-12-12"
+  }
+ ],
+ "procedures": [
+  {
+   "name": "tonsillectomy",
+   "date": "2020-06-02"
+  },
+  {
+   "name": "wisdom tooth extraction",
+   "date": "2021-04-16"
+  }
+ ],
+ "tests": [
+  {
+   "name": "throat culture",
+   "date": "2023-10-03"
+  },
+  {
+   "name": "dental x ray",
+   "date": "2022-11-29"
+  }
+ ],
+ "allergies": []
+}

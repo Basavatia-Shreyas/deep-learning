@@ -1,0 +1,302 @@
+row	start	end	speaker	priority	checked	text	google_differs
+0	3.34	4.90	doctor	low		Sorry I'm late.	
+1	5.26	8.58	patient	low		I was wondering if today was going to be the day that	
+2	10.14	10.98	patient	low		What's that?	
+3	11.82	15.06	doctor	low		If today was going to be the day that I was on time.	
+4	15.76	16.68	patient	low		Yeah.	
+5	17.98	18.91	doctor	low		Good morning.	
+6	20.23	25.40	patient	low	y	Good morning. So Micah gave me a prescription for Adderall,	
+7	27.43	53.06	patient	high	y	which when I went to pick up, they were out of. And they were like, why don't you go to CVS in the other square? And I'm at the one in this square. I was like, well, when are you going to get Adderall in? This was Friday, I guess. Maybe Saturday. I don't know. And they said Tuesday because the pharmacist had to order it yesterday, and then it would come in today after eight PM.	which > wedge | in > and | adderall > adderal | was > is
+8	53.42	61.30	patient	low		I'm like, well, I'm not going to take it until Monday anyway. So what's an extra day? So I haven't started it yet.	
+9	61.35	61.95	doctor	low		Gotcha.	
+10	62.94	64.66	patient	medium		So I'll probably start tomorrow.	so i ll > will
+11	65.37	67.96	doctor	low		So how did the diagnostic process go?	
+12	68.61	72.16	patient	low		It was a series of questions, a lot of questions	
+13	72.17	72.84	doctor	low		Yeah.	
+14	74.12	78.72	patient	medium		of, you know, mild, moderate, or severe, or none at all. You know?	of you know > aveeno
+15	79.11	79.71	doctor	low		Right.	
+16	80.61	87.05	patient	low		And, you know, the hyperactivity, none of that stuff registered, but most everything else did.	
+17	89.01	97.98	patient	medium		I was kind of surprised at certain things that, you know, I thought was me being organized that this test seems to suggest is a potential.	at > that | is > as
+18	98.64	99.56	doctor	low		Like, what?	
+19	100.59	106.70	patient	low		Like, coming home and putting my wallet and my keys in the same spot every time so I don't lose them, things like that.	
+20	109.38	131.04	patient	medium		And at the office, if I don't put things in the spot that they're supposed to be, I can't find them. So I used to get pissed off at Jess because she would lose her keys, and I would always be like, well, I never lose my keys. I never lose my wallet. I know exactly where they are. I come home and put them in the exact same spot every time. You know?	that > if | i used to get > you skip
+21	130.83	131.83	doctor	low		Right.	
+22	133.32	140.08	patient	low		So that was a little strange to me. I mean, I guess if that's the only thing you do, you don't have it.	
+23	140.35	140.95	doctor	low		Right.	
+24	142.36	151.81	patient	low		But with everything else, I seem to be scoring. I don't remember a lot of the questions, but they were all I mean, you would probably know what they are.	
+25	152.53	165.86	doctor	medium		Yeah. I know the diagnostic criteria. I'm a little skeptical of some of the sorts of questionnaires for this kind of thing, but whatever. The bottom line is you try the medication, and if it helps, that's great. If it doesn't help, then stop.	sorts > source
+26	167.06	171.02	patient	low		Well, I told Jess, and she was like, well, I suspected it.	
+27	172.20	195.31	doctor	medium	y	I guess the main reason I wonder about is difficulties with the attention and even organization can relate to depression and anxiety as well. You know, if somebody is depressed, they have a lot more trouble focusing oftentimes. And so with paying attention and following through, they tend to be a little less organized and just generally less on top of things. It can be difficult to differentiate	- > it | attention > intention | - > we | oftentimes > often times | it > you
+28	195.11	222.77	doctor	medium	y	which is which. I guess the primary way of doing that would be there are a few ways to think about it. One would be through your history. If you have ADD, then the extent to which you have trouble focusing and trouble being organized should be fairly consistent through your history. Whereas if it's due more to depression, then those sort of difficulties should increase or decrease along with the extent of your depression or anxiety. Do you know what I mean?	1 > when | then > than | then > than | difficulties > difficulty
+29	223.69	224.29	patient	low		Yeah.	
+30	225.06	253.58	doctor	medium	y	That's one way to tell. Really, the gold standard for diagnosing something like ADHD is neuropsych testing, which is much more involved process that involves usually six or eight hours of testing with a psychologist and then, you know, the creation of a written report that is usually between six and fifteen pages long or so. And that's kind of the gold standard for this kind of diagnosis. But, you know, you may have it and the questionnaires	1 way > well made | - > psychological | 21 > 6 and 15
+31	253.78	266.86	doctor	medium		are good in terms of they can be helpful and better than nothing. Like I said, the treatment implications are pretty straightforward, and that's not a big cost in any way associated with them. So you may as well try it.	- > a | they > day | cost > hoss
+32	268.32	274.04	patient	medium	y	Well, she thinks that Ian has ADHD, and she's meeting with whoever it is tomorrow.	ian > yet
+33	274.34	277.18	doctor	low		Whoever it is, like, a mental health provider?	
+34	277.92	278.60	patient	low		Yeah.	
+35	279.80	281.84	doctor	low		Okay. As opposed to	
+36	282.56	289.56	patient	low		I forgot the name or title. Something. I've got it here in a text. Developmental pediatrician.	
+37	290.11	308.05	doctor	medium		Yeah. I would have, yeah, I would have that diagnosed by, uh, you know, the best best is a neuropsychologist who does testing or at least a screening. The second best is an actual mental health clinician. It could be a social worker, psychologist, or psychiatrist.	screening > screaming | - > or
+38	309.23	313.84	patient	low		Way to poo poo on her parade. She's had this appointment for six months.	
+39	315.28	319.56	doctor	medium		What do you want me to say? Somebody like a	say > stay
+40	318.49	320.85	patient	low		What is a developmental pediatrician?	
+41	321.06	334.25	doctor	medium		well, it's a pediatrician who Well, there are special developmental fellowships, I think, where they I don't know a lot about it, to tell you the truth. So maybe I I think they do more training in socio emotional stuff.	in > and
+42	335.54	344.14	patient	low		See, when I want to cover my ass, I tell people they've got to talk to a lawyer, and you're doing the same thing. You're like, oh, they need some mental health.	
+43	344.39	345.95	doctor	low		Well, I	
+44	346.37	348.33	patient	low		Not to be analyzing you.	
+45	348.79	353.63	doctor	low		I don't think I'm covering my ass because I don't have a stake in it. You know?	
+46	354.45	355.45	patient	low		Yeah. You do.	
+47	356.01	357.81	doctor	medium		I care about Ian	ian > you in
+48	357.91	359.16	patient	low		Well, yeah.	
+49	358.89	359.90	doctor	low		and you.	
+50	361.67	369.40	patient	low		But I don't have a stake a lot of times, but it's just more of a It's not an actual cover your ass. It's just	
+51	369.73	370.97	doctor	medium		Right. Okay.	right > ray
+52	371.85	378.69	patient	low		People are like, oh, I've got this problem. And if it's something I don't deal with, I'm like, you should talk to a lawyer.	
+53	379.26	383.95	doctor	low		Right. But you're probably right, aren't you? I mean, they probably should.	
+54	384.40	385.97	patient	low		Yeah. It never hurts.	
+55	386.30	415.28	doctor	medium		I'm saying that it can be difficult to diagnose ADD, and people can often over diagnose it. That's largely because there are other conditions that can result in the same symptoms. It's good to work with somebody who is more specialized. The most specialized people are neuropsychologists. The second most specialized people are usually mental health clinicians that work with kids. The third most specialized are pediatricians. Not that they're bad. It's just that pediatricians	over diagnose it > overdiagnosis | neuropsychologists the second most > neuropsychologist ii must | clinicians > conditions
+56	415.07	420.56	doctor	medium		do nine hundred different things, you know, fifty of which are mental health. I guess that's what I'm saying.	50 of > if you
+57	423.00	429.84	patient	low	y	Well, I imagine it's not a regular pediatrician who is in there for cold and flu and swallowing magnets.	
+58	429.75	430.43	doctor	low		Right.	
+59	431.72	436.24	patient	low		I don't know who referred. It might have been her own therapist or whatever.	
+60	436.40	437.48	doctor	low		Yeah. You know.	
+61	439.00	445.06	patient	medium		She's worried he's got You know, his cubby is a mess. He's got food, and he leaves stuff there.	leaves > leave
+62	445.62	448.06	doctor	medium		Every six year old boy whose cubby	whose > who s
+63	448.29	449.45	patient	medium		He leaves stuff.	he leaves > you leave
+64	450.10	472.92	doctor	high	c	is a mess and who leaves stuff, this is what I'm concerned about. If every six year old boy whose cubby was a mess, who lost stuff, who didn't follow their parents' directions, who don't follow through with things, was diagnosed with ADHD, there would be probably three six year old boys and two of them who were asleep who did not meet the criteria for ADHD.	cubby > coming | stuff > us | with > what | 360 > 3 6
+65	478.01	487.73	doctor	low	y	Perhaps I'm skeptical. I have worked with kids, many kids, who had other conditions that were misdiagnosed, often by pediatricians with ADHD.	
+66	489.02	497.46	patient	low		Well, the thing is, I don't think that Jess is going to go down the route of having Ian taking medication. That whatever alternative.	
+67	498.94	504.99	patient	medium		It's a prisoner calling for Jess collect, but the work number has been disconnected from the service.	but > of
+68	505.03	505.87	doctor	low		I see.	
+69	506.78	513.55	patient	low		So in order for me to take the collect call, I have to go on and talk to an operator and give them a credit card to pay for the call.	
+70	513.70	514.95	doctor	medium		Oh, wow.	oh > you
+71	515.89	521.45	patient	low		It's times like this when they call. Like, I can't stop and, okay, here's my credit card.	
+72	521.38	522.07	doctor	low		Right.	
+73	523.81	531.87	patient	medium		Jess just needs to get her stupid clients to call the right number. You know? I tell her about it, but I'm sure she forgets that she's got it. You know?	jess > just
+74	532.28	538.64	doctor	low		Hopefully, the person that they have an appointment with is good at diagnosing this stuff or is able	
+75	538.47	543.55	patient	low		Well, there's a six month wait to see this person, so they're clearly a specialist. You know?	
+76	544.02	545.67	doctor	low		right. Alright. Whatever.	
+77	547.08	551.36	patient	low		Well, maybe whoever is referring it thinks it might be something else as well.	
+78	551.53	564.45	doctor	medium	y	That's a very good point. I'm sure there could be conditions that could look like ADHD that are better ruled out by a developmental pediatrician than by a mental health person that	a > - | than > then | a > -
+79	564.13	571.86	patient	medium		I'm sure tomorrow, that's when the pediatrician recognizes that Jess is completely overwhelmed and Jess can't handle. You know?	jess > just
+80	572.06	572.83	doctor	medium		right.	right > rei
+81	574.02	590.74	patient	low		You know, I don't see it. I mean, I'm sure when Lucille is around, he acts differently. Clearly, whatever she has, he wants. Whatever he has, she wants. He's fighting for my attention when she's playing with me.	
+82	590.89	591.50	doctor	low		Yeah.	
+83	592.61	599.06	patient	low		When I have him over, he's downstairs playing with and wants to watch America's Funniest Home Videos.	
+84	599.55	600.55	doctor	low		Yeah.	
+85	601.25	609.85	patient	low		You know, can we download Bad Piggies? No. Can we download Bad Piggies? No. Okay. We'll download Bad Piggies.	
+86	610.27	611.27	doctor	low		Yeah.	
+87	613.07	622.31	patient	low		I don't know. I had a title exam due yesterday that I kind of blew off. I was wondering if I had had the medication, if I would have done it or not.	
+88	623.09	628.17	doctor	medium		Sometimes they prescribe stimulants for people who are depressed too. I mean, I hope it helps.	sometimes they prescribe > what is a prescribed
+89	629.80	656.88	patient	medium		I was in the office doing it, and there was a bizarre missing link in the chain of title. It was a lot of different lots coming from a lot of different ways. I had six of them. It dawned on me that this missing link, that they didn't put it in the title reference, but it had to have been through probate. It's, like, two thirty, and the probate court closes at four thirty, which I had Siri look up on my way flying down.	this > is | 230 and > 2 30 in | 430 which > 4 30
+90	657.96	685.70	patient	medium		I pull up the index, and sure enough, the guy who had the property died with a will. And all I need to confirm is this one person was the sole heir of the will or the person in the will to get the property. But it's in storage. The file is in storage. They're starting to put everything in storage now, which fucks me because these are typically the late sixties and seventies are when I need probates. And those older ones, they order on Fridays.	they re > is | probates > probate | those > -
+91	685.98	690.82	patient	medium		So they're not going to order it until Friday, and I'm not going to have it until Tuesday.	so > but
+92	691.69	692.38	doctor	low		Oh.	
+93	693.66	721.87	patient	medium		And the title was due yesterday. So I left the registry and said, I'll just finish the title and explain that I need to follow-up on this a week from now. So for some reason, I decided to go get Chinese food. Whenever I get Chinese food, I get way too much, and I eat it all. I basically just fell asleep on the couch and never got up and finished the title. Even waking up at eleven and was up for several hours, I just blew it off.	eat > hate | up > out | finished > finish | - > and
+94	722.23	733.98	patient	low		And I'm not really even anxious or stressed out about it. Really, what was interesting is that Sunday morning was one of those days I get anxious about. I had to take Ian to snowboarding.	
+95	734.62	738.98	doctor	medium		Right. You're taking him snowboarding, and you're meeting Jess and then going to the game.	you re > your
+96	739.84	750.60	patient	medium		Right. Well, as we're driving out there, I could just hear in Jess's voice when Ian called her that she didn't sound good. She's like, I'm throwing up. I've been throwing up.	in jess s > injustice
+97	751.00	751.75	doctor	low		Oh.	
+98	752.61	781.20	patient	medium		And I'm like, oh, shit. Because the last time, the week before, I got in at about eleven, and we had stopped at Dunkin' Donuts. And we didn't hustle to get out of there, So it probably would have been fine, which was actually the first thing that kind of came. And at first, I was like, fuck. But then I was like, it is what it is. And, you know, if I'm a few minutes late, then I'm a few minutes late. I get out to the slopes, and Jess's mom agrees because they live right there.	- > and | which was > -
+99	781.17	781.85	doctor	medium		Right.	- > you re
+100	783.32	790.40	patient	medium		So she's going to meet me, and she chose a different gas station right where she would turn onto the route.	onto > on to
+101	790.87	791.78	doctor	medium		Yep.	yep > yo
+102	792.27	798.31	patient	medium	y	But then Jess was so sick that she needed her mom because Jess was going out to her parents.	jess > just
+103	800.87	801.71	doctor	low		I see.	
+104	802.91	805.59	patient	low		And that's what made it easy to meet. You know?	
+105	806.41	809.09	doctor	medium		I see. She was just going to drive,	- > you
+106	809.85	810.85	patient	low		Yeah.	
+107	810.89	812.05	doctor	medium		but then just	just > jazz
+108	813.20	823.63	patient	medium		But Jess needed her mom to come in, and so she was going to come in, but she was going to do it with Ian. So she went in, and her dad ended up picking up Ian.	jess > just | ian so it > the in they re
+109	823.54	824.47	doctor	medium		I see.	
+110	825.51	831.15	patient	medium	y	So it all worked out. Just the whole thing. There was no anxiety, no stress. You know?	worked > works
+111	831.16	832.16	doctor	low		Right.	
+112	832.47	833.47	patient	low		I don't know.	
+113	833.88	834.80	doctor	low		Well, good.	
+114	837.44	849.00	patient	medium		I have tickets to a rock concert Sunday night when the AFC championship. My buddy can't find anyone to go, so I'm stuck with a hundred and twenty dollars worth of tickets.	a > - | dollars > -
+115	850.37	876.26	patient	medium		Hundred and thirty, hundred and forty dollars worth of tickets. You know, they show you where the buyer alerts are on StubHub. Well, first of all, there's been no sales this year. There's only, like, six, seven, eight tickets available. But there are all these people with alerts at a hundred dollars. So I put it in at ninety nine dollars. So we'll see if someone buys it today. Tomorrow is the last day.	13040 dollars > 130 100 40 | - > what | 21 > 6 7 8 | a > - | dollars > - | it in at > - | dollars > -
+116	877.11	881.79	patient	low		But I knew that was going to be my problem, selling the ticket when people want to watch the game.	
+117	881.87	882.79	doctor	medium		Right.	right > bright
+118	883.51	885.47	patient	medium		You know, it's a six thirty game.	630 > 6 30
+119	885.95	889.27	doctor	low		Right. Everybody is going to be in the same situation as you.	
+120	890.22	897.30	patient	low		So, you know, it's the same. Rock concert and the football have the same fan base. You know?	
+121	898.11	899.92	doctor	low		You're not too worked up about it.	
+122	900.94	928.17	patient	low		No. I mean, I've already spent the money. I'm kind of getting used to getting screwed over. But I just You know, same thing as last Friday. I'm not as anxious. Kind of been thinking about, you know, yeah, if I really do have ADD, how much different my life would have been if this had been discovered, you know, thirty years ago, twenty years ago, ten years ago, five years ago, two years ago, a year ago, six months ago. You know?	
+123	928.47	929.95	doctor	low		Six weeks ago.	
+124	930.98	934.54	patient	low		Yeah. So that was kind of bothering me a bit.	
+125	934.55	937.31	doctor	low		Are you upset with me for not wondering about it?	
+126	938.50	955.75	patient	medium		Not really. You know? Mica was kind of explaining to me how it's difficult sometimes. Like, it's kind of, you know, that's why even her talking to me, I think it was for her, it was more of just, hey. Let's try. More than really, she just saw the low motivation.	not > - | mica > michael | - > i | for > - | of > -
+127	956.24	957.24	doctor	low		Right.	
+128	958.33	964.85	patient	medium		She fixes things with drugs. That's what she does. I mean, you've got a history of not picking things up.	she > he
+129	965.84	967.72	doctor	low		What else did I not pick up?	
+130	968.97	969.97	patient	low	y	The depression.	
+131	970.86	973.22	doctor	low	y	I think I picked up the depression.	
+132	974.24	977.56	patient	medium		No. It was the marriage counselor that took me through the checklist.	the > a
+133	978.38	985.22	doctor	medium		Oh, no. I was pretty sure you were depressed. I think I probably had you diagnosed that way four.	oh no > i don t know | diagnosed > diagnose | 4 > for
+134	985.68	987.48	patient	low		You didn't bring it up.	
+135	987.34	989.70	doctor	low		Okay. That's not very possible.	
+136	990.80	991.96	patient	medium		Yeah. No.	no > i know
+137	990.86	992.90	doctor	medium		Oh, that's very possible. Sorry.	oh that s very possible > russellville
+138	997.53	999.98	patient	medium		Yeah. No. I'm just giving you shit.	no > i know
+139	1000.05	1000.98	doctor	low		Oh.	
+140	1002.65	1003.90	patient	low		So Yeah.	
+141	1004.77	1007.29	doctor	medium		Yeah. No. I'm sorry. I probably should have.	no > i know
+142	1008.74	1013.55	patient	low		I know it's one of those things, and it's come up. And I think we even talked about it before.	
+143	1013.67	1014.67	doctor	low		Yeah.	
+144	1015.59	1020.59	patient	medium		I think we have talked about it because it came up at the hospital or somewhere else it came up.	have > ve | it > that
+145	1020.87	1022.67	doctor	low		If I missed it, I'm sorry.	
+146	1023.51	1037.69	patient	medium		I'm actually It never even crossed my mind that you would have been the person, So I never even thought about that. I just thought more the larger abstract. You know, it's one of those, if I knew then, what I know now.	larger > large or
+147	1037.86	1038.70	doctor	medium		I see.	i see > icing
+148	1040.62	1060.74	patient	medium	y	But I didn't really, you know, spend too much time on that. It just popped in my head a few times. I'm wondering when I'm going to get extremely sick because, I mean, I did have that morning of diarrhea, but I'm wondering if that was it or if I've got something to come because I was around them on Saturday.	a > -
+149	1061.32	1063.51	doctor	low	y	So just got sick on Sunday.	
+150	1064.71	1067.94	patient	low		Yeah. She kept the kids home yesterday.	
+151	1069.52	1074.52	patient	low		I still haven't done my laundry. Maybe I'll do it today. I've got to do my laundry.	
+152	1075.92	1082.60	patient	low		I'm supposed to pick up Ian today, but Jess is going to pick him up. So I have my afternoon to go do all of that.	
+153	1085.79	1110.01	patient	medium		Yeah. I've got to stop eating Chinese food. When I went to get the Chinese food, they've got a bar there. It used to be a bar. So when the Chinese guy bought the bar, he expanded. All the people who went to the bar kept going to the Chinese place. You know? It's the type of people who, you know, at two o'clock in the afternoon, they're playing Kino and drinking counties.	ve > - | it > - | he > - | o clock > - | kino > keno
+154	1111.29	1122.84	patient	medium		And as I'm going in, this guy asked me if I had a cigarette. And I'm like, no. And he's like, can I use your phone? And I don't know why I asked, but I'm like, who are you calling?	as > that s | and > - | and > - | who are > were
+155	1124.93	1135.37	patient	low		And he rambles off some Italian guy, and then he kind of stops. He's like, who are you? You know? Like, maybe he shouldn't be giving me the number	
+156	1135.16	1135.83	doctor	low		Right.	
+157	1136.82	1146.30	patient	medium		because he's drunk. You know? I was like, who do you think I am? Or something like that. He's like, I know you know that I know who you are.	- > cuz
+158	1148.51	1161.14	patient	medium		And I'm laughing in the guy's face. Like, who am I then? I don't think you know. And then he's giving me this look like I'm some gangster. You know? I'm like, dude, I'm just going in here to get Chinese food. You know?	he > she
+159	1162.19	1162.78	doctor	medium		Right.	right > ryan
+160	1163.91	1167.63	patient	medium		So I'm in there waiting, and I see him looking in the window at me.	so i m > find me
+161	1174.72	1179.74	patient	low		I was like, am I going to get hit while I'm waiting here for Chinese food?	
+162	1180.94	1182.74	doctor	low		Well, I'm glad you're okay.	
+163	1183.70	1184.70	patient	low		Yeah.	
+164	1186.34	1210.19	patient	high	y	It would have been a big relief. You know? A lot of pressure off my shoulders. I'm supposed to make our estimated tax payment today. Jess is waiting on a check, and we're going to mail it out today without having enough money, hoping that check comes in. I've got a closing on Friday, but that's not going fund until next Wednesday. So	our > her | jess is > jesse s | ve > - | so > wednesday
+165	1210.42	1211.01	doctor	low		Right.	
+166	1213.91	1221.06	patient	low		I don't know what to do there. I mean, I know they get a lot of estimates in, and they don't cash them the day they get them.	
+167	1221.39	1223.19	doctor	low		Right. Nobody is going to.	
+168	1223.99	1240.33	patient	low		I doubt it's going to be a week. The state is pretty quick. That's only a hundred something dollars, so it's not too bad. I would have had most of the money, but my car payment hit today. Yay. Car payment.	
+169	1241.88	1248.07	patient	medium		I'm also trying not to bounce that fifteen hundred dollar check where the client fired me.	dollar > -
+170	1248.07	1248.67	doctor	low		Right.	
+171	1250.19	1266.87	patient	low		So I don't know. It's like I'm at the mercy of the IRS asking them for this offer in compromise. One of the things they look at is that you're making your payments. In fact, it is a violation of the terms not to make your.	
+172	1267.38	1270.46	doctor	low		I see. Make your estimated tax payment.	
+173	1271.67	1286.23	patient	medium		So while we're technically not under agreement yet, one of the considerations is, you know, what happened to the fourth quarter estimated tax. But once again, I'm not freaking out about it. A week ago, I was. You know?	fourth > 4th
+174	1286.84	1289.99	doctor	medium		Do you have any thoughts about your newfound calmness?	newfound > new found
+175	1290.99	1291.67	patient	medium		Law.	law > why
+176	1292.36	1294.64	doctor	medium		Blah. Is that what you said?	blah > why | said > re saying
+177	1294.93	1295.85	patient	low		Yeah.	
+178	1296.20	1296.88	doctor	low		Yeah.	
+179	1298.78	1325.94	patient	high	y	I don't know. Just that one day. I think it's been Part of it was the ability to get into the office and do some work. You know? At least yesterday, although I didn't finish that title, I felt productive even though I wasn't. So I think that's helped. That's why I'm wondering if the Adderall works, how much that will change things, just getting work done. Take a couple extra ones, and I'll clean the apartment. Sir, speedy.	the > - | i felt productive > - | adderall > adderal | ones and > 1
+180	1326.23	1333.78	patient	low	y	And if they don't work, I'm just going to sell the rest of the bottle. I could probably do better than the Klonopin.	
+181	1334.73	1337.32	doctor	low		So it's kind of a win all the way around.	
+182	1338.73	1346.21	patient	medium		Yeah. You know, it's like I just have to wait until Phish comes back to town and walk through the parking lot.	
+183	1347.78	1351.02	doctor	low		Those people would want to go in the other direction.	
+184	1352.20	1354.71	patient	low		No. Because once the show is over,	
+185	1355.03	1356.02	doctor	low		Oh,	
+186	1356.28	1358.39	patient	low		they have to stay up all night raging.	
+187	1358.79	1360.66	doctor	low		I see. Yeah. Yeah.	
+188	1361.55	1372.55	patient	high	y	That's what I, you know, suspect. I've never taken She asked me if I had ever taken stimulants before, and I paused because I used to take ephedrine in college when it was legal.	what i > why | know > no | paused > pause | efedrine > ephedrine
+189	1373.00	1373.68	doctor	low		Wow.	
+190	1374.32	1376.51	patient	medium	c	Or is it ephedrine?	efedrine > acid rain
+191	1377.02	1378.25	doctor	low	y	Ephedrine.	
+192	1380.00	1387.80	patient	medium	y	I'd stay up late to work, to party, to play rugby. I use it as a stimulant. This was before I really drank coffee. You know?	drank > drink | you know > no
+193	1388.13	1389.38	doctor	medium		Did it help you study?	it > i
+194	1390.41	1397.89	patient	medium		Yeah. It was very effective, but, you know, they stopped the sale. I mean, you could go into a convenience store and buy it.	stopped > stop
+195	1397.76	1398.44	doctor	medium		Right.	- > spray
+196	1399.05	1425.00	patient	medium	y	They stopped that. You know, it's a bronchodilator, so, you know, I forget the medication, but there was an over the counter that had it in it before they stopped that. And when I would take it, I felt weird. You know? So I stopped. I was just like, this is crazy. So I turned to coffee Because there was a story of a model in Florida that died taking a bunch of it. It was also used for weight loss.	they stopped > is tops | stopped that > stop
+197	1424.91	1425.51	doctor	medium		Right.	right right > rei
+198	1427.36	1433.08	patient	low		So I think I might have even been taking it for that as well. It definitely suppresses the appetite.	
+199	1433.49	1434.17	doctor	low		Right.	
+200	1436.86	1460.79	patient	high	y	We're supposed to get some snow tonight, and, of course, Jess wants me to take Ian to school in the height of the storm. I've got to get up early. It's like yesterday I slept. I kept waking up, but ultimately didn't motivate until, like, ten just because I was tired from the game, standing and watching Ian snowboard, and then going and standing for another all day. You know?	jess > just | ian > and
+201	1461.60	1463.87	doctor	medium		Oh, you stand alone at the game?	stand alone at > sound a lot of
+202	1465.49	1467.84	patient	low		My section stands the whole game	
+203	1467.77	1468.45	doctor	low		Wow.	
+204	1469.32	1492.73	patient	high	y	because our angle, you know, we're in the corner. We just stand the whole game and tailgate. There are chairs, but I stand, and my legs were pretty sore yesterday. Ian progressed a little bit on snowboarding. I think they were going a little higher up, so they were going a little faster. While all the other kids didn't need help, he was holding the instructor's hands going down the mountain.	ian > and | the instructor s > instructors
+205	1493.57	1498.97	patient	medium		With the game being at six thirty on Sunday, I won't have to worry about getting him out of there right away.	with > what s | 630 > 6 30
+206	1499.72	1501.44	doctor	low		You have plenty of time.	
+207	1502.79	1525.77	patient	medium		I might try and see if I can get him some extra runs. He's never done the tow rope. They've got a little bunny hill. Like, the teaching hills have magic carpets, which he did fine with. All the other kids are hopping right up on it, and he's, like, inching forward. You know? He's a cautious kid, though. But after the lesson, there's just the bunny slope, which has a tow rope.	the > that | which he > what she | with > when
+208	1526.77	1535.29	patient	low		I don't know if I'm allowed to run alongside him as he's going up this thing to pick him up when he falls because they'll shut the tow rope off.	
+209	1535.61	1537.00	doctor	medium		Yeah. They'll shut it down.	they ll > -
+210	1538.29	1541.29	patient	medium		But someone's got to pick him up or he ain't getting up.	he > you
+211	1542.99	1548.38	patient	medium		But I've been rushing him out of there where, you know, if he wants to take some more runs.	rushing > brushing | he > she
+212	1550.99	1553.98	patient	low		He's got a lift ticket until noon or something like that.	
+213	1554.33	1555.65	doctor	low		Is he liking it?	
+214	1556.36	1564.08	patient	medium		Yeah. I think, you know, he even said he had fun even with To him, he doesn't see it as regressing. He likes it.	- > a
+215	1564.27	1565.27	doctor	low		Good.	
+216	1567.38	1572.69	patient	medium		I went to the bathroom and did my morning puking routine, which has been less and less and less.	went to > wish | puking > juking
+217	1572.91	1573.59	doctor	medium		Good.	good huh > turn haha
+218	1575.06	1586.13	patient	low	y	Sunday morning was, I think, because we went over to Mosby's house, and I was drinking. And so I think it may have to do with the dehydration a lot too.	
+219	1586.12	1590.16	doctor	low		Uh-huh. Like, if you drink the night before, you'll do more puking.	
+220	1591.13	1596.61	patient	low		Or even if I'm just dehydrated from drinking coffee or just not drinking water. You know?	
+221	1596.87	1597.47	doctor	low		Yeah.	
+222	1599.88	1604.79	patient	medium		So recently, I've been trying to drink more water, but I have to get up and pee more.	so > the
+223	1604.95	1605.86	doctor	low		Yes.	
+224	1606.52	1608.15	patient	low		This morning, I woke up.	
+225	1608.14	1611.38	doctor	low		You mean as opposed to drinking less coffee and booze?	
+226	1612.43	1615.03	patient	low	y	I wasn't nauseous. Right.	
+227	1616.59	1634.07	patient	low	y	Asshole. But I came back into the TV room, and he was in his PJs, but he had a snowboarding helmet on. You know, if he doesn't pick it up this year, I'll do lessons again next year. He has it in him. You know? I think he's just a little nervous about falling.	
+228	1634.74	1635.73	doctor	low		Yeah. Sure.	
+229	1637.67	1665.72	patient	high	y	And I kind of whacked him on the head. You know? And he's kind of sensitive. Same thing with with his bicycle helmet. You know? He starts crying when I do it. But for me, it's just habit. You see a helmet. You whack it. The instructor accidentally bumped into his head when he was sitting down, and I could tell he kind of whined a little bit about that. I don't know if his helmet doesn't fit him or he's just sensitive. You know? So to make him stop crying,	whacked > whack | with > was | whack it the > a kit | whined > wind
+230	1665.98	1672.50	patient	low		I told him to hit me in the head. He's not very strong. It's like, harder, harder, harder.	
+231	1674.46	1677.70	patient	medium		He started working on his his derby car.	he > you | his > -
+232	1678.25	1679.16	doctor	medium		Yep.	yep > yeah
+233	1680.07	1681.23	patient	low		Oh god.	
+234	1681.77	1683.00	doctor	low	y	Pain in the ass.	
+235	1684.15	1688.27	patient	low		Well, at least, you know, every year, I'll be a little better.	
+236	1690.00	1695.69	patient	low		But he wants to do a bumper car, which entails adding wood to the top, which, you know,	
+237	1696.68	1699.60	doctor	medium		Why do you have to add wood to the top for a bumper car?	
+238	1700.69	1703.13	patient	medium		just the way a bumper car is shaped.	car is > cars
+239	1703.02	1704.33	doctor	low		Oh, okay.	
+240	1706.29	1711.85	patient	low		The size of the block is not big enough, so you've got to build up the back	
+241	1710.62	1711.53	doctor	low		I see.	
+242	1712.43	1726.75	patient	medium	y	and build up the front. I don't know. He wants to put football stickers on it. I went to the Cub Scout store to look for some stickers, but nothing really jumped out at him except all the badges and pins and buckles.	cub scout > kubz scouts
+243	1726.55	1727.23	doctor	low		Yeah.	
+244	1728.31	1734.75	patient	medium		He was supposed to get a badge, but there was a miscommunication among the scout leaders, and he didn't get it.	the > -
+245	1735.29	1737.97	doctor	medium		Oh, no. What does he have to do to get it?	oh no > i don t know
+246	1739.29	1757.62	patient	medium		I'm really not even sure. You've got to do what they call a go see it, where they went to the fire department, something with your family. I think some of the activities they do qualify, helping out the old folks and giving them cookies and make Christmas cards for them. You know?	- > you | helping out > for | giving > getting
+247	1758.94	1765.39	patient	medium		I think that's the community event. But stupidly, I told him, oh, you're gonna get your badge.	gonna > going to
+248	1765.66	1766.25	doctor	low		Oh.	
+249	1767.60	1772.99	patient	medium		But he was so into the car, and they also made these bracelets out of parachuting cord	parachuting > parachute
+250	1773.02	1774.18	doctor	medium		That's cool.	that s cool he > what school you
+251	1774.49	1775.65	patient	low		That he	
+252	1775.42	1776.58	doctor	low		He didn't care?	
+253	1778.33	1785.17	patient	low		The badge was the farthest thing from his mind. His leader is a bit I would not leave him alone with his leader.	
+254	1785.28	1786.51	doctor	low		Oh, really?	
+255	1786.98	1787.89	patient	low		Yeah.	
+256	1788.39	1790.75	doctor	medium		Ew. Does this leader have a kid in the troop?	ew does this leader > you just later
+257	1791.62	1792.69	patient	medium		Mhmm.	mhmm > -
+258	1793.85	1795.41	doctor	low		But he can't.	
+259	1796.10	1797.82	patient	low		And the wife is always there.	
+260	1798.41	1800.69	doctor	medium		Yeah. But he's still kind of creepy.	still > so
+261	1801.80	1811.20	patient	low		Yeah. It's a general level of creepiness. It's not like, you know, he's done absolutely nothing to suggest pedophilia or affection for kids.	
+262	1812.06	1812.65	doctor	low		Right.	
+263	1813.89	1823.62	patient	medium		He's actually a bit introverted, but he seems overwhelmed, and he's taking classes for something. I don't want to talk to the guy, so I don't really know all the answers. You know?	a > -
+264	1823.83	1827.07	doctor	low		Right. But you	
+265	1826.24	1829.56	patient	low		But he's in class for something, and he's overwhelmed.	
+266	1829.93	1832.20	doctor	medium		Just get a creepy vibe of him?	of > with
+267	1832.88	1838.68	patient	medium		Yeah. He's just a weird dude. Just a weird dude. You know? But I wouldn't take the chance.	a > so | the > a
+268	1838.88	1839.48	doctor	low		Yeah.	
+269	1841.37	1845.24	patient	medium		Ian and I, in May, are going to spend the night on a battleship.	ian and i > cnn died
+270	1845.22	1846.70	doctor	low		Oh, that's cool.	
+271	1847.05	1849.80	patient	low		You sleep in the bunks and eat in the mess hall.	
+272	1850.26	1850.94	doctor	low		Neat.	
+273	1851.93	1855.81	patient	low		They do tours around the battleship and all kinds of activities.	
+274	1855.95	1856.71	doctor	low		Cool.	
+275	1857.85	1869.53	patient	medium		Unfortunately, we've got to wait until May. The fundraising that they do, they used to subsidize these things. So instead of it being fifty five dollars a person, it was only thirty dollars a person.	dollars > - | dollars > -
+276	1869.73	1870.73	doctor	low		Nice.	
+277	1871.89	1875.30	patient	low		It's still expensive, but not	
+278	1874.69	1876.17	doctor	low		Yeah. Not too bad.	
+279	1876.88	1885.88	patient	medium	y	For a weekend to entertain him and have fun. It's an overnight that's not out in the woods where Jess is freaking out about Lyme disease. You know?	for a > free
+280	1885.67	1886.26	doctor	low		Yeah.	
+281	1887.84	1896.80	patient	low		That's going to be the interesting thing next summer, whether she'll let him go on an overnight in the woods. It's almost not even worth doing it because I'm	
+282	1896.75	1898.87	doctor	low	y	Right. Because of her anxiety.	
+283	1899.17	1901.52	patient	low		Got to be wearing a full beekeeping suit.	
+284	1902.35	1906.31	doctor	low	y	Hazmat suit. Well, I hope the Adderall helps.	
+285	1907.98	1915.54	patient	low		Yeah. We'll see. Tomorrow, I have nothing on the docket, so we'll see what happens. I've got a bunch of titles I need to do.	
+286	1915.88	1918.96	doctor	low		Yeah. I imagine it would. Sorry. Go ahead.	
+287	1920.13	1922.89	patient	low		So it's supposed to work immediately. Right?	
+288	1922.61	1923.21	doctor	low		Yep.	
+289	1924.30	1934.42	patient	medium		So we'll see if I'm productive tomorrow. I hope I'm productive today. I've actually been trying to plan. If I do the titles today, then I can do my laundry tomorrow.	i ve > -
+290	1934.38	1935.30	doctor	low		Right.	
+291	1936.94	1943.62	patient	low		I probably could bring my computer and do titles while I'm doing my laundry, if I was, but I won't do that.	
+292	1944.47	1947.31	doctor	low		We need to stop for now. We'll talk more on Friday.	
+293	1948.44	1957.20	patient	medium		Yes. Closing on Friday. Hopefully, I get my docs tomorrow. I'll have to work on that, but I have a feeling they'll come late on Thursday.	they ll > don t
+294	1957.93	1959.25	doctor	low		Oh, yeah. Thanks.	
+295	1960.33	1963.97	patient	low	y	I'm more worried about you because have you gotten the flu shot yet?	
+296	1964.91	1965.82	doctor	low		Nope.	
+297	1966.28	1969.84	patient	medium		Well, now it's probably too late. They say it's waning,	waning > raining
+298	1970.11	1971.11	doctor	low		Yeah.	
+299	1971.56	1974.16	patient	low	y	but that might come back, so don't get sick.	
+300	1974.19	1975.11	doctor	low		Thank you.	

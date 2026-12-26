@@ -1,0 +1,59 @@
+{
+ "patient_id": "pt_0b3971a9",
+ "visit_date": "2024-06-01",
+ "medications": [
+  {
+   "name": "ramipril",
+   "status": "active",
+   "authored_on": "2023-05-14"
+  },
+  {
+   "name": "ferrous sulfate",
+   "status": "stopped",
+   "authored_on": "2018-01-13",
+   "stopped_on": "2022-06-21"
+  }
+ ],
+ "conditions": [
+  {
+   "name": "recurrent tonsillitis",
+   "status": "resolved",
+   "date": "2017-04-22"
+  },
+  {
+   "name": "iron deficiency anemia",
+   "status": "active",
+   "date": "2019-07-17"
+  },
+  {
+   "name": "appendicitis",
+   "status": "resolved",
+   "date": "2018-10-27"
+  }
+ ],
+ "procedures": [
+  {
+   "name": "tonsillectomy",
+   "date": "2017-01-09"
+  },
+  {
+   "name": "appendectomy",
+   "date": "2016-06-01"
+  }
+ ],
+ "tests": [
+  {
+   "name": "throat culture",
+   "date": "2023-04-06"
+  },
+  {
+   "name": "ferritin",
+   "date": "2023-06-08"
+  },
+  {
+   "name": "abdominal ultrasound",
+   "date": "2022-03-14"
+  }
+ ],
+ "allergies": []
+}

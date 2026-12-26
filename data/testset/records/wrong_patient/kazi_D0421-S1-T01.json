@@ -1,0 +1,76 @@
+{
+ "patient_id": "pt_4d32bfc1",
+ "visit_date": "2024-06-01",
+ "medications": [
+  {
+   "name": "cholecalciferol",
+   "status": "active",
+   "authored_on": "2021-10-12"
+  },
+  {
+   "name": "benzoyl peroxide",
+   "status": "active",
+   "authored_on": "2022-05-17"
+  }
+ ],
+ "conditions": [
+  {
+   "name": "appendicitis",
+   "status": "resolved",
+   "date": "2017-11-18"
+  },
+  {
+   "name": "wrist fracture",
+   "status": "resolved",
+   "date": "2016-12-17"
+  },
+  {
+   "name": "recurrent tonsillitis",
+   "status": "resolved",
+   "date": "2016-07-17"
+  },
+  {
+   "name": "vitamin d deficiency",
+   "status": "active",
+   "date": "2015-07-01"
+  },
+  {
+   "name": "acne vulgaris",
+   "status": "active",
+   "date": "2020-06-11"
+  }
+ ],
+ "procedures": [
+  {
+   "name": "appendectomy",
+   "date": "2021-07-29"
+  },
+  {
+   "name": "closed reduction",
+   "date": "2020-08-15"
+  },
+  {
+   "name": "tonsillectomy",
+   "date": "2016-04-20"
+  }
+ ],
+ "tests": [
+  {
+   "name": "abdominal ultrasound",
+   "date": "2022-04-08"
+  },
+  {
+   "name": "wrist x ray",
+   "date": "2023-10-17"
+  },
+  {
+   "name": "throat culture",
+   "date": "2022-07-22"
+  },
+  {
+   "name": "vitamin d level",
+   "date": "2022-08-04"
+  }
+ ],
+ "allergies": []
+}

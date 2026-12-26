@@ -1,0 +1,75 @@
+{"speaker": "patient", "text": "Yes please. You have my consent"}
+{"speaker": "doctor", "text": "How old are you?"}
+{"speaker": "patient", "text": "I am 35 years"}
+{"speaker": "doctor", "text": "Are you a male or a female?"}
+{"speaker": "patient", "text": "I am a female"}
+{"speaker": "doctor", "text": "Ok. May i know what brought you to the hospital today?"}
+{"speaker": "patient", "text": "Alright. Thank you very much doctor. Well, i have been having difficulty in hearing and i have also been having some ear discomfort now"}
+{"speaker": "doctor", "text": "For how long has this been for?"}
+{"speaker": "patient", "text": "Both of two days duration"}
+{"speaker": "doctor", "text": "Ok. May i know the difficulty in hearing and ear discomfort. Which of them started first?"}
+{"speaker": "patient", "text": "The difficulty in hearing started first"}
+{"speaker": "doctor", "text": "Ok. The difficulty in hearing was it gradual in onset or was it sudden in onset?"}
+{"speaker": "patient", "text": "Well, this difficulty in hearing i will say it was gradual in onset"}
+{"speaker": "doctor", "text": "Ok. May i know the two ears are involved and is it pronounce in one of the ears?"}
+{"speaker": "patient", "text": "It actually worse. It is more pronounce in my right ear"}
+{"speaker": "doctor", "text": "Ok. Is that your ear discomfort? Can you like kind of describe it for me?"}
+{"speaker": "patient", "text": "Ok. Well, i have this feeling of fullness and pressure. There is this feeling of fullness and pressure in the ear"}
+{"speaker": "doctor", "text": "Ok. Is the discomfort like sharp or stabbing?"}
+{"speaker": "patient", "text": "No. It is not sharp or stabbing. it is not"}
+{"speaker": "doctor", "text": "Ok. Is there any associated ear discharge?"}
+{"speaker": "patient", "text": "No. I have not notice any discharge from my ears or any form of it"}
+{"speaker": "doctor", "text": "Are you bleeding?"}
+{"speaker": "patient", "text": "No, not at all"}
+{"speaker": "doctor", "text": "Ok. How about is there any associated dizziness?"}
+{"speaker": "patient", "text": "No. I have not notice any association of dizziness"}
+{"speaker": "doctor", "text": "Are you having any balance issues?"}
+{"speaker": "patient", "text": "No. None i can remember of"}
+{"speaker": "doctor", "text": "Have you been recently expose to loud noises?"}
+{"speaker": "patient", "text": "No. No history of any loud exposure or noises"}
+{"speaker": "doctor", "text": "How about trauma to the ear?"}
+{"speaker": "patient", "text": "Trauma to my ears? No. None i can remember of"}
+{"speaker": "doctor", "text": "Did you recently go swimming?"}
+{"speaker": "patient", "text": "No. I don't recall going for swimming anytime"}
+{"speaker": "doctor", "text": "How about been exposed to water?"}
+{"speaker": "patient", "text": "No, not at all"}
+{"speaker": "doctor", "text": "Do you have any history of ear infection?"}
+{"speaker": "patient", "text": "No. I have not had any history of any ear infection"}
+{"speaker": "doctor", "text": "Have you had any ear surgery?"}
+{"speaker": "patient", "text": "No, not at all"}
+{"speaker": "doctor", "text": "Ok. Is there any history of chronic ear disease or surgery? Like previous history of that?"}
+{"speaker": "patient", "text": "No. No chronic ear disease or surgery"}
+{"speaker": "doctor", "text": "Do you have hypertension?"}
+{"speaker": "patient", "text": "No. No. No"}
+{"speaker": "doctor", "text": "Epilepsy?"}
+{"speaker": "patient", "text": "Not at all"}
+{"speaker": "doctor", "text": "Asthma?"}
+{"speaker": "patient", "text": "Not at all"}
+{"speaker": "doctor", "text": "Diabetes?"}
+{"speaker": "patient", "text": "None i can remember of"}
+{"speaker": "doctor", "text": "Sickle cell disease?"}
+{"speaker": "patient", "text": "No, not at all"}
+{"speaker": "doctor", "text": "Ok. Have you been admitted in the past?"}
+{"speaker": "patient", "text": "No. I have not had any hospital admission"}
+{"speaker": "doctor", "text": "Have you been blood tranfused in the past?"}
+{"speaker": "patient", "text": "No. None i can remember of"}
+{"speaker": "doctor", "text": "Ok. Have you had any previous surgeries in the past?"}
+{"speaker": "patient", "text": "No. No previous surgeries"}
+{"speaker": "doctor", "text": "Do you have a family history of hearing loss or ear diseases?"}
+{"speaker": "patient", "text": "Not at all doctor"}
+{"speaker": "doctor", "text": "Do you smoke?"}
+{"speaker": "patient", "text": "Smoke? No, i don't smoke"}
+{"speaker": "doctor", "text": "Do you take any other tobacco containing substance?"}
+{"speaker": "patient", "text": "No, not at all"}
+{"speaker": "doctor", "text": "Ok. Do you consume alcohol?"}
+{"speaker": "patient", "text": "Occasionally, i do consume alcohol"}
+{"speaker": "doctor", "text": "Are you on recreational drug?"}
+{"speaker": "patient", "text": "Not at all"}
+{"speaker": "doctor", "text": "May i know what you work as?"}
+{"speaker": "patient", "text": "Well, i teach in a secondary school. I work as a school teacher"}
+{"speaker": "doctor", "text": "Ok. Are you on any prescribe medication?"}
+{"speaker": "patient", "text": "Not at all"}
+{"speaker": "doctor", "text": "Are you aware of any drug or food allergies?"}
+{"speaker": "patient", "text": "I know i have none"}
+{"speaker": "doctor", "text": "Thank you for the information"}
+{"speaker": "patient", "text": "You are welcome"}

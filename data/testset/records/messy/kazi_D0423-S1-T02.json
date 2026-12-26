@@ -1,0 +1,80 @@
+{
+ "patient_id": "pt_1254e7fc",
+ "visit_date": "2024-06-01",
+ "medications": [
+  {
+   "name": "aller tec",
+   "status": "active"
+  },
+  {
+   "name": "ferrous sulfate",
+   "status": "active",
+   "authored_on": "2022-05-05",
+   "dose_text": "take as directed"
+  },
+  {
+   "name": "thera d",
+   "status": "active",
+   "authored_on": "2023-09-01"
+  },
+  {
+   "name": "sumatriptan",
+   "status": "active"
+  },
+  {
+   "name": "sumatriptan",
+   "status": "active"
+  }
+ ],
+ "conditions": [
+  {
+   "name": "seasonal allergc rhinitis",
+   "status": "active"
+  },
+  {
+   "name": "VITAMIN D DEFICIENCY",
+   "status": "active",
+   "date": "2019-02-05"
+  },
+  {
+   "name": "WRIST FRACTURE",
+   "status": "resolved",
+   "date": "2015-03-31"
+  },
+  {
+   "name": "migraine",
+   "status": "active",
+   "date": "2021-02-13"
+  },
+  {
+   "name": "iron deficiency anemia",
+   "status": "active"
+  }
+ ],
+ "procedures": [
+  {
+   "name": "closed redction",
+   "date": "2022-07-02"
+  }
+ ],
+ "tests": [
+  {
+   "name": "ALLERGY SKIN TEST",
+   "date": "2022-02-28"
+  },
+  {
+   "name": "wrist x ray"
+  },
+  {
+   "name": "vitami d level",
+   "date": "2023-06-24"
+  },
+  {
+   "name": "WRIST X RAY"
+  },
+  {
+   "name": "FERRITIN"
+  }
+ ],
+ "allergies": []
+}

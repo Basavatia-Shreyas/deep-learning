@@ -1,0 +1,93 @@
+{
+ "patient_id": "pt_34d69c08",
+ "visit_date": "2024-06-01",
+ "medications": [
+  {
+   "name": "benzepro",
+   "status": "stopped",
+   "authored_on": "2019-03-15",
+   "stopped_on": "2022-06-08",
+   "dose_text": "1 tab po qd"
+  },
+  {
+   "name": "khindivi",
+   "status": "stopped",
+   "authored_on": "2020-05-10",
+   "stopped_on": "2022-01-18"
+  },
+  {
+   "name": "hydrocortisone",
+   "status": "stopped",
+   "authored_on": "2020-05-10",
+   "stopped_on": "2022-01-18"
+  },
+  {
+   "name": "cholecalciferol",
+   "status": "stopped",
+   "stopped_on": "2022-05-31",
+   "dose_text": "1 tab po qd"
+  },
+  {
+   "name": "benzoyl peroxide",
+   "status": "stopped",
+   "authored_on": "2019-03-15",
+   "stopped_on": "2022-06-08",
+   "dose_text": "1 tab po qd"
+  }
+ ],
+ "conditions": [
+  {
+   "name": "impacted wisdom teeth",
+   "status": "resolved",
+   "date": "2017-08-15"
+  },
+  {
+   "name": "appendicitis",
+   "status": "resolved",
+   "date": "2020-02-21"
+  },
+  {
+   "name": "ACNE VULGARIS",
+   "status": "active",
+   "date": "2017-06-28"
+  },
+  {
+   "name": "vitamin d deficiency",
+   "status": "active"
+  },
+  {
+   "name": "impacted wisdom eeth",
+   "status": "resolved",
+   "date": "2017-08-15"
+  },
+  {
+   "name": "eczema",
+   "status": "active",
+   "date": "2021-08-27"
+  },
+  {
+   "name": "acne vulgaris",
+   "status": "active",
+   "date": "2017-06-28"
+  }
+ ],
+ "procedures": [],
+ "tests": [
+  {
+   "name": "VITAMIN D LEVEL",
+   "date": "2022-12-27"
+  },
+  {
+   "name": "vitamin d level",
+   "date": "2022-12-27"
+  },
+  {
+   "name": "abdominal ultrasound"
+  },
+  {
+   "name": "dental x ray",
+   "date": "2022-12-08"
+  }
+ ],
+ "allergies": []
+}

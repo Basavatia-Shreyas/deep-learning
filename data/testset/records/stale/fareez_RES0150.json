@@ -1,0 +1,79 @@
+{
+ "patient_id": "pt_8470afc1",
+ "visit_date": "2024-06-01",
+ "medications": [
+  {
+   "name": "amoxicillin",
+   "status": "active",
+   "authored_on": "2018-08-05"
+  },
+  {
+   "name": "cetirizine",
+   "status": "active",
+   "authored_on": "2020-04-12"
+  },
+  {
+   "name": "hydrocortisone",
+   "status": "stopped",
+   "authored_on": "2018-07-24",
+   "stopped_on": "2023-05-23"
+  },
+  {
+   "name": "ferrous sulfate",
+   "status": "active",
+   "authored_on": "2019-09-19"
+  }
+ ],
+ "conditions": [
+  {
+   "name": "gestational diabetes",
+   "status": "active",
+   "date": "2017-12-18"
+  },
+  {
+   "name": "otitis media",
+   "status": "resolved",
+   "date": "2019-08-10"
+  },
+  {
+   "name": "recurrent tonsillitis",
+   "status": "resolved",
+   "date": "2019-03-07"
+  },
+  {
+   "name": "seasonal allergic rhinitis",
+   "status": "active",
+   "date": "2021-06-25"
+  },
+  {
+   "name": "eczema",
+   "status": "active",
+   "date": "2020-07-14"
+  },
+  {
+   "name": "iron deficiency anemia",
+   "status": "active",
+   "date": "2019-07-30"
+  }
+ ],
+ "procedures": [],
+ "tests": [
+  {
+   "name": "audiogram",
+   "date": "2022-01-27"
+  },
+  {
+   "name": "throat culture",
+   "date": "2022-01-16"
+  },
+  {
+   "name": "allergy skin test",
+   "date": "2023-01-23"
+  },
+  {
+   "name": "ferritin",
+   "date": "2022-04-04"
+  }
+ ],
+ "allergies": []
+}

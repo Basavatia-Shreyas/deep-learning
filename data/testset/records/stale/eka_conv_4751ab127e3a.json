@@ -1,0 +1,72 @@
+{
+ "patient_id": "pt_30f683a3",
+ "visit_date": "2024-06-01",
+ "medications": [
+  {
+   "name": "ferrous sulfate",
+   "status": "active",
+   "authored_on": "2020-11-24"
+  }
+ ],
+ "conditions": [
+  {
+   "name": "vitamin d deficiency",
+   "status": "active",
+   "date": "2017-10-30"
+  },
+  {
+   "name": "impacted wisdom teeth",
+   "status": "resolved",
+   "date": "2016-11-16"
+  },
+  {
+   "name": "appendicitis",
+   "status": "resolved",
+   "date": "2021-07-29"
+  },
+  {
+   "name": "wrist fracture",
+   "status": "resolved",
+   "date": "2016-03-31"
+  },
+  {
+   "name": "iron deficiency anemia",
+   "status": "active",
+   "date": "2017-01-15"
+  }
+ ],
+ "procedures": [
+  {
+   "name": "wisdom tooth extraction",
+   "date": "2018-11-27"
+  },
+  {
+   "name": "appendectomy",
+   "date": "2020-09-21"
+  },
+  {
+   "name": "closed reduction",
+   "date": "2019-08-19"
+  }
+ ],
+ "tests": [
+  {
+   "name": "vitamin d level",
+   "date": "2022-03-12"
+  },
+  {
+   "name": "wrist x ray",
+   "date": "2023-05-01"
+  },
+  {
+   "name": "ferritin",
+   "date": "2022-11-26"
+  }
+ ],
+ "allergies": [
+  {
+   "name": "ibuprofen",
+   "date": "2018-10-09"
+  }
+ ]
+}

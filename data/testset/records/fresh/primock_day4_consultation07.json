@@ -1,0 +1,78 @@
+{
+ "patient_id": "pt_b24713cb",
+ "visit_date": "2024-06-01",
+ "medications": [
+  {
+   "name": "cholecalciferol",
+   "status": "stopped",
+   "authored_on": "2020-07-13",
+   "stopped_on": "2023-06-25"
+  },
+  {
+   "name": "cetirizine",
+   "status": "stopped",
+   "authored_on": "2019-05-11",
+   "stopped_on": "2024-01-27"
+  },
+  {
+   "name": "sumatriptan",
+   "status": "stopped",
+   "authored_on": "2020-06-22",
+   "stopped_on": "2023-02-17"
+  },
+  {
+   "name": "benzoyl peroxide",
+   "status": "stopped",
+   "authored_on": "2020-01-31",
+   "stopped_on": "2022-09-05"
+  }
+ ],
+ "conditions": [
+  {
+   "name": "vitamin d deficiency",
+   "status": "resolved",
+   "date": "2015-04-05"
+  },
+  {
+   "name": "seasonal allergic rhinitis",
+   "status": "resolved",
+   "date": "2020-02-12"
+  },
+  {
+   "name": "recurrent tonsillitis",
+   "status": "resolved",
+   "date": "2015-01-26"
+  },
+  {
+   "name": "migraine",
+   "status": "resolved",
+   "date": "2016-11-12"
+  },
+  {
+   "name": "acne vulgaris",
+   "status": "resolved",
+   "date": "2017-08-21"
+  }
+ ],
+ "procedures": [
+  {
+   "name": "tonsillectomy",
+   "date": "2020-12-24"
+  }
+ ],
+ "tests": [
+  {
+   "name": "vitamin d level",
+   "date": "2021-12-26"
+  },
+  {
+   "name": "allergy skin test",
+   "date": "2023-02-16"
+  },
+  {
+   "name": "throat culture",
+   "date": "2022-02-09"
+  }
+ ],
+ "allergies": []
+}

@@ -1,0 +1,55 @@
+{
+ "patient_id": "pt_71b61f26",
+ "visit_date": "2024-06-01",
+ "medications": [
+  {
+   "name": "sumatriptan",
+   "status": "active",
+   "authored_on": "2022-07-24"
+  },
+  {
+   "name": "cholecalciferol",
+   "status": "active",
+   "authored_on": "2022-01-17"
+  }
+ ],
+ "conditions": [
+  {
+   "name": "migraine",
+   "status": "active",
+   "date": "2022-03-11"
+  },
+  {
+   "name": "vitamin d deficiency",
+   "status": "active",
+   "date": "2019-02-19"
+  },
+  {
+   "name": "recurrent tonsillitis",
+   "status": "resolved",
+   "date": "2019-04-21"
+  }
+ ],
+ "procedures": [
+  {
+   "name": "tonsillectomy",
+   "date": "2018-08-31"
+  }
+ ],
+ "tests": [
+  {
+   "name": "vitamin d level",
+   "date": "2022-07-20"
+  },
+  {
+   "name": "throat culture",
+   "date": "2023-12-18"
+  }
+ ],
+ "allergies": [
+  {
+   "name": "codeine",
+   "date": "2019-12-24"
+  }
+ ]
+}

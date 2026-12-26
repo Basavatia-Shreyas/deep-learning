@@ -1,0 +1,76 @@
+{
+ "patient_id": "pt_1891eee5",
+ "visit_date": "2024-06-01",
+ "medications": [
+  {
+   "name": "benzoyl peroxide",
+   "status": "active",
+   "authored_on": "2021-08-05",
+   "dose_text": "take as directed"
+  },
+  {
+   "name": "fer in sol",
+   "status": "active",
+   "authored_on": "2023-05-13"
+  },
+  {
+   "name": "hydroortisone",
+   "status": "active",
+   "authored_on": "2024-01-20",
+   "dose_text": "1 po qhs"
+  },
+  {
+   "name": "benzoyl peroxide",
+   "status": "active",
+   "authored_on": "2021-08-05",
+   "dose_text": "take as directed"
+  }
+ ],
+ "conditions": [
+  {
+   "name": "IRON DEFICIENCY ANEMIA",
+   "status": "active",
+   "date": "2021-06-30"
+  },
+  {
+   "name": "acne vulgaris",
+   "status": "active",
+   "date": "2014-11-22"
+  },
+  {
+   "name": "eczema",
+   "status": "active",
+   "date": "2018-06-24"
+  },
+  {
+   "name": "appendicitis",
+   "status": "resolved",
+   "date": "2019-01-26"
+  },
+  {
+   "name": "eczema",
+   "status": "active",
+   "date": "2018-06-24"
+  }
+ ],
+ "procedures": [
+  {
+   "name": "appendectomy",
+   "date": "2018-07-06"
+  },
+  {
+   "name": "appendectomy",
+   "date": "2018-07-06"
+  }
+ ],
+ "tests": [
+  {
+   "name": "abdominl ultrasound"
+  },
+  {
+   "name": "ferritin",
+   "date": "2024-02-06"
+  }
+ ],
+ "allergies": []
+}

@@ -1,0 +1,54 @@
+{
+ "patient_id": "pt_121553c2",
+ "visit_date": "2024-06-01",
+ "medications": [
+  {
+   "name": "hydrocortisone",
+   "status": "active",
+   "authored_on": "2021-05-04"
+  }
+ ],
+ "conditions": [
+  {
+   "name": "recurrent tonsillitis",
+   "status": "resolved",
+   "date": "2015-01-10"
+  },
+  {
+   "name": "appendicitis",
+   "status": "resolved",
+   "date": "2021-06-13"
+  },
+  {
+   "name": "eczema",
+   "status": "active",
+   "date": "2021-09-02"
+  }
+ ],
+ "procedures": [
+  {
+   "name": "tonsillectomy",
+   "date": "2016-04-26"
+  },
+  {
+   "name": "appendectomy",
+   "date": "2019-06-09"
+  }
+ ],
+ "tests": [
+  {
+   "name": "throat culture",
+   "date": "2022-12-18"
+  },
+  {
+   "name": "abdominal ultrasound",
+   "date": "2022-08-24"
+  }
+ ],
+ "allergies": [
+  {
+   "name": "codeine",
+   "date": "2011-12-27"
+  }
+ ]
+}

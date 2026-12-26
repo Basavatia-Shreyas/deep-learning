@@ -33,8 +33,10 @@ See `cross_attention.py` for why that destination has to exist.
 
 from __future__ import annotations
 
+import os
 import string
 from dataclasses import dataclass
+from pathlib import Path
 from typing import Sequence
 
 import torch
@@ -97,6 +99,14 @@ class G2P:
         # so after the first epoch every lookup is a dict hit.
         self._cache: dict[tuple[str, int], list[int]] = {}
         try:
+            # g2p_en downloads its NLTK data on first use, by default into the home
+            # folder. Keep it in the project (data/raw is gitignored) instead.
+            import nltk
+            if "NLTK_DATA" not in os.environ:
+                nltk_dir = Path(__file__).resolve().parents[3] / "data" / "raw" / "nltk_data"
+                nltk_dir.mkdir(parents=True, exist_ok=True)
+                if str(nltk_dir) not in nltk.data.path:
+                    nltk.data.path.insert(0, str(nltk_dir))
             from g2p_en import G2p          # type: ignore
             self._g2p = G2p()
         except Exception:

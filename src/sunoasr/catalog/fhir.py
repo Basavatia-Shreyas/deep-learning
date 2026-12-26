@@ -74,6 +74,8 @@ class PatientRecord:
     medications: list[MedEntry] = field(default_factory=list)
     allergies: list[str] = field(default_factory=list)
     conditions: list[str] = field(default_factory=list)
+    procedures: list[str] = field(default_factory=list)
+    tests: list[str] = field(default_factory=list)
 
     def active_medications(self) -> list[MedEntry]:
         return [m for m in self.medications if m.is_active]
@@ -283,7 +285,20 @@ def parse_simple_record(d: dict) -> PatientRecord:
          "conditions": ["type 2 diabetes"]}
 
     A bare string is treated as an active medication with no date.
+
+    `conditions`, `procedures`, `tests` and `allergies` may also be objects with a "name" and a
+    "date" (the test-set records). Conditions marked "resolved" are skipped, as in the FHIR path.
     """
+    def names(key: str) -> list[str]:
+        out = []
+        for x in d.get(key, []) or []:
+            if isinstance(x, dict):
+                if str(x.get("status", "active")).lower() in ("resolved", "entered-in-error"):
+                    continue
+                x = x.get("name", "")
+            out.append(normalize_for_scoring(x))
+        return _dedup(out)
+
     meds: list[MedEntry] = []
     for m in d.get("medications", []) or []:
         if isinstance(m, str):
@@ -300,8 +315,8 @@ def parse_simple_record(d: dict) -> PatientRecord:
     return PatientRecord(
         patient_id=str(d.get("patient_id", "unknown")),
         medications=meds,
-        allergies=_dedup([normalize_for_scoring(a) for a in d.get("allergies", []) or []]),
-        conditions=_dedup([normalize_for_scoring(c) for c in d.get("conditions", []) or []]),
+        allergies=names("allergies"), conditions=names("conditions"),
+        procedures=names("procedures"), tests=names("tests"),
     )
 
 

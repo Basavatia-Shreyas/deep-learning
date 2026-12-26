@@ -1,0 +1,41 @@
+{
+ "patient_id": "pt_09930bf1",
+ "visit_date": "2024-06-01",
+ "medications": [
+  {
+   "name": "sumatriptan",
+   "status": "active",
+   "authored_on": "2020-11-12"
+  }
+ ],
+ "conditions": [
+  {
+   "name": "wrist fracture",
+   "status": "resolved",
+   "date": "2015-02-02"
+  },
+  {
+   "name": "vitamin d deficiency",
+   "status": "active",
+   "date": "2018-05-18"
+  },
+  {
+   "name": "migraine",
+   "status": "active",
+   "date": "2022-01-16"
+  },
+  {
+   "name": "appendicitis",
+   "status": "resolved",
+   "date": "2016-06-06"
+  }
+ ],
+ "procedures": [],
+ "tests": [
+  {
+   "name": "wrist x ray",
+   "date": "2022-04-09"
+  }
+ ],
+ "allergies": []
+}

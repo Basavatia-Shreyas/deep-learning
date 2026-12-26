@@ -1,0 +1,68 @@
+{
+ "patient_id": "pt_47444e39",
+ "visit_date": "2024-06-01",
+ "medications": [
+  {
+   "name": "hydrocortisone",
+   "status": "active",
+   "authored_on": "2021-03-21"
+  },
+  {
+   "name": "cetirizine",
+   "status": "active",
+   "authored_on": "2020-05-17"
+  }
+ ],
+ "conditions": [
+  {
+   "name": "eczema",
+   "status": "active",
+   "date": "2020-08-11"
+  },
+  {
+   "name": "wrist fracture",
+   "status": "resolved",
+   "date": "2015-09-16"
+  },
+  {
+   "name": "seasonal allergic rhinitis",
+   "status": "active",
+   "date": "2019-08-05"
+  },
+  {
+   "name": "appendicitis",
+   "status": "resolved",
+   "date": "2018-08-02"
+  }
+ ],
+ "procedures": [
+  {
+   "name": "closed reduction",
+   "date": "2021-12-15"
+  },
+  {
+   "name": "appendectomy",
+   "date": "2022-02-08"
+  }
+ ],
+ "tests": [
+  {
+   "name": "wrist x ray",
+   "date": "2023-05-20"
+  },
+  {
+   "name": "allergy skin test",
+   "date": "2022-07-29"
+  },
+  {
+   "name": "abdominal ultrasound",
+   "date": "2023-07-07"
+  }
+ ],
+ "allergies": [
+  {
+   "name": "cephalexin",
+   "date": "2011-03-07"
+  }
+ ]
+}

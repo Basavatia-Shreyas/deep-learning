@@ -1,0 +1,55 @@
+{
+ "patient_id": "pt_33af8073",
+ "visit_date": "2024-06-01",
+ "medications": [
+  {
+   "name": "hydrocortisone",
+   "status": "active",
+   "authored_on": "2022-05-12"
+  },
+  {
+   "name": "cholecalciferol",
+   "status": "active",
+   "authored_on": "2023-04-27"
+  }
+ ],
+ "conditions": [
+  {
+   "name": "eczema",
+   "status": "active",
+   "date": "2022-02-04"
+  },
+  {
+   "name": "recurrent tonsillitis",
+   "status": "resolved",
+   "date": "2016-11-24"
+  },
+  {
+   "name": "vitamin d deficiency",
+   "status": "active",
+   "date": "2015-11-10"
+  }
+ ],
+ "procedures": [
+  {
+   "name": "tonsillectomy",
+   "date": "2021-12-31"
+  }
+ ],
+ "tests": [
+  {
+   "name": "throat culture",
+   "date": "2022-01-01"
+  },
+  {
+   "name": "vitamin d level",
+   "date": "2023-10-20"
+  }
+ ],
+ "allergies": [
+  {
+   "name": "latex",
+   "date": "2014-11-15"
+  }
+ ]
+}

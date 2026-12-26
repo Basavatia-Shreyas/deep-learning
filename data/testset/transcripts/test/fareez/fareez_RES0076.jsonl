@@ -1,0 +1,116 @@
+{"speaker": "doctor", "text": "What brings you in here today?"}
+{"speaker": "patient", "text": "Uh, I've had this cough ongoing for a couple of months now, uhm, and recently I've started to notice some blood."}
+{"speaker": "doctor", "text": "OK, so this cough has been going on for how many months?"}
+{"speaker": "patient", "text": "I would say maybe six months."}
+{"speaker": "doctor", "text": "Six months, and have you had this cough before, then?"}
+{"speaker": "patient", "text": "Yeah, I've had a cough before and kind of for a long time, 'cause I've smoked for a while."}
+{"speaker": "doctor", "text": "OK, I see, Uhm, what kind of cough do you have, is it productive? Like, is it a wet cough or is it a dry cough?"}
+{"speaker": "patient", "text": "It's usually a dry cough, but recently I've been bringing up a little bit of blood."}
+{"speaker": "doctor", "text": "OK, and is the blood mixed in with like sputum that you're bringing out or is it that you're just coughing up blood?"}
+{"speaker": "patient", "text": "It's mostly red, yeah, mostly blood."}
+{"speaker": "doctor", "text": "OK, I see, and is your coughing constant or does it come and go?"}
+{"speaker": "patient", "text": "It's kind of like, constant throughout the day."}
+{"speaker": "doctor", "text": "OK, and have you noticed any kind of greenish or yellowish color of your sputum?"}
+{"speaker": "patient", "text": "Not really, no."}
+{"speaker": "doctor", "text": "How much blood would you say you're coughing up now in an average day?"}
+{"speaker": "patient", "text": "I would say, maybe two or three teaspoons."}
+{"speaker": "doctor", "text": "OK, I see. Has your coughing gotten worse or has it stayed about the same?"}
+{"speaker": "patient", "text": "It's been about the same."}
+{"speaker": "doctor", "text": "OK, is there anything that makes your symptoms better or worse?"}
+{"speaker": "patient", "text": "Not really, it's just kind of been there most days."}
+{"speaker": "doctor", "text": "And do you have any other symptoms like shortness of breath or chest pain, runny nose, anything like that?"}
+{"speaker": "patient", "text": "Uhm No, no I haven't really had anything like that."}
+{"speaker": "doctor", "text": "OK, so with your coughing, you don't feel like you have any difficulty breathing?"}
+{"speaker": "patient", "text": "No, I mean, I haven't had any shortness of breath, I've just had uh, well yeah, actually sorry, I have had difficulties breathing as well."}
+{"speaker": "doctor", "text": "OK, and when did that start?"}
+{"speaker": "patient", "text": "Uh, well that's been an ongoing problem for the last several years now, I thought it was related to smoking, but it's gotten worse."}
+{"speaker": "doctor", "text": "I see, OK, and do you have any chest pain with inspiration or expiration?"}
+{"speaker": "patient", "text": "No, no chest pain."}
+{"speaker": "doctor", "text": "OK, any dizziness? Any fainting episodes?"}
+{"speaker": "patient", "text": "Nothing like that."}
+{"speaker": "doctor", "text": "OK, any recent travel outside of the country?"}
+{"speaker": "patient", "text": "No, I've been at home."}
+{"speaker": "doctor", "text": "OK, any headaches, fevers or chills?"}
+{"speaker": "patient", "text": "No, no fevers or chills, and I haven't had any headaches either."}
+{"speaker": "doctor", "text": "OK, any losses in sense of taste or smell?"}
+{"speaker": "patient", "text": "No."}
+{"speaker": "doctor", "text": "Any nausea or vomiting?"}
+{"speaker": "patient", "text": "Uhm, yeah, I have been a bit more nauseous recently, but I haven't had any vomiting."}
+{"speaker": "doctor", "text": "OK, and when did you start feeling nauseous?"}
+{"speaker": "patient", "text": "It kinda comes and goes, I've had that problem for the last two months or so."}
+{"speaker": "doctor", "text": "OK, and do you feel nauseous at anytime particularly in the day, like after eating, Or does it just come on randomly?"}
+{"speaker": "patient", "text": "Randomly."}
+{"speaker": "doctor", "text": "OK, and have you been having any kind of diarrhea or Constipation, changes in your bowel movement?"}
+{"speaker": "patient", "text": "No."}
+{"speaker": "doctor", "text": "OK, any blood in your stools at all?"}
+{"speaker": "patient", "text": "No."}
+{"speaker": "doctor", "text": "OK, have you been feeling fatigued at all?"}
+{"speaker": "patient", "text": "Yeah, a little bit more tired recently, yeah."}
+{"speaker": "doctor", "text": "And how recently would you say?"}
+{"speaker": "patient", "text": "I thought it was related to like, just being short of breath, Yeah, so maybe in the last couple of months as well."}
+{"speaker": "doctor", "text": "OK, and when do you get short of breath? Is it when you do any activities? Is it when you're laying down? Is there anything related to it?"}
+{"speaker": "patient", "text": "If I exert myself or if I'm doing more activity, it it does get harder to to keep up with it, but yeah."}
+{"speaker": "doctor", "text": "And do you notice you have to like get up at night to take a breath? Or when you're laying down,do you have any trouble breathing?"}
+{"speaker": "patient", "text": "No."}
+{"speaker": "doctor", "text": "OK, and have you noticed any kind of swelling in your extremities or anything like that?"}
+{"speaker": "patient", "text": "No swelling."}
+{"speaker": "doctor", "text": "OK, have you had any night sweats?"}
+{"speaker": "patient", "text": "No"}
+{"speaker": "doctor", "text": "OK, and how about your sleep and appetite, have they changed it all?"}
+{"speaker": "patient", "text": "Oh yeah, my appetite's been less. I've lost some weight over the last few months."}
+{"speaker": "doctor", "text": "OK, and how much weight would you say you've lost?"}
+{"speaker": "patient", "text": "Maybe ten to fifteen pounds."}
+{"speaker": "doctor", "text": "OK, and how much do you weigh?"}
+{"speaker": "patient", "text": "I think now I weigh about one hundred and sixty pounds."}
+{"speaker": "doctor", "text": "OK, so yeah, ten to fifteen pounds in the last, how many months would you say?"}
+{"speaker": "patient", "text": "Maybe two months."}
+{"speaker": "doctor", "text": "Two months, OK. Have you recently had any infections, like viral symptoms, like runny nose, fever, or any cold like symptoms?"}
+{"speaker": "patient", "text": "No."}
+{"speaker": "doctor", "text": "OK, and any exposure to anyone that you know of that might have tuberculosis?"}
+{"speaker": "patient", "text": "No, I've been been mostly at home. I Haven't really been seeing many people lately."}
+{"speaker": "doctor", "text": "OK, and do you have any past medical history or any diagnosis like COPD, asthma, high blood pressure, diabetes, anything like that?"}
+{"speaker": "patient", "text": "Uhm, I had a cataract surgery, but that's about it."}
+{"speaker": "doctor", "text": "OK, and are there any medications that you take on a daily basis?"}
+{"speaker": "patient", "text": "Multi-vitamins."}
+{"speaker": "doctor", "text": "Multi vitamins, OK, any allergies that you know of to medications or any environmental allergies?"}
+{"speaker": "patient", "text": "I think sulfa, but that's it."}
+{"speaker": "doctor", "text": "OK, and what kind of reaction do you get?"}
+{"speaker": "patient", "text": "Uh, I get a rash."}
+{"speaker": "doctor", "text": "Rash, OK, any surgeries or hospitalizations in the past?"}
+{"speaker": "patient", "text": "I just had cataract removed from my right eye, and uh, that's about it."}
+{"speaker": "doctor", "text": "OK, any Contacts of yours that have been sick recently?"}
+{"speaker": "patient", "text": "No."}
+{"speaker": "doctor", "text": "No, OK, and in terms of your family history, are there any cancers like lung cancer in your family or any heart conditions, anything like that?"}
+{"speaker": "patient", "text": "I think my great uncle had lung cancer, my mom had type 2 diabetes, but that's it."}
+{"speaker": "doctor", "text": "OK, and currently right now, do you work?"}
+{"speaker": "patient", "text": "Yeah, I'm retiring soon. I work as a bus driver."}
+{"speaker": "doctor", "text": "OK, and in the past have you worked in any environment where you were exposed to any metals, toxins, any asbestos or anything like that?"}
+{"speaker": "patient", "text": "Uhm, I don't think so."}
+{"speaker": "doctor", "text": "OK."}
+{"speaker": "patient", "text": "I worked as a bus driver for quite a number of years now."}
+{"speaker": "doctor", "text": "And where do you live right now? In an apartment? In a home? And who do you live with?"}
+{"speaker": "patient", "text": "I live in a home with my wife and it's just us two."}
+{"speaker": "doctor", "text": "And do you know if there's any like asbestos exposure in your home at all?"}
+{"speaker": "patient", "text": "I don't think so, no."}
+{"speaker": "doctor", "text": "OK and currently do you smoke?"}
+{"speaker": "patient", "text": "I've been cutting down, but I do smoke, yes. I smoke about a half a pack per day now. There was a time I was smoking two packs per day for a number of years and I started smoking when I was probably fifteen."}
+{"speaker": "doctor", "text": "Mhm."}
+{"speaker": "patient", "text": "Yeah, so it's been about forty, Yeah, forty-ish years at least."}
+{"speaker": "doctor", "text": "And have you thought of quitting at all?"}
+{"speaker": "patient", "text": "Yeah, I've been trying. I was thinking of maybe talking about a prescription for helping quit or something like that today. I was feeling like this is causing some of my symptoms like my cough, shortness of breath."}
+{"speaker": "doctor", "text": "Yeah, well, it's really great that you're thinking about quitting. We can definitely help you with some resources, and some medications. Have you tried anything before that I should know of, to help you quit?"}
+{"speaker": "patient", "text": "I've tried nicotine patches and gum, but that's it."}
+{"speaker": "doctor", "text": "OK, so yeah, there's uh, like other options as well that you can take. Have you heard of Champix?"}
+{"speaker": "patient", "text": "Uh, I did hear of it actually. Yeah, so one of my friends tried it and it worked well for them so, Yeah."}
+{"speaker": "doctor", "text": "OK, yeah, so we can, if you're wondering about that, I can give you some information on that medication, like a whole package for you and then we can discuss if that could work for you."}
+{"speaker": "patient", "text": "That sounds great."}
+{"speaker": "doctor", "text": "OK, sweet. And other than smoking, do you use any recreational drugs like marijuana?"}
+{"speaker": "patient", "text": "No, I don't."}
+{"speaker": "doctor", "text": "OK, and do you drink alcohol?"}
+{"speaker": "patient", "text": "Well I'll have one or two beers on the weekend."}
+{"speaker": "doctor", "text": "OK. Alright, so yeah, that's pretty much all the questions I had right now. It seems that your symptoms, You do have that cough and the shortness of breath and it's been chronic, but now you're coughing up some blood as well, so that is definitely something that's concerning and we want to make sure there is nothing going on so we will get a chest X-ray for you and see if we can find anything there. Are still producing the bloody sputum?"}
+{"speaker": "patient", "text": "Yeah, that's been coming up a daily still."}
+{"speaker": "doctor", "text": "OK, so if you think you can produce that, we can even take a sample of that as well and see if there is any presence. The one thing that we are concerned about with some of your symptoms and a long history of smoking as well is lung cancer. So yeah, we will do a chest X-ray, get some cytology done as well and then once we have that in the future we may need to maybe do a biopsy but right now we'll do a few of the first things that I mentioned and then go from there."}
+{"speaker": "patient", "text": "That sounds good. Thank you."}
+{"speaker": "doctor", "text": "You're welcome. Take care."}
+{"speaker": "patient", "text": "Bye."}

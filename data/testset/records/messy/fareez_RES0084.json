@@ -1,0 +1,75 @@
+{
+ "patient_id": "pt_37717fa2",
+ "visit_date": "2024-06-01",
+ "medications": [
+  {
+   "name": "acephen",
+   "status": "active",
+   "authored_on": "2022-01-29",
+   "dose_text": "take as directed"
+  },
+  {
+   "name": "IBUPROFEN",
+   "status": "active",
+   "authored_on": "2022-03-24"
+  },
+  {
+   "name": "aquaphor itch relief",
+   "status": "stopped",
+   "authored_on": "2021-06-26",
+   "stopped_on": "2023-02-14",
+   "dose_text": "bid prn"
+  },
+  {
+   "name": "metformin",
+   "status": "active",
+   "authored_on": "2023-05-05"
+  }
+ ],
+ "conditions": [
+  {
+   "name": "apendicitis",
+   "status": "resolved",
+   "date": "2015-06-05"
+  },
+  {
+   "name": "WRIST FRACTURE",
+   "status": "resolved"
+  },
+  {
+   "name": "hih cholesterol",
+   "status": "active",
+   "date": "2019-07-13"
+  },
+  {
+   "name": "eczema",
+   "status": "active",
+   "date": "2020-10-06"
+  }
+ ],
+ "procedures": [
+  {
+   "name": "appendectomy",
+   "date": "2020-03-29"
+  },
+  {
+   "name": "CLOSED REDUCTION",
+   "date": "2018-03-27"
+  },
+  {
+   "name": "appendectomy",
+   "date": "2020-03-29"
+  }
+ ],
+ "tests": [
+  {
+   "name": "ABDOMINAL ULTRASOUND",
+   "date": "2022-10-03"
+  },
+  {
+   "name": "writ x ray",
+   "date": "2023-09-12"
+  }
+ ],
+ "allergies": []
+}

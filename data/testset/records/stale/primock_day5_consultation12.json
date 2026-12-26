@@ -1,0 +1,40 @@
+{
+ "patient_id": "pt_755e4794",
+ "visit_date": "2024-06-01",
+ "medications": [
+  {
+   "name": "ferrous sulfate",
+   "status": "active",
+   "authored_on": "2021-07-23"
+  }
+ ],
+ "conditions": [
+  {
+   "name": "recurrent tonsillitis",
+   "status": "resolved",
+   "date": "2017-04-21"
+  },
+  {
+   "name": "iron deficiency anemia",
+   "status": "resolved",
+   "date": "2022-01-04"
+  }
+ ],
+ "procedures": [
+  {
+   "name": "tonsillectomy",
+   "date": "2018-03-04"
+  }
+ ],
+ "tests": [
+  {
+   "name": "throat culture",
+   "date": "2022-03-09"
+  },
+  {
+   "name": "ferritin",
+   "date": "2022-03-31"
+  }
+ ],
+ "allergies": []
+}

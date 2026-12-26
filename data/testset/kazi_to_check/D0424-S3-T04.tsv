@@ -1,0 +1,85 @@
+row	start	end	speaker	priority	checked	text	google_differs
+0	0.70	1.30	doctor	low		Hey.	
+1	2.46	13.86	patient	low		I'm not doing so well. Yeah. Extremely sad. I'm getting ready for a job conference in a couple of days. Going to go. Hopefully, have interviews.	
+2	14.24	15.15	doctor	low		What is this?	
+3	16.02	36.04	patient	medium		It's There's a teach Teacher placement agency called They have conferences, you know, both regional and kind of national. So this is for the national one, and that's coming up on the fifteenth. How I need to school. I'm not really entirely sure what I should be doing. I'm hoping for the best.	there s a > does it | - > me | fifteenth > 15th | - > to go
+4	37.36	47.99	patient	low		I'm hoping for the best. To me, I feel like I have teaching experience. I have a master's degree. I'm really good. Like, I'm a really, really good teacher.	
+5	48.70	50.19	doctor	medium		That's pretty easy to believe.	- > huh
+6	50.66	52.47	patient	low		But it doesn't mean very much.	
+7	52.69	58.49	doctor	medium		Well, in one sense, I completely Like, I completely agree that in one sense, it doesn't mean very much.	very much > -
+8	59.24	61.12	patient	low		Yeah. I don't know.	
+9	61.25	65.53	doctor	low		Your point, I gather, is it doesn't really mean a damn bit of difference in any field.	
+10	66.20	71.85	patient	medium		Yeah. And, like, when it doesn't make very much difference in terms of what my chances are	and > i d
+11	71.71	72.63	doctor	medium		Of?	of > -
+12	72.70	74.41	patient	low		of getting a job.	
+13	74.12	78.31	doctor	low		Okay. I see. I wasn't sure whether you meant surviving getting a job.	
+14	79.18	98.81	patient	medium		Yeah. I don't know about that. Then I have to see if the schools If they want to hire me. I'm unsure also where I'm going to be applying or where I should be applying. And I don't Do I basically just apply to the area? Do I go everywhere? I don't know.	where > aware | do i > play | apply to > applied at
+15	100.30	102.25	patient	low		My friend, Candice, was just visiting.	
+16	102.90	109.58	doctor	medium		It must be quite difficult to know how to think about or orient to work when you've been having such a disastrous time of it.	it > we | or > where
+17	109.91	110.83	patient	low		Yeah.	
+18	111.06	118.57	doctor	medium		I imagine it leaves you a kind of loss to have to constantly think about work or a lot of anything.	i imagine it leaves > play majid leave
+19	119.11	121.15	patient	low		Yeah. I don't know what to do.	
+20	121.65	124.48	doctor	low		You don't really know what to do or how to talk about it.	
+21	125.19	128.19	patient	low		Yeah. I don't know what to say.	
+22	129.02	137.62	doctor	low		Don't make a But you look now and, of course, you have it from other times recently, almost like a kind of holding to yourself.	
+23	138.16	138.84	patient	low		Yeah.	
+24	140.56	149.56	doctor	medium		I don't mean to make you feel subconscious, but I could imagine in the case something about how you're feeling maybe instead of what you want.	- > so upset and | the > a
+25	149.96	150.96	patient	medium		Uh-huh.	huh > aha
+26	151.28	154.19	doctor	medium		Because this mostly is what you've been doing.	ve > -
+27	155.40	157.11	patient	low		Yeah. And I'm just barely.	
+28	158.01	161.49	doctor	low		Yeah. And you feel like like catatonically.	
+29	162.29	163.77	patient	low		Something like that.	
+30	163.93	165.41	doctor	low		You didn't quite shut down.	
+31	166.37	170.33	patient	low		I just felt sad. I don't know how to function.	
+32	171.47	173.99	doctor	low		Feel it in, like, a very physical way?	
+33	174.47	175.63	patient	low		I guess.	
+34	175.47	176.14	doctor	low		Where?	
+35	177.75	178.99	patient	low		I don't know.	
+36	178.76	182.88	doctor	medium		Do you feel it in any differently here than, like, at home?	do > -
+37	183.19	186.34	patient	low	c	I guess about the same. Very tired.	
+38	186.52	191.20	doctor	medium		To me, there's something quite important about how difficult it is to sort of put any words to it.	to > do
+39	192.09	193.33	patient	low		Apparently difficult.	
+40	193.67	201.87	doctor	medium		In fact, actually, when you've said those, it was actually kind of difficult to be feeling it and kind of clearly in touch with it and talking about anything at all.	ve > -
+41	202.75	206.78	patient	low		Yeah. Or maybe I just don't have anything to say yet.	
+42	207.44	218.92	doctor	low		I guess there are things that occur to me to ask. When you describe, you use the word sad. That doesn't sound like it's clear. That goes with the sense of a loss or a longing or being upset by something	
+43	218.68	219.76	patient	low		I know.	
+44	219.37	221.02	doctor	low		or being beat.	
+45	221.40	222.72	patient	low		I do feel beat.	
+46	223.37	228.85	doctor	high	c	Beat, more like worn down or beat, more like not Like, you don't have to Anything to fight in you.	beat > be | worn > wind | beat > be
+47	229.97	235.53	patient	low	c	I just feel like I've been repeatedly punched in the jaw, like, beat up, just tired.	
+48	236.35	246.81	doctor	high	y	I think I suppose it has seemed to me at times like your depression is slipping into a sort of this kick the shit out of you in every possible way and defeat everything you try to do.	defeat > if he | tried > try
+49	246.89	247.89	patient	low		I just	
+50	249.33	250.57	doctor	low		How it happened?	
+51	253.33	267.68	doctor	medium	c	Well, I know one idea that I had about it, that I kind of got at the moment is like, it makes me think in a way, a certain kind of demonic obsession in which the more you pay attention to the depression as such and kind of do something about it, the angry and more vengeful the demon gets.	well i know > why no | in > and
+52	267.64	284.42	doctor	medium		And the more you have people around trying to make contact with the part of you that is hurting so terribly and so sad and so troubled by what's going on, the angrier angrier it even gets. And the next question for me is why? Why would you be so dead set against feeling better, against	the angrier angrier it > and you re angry | gets > yet
+53	284.44	297.52	doctor	medium		what's really going on and, again, what it's really like? And I'm not sure, but probably had something to do with some kind of very profound, like, loss that you feel and that sort of having people to be closer actually makes you feel more so.	and > in | had > has | loss > lost
+54	298.50	299.11	patient	low		Okay.	
+55	300.08	322.18	doctor	medium		One example of the first part that's coming to mind is from a couple of weeks ago, three weeks ago, maybe now. It was that Tuesday when you I think it must be when you and I met and you had an ECT, and then you kind of decided after that that you really needed to be in the hospital. When we had talked, you were hopeful that the ECT would help you feel better and that it didn't. Do you remember at all?	1 example > when is a sample | it > he | ect > easy tea | had > have
+56	323.02	323.62	patient	low		Yeah.	
+57	324.15	337.80	doctor	high	c	Okay. Yeah. I mean, I'm pretty sure I have my facts straight on it because I remember thinking about the time you had said to me that day as well. When you're done with it before, it seemed like the ECT was helping. Not stupendously, but it was making a difference you thought.	subtependously > such a pain to sleep
+58	338.63	340.43	patient	low		Yeah. Now I remember that.	
+59	340.60	346.80	doctor	medium		Yeah. And then you're feeling really crummy that morning. You're Were like, I'm gonna have an ECT.	you re > your | gonna > going to
+60	346.68	350.56	doctor	medium		And I had asked, does it tend to help right away or does it take a while?	a while > awhile
+61	350.65	376.36	doctor	medium		And I think you referred to there being kind of lift usually fairly soon after. We didn't talk until a day or late or later, a day or maybe two later, maybe three because you were back in the hospital. But if I recall, you made it clear that you didn't feel any better. You couldn't have if, you know, the decision was made talking to a doctor there that you really needed to be back in the hospital, and that was the best thing. And I remember thinking at the time, gosh, it almost is kind of	there > their | at > of | is > -
+62	376.89	393.49	doctor	high	c	it almost like you kind of had to show yourself it wasn't working or for the depression, it could be stronger. I know it probably sounds a little bit crazy thing to say, but it was almost like, you know, you were starting to lean on a little bit and you started to appreciate getting some help on this.	or for > over | you > he
+63	393.53	410.55	doctor	high	c	And it's almost like you kind of had to make a point, thus showing you that it wasn't gonna work. It wasn't gonna work. It was that day you know. I mean, it doesn't in a way mean that it doesn't help at all or can help. But I think in a way, it may be kind of determined to show that it wasn't gonna be stronger than the depression.	thus > that | gonna > going to | gonna > going to | - > t | in a way > - | may be > away and maybe | gonna > going to
+64	411.20	412.36	patient	low		That makes sense.	
+65	413.30	432.27	doctor	medium		I mean, the why question, I'm more speculative about. Like, I wonder things like, historically, is there way that sort of being depressed growing up was one of the truest things you can do? You know, like, you know, in other ways, you sort of complying in trying to be or, like, find at least not to make noise or maybe	- > a | sort of > started | in > what | in > and
+66	432.44	448.25	doctor	medium		sort of I don't know. Maybe you felt, like, pretty in the machinery there and feeling pretty powerless. And, you know, I wonder if being depressed is one of the ways you can kind of be honest and also show that and also in a way be very powerful that nobody is going to take that away.	and > i m | way > weight
+67	449.40	450.97	patient	low		That's for sure. Yeah.	
+68	451.54	457.74	doctor	medium		We're going to stop in a minute, but I was just checking with you about the whatever. More or less about the same?	the same started > this turned
+69	458.62	461.54	patient	low		About the same. I made it through it.	
+70	461.71	463.67	doctor	low		Started out pretty hard. Yes?	
+71	464.30	465.70	patient	low		Yeah. I'm struggling.	
+72	465.79	467.60	doctor	low		When did Candace leave?	
+73	467.62	468.78	patient	low		I'm sorry?	
+74	468.83	470.56	doctor	low		When did Candace leave?	
+75	470.58	471.58	patient	low		Yesterday.	
+76	471.39	472.63	doctor	low		You went in today?	
+77	473.30	475.34	patient	medium		Um, and around, like	and > turn | like > mike
+78	475.28	477.88	doctor	low		Was it bad for you? Were things bad last night?	
+79	478.50	480.06	patient	low		No. They weren't so bad.	
+80	480.57	481.49	doctor	low		Okay.	
+81	481.69	482.93	patient	low		That's fine.	
+82	483.37	485.09	doctor	low		Okay. Well, I'll call you.	
+83	485.53	486.13	patient	low		Okay.	

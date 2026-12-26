@@ -1,0 +1,103 @@
+{
+ "patient_id": "pt_a52d38d1",
+ "visit_date": "2024-06-01",
+ "medications": [
+  {
+   "name": "corticool",
+   "status": "stopped",
+   "authored_on": "2019-06-25",
+   "stopped_on": "2022-11-26",
+   "dose_text": "1 po qhs"
+  },
+  {
+   "name": "cholecalciferol",
+   "status": "stopped",
+   "authored_on": "2020-04-03",
+   "stopped_on": "2023-09-19"
+  },
+  {
+   "name": "IBUPROFEN",
+   "status": "active",
+   "authored_on": "2022-05-24"
+  },
+  {
+   "name": "SUMATRIPTAN",
+   "status": "stopped",
+   "authored_on": "2018-06-23",
+   "stopped_on": "2024-04-02",
+   "dose_text": "bid prn"
+  },
+  {
+   "name": "albuterol",
+   "status": "active",
+   "authored_on": "2023-08-17",
+   "dose_text": "1 po qhs"
+  },
+  {
+   "name": "ferrous sulfte",
+   "status": "stopped",
+   "stopped_on": "2022-04-03",
+   "dose_text": "1 po qhs"
+  }
+ ],
+ "conditions": [
+  {
+   "name": "VITAMIN D DEFICIENCY",
+   "status": "active"
+  },
+  {
+   "name": "IRON DEFICIENCY ANEMIA",
+   "status": "active",
+   "date": "2018-04-11"
+  },
+  {
+   "name": "iron deficiency anemia",
+   "status": "active",
+   "date": "2018-04-11"
+  },
+  {
+   "name": "migrane",
+   "status": "active",
+   "date": "2019-05-04"
+  },
+  {
+   "name": "ECZEMA",
+   "status": "active",
+   "date": "2021-03-26"
+  },
+  {
+   "name": "UTIS",
+   "status": "active"
+  },
+  {
+   "name": "asthma, unspecified",
+   "status": "active",
+   "date": "2018-11-07"
+  },
+  {
+   "name": "APPENDICITIS",
+   "status": "resolved",
+   "date": "2021-10-30"
+  }
+ ],
+ "procedures": [],
+ "tests": [
+  {
+   "name": "ABDOMINAL ULTRASOUND",
+   "date": "2023-10-01"
+  },
+  {
+   "name": "VITAMIN D LEVEL",
+   "date": "2022-04-21"
+  },
+  {
+   "name": "ferritin",
+   "date": "2022-04-25"
+  },
+  {
+   "name": "ferritin",
+   "date": "2022-04-25"
+  }
+ ],
+ "allergies": []
+}

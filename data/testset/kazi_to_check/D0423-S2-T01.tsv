@@ -1,0 +1,140 @@
+row	start	end	speaker	priority	checked	text	google_differs
+0	8.46	9.70	doctor	low		Sorry. I'm late.	
+1	10.14	17.71	patient	low		That's okay. Things are not too good. I don't know what to do. I don't know. I keep thinking things will get better. Things just don't get better. So	
+2	18.79	33.47	doctor	medium		Let me change the subject and ask you something. Trivial because, otherwise, I'm going to immediately forget about it. Which a scheduling question. Could you switch at least for a while to nine fifteen from eight thirty on Wednesday?	at > - | a while > awhile | 24 > 9 15 | 830 > 8 30
+3	34.01	35.01	patient	low		Yes.	
+4	35.35	40.05	doctor	low		Okay. Alright. What's happened since last night?	
+5	40.09	46.08	patient	low		Not much. I don't know. I think a lot about killing myself, and I'm not sure I have the courage	
+6	47.68	49.73	doctor	low		To do it or not to do it?	
+7	49.63	50.95	patient	low		to do it.	
+8	51.51	52.43	doctor	medium		Mhmm.	mhmm > -
+9	52.75	55.77	patient	low		Yeah. Yeah. That's one way out.	
+10	57.75	66.66	doctor	medium		Well, I'm aware that there are sort of practical considerations, but for the moment, let's put those aside and do business as use as usual,	use > usual
+11	66.15	67.22	patient	low		Okay.	
+12	67.74	76.33	doctor	medium		which we'll come back to them later today. But, yeah, I imagine you're telling me now both of your safety and about what's on your mind.	we ll > will
+13	76.71	81.35	patient	low		Yeah. It just seems like there's no good way out of this.	
+14	83.35	85.31	doctor	low		Well, I have some thoughts.	
+15	85.47	86.15	patient	low		Okay.	
+16	87.27	108.70	doctor	medium	c	The first is, as usual, I think, I don't doubt your at all. This sort of, I don't know, pain and horror and feeling trapped in the fear that you felt starting yesterday afternoon, I gather, except for being asleep that you felt until now. At the same time, there are some things that are a little suspicious.	this > the | starting > started | gather > guess either
+17	108.70	109.38	patient	low		Okay.	
+18	110.50	138.26	doctor	medium		You do seem to have a pretty thorough To have pretty thoroughly forgotten, and I imagine maybe unconsciously gotten rid of how you felt. Let me, for example, on Friday, other times too. But that was just the time we talked about it. So which was consider Considerably better and also since the beginning of last week, very cautiously and very wear Warily hopeful.	thorough > syrup | thoroughly > surly | consider considerably > considered considered peru we | last > black fleet | very wear warily > berry where we re really
+19	138.82	139.42	patient	low		Yeah.	
+20	140.30	166.38	doctor	medium		I don't think what's going on now is just what you are feeling like, oh, shit. I've kind of crashed again, and so the hopes I had were dashed. I don't think this is just that. That would seem an Seem reasonable to me, but I don't think that's what's going on, actually. That I think it's likely that you have kinda gotten rid of what that felt like altogether.	oh shit > osha | ve > - | seem an > semen | kinda > kind of | altogether > all together
+21	166.39	167.23	patient	low		Happy.	
+22	168.18	195.64	doctor	high	c	I mean, this isn't like, oh, things are going a bit better. But now I've had a setback, so I'm kind of feeling worse about things and not as hopeful or optimistic as I was. I think this is like that's gone in the I don't know quite what to call it. Like, the horror, the depression isn't quite right. Suicide isn't quite right. Suicidality. The phrase that occurs to me is like, it is back with a vengeance,	
+23	195.52	199.32	doctor	low		I think. And it has obliterated what came before.	
+24	199.84	201.96	patient	low		Yeah. I was feeling hopeful.	
+25	202.44	203.35	doctor	low		Yeah.	
+26	203.12	204.44	patient	low		I want that back.	
+27	205.32	209.20	doctor	low		Yeah. You may be punishing yourself for having felt it.	
+28	209.53	211.57	patient	low		Why would it	
+29	212.52	216.07	doctor	low		I'm not saying that it's going to make you feel hopeful again.	
+30	216.49	217.09	patient	medium		Mhmm.	mhmm > -
+31	217.91	232.97	doctor	medium		But I think the model you kinda have kind of have of it to the extent that you have a model at all. And the way that it was kinda sounding to me last night was it almost like it was quite biological.	kinda > kind of | and > in | way that > weighted | kinda sounding > kind of sounded
+32	234.53	260.06	doctor	medium		Like, you know, or that's not quite right. Like, something that some Like, something like that, though where once you're out of the environment of the hospital or whatever, like, basically, it would be more like this. These things just come to you. There's no rhyme or reason. They undo whatever could possibly be done, and only a imaginable way to feel any better is to be dead.	where > we re | it > - | and > in | a imaginable > imaginal
+33	261.06	284.12	doctor	medium		Like, it's the plague. I mean, you get the plague. You're fucked. Yeah. Maybe, like, be in a hospital bed and to get some fluids or something. But, basically, you get the plague. You're fucked. You're dead now. You're dead later. You're going to suffer in the meantime, and that's it. There is nothing really to be done. My impression is that's that That's what it felt like.	the plague you re fucked > to play cure fuck | be in > being | you re dead > your dad | is > s | that s > -
+34	284.88	290.93	doctor	low		But, again, actually look at it. Look at what has happened. That's not really what it looks like.	
+35	293.28	319.95	doctor	medium		We don't know, ultimately, if the ECT is going to make a significant difference. I mean, it was for a week and a half. It seems pretty clear along with being in the hospital that always makes a difference. So it's hard to tell from what's what and hard to know how often these will come back. With ECT, we don't know. But though there are uncertainty but though there is uncertainty uncertainty	- > s | that > i | there are uncertainty > they re uncertain | though > -
+36	319.90	332.80	doctor	medium		there, the urgency of your conviction that there is no real possible help ever is. I mean, when I say it is a little, I imagine you know what I mean.	there the urgency of > their butt and he have | ever is > everest
+37	332.57	333.65	patient	low		Yeah. Yeah.	
+38	335.16	348.18	doctor	medium	c	Moreover, this is something we've run into before, the feeling of a kind of inevitable mono And monolithic quality of To the depression, especially the suicidality in a way that emerges a little later, like	moreover > wherever | - > of | the > this | a > - | - > i
+39	348.42	350.38	patient	low		Not closer to quite adding up.	
+40	350.95	366.93	doctor	medium		Or not quite fitting. Like, I guess there has been times where it's before where it's very much felt that way, and we sort of look back at what's what's happened, and there were actually clear precipitants.	- > why | what s happened and > happening | precipitants > precipitous
+41	366.72	367.73	patient	medium		Mhmm.	mhmm > -
+42	368.56	374.53	doctor	low		And it doesn't make the horror of feeling this way any better, but it does sort of contextualize it a little bit.	
+43	374.64	375.33	patient	low		Yeah.	
+44	376.25	389.54	doctor	medium		I think this is I think this has that too. I think the context is probably like a kind of guilty and vengeful reaction to feeling better, at least in part, or being taken care of.	vengeful > then full
+45	389.67	390.20	patient	low		Okay.	
+46	391.19	410.62	doctor	medium		You know, maybe now I'm clearly on a roll here. Maybe. Maybe, you know, you said when we talked on the phone that you you were talking about getting help, and you said this was after you were start Starting to feel a little bit better in the hospital. And you were like,	that > but | and you were > anywhere
+47	410.82	437.66	doctor	medium		now I'm kinda You kind of feel like I have to leave. I feel a little better. I don't feel like I deserve it anymore. I feel guilty about getting the help. I should just be out of here. And you said that in kind of a self conscious way of knowing that it it was still perfectly reasonable for you to be in the hospital. But I think you were saying, look. I'm completely desperate. I either don't care anymore or somehow it's okay to get the help.	kinda you > kind of | the help > now | it > - | or > -
+48	438.02	460.73	doctor	medium		And then after I sort of am a little I sort of am some little amount away from that, actually, it wasn't a little amount. It was hard to remember feeling that way when you were out of it. But, anyway, the point is once you are feeling well enough to possibly not need that anymore, it made you feel guilty to have	i > - | am > an | amount > mount | anyway the > anyways | are > re | it > and
+49	460.29	460.97	patient	medium		Uh-huh.	huh > -
+50	462.11	480.20	doctor	medium		And I don't know. Maybe this is a real reaction to that guilt. Maybe you do feel guilty forever getting getting it. You sort of suspend that for for a while when things are awful. And then when you feel better or you go home, it falls on you like a ton of bricks.	forever getting > for ever | for > - | it > and
+51	481.20	481.80	patient	low		Yeah.	
+52	483.03	500.74	doctor	medium		And then this sort of thoroughly crushing way that obliterates your recollection of things having been better, whatever hope or optimism you may have had, however guarded or wary. And it is terrible, terrible, terrible that that happens to you.	then > - | having been > ever in | hope > help | wary > weary | that that happens > but what happened
+53	502.16	503.08	patient	low		Okay.	
+54	503.99	511.47	doctor	low		That's also not to say that I know that you'll survive this. I don't. I hope so, but I really I don't know.	
+55	511.68	513.16	patient	low		Yeah. I don't either.	
+56	513.68	514.68	doctor	medium		Yeah.	yeah mhmm > -
+57	514.87	522.90	patient	low		You know, I intend to, but the hopelessness is just It's so convincing. Yeah. It really is just gone.	
+58	523.44	524.04	doctor	low		Mhmm.	
+59	524.87	526.59	patient	low		And I don't remember it at all.	
+60	527.22	528.14	doctor	low		Yeah.	
+61	528.16	534.44	patient	medium		Yeah. You've pointed it out to me, and I sort of remember it, but not really. It's like it was It wasn't even there.	ve > -
+62	534.98	541.89	doctor	low		I see. Do you almost feel that impulse to make it clear to me that it wasn't even there?	
+63	541.86	542.78	patient	low		Yes.	
+64	543.53	551.17	doctor	low		How would you like to to explain it? I mean, this is a genuine question. I'm not trying to set you up. I really want to know.	
+65	551.29	555.38	patient	low		I don't know. Just feels like it clearly wasn't real.	
+66	555.89	558.01	doctor	low		Like, you were probably taken in,	
+67	557.90	558.82	patient	low		Yeah.	
+68	559.33	561.46	doctor	medium		and I was probably taken in.	was > ll | taken in > taking it
+69	561.26	562.90	patient	low		Yeah. Yeah.	
+70	562.69	564.73	doctor	low		Now you see it like, it is.	
+71	566.65	567.49	patient	low		Yeah.	
+72	568.18	570.86	doctor	low		And I imagine you feel so sure.	
+73	570.65	575.41	patient	medium		And I very much wanna give up and want not to give up. I don't know. It's really hard.	wanna > want to
+74	576.18	588.67	doctor	medium		Well, what's the part about wanting to give up? It is almost like you times that you were folded Fooled into having hope and made things worse.	you times > a u x | fooled > pulled
+75	588.59	589.51	patient	low		I don't know.	
+76	590.23	596.31	doctor	medium		It's like you don't know how you're going to bear it for the minute, let alone for years to come.	it s > is
+77	596.76	605.48	patient	medium		I can I can do it for the next minute? Yeah. I can bear it for this chunk of time, just not much longer. It's just really grim.	bear it for > verify | grim > graham
+78	607.25	626.50	doctor	medium		I mean, I don't mean to be in any way critical of you saying this. I know you're working incredibly hard and that all this takes so much effort and takes so much out of you. But my thought at this moment is this is a little bit like when you saw a therapist as a kid.	of you saying this > abuse amos | you but > the
+79	626.80	627.64	patient	low		How so?	
+80	629.66	655.68	doctor	medium		And you were you were terrified that the therapist would find out that you were depressed and wanted to, I guess, talk about anything. But And I kind of have a different A thought of of a different perspective on that, which is that there is There was something very dangerous about the possibility of getting the help that you were sort of desperate to protect yourself.	a thought of > assualt | - > very
+81	656.28	684.99	doctor	high	c	There's a layer of that, which I guess I sort of assumed before, and I thought, was that what you meant? That you were afraid that if you were labeled depressed, that somehow that wouldn't turn out well for you. First of all, a therapist clearly was not going to help. Second of all, there would be something bad for you, like your dad or your mom or whomever knowing this about you. So it could only go badly.	layer > way | there > it
+82	685.75	714.10	doctor	medium	c	And I guess what I'm imagining now is maybe there was something something kind of more fundamental and sort of more terrifying about somebody Someone finding out how you really felt, what you really thought. And it was really like that you were being in a relationship with somebody who really knew those things about you was, for some reason, I kind of go through possibilities, but I'm not sure which it is. Really dangerous.	thought > saw it | go through > got your
+83	714.71	718.03	patient	low		Yeah. I mean, it feels like it, but I don't know why.	
+84	718.95	746.63	doctor	medium		Yeah. So, I mean, to be clear, I don't at all think you are sitting here, like, thinking all this stuff that you're consciously withholding from me. I don't have that impression. I think you've shared what comes to mind. But I do think that unconsciously, you're pretty inhibited inhibited from thinking of things to say about what it's really like in a context.	thinking > stinking | impression > and | - > unclog | inhibited > in the head visit
+85	746.83	757.60	doctor	medium		You're not generally at all lost for words or ways of talking, thinking about, or describing things. So those things, I imagine that might be why.	things > -
+86	758.17	759.65	patient	low		Yeah. About it.	
+87	760.53	773.17	doctor	medium		It's okay. I mean, I imagine that the level of it probably makes you feel bad. We talk about that, but you really wish Like, you probably feel like you're going	talk > talked
+88	772.95	776.03	patient	low		Yeah.	
+89	773.20	777.97	doctor	medium		Do You're doing me a disservice something before.	do you re doing > to meet | a disservice > at the service
+90	781.92	794.21	doctor	medium		And maybe go back through some of what I don't know. Or about you Yourself in some other way. Maybe you're terrified and feel like no good could possibly come from having more to say.	or > where
+91	795.53	797.49	patient	low		I'm afraid I'm not going to make it.	
+92	798.61	804.49	doctor	medium		Uh-huh. Do you ever want to do you ever want to feel what's going to happen?	huh > -
+93	805.53	807.65	patient	low		I'm afraid I'll kill myself.	
+94	810.17	812.86	patient	medium		I don't know. Not really to get even.	even > ethan
+95	813.79	815.11	doctor	low		But safe.	
+96	814.97	815.81	patient	low		Yeah.	
+97	816.43	819.83	doctor	low		You just won't be able to things you want,	
+98	820.33	820.93	patient	low		Yeah.	
+99	821.64	826.88	doctor	low		And you won't care so much about whatever courage it takes, but how bad things are hurting.	
+100	826.58	827.50	patient	low		Yeah.	
+101	828.20	830.00	doctor	medium		It it will just be	it > -
+102	830.42	835.02	patient	low		Yeah. It would be the best thing that I never did.	
+103	835.82	840.42	doctor	medium		Yeah. I remember. And you don't want to go back to the hospital?	yeah > yep
+104	840.12	841.60	patient	low		No. I have to.	
+105	842.62	864.05	doctor	medium		I'm not asking because it's going to be your decision. I'm asking because I at least consider taking into account what you want, could. But, yeah, I mean, if you were saying I would just feel so much better if I was back there, I would think about it. But you're, at the moment, saying you prefer prefer at home.	at home > prefer
+106	864.39	865.31	patient	low		Yeah.	
+107	865.65	868.01	doctor	low		So, obviously, you're quite scared	
+108	867.67	868.67	patient	low		Yes.	
+109	868.85	870.73	doctor	medium		and pretty hopeless.	hopeless > helpless
+110	870.79	871.39	patient	low		Yeah.	
+111	872.05	874.01	doctor	low		Is there any plan for the day?	
+112	876.32	883.25	patient	medium		I don't think I will This stuff Our stuff out of storage. So I'll have to have some unpacking to do.	this > the | ll > -
+113	883.93	887.65	doctor	low		Yeah. And I have a question about the ECT.	
+114	887.69	888.37	patient	low		Yeah.	
+115	889.31	906.18	doctor	medium		And you may not remember this, actually. Do you know when it's felt helpful and now it is not at all? It kind of soon It it helps kind of soon after the treatment itself where there was kind of a	felt helpful > about how full | it > the | soon it > assumed | where > or
+116	905.86	906.86	patient	medium		I think it	
+117	907.65	918.73	doctor	high	c	more like an SSRI where you would just sort of build it up over time, you know, as opposed to, like, Adderall, where you kind of get the boost straight away.	- > it | adderall where > adderal will | - > a | straight > right
+118	919.03	924.35	patient	low		I think I want to say it was helpful soon after the treatment itself. Yeah.	
+119	923.62	924.54	doctor	low		Yeah.	
+120	925.11	926.75	patient	low		It's not easy for me to tell.	
+121	927.62	932.86	doctor	medium		Okay. Mostly because it's hard to remember or imagine that anything actually helped.	ok > - | or > - | helped > help
+122	932.98	933.58	patient	low		Yeah.	
+123	934.88	959.23	doctor	medium		Yeah. I guess my inclination is to send you home and ask you to leave some kind of message a little later this afternoon to let me know where things are at. Obviously, if you need to call me before then, you can. But kind of at least let me know cut Low Know late afternoon kind of where things are at and whether they're worse or the same or better.	then > that | cut low know > no
+124	959.58	961.07	patient	low		Okay. I can do that.	
+125	961.92	967.97	doctor	low		And then, I mean, we're scheduled tomorrow morning, then you have treatment tomorrow.	
+126	968.00	969.16	patient	low		I don't know.	
+127	969.69	970.69	doctor	low		Alright.	
+128	970.56	971.40	patient	low		I don't know.	
+129	972.01	979.82	doctor	medium		Yeah. It's alright. You know, my thought is just to kind of see what happens with that, if that actually makes a difference or not,	if > but
+130	979.61	980.70	patient	low		Okay.	
+131	981.38	987.18	doctor	medium		and kinda go from there. But, obviously, if things get worse or get even more dangerous You know?	and kinda > what kind of | if things > it seems
+132	987.77	989.34	patient	medium		Okay. Okay.	ok ok > -
+133	990.44	993.12	doctor	low		Do you have any other thoughts about the plan?	
+134	992.83	994.47	patient	low		I think I can wait.	
+135	994.85	995.77	doctor	low		Okay.	
+136	995.79	996.71	patient	low		Yeah.	
+137	997.49	999.69	doctor	medium		Alright. Well, let me stop for now.	well > will
+138	999.71	1000.47	patient	low		Thank you.	

@@ -1,0 +1,51 @@
+{
+ "patient_id": "pt_1fbdb306",
+ "visit_date": "2024-06-01",
+ "medications": [
+  {
+   "name": "atorvaliq",
+   "status": "active",
+   "authored_on": "2022-06-18"
+  },
+  {
+   "name": "dramamine less drowsy",
+   "status": "active",
+   "authored_on": "2020-07-07",
+   "dose_text": "bid prn"
+  },
+  {
+   "name": "meclizine",
+   "status": "active",
+   "authored_on": "2020-07-07",
+   "dose_text": "bid prn"
+  }
+ ],
+ "conditions": [
+  {
+   "name": "HLD",
+   "status": "active",
+   "date": "2015-06-25"
+  },
+  {
+   "name": "benign paroxysmal positional vertigo",
+   "status": "active"
+  },
+  {
+   "name": "HTN",
+   "status": "active",
+   "date": "2020-12-07"
+  }
+ ],
+ "procedures": [],
+ "tests": [
+  {
+   "name": "audiogram",
+   "date": "2023-04-22"
+  },
+  {
+   "name": "LIPID PANEL",
+   "date": "2022-08-15"
+  }
+ ],
+ "allergies": []
+}

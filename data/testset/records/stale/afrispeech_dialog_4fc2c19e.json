@@ -1,0 +1,56 @@
+{
+ "patient_id": "pt_3e87382d",
+ "visit_date": "2024-06-01",
+ "medications": [
+  {
+   "name": "cholecalciferol",
+   "status": "active",
+   "authored_on": "2022-12-21"
+  },
+  {
+   "name": "hydrocortisone",
+   "status": "active",
+   "authored_on": "2021-11-29"
+  },
+  {
+   "name": "benzoyl peroxide",
+   "status": "active",
+   "authored_on": "2021-10-18"
+  },
+  {
+   "name": "ferrous sulfate",
+   "status": "active",
+   "authored_on": "2020-05-12"
+  }
+ ],
+ "conditions": [
+  {
+   "name": "vitamin d deficiency",
+   "status": "active",
+   "date": "2019-05-31"
+  },
+  {
+   "name": "eczema",
+   "status": "active",
+   "date": "2021-01-26"
+  },
+  {
+   "name": "acne vulgaris",
+   "status": "active",
+   "date": "2018-05-27"
+  },
+  {
+   "name": "iron deficiency anemia",
+   "status": "active",
+   "date": "2015-01-30"
+  }
+ ],
+ "procedures": [],
+ "tests": [
+  {
+   "name": "ferritin",
+   "date": "2022-02-02"
+  }
+ ],
+ "allergies": []
+}

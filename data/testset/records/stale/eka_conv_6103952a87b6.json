@@ -1,0 +1,73 @@
+{
+ "patient_id": "pt_04c58e88",
+ "visit_date": "2024-06-01",
+ "medications": [
+  {
+   "name": "sumatriptan",
+   "status": "active",
+   "authored_on": "2022-05-27"
+  },
+  {
+   "name": "cholecalciferol",
+   "status": "active",
+   "authored_on": "2022-09-26"
+  }
+ ],
+ "conditions": [
+  {
+   "name": "iron deficiency anemia",
+   "status": "active",
+   "date": "2019-01-22"
+  },
+  {
+   "name": "wrist fracture",
+   "status": "resolved",
+   "date": "2016-08-09"
+  },
+  {
+   "name": "migraine",
+   "status": "active",
+   "date": "2014-11-13"
+  },
+  {
+   "name": "appendicitis",
+   "status": "resolved",
+   "date": "2020-07-20"
+  },
+  {
+   "name": "vitamin d deficiency",
+   "status": "active",
+   "date": "2020-04-21"
+  }
+ ],
+ "procedures": [
+  {
+   "name": "closed reduction",
+   "date": "2016-04-08"
+  },
+  {
+   "name": "appendectomy",
+   "date": "2021-09-17"
+  }
+ ],
+ "tests": [
+  {
+   "name": "wrist x ray",
+   "date": "2022-08-22"
+  },
+  {
+   "name": "abdominal ultrasound",
+   "date": "2022-10-13"
+  },
+  {
+   "name": "vitamin d level",
+   "date": "2022-06-10"
+  }
+ ],
+ "allergies": [
+  {
+   "name": "ibuprofen",
+   "date": "2011-07-22"
+  }
+ ]
+}

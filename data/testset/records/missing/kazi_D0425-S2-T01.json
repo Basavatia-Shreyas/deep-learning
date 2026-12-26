@@ -1,0 +1,59 @@
+{
+ "patient_id": "pt_0a92c511",
+ "visit_date": "2024-06-01",
+ "medications": [
+  {
+   "name": "ferrous sulfate",
+   "status": "active",
+   "authored_on": "2021-08-05"
+  },
+  {
+   "name": "cholecalciferol",
+   "status": "active",
+   "authored_on": "2020-09-15"
+  }
+ ],
+ "conditions": [
+  {
+   "name": "iron deficiency anemia",
+   "status": "active",
+   "date": "2020-06-11"
+  },
+  {
+   "name": "recurrent tonsillitis",
+   "status": "resolved",
+   "date": "2021-05-10"
+  },
+  {
+   "name": "vitamin d deficiency",
+   "status": "active",
+   "date": "2021-10-16"
+  }
+ ],
+ "procedures": [
+  {
+   "name": "tonsillectomy",
+   "date": "2016-11-18"
+  }
+ ],
+ "tests": [
+  {
+   "name": "ferritin",
+   "date": "2022-04-20"
+  },
+  {
+   "name": "throat culture",
+   "date": "2022-03-26"
+  },
+  {
+   "name": "vitamin d level",
+   "date": "2023-05-15"
+  }
+ ],
+ "allergies": [
+  {
+   "name": "latex",
+   "date": "2013-08-09"
+  }
+ ]
+}

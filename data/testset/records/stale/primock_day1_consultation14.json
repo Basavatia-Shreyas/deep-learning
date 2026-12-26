@@ -1,0 +1,88 @@
+{
+ "patient_id": "pt_480cae26",
+ "visit_date": "2024-06-01",
+ "medications": [
+  {
+   "name": "lisinopril",
+   "status": "active",
+   "authored_on": "2022-06-08"
+  },
+  {
+   "name": "cetirizine",
+   "status": "active",
+   "authored_on": "2017-12-12"
+  },
+  {
+   "name": "ferrous sulfate",
+   "status": "stopped",
+   "authored_on": "2020-02-14",
+   "stopped_on": "2022-11-27"
+  },
+  {
+   "name": "benzoyl peroxide",
+   "status": "stopped",
+   "authored_on": "2021-01-24",
+   "stopped_on": "2022-09-13"
+  },
+  {
+   "name": "hydrocortisone",
+   "status": "stopped",
+   "authored_on": "2018-03-12",
+   "stopped_on": "2023-03-14"
+  }
+ ],
+ "conditions": [
+  {
+   "name": "diabetes",
+   "status": "active",
+   "date": "2019-04-25"
+  },
+  {
+   "name": "type 2 diabetes",
+   "status": "active",
+   "date": "2023-01-28"
+  },
+  {
+   "name": "seasonal allergic rhinitis",
+   "status": "active",
+   "date": "2020-06-18"
+  },
+  {
+   "name": "iron deficiency anemia",
+   "status": "active",
+   "date": "2019-10-18"
+  },
+  {
+   "name": "acne vulgaris",
+   "status": "active",
+   "date": "2015-02-11"
+  },
+  {
+   "name": "impacted wisdom teeth",
+   "status": "resolved",
+   "date": "2021-01-28"
+  },
+  {
+   "name": "eczema",
+   "status": "active",
+   "date": "2020-08-05"
+  }
+ ],
+ "procedures": [
+  {
+   "name": "wisdom tooth extraction",
+   "date": "2022-03-10"
+  }
+ ],
+ "tests": [
+  {
+   "name": "ferritin",
+   "date": "2022-01-19"
+  },
+  {
+   "name": "dental x ray",
+   "date": "2022-08-08"
+  }
+ ],
+ "allergies": []
+}

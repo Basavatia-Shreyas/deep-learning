@@ -1,0 +1,86 @@
+{
+ "patient_id": "pt_51179f67",
+ "visit_date": "2024-06-01",
+ "medications": [
+  {
+   "name": "ferrous sulfate",
+   "status": "stopped",
+   "authored_on": "2020-04-06",
+   "stopped_on": "2023-04-23",
+   "dose_text": "1 tab po qd"
+  },
+  {
+   "name": "ferrous sulfate",
+   "status": "stopped",
+   "authored_on": "2020-04-06",
+   "stopped_on": "2023-04-23",
+   "dose_text": "1 tab po qd"
+  },
+  {
+   "name": "benzoyl peroxide",
+   "status": "stopped",
+   "stopped_on": "2022-03-29",
+   "dose_text": "take as directed"
+  },
+  {
+   "name": "benzyl peroxide",
+   "status": "stopped",
+   "stopped_on": "2022-03-29",
+   "dose_text": "take as directed"
+  }
+ ],
+ "conditions": [
+  {
+   "name": "iron deficiency anemia",
+   "status": "active"
+  },
+  {
+   "name": "impacted wisdom teeth",
+   "status": "resolved",
+   "date": "2015-05-13"
+  },
+  {
+   "name": "RECURRENT TONSILLITIS",
+   "status": "resolved"
+  },
+  {
+   "name": "acne vulgaris",
+   "status": "active"
+  }
+ ],
+ "procedures": [
+  {
+   "name": "wisdom tooth extraction",
+   "date": "2018-06-14"
+  },
+  {
+   "name": "TONSILLECTOMY"
+  },
+  {
+   "name": "tonsillectomy"
+  }
+ ],
+ "tests": [
+  {
+   "name": "throat culture",
+   "date": "2023-10-02"
+  },
+  {
+   "name": "FERRITIN",
+   "date": "2022-07-30"
+  },
+  {
+   "name": "ferritin",
+   "date": "2022-07-30"
+  },
+  {
+   "name": "DENTAL X RAY",
+   "date": "2023-09-29"
+  },
+  {
+   "name": "throat culture",
+   "date": "2023-10-02"
+  }
+ ],
+ "allergies": []
+}

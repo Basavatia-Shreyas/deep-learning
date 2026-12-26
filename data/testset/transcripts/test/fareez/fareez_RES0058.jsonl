@@ -1,0 +1,124 @@
+{"speaker": "doctor", "text": "How are you?"}
+{"speaker": "patient", "text": "I'm doing OK. Thank you. How are you?"}
+{"speaker": "doctor", "text": "I'm well thanks. What brings you in today?"}
+{"speaker": "patient", "text": "So, usually we go to my favorite pizza spot for lunch and these last couple of days I've noticed I just can't taste it."}
+{"speaker": "doctor", "text": "OK, when you say the past couple of days, do you mean two days, three days, four days?"}
+{"speaker": "patient", "text": "I would say the last two days, yeah, just yesterday and today."}
+{"speaker": "doctor", "text": "OK, so loss of taste, so you can't taste anything or you can only taste some things or you're just not getting the full depth of your taste?"}
+{"speaker": "patient", "text": "Yeah, I really noticed it with the pizza, but with like other things too, it's just a yeah, really plain, it doesn't really have any flavor with the food that I'm eating."}
+{"speaker": "doctor", "text": "OK, so it kind of tastes like cardboard."}
+{"speaker": "patient", "text": "Yeah, kind of, and I think, like, I mean part of that is that I maybe not smelling it as well either."}
+{"speaker": "doctor", "text": "Yeah, OK. Umm, did you have any trauma to the area like the mouth area or the nose area in the past couple of days or days leading up to that?"}
+{"speaker": "patient", "text": "Umm, no, not at all, no."}
+{"speaker": "doctor", "text": "OK and do you have a fever at all?"}
+{"speaker": "patient", "text": "Umm, I don't think so no."}
+{"speaker": "doctor", "text": "OK, you have a cough?"}
+{"speaker": "patient", "text": "Yeah, I've had a cough."}
+{"speaker": "doctor", "text": "OK, a similar timeline?"}
+{"speaker": "patient", "text": "Yeah, that's when the cough started, maybe three or four days ago."}
+{"speaker": "doctor", "text": "OK. And is it a dry cough or a wet cough?"}
+{"speaker": "patient", "text": "Yeah, it's a dry cough."}
+{"speaker": "doctor", "text": "OK, so no sputum, no blood?"}
+{"speaker": "patient", "text": "No sputum and and no blood."}
+{"speaker": "doctor", "text": "And do you feel wheezy at all?"}
+{"speaker": "patient", "text": "No wheeziness."}
+{"speaker": "doctor", "text": "How about shortness of breath?"}
+{"speaker": "patient", "text": "Umm, maybe after coughing, I've had a hard time catching my breath."}
+{"speaker": "doctor", "text": "OK, sure, yeah. And how about any fatigue? Do you feel like you're more tired than usual?"}
+{"speaker": "patient", "text": "Yeah, these past few days I have definitely. I felt more tired, I've been sleeping a lot more throughout the day and just I don't know, kind of lazy."}
+{"speaker": "doctor", "text": "Yeah, and I know you mentioned you're having a hard time tasting. How about your appetite though? Do you feel like you've lost appetite?"}
+{"speaker": "patient", "text": "I think appetite's been OK. I've been hungry."}
+{"speaker": "doctor", "text": "Yeah, OK umm, how about muscle aches?"}
+{"speaker": "patient", "text": "Umm, no, just tired."}
+{"speaker": "doctor", "text": "OK and chest pain?"}
+{"speaker": "patient", "text": "No chest pain."}
+{"speaker": "doctor", "text": "Alright, do you have a feeling like your heart's racing?"}
+{"speaker": "patient", "text": "No, nothing like that."}
+{"speaker": "doctor", "text": "OK, any changes in your bowel movements?"}
+{"speaker": "patient", "text": "Umm, yeah, well, I had diarrhea this morning actually."}
+{"speaker": "doctor", "text": "OK, so some diarrhea this morning."}
+{"speaker": "patient", "text": "None before that though. It was just the one or kind of two times, but it hasn't happened since then."}
+{"speaker": "doctor", "text": "OK, no constipation?"}
+{"speaker": "patient", "text": "No."}
+{"speaker": "doctor", "text": "No blood in your stool?"}
+{"speaker": "patient", "text": "I know I didn't see anything red."}
+{"speaker": "doctor", "text": "OK, how about your stool seeming like it's very dark? Almost to the point where it looks black?"}
+{"speaker": "patient", "text": "Oh no, it it wasn't dark like that."}
+{"speaker": "doctor", "text": "OK, good, any abdominal pain?"}
+{"speaker": "patient", "text": "No."}
+{"speaker": "doctor", "text": "Any issues swallowing food?"}
+{"speaker": "patient", "text": "Umm, no issues swallowing food. My throat has felt a bit itchy. I mean I've been coughing alot."}
+{"speaker": "doctor", "text": "Does it feel sore as well?"}
+{"speaker": "patient", "text": "Not really or just kind of yeah, kind of scratchy."}
+{"speaker": "doctor", "text": "OK, have you had a runny nose or a blocked nose?"}
+{"speaker": "patient", "text": "Umm, not really."}
+{"speaker": "doctor", "text": "No, OK, any rashes?"}
+{"speaker": "patient", "text": "Umm, no. I haven't noticed any rashes."}
+{"speaker": "doctor", "text": "OK, and are things normal with your urine?"}
+{"speaker": "patient", "text": "Yeah they are."}
+{"speaker": "doctor", "text": "How about dizziness or fainting spells?"}
+{"speaker": "patient", "text": "Umm, a little bit dizzy I when I got out of bed this morning, but we sat back down for a couple of minutes. I felt better."}
+{"speaker": "doctor", "text": "OK, good good. Do you think that this morning you were dizzy because you were dehydrated? Or is this like a normal thing for you?"}
+{"speaker": "patient", "text": "I mean, I guess I could have been dehydrated. I didn't even think of that, but I mean, since the food didn't taste so great, I don't know. I probably didn't eat as much yesterday or the last couple of days. Maybe I haven't eaten as much."}
+{"speaker": "doctor", "text": "OK, Yep. OK, do you feel weak?"}
+{"speaker": "patient", "text": "I don't know, maybe. Maybe a little weak, but umm, just way more tired."}
+{"speaker": "doctor", "text": "OK, any confusion or memory loss?"}
+{"speaker": "patient", "text": "Umm, no, I have been able to do some of my school work."}
+{"speaker": "doctor", "text": "OK, good. And you mentioned no rashes, right?"}
+{"speaker": "patient", "text": "No rash."}
+{"speaker": "doctor", "text": "OK, any weight loss over the past couple of months?"}
+{"speaker": "patient", "text": ": Nothing like that. No weight change, it's been the same."}
+{"speaker": "doctor", "text": "OK, how about umm night sweats or chills?"}
+{"speaker": "patient", "text": "I felt a bit, umm, hot but not sweaty, just hot."}
+{"speaker": "doctor", "text": "OK, so kind of like you have a fever?"}
+{"speaker": "patient", "text": "Yeah, I guess so, maybe."}
+{"speaker": "doctor", "text": "Sure any muscle aches?"}
+{"speaker": "patient", "text": "Umm, no muscle aches."}
+{"speaker": "doctor", "text": "Have you been around anyone who's been sick recently?"}
+{"speaker": "patient", "text": "Yeah there is this guy in my class who was sick in class last week."}
+{"speaker": "doctor", "text": "What kind of symptoms did he have?"}
+{"speaker": "patient", "text": "Well, he had a cough and fever. Yeah, I think he had a cough and a fever and somebody said that. Maybe a sore throat or something like that."}
+{"speaker": "doctor", "text": "OK, so yeah, some symptoms overlap with yours I guess. Have you traveled anywhere recently?"}
+{"speaker": "patient", "text": "Oh no, I've been at home. We just started back at going in person to school again."}
+{"speaker": "doctor", "text": "OK, that's good. And are you otherwise healthy?"}
+{"speaker": "patient", "text": "Yeah, I haven't been diagnosed with any medical conditions in the past."}
+{"speaker": "doctor", "text": "Oh good, OK. And do you have any allergies?"}
+{"speaker": "patient", "text": "Possibly cats but we don't have any pets at home."}
+{"speaker": "doctor", "text": "OK, good have you been around cats recently?"}
+{"speaker": "patient", "text": "No."}
+{"speaker": "doctor", "text": "OK and then any hospitalizations or surgeries in the past?"}
+{"speaker": "patient", "text": "I did have my appendix taken out like 4 four years ago. Yeah, at the beginning of high school, but that was the only surgeryand everything went well."}
+{"speaker": "doctor", "text": "OK, are you up to date with all your immunizations?"}
+{"speaker": "patient", "text": "I am, yeah. I have my immunization card here actually."}
+{"speaker": "doctor", "text": "OK, good. Any family history of lung conditions or heart conditions that you know of?"}
+{"speaker": "patient", "text": "I know my grandfather had lung cancer, but he smoked his whole life also. Also diabetes but don't know if he had any heart problems though."}
+{"speaker": "doctor", "text": "OK, I'm sorry I forgot to ask you, are you on any medications?"}
+{"speaker": "patient", "text": "Umm, I'm not."}
+{"speaker": "doctor", "text": "OK, and do you smoke?"}
+{"speaker": "patient", "text": "Umm, I don't."}
+{"speaker": "doctor", "text": "OK, how about marijuana?"}
+{"speaker": "patient", "text": "Uh, no. Oh, but I guess I use a vape every once in a while.."}
+{"speaker": "doctor", "text": "With like marijuana?"}
+{"speaker": "patient", "text": "No, it's like those flavored ones."}
+{"speaker": "doctor", "text": "Oh OK, yeah. How often do you use that?"}
+{"speaker": "patient", "text": "It's like a few times a day."}
+{"speaker": "doctor", "text": "OK, and is there any tobacco in there or nicotine?"}
+{"speaker": "patient", "text": "I think there might be, but umm, I don't know. I usually just buy the flavored ones."}
+{"speaker": "doctor", "text": "OK, well, you should probably look into if it has tobacco or nicotine, because neither of those are good for your health. And so we can, you know, have a discussion later on trying to cut down or quitting completely if you are open to that."}
+{"speaker": "patient", "text": "Yeah, sure."}
+{"speaker": "doctor", "text": "I'll just continue on asking you some other questions. Do you drink alcohol?"}
+{"speaker": "patient", "text": "Umm, no."}
+{"speaker": "doctor", "text": "And who do you live with?"}
+{"speaker": "patient", "text": "I live with my mom, my step dad, and then my younger sister."}
+{"speaker": "doctor", "text": "OK, do you guys live in a house?"}
+{"speaker": "patient", "text": "We live in a townhouse."}
+{"speaker": "doctor", "text": "OK, in the city you said?"}
+{"speaker": "patient", "text": "Yeah, yeah, I live close. I go to high school not too far from here."}
+{"speaker": "doctor", "text": "Oh, that's nice. And any concerns with the living arrangements in terms of you know, like it being an old building, old carpets, mold, anything like that?"}
+{"speaker": "patient", "text": "No, I live in a nice place. It's usually like really clean."}
+{"speaker": "doctor", "text": "OK, good, umm alright, so those are all the questions I had for you. Did you have any questions or any concerns that you wanted to bring up?"}
+{"speaker": "patient", "text": "I guess the only thing that I was concerned about was possibly having COVID."}
+{"speaker": "doctor", "text": "Yeah, you know, that's probably top on my list of things to investigate you for, so I would say COVID or other viral illnesses that could be going around this time of year. That would have less of a similar presentation, and so we will do a COVID swab for you. And in the meantime, if you could isolate for 14 days, regardless of whether the swab comes back positive or negative, and that would be great. If the swab comes back positive, we will notify public health and they'll try to trace where you could have caught this from and if it turns out it's not a viral illness, we will try to work you up for any bacterial infections which can be treated with antibiotics. So that's where we will start, does that sound good?"}
+{"speaker": "patient", "text": "Yeah, that makes sense."}
+{"speaker": "doctor", "text": "OK great, well have a great day."}
+{"speaker": "patient", "text": "Yeah, thank you."}

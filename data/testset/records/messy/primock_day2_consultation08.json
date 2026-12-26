@@ -1,0 +1,59 @@
+{
+ "patient_id": "pt_716967be",
+ "visit_date": "2024-06-01",
+ "medications": [
+  {
+   "name": "paracetamol",
+   "status": "active"
+  },
+  {
+   "name": "ferrous sulfate",
+   "status": "stopped",
+   "authored_on": "2018-10-31",
+   "stopped_on": "2023-11-27",
+   "dose_text": "bid prn"
+  }
+ ],
+ "conditions": [
+  {
+   "name": "recurren tonsillitis",
+   "status": "resolved"
+  },
+  {
+   "name": "IRON DEFICIENCY ANEMIA",
+   "status": "active"
+  },
+  {
+   "name": "IMPACTED WISDOM TEETH",
+   "status": "resolved",
+   "date": "2021-07-20"
+  },
+  {
+   "name": "hay fever",
+   "status": "active",
+   "date": "2019-08-11"
+  }
+ ],
+ "procedures": [
+  {
+   "name": "wisdom tooth extraction"
+  },
+  {
+   "name": "tonsillectomy"
+  }
+ ],
+ "tests": [
+  {
+   "name": "DENTAL X RAY",
+   "date": "2022-08-07"
+  },
+  {
+   "name": "thoat culture"
+  },
+  {
+   "name": "feritin",
+   "date": "2022-10-04"
+  }
+ ],
+ "allergies": []
+}

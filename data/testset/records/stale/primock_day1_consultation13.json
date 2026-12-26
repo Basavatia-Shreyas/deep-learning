@@ -1,0 +1,47 @@
+{
+ "patient_id": "pt_d6683b85",
+ "visit_date": "2024-06-01",
+ "medications": [
+  {
+   "name": "benzoyl peroxide",
+   "status": "active",
+   "authored_on": "2019-04-24"
+  },
+  {
+   "name": "cetirizine",
+   "status": "stopped",
+   "authored_on": "2021-07-09",
+   "stopped_on": "2022-05-17"
+  }
+ ],
+ "conditions": [
+  {
+   "name": "wrist fracture",
+   "status": "resolved",
+   "date": "2016-07-11"
+  },
+  {
+   "name": "acne vulgaris",
+   "status": "active",
+   "date": "2017-11-07"
+  },
+  {
+   "name": "seasonal allergic rhinitis",
+   "status": "active",
+   "date": "2021-02-01"
+  }
+ ],
+ "procedures": [
+  {
+   "name": "closed reduction",
+   "date": "2017-09-12"
+  }
+ ],
+ "tests": [
+  {
+   "name": "wrist x ray",
+   "date": "2022-12-06"
+  }
+ ],
+ "allergies": []
+}

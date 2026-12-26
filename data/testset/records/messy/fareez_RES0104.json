@@ -1,0 +1,93 @@
+{
+ "patient_id": "pt_fe6a9f9d",
+ "visit_date": "2024-06-01",
+ "medications": [
+  {
+   "name": "MULTIVITAMIN",
+   "status": "active",
+   "authored_on": "2022-04-19"
+  },
+  {
+   "name": "aspirin",
+   "status": "active",
+   "authored_on": "2022-02-21",
+   "dose_text": "1 tab po qd"
+  },
+  {
+   "name": "benzoyl peroxide",
+   "status": "stopped",
+   "authored_on": "2020-04-18",
+   "stopped_on": "2022-05-15",
+   "dose_text": "1 tab po qd"
+  },
+  {
+   "name": "insulin",
+   "status": "active",
+   "authored_on": "2022-10-07",
+   "dose_text": "take as directed"
+  },
+  {
+   "name": "VITAMIN D",
+   "status": "active",
+   "dose_text": "1 tab po qd"
+  },
+  {
+   "name": "choleclciferol",
+   "status": "stopped",
+   "authored_on": "2019-02-05",
+   "stopped_on": "2023-06-07"
+  },
+  {
+   "name": "jardiance",
+   "status": "active",
+   "authored_on": "2022-03-05"
+  }
+ ],
+ "conditions": [
+  {
+   "name": "vitamin d deficiency",
+   "status": "active",
+   "date": "2021-04-09"
+  },
+  {
+   "name": "wrist fracture",
+   "status": "resolved",
+   "date": "2017-10-02"
+  },
+  {
+   "name": "acne vulgris",
+   "status": "active"
+  },
+  {
+   "name": "GERD",
+   "status": "active",
+   "date": "2019-08-29"
+  },
+  {
+   "name": "impactd wisdom teeth",
+   "status": "resolved",
+   "date": "2021-06-30"
+  },
+  {
+   "name": "wrist fracture",
+   "status": "resolved",
+   "date": "2017-10-02"
+  }
+ ],
+ "procedures": [],
+ "tests": [
+  {
+   "name": "VITAMIN D LEVEL",
+   "date": "2023-08-11"
+  },
+  {
+   "name": "wrist x ray",
+   "date": "2021-12-22"
+  },
+  {
+   "name": "DENTAL X RAY",
+   "date": "2023-09-06"
+  }
+ ],
+ "allergies": []
+}

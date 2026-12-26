@@ -1,0 +1,104 @@
+{
+ "patient_id": "pt_066e5728",
+ "visit_date": "2024-06-01",
+ "medications": [
+  {
+   "name": "amlodipine",
+   "status": "active",
+   "dose_text": "1 tab po qd"
+  },
+  {
+   "name": "cholecalcferol",
+   "status": "active",
+   "authored_on": "2021-03-18",
+   "dose_text": "take as directed"
+  },
+  {
+   "name": "CETIRIZINE",
+   "status": "active",
+   "authored_on": "2022-05-25",
+   "dose_text": "take as directed"
+  },
+  {
+   "name": "glucophage",
+   "status": "active",
+   "authored_on": "2022-03-01",
+   "dose_text": "1 po qhs"
+  },
+  {
+   "name": "sumatriptan",
+   "status": "active",
+   "authored_on": "2021-11-24",
+   "dose_text": "1 po qhs"
+  },
+  {
+   "name": "arbli",
+   "status": "active",
+   "authored_on": "2023-02-15",
+   "dose_text": "1 tab po qd"
+  }
+ ],
+ "conditions": [
+  {
+   "name": "seasonal allergic rinitis",
+   "status": "active",
+   "date": "2015-06-24"
+  },
+  {
+   "name": "wrst fracture",
+   "status": "resolved",
+   "date": "2020-07-18"
+  },
+  {
+   "name": "migraines NOS",
+   "status": "active"
+  },
+  {
+   "name": "vitamin d deficiency",
+   "status": "active",
+   "date": "2014-11-30"
+  },
+  {
+   "name": "T2DM",
+   "status": "active",
+   "date": "2020-08-08"
+  },
+  {
+   "name": "vitamin d deficiency",
+   "status": "active",
+   "date": "2014-11-30"
+  },
+  {
+   "name": "type 2 diabetes",
+   "status": "active",
+   "date": "2020-08-08"
+  },
+  {
+   "name": "elevated blood pressure",
+   "status": "active",
+   "date": "2017-11-30"
+  }
+ ],
+ "procedures": [
+  {
+   "name": "closed reduction"
+  }
+ ],
+ "tests": [
+  {
+   "name": "WRIST X RAY",
+   "date": "2022-05-27"
+  },
+  {
+   "name": "VITAMIN D LEVEL"
+  },
+  {
+   "name": "allery skin test",
+   "date": "2022-04-24"
+  },
+  {
+   "name": "vitamin d level"
+  }
+ ],
+ "allergies": []
+}

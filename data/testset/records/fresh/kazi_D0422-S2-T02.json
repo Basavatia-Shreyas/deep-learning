@@ -1,0 +1,54 @@
+{
+ "patient_id": "pt_995e9db2",
+ "visit_date": "2024-06-01",
+ "medications": [
+  {
+   "name": "sumatriptan",
+   "status": "stopped",
+   "authored_on": "2018-11-30",
+   "stopped_on": "2022-06-23"
+  }
+ ],
+ "conditions": [
+  {
+   "name": "appendicitis",
+   "status": "resolved",
+   "date": "2017-11-01"
+  },
+  {
+   "name": "wrist fracture",
+   "status": "resolved",
+   "date": "2018-10-11"
+  },
+  {
+   "name": "migraine",
+   "status": "active",
+   "date": "2017-10-30"
+  }
+ ],
+ "procedures": [
+  {
+   "name": "appendectomy",
+   "date": "2017-09-17"
+  },
+  {
+   "name": "closed reduction",
+   "date": "2021-01-14"
+  }
+ ],
+ "tests": [
+  {
+   "name": "mri",
+   "date": "2022-12-01"
+  },
+  {
+   "name": "abdominal ultrasound",
+   "date": "2022-02-02"
+  },
+  {
+   "name": "wrist x ray",
+   "date": "2022-03-11"
+  }
+ ],
+ "allergies": []
+}

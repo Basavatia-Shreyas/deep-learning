@@ -1,0 +1,75 @@
+{
+ "patient_id": "pt_f557d110",
+ "visit_date": "2024-06-01",
+ "medications": [
+  {
+   "name": "advil",
+   "status": "active",
+   "authored_on": "2022-11-02"
+  },
+  {
+   "name": "cholecalciferol",
+   "status": "stopped",
+   "authored_on": "2018-11-20",
+   "stopped_on": "2023-01-13"
+  },
+  {
+   "name": "ferrous sulfate",
+   "status": "active",
+   "authored_on": "2018-03-24"
+  },
+  {
+   "name": "benzoyl peroxide",
+   "status": "stopped",
+   "authored_on": "2019-04-08",
+   "stopped_on": "2022-05-31"
+  }
+ ],
+ "conditions": [
+  {
+   "name": "vitamin d deficiency",
+   "status": "active",
+   "date": "2020-01-07"
+  },
+  {
+   "name": "impacted wisdom teeth",
+   "status": "resolved",
+   "date": "2022-01-07"
+  },
+  {
+   "name": "iron deficiency anemia",
+   "status": "active",
+   "date": "2020-05-29"
+  },
+  {
+   "name": "acne vulgaris",
+   "status": "active",
+   "date": "2018-08-15"
+  },
+  {
+   "name": "appendicitis",
+   "status": "resolved",
+   "date": "2016-06-04"
+  }
+ ],
+ "procedures": [],
+ "tests": [
+  {
+   "name": "vitamin d level",
+   "date": "2023-05-19"
+  },
+  {
+   "name": "dental x ray",
+   "date": "2022-03-31"
+  },
+  {
+   "name": "ferritin",
+   "date": "2023-04-12"
+  },
+  {
+   "name": "abdominal ultrasound",
+   "date": "2022-10-26"
+  }
+ ],
+ "allergies": []
+}

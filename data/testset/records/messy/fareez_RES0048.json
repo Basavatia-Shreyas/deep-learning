@@ -1,0 +1,76 @@
+{
+ "patient_id": "pt_92727c85",
+ "visit_date": "2024-06-01",
+ "medications": [
+  {
+   "name": "imitrex",
+   "status": "active",
+   "authored_on": "2023-02-22"
+  },
+  {
+   "name": "pacnex",
+   "status": "active",
+   "dose_text": "1 po qhs"
+  },
+  {
+   "name": "zyrtec",
+   "status": "active",
+   "authored_on": "2022-07-28",
+   "dose_text": "1 po qhs"
+  }
+ ],
+ "conditions": [
+  {
+   "name": "IMPACTED WISDOM TEETH",
+   "status": "resolved"
+  },
+  {
+   "name": "seasonal allergic rhinitis",
+   "status": "active",
+   "date": "2016-06-01"
+  },
+  {
+   "name": "ACNE VULGARIS",
+   "status": "active"
+  },
+  {
+   "name": "APPENDICITIS",
+   "status": "resolved",
+   "date": "2016-06-05"
+  },
+  {
+   "name": "migraine",
+   "status": "active",
+   "date": "2022-02-17"
+  },
+  {
+   "name": "diabetes",
+   "status": "active",
+   "date": "2020-09-29"
+  }
+ ],
+ "procedures": [
+  {
+   "name": "APPENDECTOMY",
+   "date": "2021-03-11"
+  },
+  {
+   "name": "WISDOM TOOTH EXTRACTION",
+   "date": "2017-11-06"
+  }
+ ],
+ "tests": [
+  {
+   "name": "ABDOMINAL ULTRASOUND",
+   "date": "2023-04-11"
+  },
+  {
+   "name": "DENTAL X RAY"
+  },
+  {
+   "name": "allergy skin test",
+   "date": "2022-04-13"
+  }
+ ],
+ "allergies": []
+}

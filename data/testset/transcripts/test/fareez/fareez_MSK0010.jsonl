@@ -1,0 +1,98 @@
+{"speaker": "doctor", "text": "How may I help you?"}
+{"speaker": "patient", "text": "I just came in here today, I've been having a lot of shoulder pain that's just kind of left me not doing any of my activities recently. Just in my left shoulder."}
+{"speaker": "doctor", "text": "OK and when, when did this pain start?"}
+{"speaker": "patient", "text": "It started 5 days ago but it became pretty bad and I've been kind of having like a somewhat of a pain for the last couple weeks, but it got really bad just this week."}
+{"speaker": "doctor", "text": "OK, did you have any trauma to the shoulder like any any injuries or triggers that could have caused the pain?"}
+{"speaker": "patient", "text": "Uhm I have been just going to the gym more frequently over the last few months and lifting weights and things like that. But just this week I wasn't even really able to do that either."}
+{"speaker": "doctor", "text": "OK, when you were lifting weights like a few days ago like was there an episode where there was an acute onset of the pain, where it got worse kind of like right away."}
+{"speaker": "patient", "text": "I think it was more progressive, but five days ago I do feel that there was like just. I was having some pain before that, but then I just noticed while working on I I started having more pain. But yeah I don't think there was anything like sudden that happened though."}
+{"speaker": "doctor", "text": "Oh OK, but it yeah it was progressing and then it got acutely worse with the weight lifting. It sounds like."}
+{"speaker": "patient", "text": "Maybe like I did increase my weight like in the last two weeks. So I did feel like a little bit more pain with the increase last week."}
+{"speaker": "doctor", "text": "OK, I see an in the left shoulder do you feel the pain at the front at the sides or or back?"}
+{"speaker": "patient", "text": "It hurts, particularly like in the front part of the shoulder."}
+{"speaker": "doctor", "text": "OK, do you feel that it's radiating anywhere else?"}
+{"speaker": "patient", "text": "Just my whole left shoulder, nothing else really."}
+{"speaker": "doctor", "text": "OK. And could you describe the character or the quality of the pain? Is it sharp, or is it a key?"}
+{"speaker": "patient", "text": "It's more achy."}
+{"speaker": "doctor", "text": "OK."}
+{"speaker": "patient", "text": "But but certain like some movements so it can get like kind of sharp."}
+{"speaker": "doctor", "text": "OK, and has there been anything that has made the pain worse?"}
+{"speaker": "patient", "text": "Uhm, if I just if I carry anything with my left arm or if I have to lift anything or place it on my shoulder like it really hurts."}
+{"speaker": "doctor", "text": "OK, and have you done anything that's made it better?"}
+{"speaker": "patient", "text": "I just like resting it, not carrying anything. And trying not to lie on my shoulder."}
+{"speaker": "doctor", "text": "OK, so you're sleeping on the others on the right side then."}
+{"speaker": "patient", "text": "Yeah."}
+{"speaker": "doctor", "text": "OK alright, how would what would you say the severity of the pain is on a scale of 1 to 10."}
+{"speaker": "patient", "text": "Uhm, if I'm not doing it, doing anything or not doing much, it's probably like a two or three, but if I try to carry anything it goes up to like probably like a 7."}
+{"speaker": "doctor", "text": "OK, uh, and um. Do you do any repetitive kind of like overhead activities? Things like playing basketball or just lifting things like above your head at the gym?"}
+{"speaker": "patient", "text": "Um not recently just just like normal weight exercise, maybe with the bands I do some overhead exercises, but in terms of sports I I play or I used to play a lot of tennis. I did have some issues with the same shoulder, which is why I kind of stopped playing tennis. My doctor said it, I might have overused that shoulder, but that's that was like a couple of years back so I thought it must have healed by now."}
+{"speaker": "doctor", "text": "OK, so previous overuse injury of the left shoulder?"}
+{"speaker": "patient", "text": "Mmmm"}
+{"speaker": "doctor", "text": "OK, and uh. I'm have you had any trauma to the shoulder?"}
+{"speaker": "patient", "text": "Um no not that I know of."}
+{"speaker": "doctor", "text": "OK, have you had any fevers or chills?"}
+{"speaker": "patient", "text": "No."}
+{"speaker": "doctor", "text": "Have you had any night sweats?"}
+{"speaker": "patient", "text": "No."}
+{"speaker": "doctor", "text": "OK, have you had any skin rashes or or skin changes?"}
+{"speaker": "patient", "text": "No."}
+{"speaker": "doctor", "text": "OK so even over the area you haven't noticed any redness or like soft tissue swelling?"}
+{"speaker": "patient", "text": "No."}
+{"speaker": "doctor", "text": "OK. Have you had any chest pain?"}
+{"speaker": "patient", "text": "Nope."}
+{"speaker": "doctor", "text": "OK, how about any shortness of breath?"}
+{"speaker": "patient", "text": "No, not that I've noticed."}
+{"speaker": "doctor", "text": "OK, have you had pains and any other joints?"}
+{"speaker": "patient", "text": "No, just my shoulder."}
+{"speaker": "doctor", "text": "OK And. Um, Have you had any recent infections or or symptoms such as like a runny nose or sore throat or even a cough?"}
+{"speaker": "patient", "text": "No, nothing like that."}
+{"speaker": "doctor", "text": "OK, and how about any nausea or vomiting?"}
+{"speaker": "patient", "text": "Um nope."}
+{"speaker": "doctor", "text": "OK. And um. How has your sleep been these past couple of nights? So you mentioned you haven't been able to lay on your left side?"}
+{"speaker": "patient", "text": "Yeah, it's been pretty painful like I kind of wake up every time I accidentally go on to my left side."}
+{"speaker": "doctor", "text": "OK, so you're getting worse thing a pain at night?"}
+{"speaker": "patient", "text": "Yup."}
+{"speaker": "doctor", "text": "OK. Have you had any weakness? Do you feel like you have less strength in your arm?"}
+{"speaker": "patient", "text": "Um I do you feel that there might be some less strength in my left arm, but it's I'm not really using it much so it's hard to tell."}
+{"speaker": "doctor", "text": "OK, And how about a range of motion. Do you feel as though you could lift your left arm up to like, scratch your head and back?"}
+{"speaker": "patient", "text": "It does hurt like when I try to lift my arm up."}
+{"speaker": "doctor", "text": "OK, so it sounds like a range of motion is decreased?"}
+{"speaker": "patient", "text": "Mmm"}
+{"speaker": "doctor", "text": "OK, and have you had any altered sensation of your arms being like numbness or tingling?"}
+{"speaker": "patient", "text": "No, I haven't felt any of that."}
+{"speaker": "doctor", "text": "OK. Um and have you had any changes to your bowel habits like constipation or diarrhea?"}
+{"speaker": "patient", "text": "Nope, nothing like that."}
+{"speaker": "doctor", "text": "Have you had any abdominal pain?"}
+{"speaker": "patient", "text": "Nope."}
+{"speaker": "doctor", "text": "And have you had any urinary problems?"}
+{"speaker": "patient", "text": "No."}
+{"speaker": "doctor", "text": "OK, and in the past have you been diagnosed with any medical conditions?"}
+{"speaker": "patient", "text": "Uh. No, I've been a pretty healthy actually just just that overuse injury like two years ago."}
+{"speaker": "doctor", "text": "OK, great and do you have any allergies to medications?"}
+{"speaker": "patient", "text": "No."}
+{"speaker": "doctor", "text": "OK, do you take any medications regularly?"}
+{"speaker": "patient", "text": "Just recently I've been taking a lot more of the Advil, but that's about it."}
+{"speaker": "doctor", "text": "OK, I and have you had any hospitalizations or prior surgeries?"}
+{"speaker": "patient", "text": "No, no prior surgeries or hospitalizations."}
+{"speaker": "doctor", "text": "OK, and could you tell me a little bit about your living situation currently, like who you're living with, and whereabouts?"}
+{"speaker": "patient", "text": "Yeah, so I'm living with with my wife in a small condominium in downtown."}
+{"speaker": "doctor", "text": "OK, and are you working currently?"}
+{"speaker": "patient", "text": "Yeah, I'm working as a real estate agent."}
+{"speaker": "doctor", "text": "OK, uh, and do you drink alcohol?"}
+{"speaker": "patient", "text": "Rarely just on some occasions, but not regularly."}
+{"speaker": "doctor", "text": "No. OK. How about smoking cigarettes or cannabis?"}
+{"speaker": "patient", "text": "No, I've never smoked."}
+{"speaker": "doctor", "text": "Do you use any recreational drugs or have you in the past?"}
+{"speaker": "patient", "text": "Nope"}
+{"speaker": "doctor", "text": "OK. Um. And so so the next part, just for the physical exam. So do you have pain with shoulder AB duction."}
+{"speaker": "patient", "text": "Uhm yes. So just to yeah, I do have some pain. Especially from. Yeah yeah pain throughout AB duction."}
+{"speaker": "doctor", "text": "OK, is there any like pain that's like parts of that that range of motion that are more painful for you?"}
+{"speaker": "patient", "text": "yeah, so probably from 60 degrees to 120 degrees is more painful."}
+{"speaker": "doctor", "text": "OK. And. If your arm is outstretched and your thumb pointing down so your arm is internally rotated does that give you pain?"}
+{"speaker": "patient", "text": "Yeah, if yeah, not not just like that, but if you were to like press down on it it the internal rotation does cause a little bit of pain."}
+{"speaker": "doctor", "text": "OK. OK, so it sounds like a positive jobes test and a positive Neer's test as well as a painful arc for your shoulder. And is there pain to palpation?"}
+{"speaker": "patient", "text": "Uh. Just to, yeah, definitely just at the front of the shoulder there is some some pain over with palpation."}
+{"speaker": "doctor", "text": "OK, that sensation is normal, reflexes are normal and strength is slightly reduced as well. OK, so that was everything that I wanted to ask on history and check on the physical exam as well. Was there anything else that you wanted to mention today that I maybe forgot?"}
+{"speaker": "patient", "text": "No, I think that's it."}
+{"speaker": "doctor", "text": "OK, um so based onI know that the symptoms today along with your age and prior history of an overuse injury of the left shoulder, it certainly raises concern of having a rotator cuff tear or um a rotator cuff impingement syndrome and where there is inflammation there not necessarily actually a full tear of the muscle that's causing the pain. So, uh, those would be the two most likely things. Yeah, their rotator cuff tear or subacromial impingement syndrome. And so we were going to get an ultrasound of the left shoulder to evaluate the structures and possibly some other imaging such as an X Ray or MRI to determine the extent of the injury in the left shoulder."}
+{"speaker": "patient", "text": "OK, sounds good. Thank you."}

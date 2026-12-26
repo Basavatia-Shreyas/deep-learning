@@ -1,0 +1,76 @@
+row	start	end	speaker	priority	checked	text	google_differs
+0	5.18	7.14	doctor	low		Good to see you in person.	
+1	7.42	9.46	patient	low		Yeah. It's good to be back.	
+2	9.34	10.42	doctor	medium		Good. Yeah.	good yeah > yes
+3	11.90	15.54	patient	medium		Makes it seems to me like it's working, so that's nice.	seems > seem
+4	16.07	19.00	doctor	low		Good. What's the story with the partial?	
+5	19.52	25.96	patient	medium		I think the story is you're supposed to call or refer me to them, but they won't do it until the ECT is done.	you re > your
+6	26.81	32.85	doctor	medium		I got sort of a cryptic mix A cryptic message from what's her name. Okay. That's what it said.	sort of a cryptic > served by krypted | her > your
+7	33.86	50.10	patient	medium		Okay. That seems like it would be a good thing too. Yeah. She said, apparently, ECT will just, like, keep treating me, so I'm going to have to tell them to stop eventually. I don't know. Still really sad. Oh, well, glad to be back.	too > to | ect will > act we ll | still > the | glad > got
+8	52.30	58.60	patient	medium		I don't know. My psychiatrist in the hospital lives in next to me.	
+9	59.80	70.47	doctor	medium		Is it a different one from the last time? Like, it's going on Tuesday. Is he the same person that you had seen when you were just, like, there?	like > sleep
+10	70.64	71.55	patient	low		Yeah.	
+11	71.72	72.79	doctor	low		What did he do?	
+12	73.44	78.91	patient	low		I don't know. Very curt, a little brisk, I guess. It was okay.	
+13	79.73	84.33	doctor	medium		I had the impression that you're pretty relieved to be feeling a little better.	had > have
+14	85.03	94.67	patient	low		I'm relieved to be. Yeah. I'm not sure how much better I do feel, but certainly better enough to be out of the hospital. That's a good thing.	
+15	94.87	95.47	doctor	medium		Good.	good > -
+16	96.12	98.16	patient	low		Yeah. That's a really good thing.	
+17	99.36	101.64	doctor	low		Is your mind just kind of blank?	
+18	101.96	103.20	patient	low		Yeah. Kind of.	
+19	104.24	106.04	doctor	low		Has it been that way?	
+20	107.44	113.64	doctor	low		I mean, is that an accumulating thing? Is it is it being here, is it	
+21	113.82	118.50	patient	medium		It could be. I doubt it is, but I don't Yeah.	doubt > thought | yeah > ya
+22	118.17	119.56	doctor	medium	c	a little anxiety?	a little > -
+23	119.98	126.69	patient	low		Yeah. I don't seem to have that many kind of much annoying side effects.	
+24	126.74	127.90	doctor	low		That's great.	
+25	128.02	128.94	patient	low		Yeah.	
+26	129.06	130.70	doctor	low		So everything's been okay?	
+27	131.14	140.83	patient	low		Yeah. I personally think that I think that's been okay. If I'm losing things, I'm losing them completely enough that I don't know that it's gone, which is good enough.	
+28	141.76	146.04	doctor	medium		I had one person a number of years ago who had a	- > work | a > - | of > -
+29	147.36	157.80	doctor	medium		DT previous the same knee, and I saw somebody else who was referred for it but decided not to do it.	
+30	158.02	159.02	patient	low		Okay.	
+31	158.24	160.04	doctor	medium		Alright. Yeah.	alright > -
+32	160.66	162.38	patient	low		Yeah. I think it's working.	
+33	162.64	166.20	doctor	medium		Do you know what's making you're anxious about being here?	do > - | you re > your
+34	166.98	167.90	patient	low		No.	
+35	167.90	169.45	doctor	low		That makes two of us.	
+36	169.46	176.32	patient	low		Yeah. I guess I have the impressions that I think I'm going to go back to being bad.	
+37	176.93	183.11	doctor	medium		Is it making you feel uncomfortable to sit here unsure what to say, or are you alright?	unsure > i m sure
+38	183.42	185.06	patient	low		I'm okay, I think.	
+39	185.15	186.39	doctor	low		Okay. Good.	
+40	186.62	189.86	patient	low		It's not like the most okay ever, but I think I'm okay.	
+41	190.27	194.55	doctor	medium		Do you feel like you're going to get yourself in some kind of trouble if you start talking?	do > -
+42	195.19	198.44	patient	low		I don't know. I just don't know what to say.	
+43	198.90	199.91	doctor	medium		Uh-huh.	huh > -
+44	200.96	203.39	patient	low		I'm pretty sad. That's about it.	
+45	203.62	204.94	doctor	low		That's alright.	
+46	206.82	213.77	doctor	low		Yeah. Probably something really important going on if not knowing what to say, but it will emerge at some point eventually. It happens.	
+47	214.30	215.22	patient	low		Yeah.	
+48	216.53	219.69	doctor	low		Kind of what you feel is mostly kind of sad.	
+49	219.98	220.50	patient	low		Yeah.	
+50	221.17	222.97	doctor	low		Maybe a little worried about.	
+51	223.84	225.88	patient	low		Yeah. I get worried about that.	
+52	226.16	227.24	doctor	medium		Uh-huh.	huh > -
+53	227.44	230.53	patient	low		That's not necessarily the way I basically think.	
+54	230.88	233.63	doctor	low		And I gather a bit anxious as well.	
+55	234.41	235.41	patient	low		A little bit.	
+56	236.89	238.21	doctor	medium	c	The anxiety?	the > -
+57	238.84	244.48	patient	low	c	Yes. I guess I just feel like I should just be able to let go of the anxiety.	
+58	246.01	255.09	doctor	medium		You know what? I wonder if it's safer safer being in the hospital and also safer doing the kind of treatment that you do there than what goes on here.	safer safer > safe to say for | safer > say for | than > then
+59	255.59	257.23	patient	low		Yeah. Seems like it.	
+60	258.40	267.47	doctor	low		And you can mostly count on them to not know you particularly well. And, I mean, at least they make an effort to get to know you like I would too.	
+61	267.76	268.28	patient	low		Yes.	
+62	268.63	269.79	doctor	low		Yeah. Sure.	
+63	273.75	292.41	doctor	medium		Person used used it in the hospital. It's my impression that in a way, you're in sort of a pretty passive role. Like, you'll get sort of poked and prodded and checked in with and looked over and so forth. But kind of answer questions and go where you're supposed to go and do what you're supposed to do.	used used > use use | role > roll | sort of poked > serve poke | and looked > a month | but > what
+64	293.24	294.72	patient	low		Yeah. The	
+65	293.45	302.21	doctor	medium		More than in a way kind of coming kind kind of coming from you.	kind > -
+66	302.28	302.88	patient	low		Yeah.	
+67	304.33	305.81	doctor	medium		Could you hospital?	could > did
+68	306.84	307.77	patient	low		Yeah.	
+69	308.53	312.50	doctor	medium		Uh-huh. Do you wish I was asking you questions or things like that?	huh > -
+70	312.69	315.20	patient	low		No. I mean, that's not what you do.	
+71	315.89	316.66	doctor	medium		Uh-huh.	huh huh > -
+72	319.74	331.62	doctor	medium		Uh-huh. There are times I work more that way. I'm not sure that would be more helpful. Let's see. And tomorrow. Yeah. That's okay. Five forty five?	545 > by 45
+73	332.02	332.62	patient	low		Yeah.	
+74	333.17	334.09	doctor	low		Okay. Good.	

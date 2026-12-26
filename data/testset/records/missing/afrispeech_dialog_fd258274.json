@@ -1,0 +1,64 @@
+{
+ "patient_id": "pt_574ca0eb",
+ "visit_date": "2024-06-01",
+ "medications": [
+  {
+   "name": "ferrous sulfate",
+   "status": "stopped",
+   "authored_on": "2018-10-30",
+   "stopped_on": "2022-04-21"
+  },
+  {
+   "name": "sumatriptan",
+   "status": "stopped",
+   "authored_on": "2019-02-09",
+   "stopped_on": "2022-07-22"
+  },
+  {
+   "name": "benzoyl peroxide",
+   "status": "stopped",
+   "authored_on": "2019-06-20",
+   "stopped_on": "2023-08-18"
+  },
+  {
+   "name": "cholecalciferol",
+   "status": "stopped",
+   "authored_on": "2018-09-07",
+   "stopped_on": "2022-02-19"
+  }
+ ],
+ "conditions": [
+  {
+   "name": "iron deficiency anemia",
+   "status": "active",
+   "date": "2017-02-01"
+  },
+  {
+   "name": "migraine",
+   "status": "active",
+   "date": "2020-07-09"
+  },
+  {
+   "name": "acne vulgaris",
+   "status": "active",
+   "date": "2016-05-19"
+  },
+  {
+   "name": "vitamin d deficiency",
+   "status": "active",
+   "date": "2018-08-28"
+  }
+ ],
+ "procedures": [],
+ "tests": [
+  {
+   "name": "ferritin",
+   "date": "2022-10-08"
+  },
+  {
+   "name": "vitamin d level",
+   "date": "2024-02-07"
+  }
+ ],
+ "allergies": []
+}

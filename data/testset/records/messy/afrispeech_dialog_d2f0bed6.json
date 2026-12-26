@@ -1,0 +1,74 @@
+{
+ "patient_id": "pt_b84806c2",
+ "visit_date": "2024-06-01",
+ "medications": [
+  {
+   "name": "moxatag",
+   "status": "stopped",
+   "authored_on": "2018-09-25",
+   "stopped_on": "2022-10-08"
+  },
+  {
+   "name": "HYDROCORTISONE",
+   "status": "stopped",
+   "authored_on": "2017-09-15",
+   "stopped_on": "2022-01-23",
+   "dose_text": "1 tab po qd"
+  },
+  {
+   "name": "cetirizine",
+   "status": "stopped",
+   "authored_on": "2021-02-16",
+   "stopped_on": "2023-09-03",
+   "dose_text": "1 po qhs"
+  },
+  {
+   "name": "ferrous sulfate",
+   "status": "stopped",
+   "authored_on": "2021-05-23",
+   "stopped_on": "2023-12-03",
+   "dose_text": "take as directed"
+  },
+  {
+   "name": "ferrous sulfate",
+   "status": "stopped",
+   "authored_on": "2021-05-23",
+   "stopped_on": "2023-12-03",
+   "dose_text": "take as directed"
+  }
+ ],
+ "conditions": [
+  {
+   "name": "iron deficiency anemia",
+   "status": "resolved",
+   "date": "2020-11-25"
+  },
+  {
+   "name": "eczema",
+   "status": "resolved"
+  },
+  {
+   "name": "seasonal allergic rhinitis",
+   "status": "resolved"
+  },
+  {
+   "name": "otitis media",
+   "status": "resolved"
+  }
+ ],
+ "procedures": [],
+ "tests": [
+  {
+   "name": "allergy skin test"
+  },
+  {
+   "name": "AUDIOGRAM",
+   "date": "2022-07-21"
+  },
+  {
+   "name": "feritin",
+   "date": "2024-02-11"
+  }
+ ],
+ "allergies": []
+}

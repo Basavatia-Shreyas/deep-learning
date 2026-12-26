@@ -1,0 +1,97 @@
+{"speaker": "doctor", "text": "What brings you in?"}
+{"speaker": "patient", "text": "Hi there, I, I've had this cough that started um, three days ago, and over these past couple of days, I've just been really achy all over and so, I've had a headache as well."}
+{"speaker": "doctor", "text": "Okay, well I'm sorry to hear that you're not feeling well. Um, the cough, when did that start?"}
+{"speaker": "patient", "text": "Yeah, so that, about three or four days ago um, it started to come on, yeah."}
+{"speaker": "doctor", "text": "Okay, and then how about the headache?"}
+{"speaker": "patient", "text": "That's been more in the last two days."}
+{"speaker": "doctor", "text": "Two days, okay, and then the uh, muscle ache?"}
+{"speaker": "patient", "text": "Yeah, it's been there for about two, yeah about two or three days. I wake up in the morning and I've been feeling like really fatigued and achy."}
+{"speaker": "doctor", "text": "Um, the cough, is it dry or you're bringing up phlegm?"}
+{"speaker": "patient", "text": "It's, it's dry, but it's gotten a little bit worse since it started. It's just been happening more often."}
+{"speaker": "doctor", "text": "Okay, and does it sound harsh?"}
+{"speaker": "patient", "text": "Uh, maybe a little bit, yeah."}
+{"speaker": "doctor", "text": "Okay. Is it getting worse do you think?"}
+{"speaker": "patient", "text": "Yeah, I think so."}
+{"speaker": "doctor", "text": "Okay, are you experiencing any shortness of breath along with the cough?"}
+{"speaker": "patient", "text": "Uh, a little bit after, um, if I have like a coughing fit that's bad enough, but um, for the most part, I've been okay."}
+{"speaker": "doctor", "text": "Okay, any wheeziness?"}
+{"speaker": "patient", "text": "Um, no."}
+{"speaker": "doctor", "text": "No. Chest pain?"}
+{"speaker": "patient", "text": "No."}
+{"speaker": "doctor", "text": "Okay. Do you ever feel like your heart's racing?"}
+{"speaker": "patient", "text": "No, I haven't felt like that."}
+{"speaker": "doctor", "text": "Okay. Um, any dizziness or fainting spells?"}
+{"speaker": "patient", "text": "No."}
+{"speaker": "doctor", "text": "Uh, numbness or tingling?"}
+{"speaker": "patient", "text": "No."}
+{"speaker": "doctor", "text": "Uh confusion or memory loss?"}
+{"speaker": "patient", "text": "No."}
+{"speaker": "doctor", "text": "This headache, is it always there?"}
+{"speaker": "patient", "text": "These past couple of days, yeah, it's kind of, it, it's been there. It's been a little bit more mild after using some Tylenol or Advil to help settle it down, but I just have this, yeah, achiness in the front, front of my forehead and kind of sides of my head."}
+{"speaker": "doctor", "text": "Yeah um, sides of your head, okay. And 1 to 10, 10 being the worst pain you've ever felt, how, how would you rate it?"}
+{"speaker": "patient", "text": "A 4."}
+{"speaker": "doctor", "text": "A 4 okay, so it's not the worst headache you've ever had in your life?"}
+{"speaker": "patient", "text": "No, it's not that bad, it's just been pretty annoying."}
+{"speaker": "doctor", "text": "Yeah um, okay. And have you like, do you usually get headaches?"}
+{"speaker": "patient", "text": "Not really it, yeah I don't get them that often. I guess they come when I, I, well, get sick."}
+{"speaker": "doctor", "text": "Okay yeah, that makes sense. Um, have you had any fevers recently?"}
+{"speaker": "patient", "text": "Um, I have felt a bit hot um, and, but I, I didn't check my temperature and um, yeah."}
+{"speaker": "doctor", "text": "Okay. How about weight loss, have you experienced any weight loss recently?"}
+{"speaker": "patient", "text": "No, I've been, my weight's been pretty stable."}
+{"speaker": "doctor", "text": "Okay. Um, any rashes?"}
+{"speaker": "patient", "text": "No, I haven't noticed any rashes."}
+{"speaker": "doctor", "text": "Okay, um, and any changes in your hearing or vision?"}
+{"speaker": "patient", "text": "No."}
+{"speaker": "doctor", "text": "Runny nose or stuffy nose?"}
+{"speaker": "patient", "text": "No."}
+{"speaker": "doctor", "text": "Sore throat?"}
+{"speaker": "patient", "text": "Um, yeah, now that you mention it, I have had a little bit of a sore throat as well. Hasn't been too painful with um, like swallowing uh, foods or anything like that. It's kind of worse in the morning and it's not so bad later on."}
+{"speaker": "doctor", "text": "Okay um, alright. How about changes in your smell or taste?"}
+{"speaker": "patient", "text": "No, nothing like that."}
+{"speaker": "doctor", "text": "Um, changes in your bowel movements?"}
+{"speaker": "patient", "text": "No, I've been uh, regular."}
+{"speaker": "doctor", "text": "Okay um, and then nausea or vomiting?"}
+{"speaker": "patient", "text": "Nope, I haven't had anything like that."}
+{"speaker": "doctor", "text": "Okay um, changes in your urine?"}
+{"speaker": "patient", "text": "No, I've had UTIs, like one or two in the past, um, so I know what that's like. So yeah, everything's been normal."}
+{"speaker": "doctor", "text": "Okay, good. And are you otherwise healthy or do you have any longstanding medical conditions?"}
+{"speaker": "patient", "text": "Uh, I have asthma, which I will like, asthma and allergies, and I'll use um, just Ventolin for that every like once in awhile, but it hasn't bugged me too frequently."}
+{"speaker": "doctor", "text": "Okay. Um, do you also take anything else for that asthma or is it just the Ventolin that use?"}
+{"speaker": "patient", "text": "Yeah just Ventolin."}
+{"speaker": "doctor", "text": "Okay. Have you had any hospitalizations or surgeries in the past?"}
+{"speaker": "patient", "text": "No, well I, I've had my, my wisdom teeth taken out and, actually yeah I had my tonsils out as well when I was 12."}
+{"speaker": "doctor", "text": "Okay. Um, are you on any medications besides Ventolin?"}
+{"speaker": "patient", "text": "Yeah I, I currently, I think a birth control."}
+{"speaker": "doctor", "text": "Okay, how long have you been on that for?"}
+{"speaker": "patient", "text": "Uh, since high school, so I, yeah since I was 18 so eight years."}
+{"speaker": "doctor", "text": "Okay, and um, are you up to date with all your immunizations?"}
+{"speaker": "patient", "text": "I am, yeah. I get the flu shot every year."}
+{"speaker": "doctor", "text": "Okay, okay, good. Any allergies?"}
+{"speaker": "patient", "text": "Uh yeah, to cats and um, like, I think environmental triggers. No medicines."}
+{"speaker": "doctor", "text": "No medicines, okay. Any family history of lung or heart diseases?"}
+{"speaker": "patient", "text": "Um, my grandfather had, had a stroke when he was in his 70s and um, but he was like, a smoker and a drinker, and didn't really look after himself very well unfortunately, and uh, but that's about it."}
+{"speaker": "doctor", "text": "Okay, um and do you smoke?"}
+{"speaker": "patient", "text": "No, I don't"}
+{"speaker": "doctor", "text": "No, okay. Any other recreational drugs like marijuana, cocaine, heroin or anything like that?"}
+{"speaker": "patient", "text": "No, I don't use anything like that."}
+{"speaker": "doctor", "text": "Okay. How about um, alcohol, do you drink?"}
+{"speaker": "patient", "text": "Yeah, sometimes, I'll have a or maybe a cocktail on the weekend, or um, a glass of wine with dinners."}
+{"speaker": "doctor", "text": "Okay. Are you currently sexually active?"}
+{"speaker": "patient", "text": "I am, yeah with uh, with my boyfriend. Um, we use uh, condoms as well."}
+{"speaker": "doctor", "text": "Okay, so you use both condoms and you're on birth control so, okay good, that's a lot of protection. Um, how long have you two been together?"}
+{"speaker": "patient", "text": "Um, uh six months."}
+{"speaker": "doctor", "text": "Okay, okay, good. And um, any sick contacts recently?"}
+{"speaker": "patient", "text": "Um, not that I'm aware of."}
+{"speaker": "doctor", "text": "No, okay. Any travel recently?"}
+{"speaker": "patient", "text": "Nope, just been um, going to, or just been doing online uh, classes. I'm finishing up my masters right now."}
+{"speaker": "doctor", "text": "Okay, okay wow, congrats."}
+{"speaker": "patient", "text": "Thank you."}
+{"speaker": "doctor", "text": "Um, and where do you live and who do you live with?"}
+{"speaker": "patient", "text": "Yeah, so I live in an apartment downtown here um, just with uh one of, one of my friends who's a roommate."}
+{"speaker": "doctor", "text": "Okay, and is everyone at home healthy?"}
+{"speaker": "patient", "text": "Yeah, she hasn't had any any symptoms, any symptoms either."}
+{"speaker": "doctor", "text": "Okay. Okay, well those were all the questions that I had for you. Did you have any questions um, or anything that you wanted to bring up that I haven't covered?"}
+{"speaker": "patient", "text": "No, that's it. I was just uh, I mean concerned about COVID. I've been hearing about this new variant and stuff on the news so, a little bit worried."}
+{"speaker": "doctor", "text": "Yeah for sure. We will definitely um, take a swab from you today and we'll see um, what the results are. You should hear back in about 24 to 48 hours, but in the meantime you should self isolate for 14 days um, and if it's not COVID, if that comes back negative, and um yeah, some of your symptoms also sound like other typical viral symptoms, so you could have one of the common strains that's going around this time of year. So for that just, it's um, you should just um, do some supportive care, you know, staying hydrated, eating well. And if your symptoms become worse, uh, you're running a really high fever, you have any neurological symptoms like weakness or seizures, then you should seek help from the ER. How does that sound?"}
+{"speaker": "patient", "text": "That sounds good. Thank you."}
+{"speaker": "doctor", "text": "Okay great, thank you."}

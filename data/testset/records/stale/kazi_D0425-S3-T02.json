@@ -1,0 +1,59 @@
+{
+ "patient_id": "pt_aefbbd1b",
+ "visit_date": "2024-06-01",
+ "medications": [
+  {
+   "name": "ferrous sulfate",
+   "status": "active",
+   "authored_on": "2023-01-21"
+  },
+  {
+   "name": "hydrocortisone",
+   "status": "active",
+   "authored_on": "2021-11-07"
+  }
+ ],
+ "conditions": [
+  {
+   "name": "wrist fracture",
+   "status": "resolved",
+   "date": "2015-07-07"
+  },
+  {
+   "name": "impacted wisdom teeth",
+   "status": "resolved",
+   "date": "2018-01-08"
+  },
+  {
+   "name": "iron deficiency anemia",
+   "status": "active",
+   "date": "2019-09-18"
+  },
+  {
+   "name": "eczema",
+   "status": "active",
+   "date": "2020-07-16"
+  }
+ ],
+ "procedures": [
+  {
+   "name": "closed reduction",
+   "date": "2022-02-15"
+  },
+  {
+   "name": "wisdom tooth extraction",
+   "date": "2020-12-20"
+  }
+ ],
+ "tests": [
+  {
+   "name": "dental x ray",
+   "date": "2022-09-13"
+  },
+  {
+   "name": "ferritin",
+   "date": "2023-02-19"
+  }
+ ],
+ "allergies": []
+}

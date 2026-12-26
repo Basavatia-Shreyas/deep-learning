@@ -1,0 +1,79 @@
+{
+ "patient_id": "pt_596d7e75",
+ "visit_date": "2024-06-01",
+ "medications": [
+  {
+   "name": "AMOXICILLIN",
+   "status": "stopped",
+   "authored_on": "2020-11-13",
+   "stopped_on": "2022-08-19"
+  },
+  {
+   "name": "hydrocortisone",
+   "status": "stopped",
+   "authored_on": "2018-03-27",
+   "stopped_on": "2022-08-11",
+   "dose_text": "take as directed"
+  },
+  {
+   "name": "cetirizine",
+   "status": "stopped",
+   "authored_on": "2021-01-12",
+   "stopped_on": "2022-09-19"
+  }
+ ],
+ "conditions": [
+  {
+   "name": "heart failure",
+   "status": "active",
+   "date": "2021-03-03"
+  },
+  {
+   "name": "seasonal alleric rhinitis",
+   "status": "active",
+   "date": "2018-06-17"
+  },
+  {
+   "name": "otitis media",
+   "status": "resolved",
+   "date": "2020-09-18"
+  },
+  {
+   "name": "eczema",
+   "status": "active",
+   "date": "2018-08-06"
+  },
+  {
+   "name": "heart failure",
+   "status": "active",
+   "date": "2021-03-03"
+  },
+  {
+   "name": "recurrent tonsillitis",
+   "status": "resolved",
+   "date": "2016-10-18"
+  }
+ ],
+ "procedures": [
+  {
+   "name": "tonsillectomy"
+  },
+  {
+   "name": "tympanostomy tubes",
+   "date": "2022-03-28"
+  }
+ ],
+ "tests": [
+  {
+   "name": "throatculture"
+  },
+  {
+   "name": "ALLERGY SKIN TEST"
+  },
+  {
+   "name": "audiogam",
+   "date": "2023-06-26"
+  }
+ ],
+ "allergies": []
+}

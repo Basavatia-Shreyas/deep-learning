@@ -1,0 +1,726 @@
+row	start	end	speaker	priority	checked	text	google_differs
+0	1.18	3.06	doctor	medium		Hello, Jessa.	jessa > jay jessica
+1	3.34	4.02	patient	low		Hi.	
+2	4.70	15.14	doctor	low		I want to hear whatever you're wanting to tell me. And, also, I'd like to know about the homework. But before that, a few days ago, we had a quickie emergency session, didn't we?	
+3	15.83	17.07	patient	low		Yes. We did.	
+4	17.71	28.88	doctor	medium		It lasted about thirty minutes or so. I was not able to record it at the time. Would you mind sharing what happened, how you felt, what we did, what you did, and what happened afterwards?	it > i
+5	29.43	30.12	patient	medium		Sure.	sure > -
+6	31.11	34.19	doctor	low		And then we can talk about your homework and everything since.	
+7	35.57	60.39	patient	medium	c	So, yes, we did have a more impromptu session on Friday night. Basically, what it related to was the fact that I think I mentioned in the past in some of the recordings that I just had a recent surgery. And in addition to having shoulder surgery and trying to recover from some very, very painful processes,	did > didn t | more imprompt > morton prompt | in > and
+8	60.75	88.76	patient	high	c	I was having other pain and numbness and tingling shooting down my arm. Very concerning things happened, and what ended up happening was I received a An m I r MRI report on Friday that showed I had a herniated disc in my cervical spine in my neck to say to the say the least it's been. I'm taking	ended > ends | an m i r > in mir | neck > next | i m > -
+9	88.88	108.82	patient	medium	c	steroids and doing all of these things. And so I phoned you on Friday evening because a friend of mine, when I was explaining what was going on, just sort of giving him the lowdown, he proceeded to tell me that I was too young. He says, I'm way too young to have a herniated disc.	phoned > found
+10	109.64	111.52	doctor	low		He's a medical doctor?	
+11	112.84	114.88	patient	medium		No. He's definitely not.	no > i know
+12	115.24	118.56	doctor	low		He's definitely not. That's a significant point.	
+13	120.04	145.50	patient	medium	c	Definitely not. So he said I was too young and then proceeded to tell me about his boss and how his boss had a herniated disc and how he had free steroid injections. That surgery is definitely the next step because he plays golf, and he's active, and he's not following the right plan, and how I should definitely go and see his chiropractor. And then he's saying a lot of different things.	and > in | step > up
+14	145.62	174.35	patient	medium		Then he told me he was going to speak with this chiropractor to see if I could get in their doctor, whatever his name is, for free because he told me he charged seventy five. And I said, I didn't really really want to be spending that right now. I'll wait. Thank you very much. I'll see my doctor on Tuesday. Then he proceeded to call me back and share with me. He said, would you like the good news first or the bad news? And I said, of course, the bad news. And he said,	then > that | this > the | could > can | their > there | really > - | that > about | share with me > sheriff
+15	174.90	181.42	patient	medium		well, the bad news, it's permanent, and you have to wear a brace A neck brace for two years.	news > music | - > at
+16	181.72	184.56	doctor	low		Your friend, the non doctor, told you this.	
+17	185.46	200.70	patient	medium		My friend, the non doctor, shared this. So I allowed myself to get into a state of hysteria because for whatever reason, we don't have to get into it that I guess. But I felt very desperate.	non > 9 | shared > said | allowed > love
+18	201.99	208.03	doctor	low		I think it would be good for you to identify what contributed to your feeling hysterical.	
+19	209.26	216.25	patient	medium		Well, I think I tend to listen to people that I think are very smart, and I look at them	well > oh | tend > turned | - > will
+20	216.09	218.21	doctor	low		Listen or listen and believe.	
+21	219.14	246.47	patient	medium		both listen and believe what they say. And if they say something that sounds like if they're highly intelligent person, even when they're not highly intelligent, if they say it with conviction, it's like I'm sometimes tend to just feel like it's the word of God. Like, if you're saying this, then it must be the case. It's	both > - | this then > less than
+22	246.35	250.47	patient	medium		this very extreme. It's very exaggerated, Anne.	anne > an
+23	251.89	260.17	doctor	medium	c	Jessa, I have a fantastic bridge I can sell you. It's called the Brooklyn Bridge, and I can sell it to you at a at a great price.	sell > tell | at a > -
+24	260.46	261.63	patient	low		Exactly.	
+25	262.25	265.50	doctor	low		Oh, you want to buy it? Well	
+26	264.62	265.95	patient	low		No. Thanks.	
+27	266.57	270.61	doctor	low		done. I'm glad you're not a hundred percent gullible.	
+28	271.27	282.83	patient	medium		No. I'm not. I make my own decisions. I have my own distraction. But I think that when I'm feeling desperate, I think it's more that	- > of
+29	283.15	287.99	doctor	medium		When you're make When you're making yourself desperate by telling yourself what?	make > -
+30	288.71	295.24	patient	medium		That I'm never going to be the same again and very many shoulds and musts and all those things.	that > but | musts > must
+31	296.25	301.17	doctor	medium		Do you tell do you tell yourself, I must find the answer. I must find the solution?	tell > - | answer > answers
+32	301.98	327.20	patient	medium	c	I'm very, very frustrated at this point because the pain is just debilitating. I've been feeling it since April, and I was sick last year for a period of three months. And I just started to feel better from really, really ill, and I wasn't able to walk and was so down. I felt like I had a good number of months, but it was still teetering on,	- > the | period > - | mumps > months
+33	328.13	355.98	patient	medium		like, any amount. You know? There was still fear, of course. I was traumatized by what had occurred. Or I'll say it was It, r e b t, way I traumatized myself, what happened. But regardless of that, it was still a very huge pivotal point in my life. And then when I got better and actually met	like > - | had occurred > a matter | r e b t > re bp | a > - | when > heard | met > meant
+34	356.74	363.02	patient	low		Like, had a girlfriend and everything, pretty much three months later, all of this started to happen.	
+35	363.56	365.04	doctor	low		The physical symptoms?	
+36	365.86	381.39	patient	high	c	The physical symptoms of my arm and stuff like that. A few years back before I even got sick, I was in physical therapy for four years because I was able to walk and started having some really bad back stuff.	the > - | arm > mom arms | 4 > per
+37	382.97	389.30	doctor	medium		Yes. But now let us get back to look at your feelings of hysteria on Friday night.	- > i
+38	390.26	404.55	patient	medium		Yeah. Like, I get this. I'm sure despite all my issues, I don't want to blame what's happening in my life. In other words, all these issues, I was the way I was before, if that makes sense.	i m sure despite > from shirts by
+39	405.08	406.64	doctor	medium		No. Can you clarify?	no > -
+40	408.02	411.59	patient	low		Yes. I've always been someone who's very hard on myself.	
+41	412.38	413.70	doctor	low		Until now?	
+42	413.82	415.06	patient	low		Oh, really?	
+43	415.26	417.62	doctor	low		Well, can you predict the future?	
+44	418.54	426.82	patient	medium		No. Fine. So, yeah, until now. Yes. This would be wonderful if I could change. I mean, if Anyway.	fine > fun
+45	427.54	434.55	doctor	low		No. Wait. Have we not already seen some changes for the better in your attitude to yourself?	
+46	435.50	444.75	patient	low		Maybe a little bit, but I still feel like I'm extremely I feel like I'm still sort of up and down with these sort of things because it takes	
+47	445.25	470.52	doctor	medium		That's right. You're human. Just to just to remind you, there have been times recently I've I've acknowledged your good effort, and you've thanked me. But in the first week, we had a session, you seemed to to really not be able to let yourself take in positive feedback. And then in later weeks, you did. So I did I certainly have observed changes.	that s > - | to > her | - > been | ve > - | seemed > seem | take in > taking
+48	470.72	497.57	doctor	medium		There is evidence that your positive change is possible. You and I have agreed that you're getting better at catching your shoulds. Your language is changing. You're speaking in language that indicates you're taking responsibility for your emotion rather than blaming the circumstances. For example, when you say, I make myself hysterical. So there is progress. Now back to Friday night.	is > s | change is > changes | changing you re > change your
+49	498.74	515.00	patient	medium		Yes. So then you spoke to me, and I have to say thank you for that because it definitely helped in the moment. When I was in this sort of state of mass hysteria, it definitely I felt calm after our talk and everything.	this sort > the store
+50	516.24	522.20	doctor	medium		Share now what it was that allowed you to change your desperation to calmness.	share > sure | allowed > allow | calmness > congress
+51	522.81	551.46	patient	high	c	Because you used humor. You were able to show me that it wasn't that my friend who maybe didn't make the best choices and didn't really think of me before he spoke wasn't the truth or God that whatever he shared with me was not number one, wasn't even accurate. And number two is in the scheme of everything that's going on. It's almost you can look at the ridiculousness	because you used humor > dizziness are | that > about | who > you | almost > so nice
+52	551.26	578.00	patient	medium		of the way he was speaking to me that he was, oh, because he did say that at one point, I'm educated. I said, how do you know all of this about a herniated disc? And he said, well, I'm educated. And I'm like, oh, so I'm not. Like, I don't know anything. So it's It was funny because thinking back when you made a couple comments, like, how he is the only	he > she | i m > - | i m > and | is > s
+53	578.14	598.21	patient	medium		the doctor he was going to recommend. Like, he was the only doctor who can possibly help me. I definitely shed light on the fact that, yeah, this is not the only I think I'm very much into putting things into neat little box, which life is not about Is not like that.	i definitely shed > a definition | neat > meat | is > does
+54	599.69	627.88	patient	medium		And there should be one answer, and that one person is right, and that they have all the answers. And I know deep down that that's not it. But when I get into certain situations that tend to come up for me where I feel dependent upon what somebody says or doesn't say, It's like talking Taking that ownership that I	and > in | get > got | talking taking that > talkin seeking the
+55	627.92	647.96	patient	medium	c	can make decisions as well. Even just now, the way coming back from work, my father's already like, how are you feeling? Are you going to see the neurologist? He got similar back pain and issues. And if I ever say to him, like, dad, maybe you should try.	can > - | similar > somewhere
+56	650.08	674.09	patient	medium		Not should, but maybe look into getting physical therapy. He would say, I'm fine. I'm fine. I'm fine. That was interesting because he was sharing with me that this is what he thought I should do. You should go call your neurologist. You should. And then I said, there's no point. I don't need to follow-up with him and then go back in. There's a new doctor I'm seeing on Tuesday.	then > - | s a > the
+57	675.00	675.76	doctor	low		Tomorrow.	
+58	676.14	703.67	patient	high	c	Tomorrow. Yes. I explained that to him, and he's like, okay. I said, you know how you get When you get frustrated? I'm not really ready to talk right now because that's when when he's in pain, he'll say, I'm cranky. So, basically, I shared with him that I just wasn't really feeling up to it and that I was having a cranky feeling moment.	he ll say > jose | that > thought | moment > -
+59	704.60	707.04	doctor	medium		So you were quite assertive.	assertive > absurd
+60	707.27	710.92	patient	low		I guess I was. I didn't really think about it like that.	
+61	711.48	712.48	doctor	low		Think about it.	
+62	713.43	716.51	patient	low		Okay. So I was.	
+63	718.53	722.02	doctor	low		Sounds like it to me. Reflect on what you just told me.	
+64	723.72	726.56	patient	medium		Okay. I guess I was. This It feels hard.	this > - | hard > foreign
+65	727.67	732.67	doctor	low		In the past, you have not found it at all easy to be assertive with your parents.	
+66	733.25	737.06	patient	low		No. I don't find it easy at all. It's, like, my hardest thing.	
+67	738.00	752.28	doctor	medium		And you just described to me that you were assertive with them moments ago without even indicating that it was a great achievement. In other words, it sounds like you were able to let yourself state the truth in an assertive way.	were assertive > are sort of
+68	753.91	756.03	patient	medium		Oh, see, I thought I was a bitch.	oh see > o c
+69	757.68	769.08	doctor	medium		Oh, well, it isn't that inter Interesting. Notice notice your self evaluation. Telling your father what you think and feel makes you a bitch.	inter > interesting | your self evaluation > yourself of valuation | makes you a bitch > make
+70	771.04	782.84	patient	low		That's my go to. My go to. I have to. I end up allowing myself to feel guilty when he's being caring and telling me what he thinks I should do, and I don't go with it.	
+71	783.98	794.74	doctor	medium		From what you told me, I didn't I didn't hear any bitch like sentences. Were you leaving out a whole a whole lot of verbal abuse that you showered on him?	were > or | a > -
+72	795.80	801.12	patient	low		No. I was actually on the bus, and I'm like, I'm really cranky.	
+73	802.06	813.68	doctor	medium		So notice how easily you can be hard in evaluate Evaluating yourself and surprise. Surprise, I shed the light on it right now so you can be more aware.	- > and about | evaluate evaluating > value 18 | shed > said
+74	814.45	818.10	patient	low		Okay. It was just so funny.	
+75	819.72	848.57	doctor	high	c	So back to Friday night. So you made yourself hysterical by taking too seriously what your friend, and we agreed on Friday night that your friend has drama queen tendencies and a doctor he is not. And despite that, you took his words seriously, and you built them out out of all proportionate in your mind and catas Catastrophized and horribleized. And it was lucky when you called that	and despite > in a spike | you > we | words > word | out > are | proportionate > proportion it | catas catastrophized > cat has taught us both eyes | horribleized > horrible eyes
+76	848.73	853.89	doctor	low		And it was lucky when you called that I was available for that time for us to talk.	
+77	853.94	855.18	patient	low		I'm very lucky.	
+78	856.17	878.81	doctor	medium		And we were able to together to put things in perspective. You were able to laugh. You were able to make a practical practical plan and at least clarify that the practical plan you considered already was efficient, reminding yourself that tomorrow, Tuesday, you are going to a doctor, a real doctor, so that you can speak to someone who has a medical degree.	together > gather | was > with | are > were
+79	881.65	884.01	doctor	low		And we'll see what happens from there.	
+80	884.25	884.77	patient	low		Okay.	
+81	885.81	904.74	doctor	medium	c	So when we finished our short session on Friday night, you were considerably calmer and experiencing less emotional pain. And the goal we spoke about was to take it easy for the weekend. Today is Monday. Today is Monday. So how was your weekend? Did you watch your thinking?	finished > finish | - > considered | watch > wash | thinking > stinking
+82	905.88	933.36	patient	medium		I did. A little bit. But when I went to my friend, my close friend who lives in the building I live in, went to her to her Halloween party, and there was seeing a lot of friends that I hadn't seen in a while. And I think I sort of had to put on a happy face I didn't have, but I chose to put on, like, a happy face and make it seem like I was feeling I mean, they saw clearly that I wasn't feeling well, but I didn't have	live in > love him | they saw > this so
+83	933.81	960.36	patient	medium		the neck brace on. And I felt maybe if I just act as if I'm feeling okay, then it will come out that way. I felt like it took a lot of energy and a lot of effort. So when I came home late Saturday, I was there with my girlfriend. I felt like I had decompensated Was really getting upset. I felt like it's starting to affect.	the > a | act as > asked | then > that | decompensated > he comes i | it s > - | affect > a stop
+84	960.95	972.60	patient	medium		I don't know what I should say here, but it feels like it's not should. But I feel like it's affecting my rate relationship as well	rate > -
+85	972.89	1000.83	patient	medium		and just my feeling very depressed. It's hard for me because it's a new relationship. It's hard for me to sort of weed out if it's the relationship or if it's me in the relationship. You can't blame one person for how a relationship goes, but I feel that the roles have become almost that I. It's like, woah. It's me. I'm upset, and I don't feel well. And my girlfriend then in turns comes to, like, it's going to be okay.	and > - | how a > our | roles > rolls | it s like woah > could play well | then > said | turns > friends
+86	1001.88	1020.53	patient	medium		And I feel it now starting to trickle into other aspects of my life to the point where I feel like there is a part of me that's just that feels just a would you be okay to not even be in a relationship right now because it's still new?	just a > jessa
+87	1020.74	1036.04	patient	medium		It's not like I'm married or in a significant relationship of twenty five years. It's brand new. And so to me, it's taking on I feel like I'm allowing it to seep in to a lot of asp Other aspects.	i m > a | of > is | it s > is | seep in > see been | asp > -
+88	1036.71	1039.47	doctor	low		Allowing what to seep into other aspects?	
+89	1040.40	1052.84	patient	medium	c	My upset and my disturbance over the pain and over my depression, I guess, if that's what you wanna call it, or of just feeling like every day is hard.	and > in | wanna > want to | every day > everyday
+90	1053.86	1076.45	doctor	medium		So there are a few things that just have come up in what you said. There's the area of your girlfriend being in a nurturing role, but And you didn't say what I'm about to say. Am I accurate in interpreting or inferring that you're not comfortable being in a role of more Of a receiver in a sense? Am I wrong?	a > - | in > and | a nurturing role > the nurture and roll | in > and | inferring > entering | role > roll | in > and
+91	1076.83	1078.07	patient	low		No. You're right.	
+92	1079.14	1086.06	doctor	medium		So behind that, there is I should mostly be bright, positive positive, cheerful self.	positive > paws and both
+93	1086.05	1086.57	patient	low		Yes.	
+94	1087.54	1105.21	doctor	medium		So it's not surprising if you're so hard on yourself and then not comfortably unconditionally accepting yourself that it would be easy to find it difficult to receive unconditional acceptance from another when you're not being Ms. Perky, cheerful, happy, bright Jessa.	ms > miss | jessa > jesup
+95	1107.32	1107.99	patient	low		Exactly.	
+96	1109.20	1114.36	doctor	low		In your assessment, I haven't heard from you that she's complaining.	
+97	1115.33	1143.74	patient	medium		No. She isn't complaining. She will tell me, you know, if I'm ever in a situation, you would do the same. That I would be there, and I would And then, of course, again, my issue is I think that I then think I can't think about that right now. I just have to get better myself. I don't want to think about you having an issue. It's like this	isn t > s been | tell > told | again > the end | that > but | then > don t
+98	1145.22	1173.40	patient	medium		this To this extent. I just want to think about the fact that you are That you care and love me despite this and that it's not defending about who I am or defending who we are. It's just part of what's going on right now. But that doesn't have to be so humdrum. But then I feel badly because I know she's being put on. So I also	about > that
+99	1174.00	1191.85	patient	medium		know she has a choice in a sense that she doesn't have to stay in the This relationship. So I think that it's a whole mixed bag of things, but I think that a lot of it does come from me feeling that I might be like that regardless	from > for
+100	1191.60	1193.00	doctor	low		Might be like what?	
+101	1194.55	1217.12	patient	medium		Regardless of whether I had this, all this stuff going on right now because in past relationships, when I didn't have this, I did feel that I had to be bright, cheerful, happy, upbeat. Otherwise, it was very extreme. It's like, I'm either I can relate back to what I think maybe it comes from.	upbeat > a peach
+102	1218.14	1218.74	doctor	low		Yes.	
+103	1220.37	1246.68	patient	medium		I think it does have to do a lot with the fact that I didn't I felt my mother was very loving towards me when I was in a good mood. And when I was down or upset, she would push it right away and say, you're complaining, and I don't want to hear it. And when my mom used to say that you're like a doormat, and so there's no empathy, really a whole lot, it would maybe last	a whole lot > beautiful what | last > you ask
+104	1246.97	1274.43	patient	medium		for, like, two or three minutes, and then I would get that empathy for two or three minutes. Like, oh, wow. You really do understand. And then it it was just like, you're going to be fine. Like, let's Like, quickly, let's just move on. I don't have time for this type of thing. That was her attitude when I was good. She was nice. And when she disapproves, I think I see that in me now.	empathy > embassy | it > - | let s > what
+105	1274.56	1284.10	patient	medium		But it's like, I have to put on this sort of facade that everything's great because it's the only way I think I'm going to get	this > the | cascade that > sasuke but
+106	1284.58	1285.49	doctor	low		Rewarded?	
+107	1286.14	1287.54	patient	low		rewarded. Yeah.	
+108	1288.11	1290.31	doctor	low		Well, now at your age?	
+109	1290.24	1290.83	patient	low		Yeah.	
+110	1292.03	1305.72	doctor	medium		Jessa, you can continue to practice the attitude that your mother modeled for you, or you can stop that crap. Your choice. Since you since you clearly know that your mother's behavior was not healthy.	- > serious | know > now
+111	1307.13	1334.88	patient	medium		No. But I really don't. I do see that, but I feel stuck sometimes. Like, even with all the homework, I did it, and I know it's going to take practice. And I did the mantras and everything. I feel like it just takes so much. I just Being completely honest, I feel like it takes so much effort for me. I don't feel like it comes natural.	mantras > montrose | i > - | i > -
+112	1336.20	1346.40	doctor	medium		You're right at this point as you now share your thoughts when you say it doesn't come natural. Well, surprise, surprise. How many sessions have we had?	well > will
+113	1346.45	1347.93	patient	medium		Today is six.	is > -
+114	1348.12	1350.24	doctor	medium		No. This is the fifth.	the fifth > v
+115	1350.30	1350.97	patient	low		Five?	
+116	1351.96	1359.85	doctor	medium		So you have expected to have mastered it by now? You expected to have changed thirty something years of habit by now.	changed > change
+117	1359.94	1360.78	patient	medium		I did.	
+118	1361.50	1373.43	doctor	medium		Do you think if you can step back and be a little and be a little objective in considering that that what you held was something of an unrealistic expectation.	in > and
+119	1374.12	1377.12	patient	low		Yes. Disappointing, but yes.	
+120	1378.11	1404.15	doctor	medium		The good news is you're probably going to have you're probably going to live a bit longer. Oh, at least ninety years. That was a joke. In any case, now you can continue to make effort and change what has felt so automatic until now because, indeed, it was modeled. You didn't question it. You took it on, and so it became your attitude towards yourself from what you told me.	- > and
+121	1404.89	1407.41	patient	low		I didn't know there was anything wrong.	
+122	1407.79	1413.34	doctor	medium		But now you do. Now you do. Unhelpful attitude to to yourself.	to > -
+123	1413.85	1415.25	patient	low		Okay. That's true.	
+124	1416.35	1445.19	doctor	medium		You are not alone in having a tendency to think something is unfamiliar, then extrapolating and thinking it is too hard, and then extrapolating from thinking it is too hard to thinking I am not good enough, I can't, or I won't be able to succeed, and keeping yourself in a little in a little limited restricted box instead of continuing to make effort one step at a time. When there's a relapse, you pick yourself up and keep going.	in > and | then > than | thinking > sinking | am > m
+125	1445.32	1452.63	doctor	low		But, again, I want to relate to you that in four sessions so far, we have noticed changes in your life. That's pretty good.	
+126	1453.32	1454.56	patient	low		So true.	
+127	1454.57	1456.13	doctor	low		Don't you think so?	
+128	1456.28	1457.76	patient	low		Yes. I do.	
+129	1458.97	1478.36	doctor	medium		So notice your tendency to be so difficult and demanding on yourself, so harsh in a tough way that you would not be able not would not be to your students or to the people you help nor to the people you care about. So watch that and work hard at changing it.	notice > noticed | harsh > hard | help > helped
+130	1478.76	1479.28	patient	low		Okay.	
+131	1480.33	1494.85	doctor	medium		So when when with awareness, you notice these old harmful ways present, modify your thinking, telling yourself, here I go again. Stop. Jessa, stop. You can say that to yourself.	notice > noticed | your thinking > you re sticking | jessa stop > jack
+132	1495.19	1495.71	patient	low		Okay.	
+133	1496.62	1507.70	doctor	medium		The second thing I want to mention in relation to what you said about ten minutes ago when you said you feel depressed, tell me. That is the cue for us asking yourself what.	in > - | cue > queue
+134	1508.73	1509.81	patient	medium		What or why?	or why that > are y but
+135	1510.52	1521.28	doctor	low		What? What would you ask yourself when you recognize that you are feeling depressed? What is the mantra when we recognize we're feeling an unhealthy emotion?	
+136	1522.11	1524.06	patient	medium		That I am a fallible human.	a fallible human > the follicle
+137	1524.53	1527.60	doctor	medium		No. What do you ask yourself first?	no > know
+138	1527.48	1528.48	patient	low		I don't know.	
+139	1529.25	1557.81	doctor	medium	c	Okay. Here it is. What am I telling myself to make myself depressed? When you said just now, I am a fallible human, you jumped already to the e The effective new philosophy. Let's figure out again what you're telling yourself to make yourself depressed. And I'm not overlooking the fact that your physical pain and the steroids and whatever is going on chemically is having some effect.	e the > - | and > in
+140	1558.07	1558.67	patient	low		Yes.	
+141	1559.70	1569.13	doctor	low		Nonetheless, you have courageously demonstrated that even when you're suffering in those ways, you're able to make some helpful effort and change.	
+142	1569.37	1570.21	patient	low		Thank you.	
+143	1571.33	1573.13	doctor	low		Gently, gently,	
+144	1574.50	1576.94	patient	low		So what am I telling myself?	
+145	1577.33	1596.42	doctor	low		to make yourself depressed. And	
+146	1580.74	1588.14	patient	medium		Let's see. We'll start from morning. You can't do your job effectively.	we ll > well
+147	1591.01	1598.48	patient	medium		And you are here with a neck brace, and everybody's going to think that there's something really wrong with you, that you're a mess.	a neck brace > an aqueous | s > is
+148	1599.44	1603.08	doctor	low	c	those thoughts won't create depression. What do you add to them?	
+149	1603.41	1604.65	patient	low		They don't?	
+150	1605.22	1607.33	doctor	low		No. Not on their own.	
+151	1607.81	1610.49	patient	low		Okay. I'm frustrated with myself.	
+152	1610.82	1612.85	doctor	low	c	That doesn't create depression.	
+153	1613.01	1615.13	patient	low		I want answers to what's going on.	
+154	1615.86	1625.03	doctor	high	c	The words you said don't create depression, which usually comes from adding shoulds Should or must. For example, and I shouldn't be that way.	words > word | depression > the expression | should > showed | must > musk
+155	1625.88	1630.63	patient	low		I think everybody else is fine, and I'm not.	
+156	1631.32	1633.36	doctor	low	c	That doesn't create depression.	
+157	1633.43	1640.43	patient	medium		I'm lost. I don't know. Because that is really what I think.	- > really
+158	1641.49	1649.90	doctor	medium		Okay. Now should sound look for the shoulds and the musts. So start again.	- > seriously | and > in | musts > muss
+159	1650.35	1653.98	patient	low		Okay. Okay. I should.	
+160	1654.50	1655.34	doctor	low		Start again.	
+161	1655.95	1669.30	patient	low		Okay. I got you. Alright. I shouldn't be feeling this way. I should be feeling better. I should be able to go to the gym. I should be happier. I should be braver about the situation that has occurred.	
+162	1671.66	1698.19	patient	medium		I I shouldn't I should not make my girlfriend feel like she's responsible for this. Oh god. This is interesting. Yeah. I guess it is. What are the It is the shoulds and the must. I must go to work. If I don't, I will be looked I'll look down at myself. I'll let down the kids. I'll disappoint.	i i shouldn t > alright | - > i | shoulds > shirts | i ll > all | i ll let > all what
+163	1699.12	1704.60	doctor	low		And do you add, that would be awful? Let's not forget your talent for awfulizing.	
+164	1705.47	1708.46	patient	medium		Oh, that would be a tragedy in itself.	itself > self
+165	1708.56	1709.48	doctor	low		There you go.	
+166	1710.27	1715.50	patient	low		Especially when the kids came to me today, and they're like, where were you on Thursday?	
+167	1712.92	1732.95	doctor	low		Or	
+168	1715.70	1718.54	patient	low		And that I have to be the best at my job.	
+169	1720.90	1726.14	patient	low		Or I'll just I won't have good feelings about what I do in my job.	
+170	1727.01	1728.97	doctor	low		And if I don't, then	
+171	1729.51	1733.38	patient	low		Nobody will be interested in coming to see me.	
+172	1734.85	1737.21	doctor	low		And if they don't, then	
+173	1738.79	1740.11	patient	low		I won't have a job.	
+174	1740.79	1742.82	doctor	low		And if I don't, then.	
+175	1743.11	1744.91	patient	low		Then I don't have any money.	
+176	1745.27	1746.42	doctor	low		And then.	
+177	1746.31	1749.47	patient	medium		I won't be able to afford all of my nice things.	won t > ll | nice > face
+178	1749.59	1750.43	doctor	low		And then.	
+179	1750.95	1754.91	patient	low		And then I will be severely depressed and on the street. I don't know.	
+180	1755.91	1764.27	doctor	low		You will be severely depressed because you're telling yourself that all of the above are awful, awful, awful, awful, awful.	
+181	1767.56	1775.68	doctor	low		And you tell yourself that you just can't stand that, and you'll never survive. And it shouldn't be that way.	
+182	1779.46	1787.80	patient	medium		And I pass the bum on the street every day, and I think I'm going to be just like her because she she is.	pass > passed
+183	1788.29	1794.09	doctor	medium		But homeless people, I wonder whether she is or more depressed than you. I have a hunch.	but > the
+184	1797.38	1798.94	doctor	low		It might be less.	
+185	1799.05	1801.48	patient	medium		She breeds.	breeds > breathes
+186	1802.91	1809.50	doctor	medium		She may be unconditionally accepting where she is at in life and not catastrophizing.	catastrophizing > catastrophic sizing oh
+187	1810.40	1812.04	patient	low		She sits by the church.	
+188	1812.62	1814.98	doctor	low		Ah, so she has a nice location.	
+189	1816.62	1819.14	doctor	low		You can join her if you lose your job.	
+190	1820.58	1828.78	patient	medium		It is I really want to just stop for a minute and just say that this is really cool, what we just did. But I don't think	it > - | and > - | what > but
+191	1829.28	1833.23	doctor	medium		It is called r e b t, by the way.	r e b t > rebt
+192	1834.05	1845.53	patient	medium		alright. Alright. It is it is really interesting. It is really interesting. I am just I think the connections are slow going up there, but I think it is.	
+193	1846.54	1853.38	doctor	medium		It is not. See what you just did? You were demanding you should get in in a flash.	did > said
+194	1854.71	1867.95	patient	medium		Well, no. Because I thought that I was under the impression that I spoke all the other Well, I guess that this is a should. So there you go.	well > what are | i spoke > joke | that > but | should > she shed
+195	1868.55	1869.47	doctor	medium		There you go.	there you go > san diego
+196	1870.68	1882.88	patient	medium		It is really cool. If you break it, it's kind of cool. It is about a word that maybe does that seem odd to describe.	it is about > but | seem odd to describe > mean
+197	1883.51	1889.66	doctor	low		No. I think if you should, I think I should call nine one and have you arrested.	
+198	1891.22	1892.86	doctor	medium		Yeah. Cool is fine.	cool > who | fine > van
+199	1894.65	1899.89	patient	medium		I've been a goody This is really ridiculous. I don't like this.	really > -
+200	1900.32	1901.24	doctor	low		Good.	
+201	1902.88	1906.84	doctor	low		I think it is quite healthy not to like what is not helpful.	
+202	1907.14	1909.90	patient	low		It's a little ridiculous.	
+203	1910.32	1913.08	doctor	low		Good. I'm glad you're saying it that way.	
+204	1913.79	1933.58	patient	medium		No. I'm listening to myself. What Why have I thought like this? It is not not why I'm beating myself up, but that it's so interesting. I find it interesting that this can happen, that this even become.	thought > felt | i m > - | that > - | so > still
+205	1934.70	1943.94	doctor	medium		So answer your question. Why do I think like this? Why have I become like this? The answer is	- > it
+206	1943.36	1947.00	patient	medium		Because I have allowed myself to become that way.	have > -
+207	1947.20	1950.04	doctor	medium		and perhaps you didn't know you had a choice.	and > -
+208	1950.56	1954.20	patient	low		Or I didn't know I had another option. I really didn't.	
+209	1955.06	1956.21	doctor	low		But now	
+210	1955.94	1957.01	patient	low		I do.	
+211	1957.86	1959.57	doctor	low		but now you do. Yes.	
+212	1961.30	1969.81	patient	medium	c	So it is the shoulds that is what causes the depression, not all the other stuff.	shoulds > judds | the > -
+213	1970.90	1979.74	doctor	medium	c	The shoulds and the lack of unconditional acceptance and the awfulizing and the catastrophizing contribute significantly.	shoulds > shirts | catastrophicizing > catalyst drop resizing
+214	1980.70	1993.80	patient	medium		Okay. So what is that then? When I'm looking around at everyone Everybody else, is that part of it? Because that is what I tend to do is	then when > -
+215	1994.35	1998.62	doctor	low		Well, if you look around, what do you mean when you look at everyone else?	
+216	1999.21	2011.36	patient	medium		look at everyone else. Oh, they're going to the gym. I'm not. Oh, they're feeling great. They don't have this with their neck. We don't have this with their back. Like	oh > though | oh they re > show their | they don t have this with their neck we don t have this with their back like right > -
+217	2012.08	2024.68	doctor	medium	c	Well, what you should What you just said are statements of fact, and it is unlikely that those statements on their own would cause depression, elation, bliss, or rage.	- > eat | are statements > our statement | would cause > because | - > a late | bliss or rage it is > whisper ridge this
+218	2025.10	2026.02	patient	low		Right.	
+219	2026.57	2030.05	doctor	low		It is what you add to this statement of facts.	
+220	2029.90	2030.58	patient	low		Okay.	
+221	2031.53	2037.49	doctor	medium		Therefore, the should, the awfulizing, the self damnation, or the damnation of them.	the > it | damnation > determination
+222	2037.53	2038.60	patient	medium		I see.	i see mhmm mhmm > -
+223	2038.73	2039.57	doctor	medium		You see?	you see > -
+224	2040.25	2040.84	patient	low		Mhmm.	
+225	2041.67	2060.05	doctor	medium	c	So that is the detective work. What I've just done is to remind you that when you identify an unhealthy emotion, which you haven't too much in the past, you said you felt depressed. It was more anxiety, wasn't it? You investigate which thoughts are creating it.	ve > - | an > and | you > would
+226	2060.22	2061.15	patient	low		Mhmm.	
+227	2061.61	2068.85	doctor	medium		But today, I heard you, and and so we've just done what we've done, and you've gone, wow.	and > in
+228	2069.99	2072.03	patient	medium		Yeah. That is wow.	wow > well
+229	2072.61	2077.38	doctor	low		Okay. So what did so what what did we just do?	
+230	2078.36	2082.32	patient	medium		Did the work to find out what the thoughts were and discover.	and > in
+231	2083.19	2085.15	doctor	low		Right. So what stage is that?	
+232	2086.09	2095.09	patient	medium		Oh, that's Oh, it's that disputing now. Is that no? That is effective.	oh > so
+233	2096.49	2098.21	doctor	low		Looking for beliefs.	
+234	2099.43	2103.07	patient	low		Oh, that is looking for the belief. Okay.	
+235	2103.54	2106.69	doctor	medium		What stage is that in the a, b, c?	a b c which is > abc just to be yes in
+236	2108.55	2114.59	patient	medium		Well, it's the activating events. Then it's looking for the belief?	looking > - | belief > police
+237	2114.74	2116.38	doctor	medium		Which is the b.	b yes and the c > sea
+238	2116.31	2117.71	patient	medium		Yeah. B.	b > -
+239	2117.94	2118.54	doctor	low		Yes.	
+240	2119.91	2124.34	patient	low		I didn't know what you were looking for, but, yeah, b.	
+241	2124.92	2129.59	doctor	medium		And the c, the consequence of the active AAD event.	active aad > act of the eating
+242	2141.38	2142.70	patient	low		Consequence.	
+243	2143.11	2144.75	doctor	low	c	Is the depression.	
+244	2144.99	2145.66	patient	medium		Okay.	ok gotcha > got you
+245	2147.03	2157.66	doctor	medium		So what I've reminded you is when you recognize an unhealthy emotion, the mantra or the question to ask yourself is, what am I telling myself to create this?	what i ve reminded > whatever minded
+246	2158.12	2158.80	patient	low		Gotcha.	
+247	2159.70	2186.16	doctor	medium	c	And then you do detective work. So then what happens? What is the next step after doing what you've just done and done very well a few minutes ago and finding the shoulds? This is clear to you. When you describe or observe something, that thing itself is not what is getting you to In trouble. My friends can go to the gym. It is clear that fact or thought is not what causes the the depression.	happens > happened | ago and > go in | shoulds > shirts | is > - | describe > described her abs | observe > - | to > - | - > and | is > s | fact or > factor | the the > it that
+248	2187.55	2192.71	patient	low		That is not it. That's not it. That's not it. Yeah. It's very clear.	
+249	2193.76	2198.20	doctor	medium		Is it clear it is what you add to that?	that > -
+250	2198.55	2199.71	patient	low		Very clear.	
+251	2199.84	2202.04	doctor	low		Alright. So what is the next step?	
+252	2202.79	2208.03	patient	medium		So then the next step So to hold it is the	so then > - | so > - | the > -
+253	2209.87	2216.15	patient	low		activating, it is the event. Then it is the recognizing those beliefs and	
+254	2216.29	2221.36	doctor	low		Well, then you identify the emotion that is unhealthy and that you want to change.	
+255	2223.26	2228.17	patient	medium		The emotion. Right? And then and then the disputing	motion > emotion | the > -
+256	2230.37	2232.65	patient	medium		part is just disputing.	part > or
+257	2233.63	2237.03	doctor	medium		After you identify your irrational beliefs.	identify > identified
+258	2237.96	2239.28	patient	medium		Yeah. After the	after the > -
+259	2240.39	2248.19	doctor	high	x	So could you now please dispute the shoulds and must that you just shared that could your depression in this instance?	shoulds > should | shared > scared like | could > -
+260	2249.22	2253.09	patient	medium		Yeah. Okay. So let's see. I said a bunch of things.	ok > - | let s see > - | bunch of things 1 > bun when
+261	2253.64	2254.96	doctor	low		Do your best.	
+262	2255.70	2261.01	patient	medium		One was I'm sorry. This is meeting. Right?	meeting > -
+263	2261.56	2262.16	doctor	low		Right.	
+264	2262.91	2263.91	patient	low		Okay.	
+265	2264.66	2268.45	doctor	medium		Do you have any other irrational beliefs to add?	to add you > bad
+266	2268.75	2270.15	patient	medium		I think I said enough.	enough > mouse
+267	2270.89	2273.42	doctor	low		You you did a good bunch.	
+268	2274.82	2277.17	doctor	low		It was quite a smorgasbord there.	
+269	2278.24	2284.20	patient	medium		Alright. So should I be I just want to say it aloud and then dispute it?	so > -
+270	2284.54	2286.50	doctor	low		Yes. Very good. Yes.	
+271	2288.66	2293.58	patient	medium		So I should be I should better. I shouldn't be feeling this way anymore.	i should > actually | i should better > a
+272	2293.89	2295.21	doctor	low		The dispute?	
+273	2295.70	2296.78	patient	medium		Oh, this	oh > -
+274	2298.18	2302.94	patient	medium		is where This is always whenever I have trouble.	have trouble till now > still no
+275	2303.58	2306.49	doctor	low		You mean until now you've had trouble?	
+276	2307.58	2318.43	patient	medium		Till now, I've had trouble. Okay. Ugh. It frustrates me. I get frustrated myself that it is so difficult.	ok ugh it frustrates me i get frustrated myself > - | difficult that > but
+277	2318.95	2321.79	doctor	low		What are you demanding	
+278	2320.87	2322.51	patient	medium		That I have an answer.	have an answer yes no yeah > haven t
+279	2323.14	2326.14	doctor	medium		That is should be less difficult?	should > -
+280	2326.31	2326.91	patient	low		Yes.	
+281	2327.62	2331.74	doctor	low		Well, it is not less difficult right now. Can you accept that?	
+282	2331.84	2334.12	patient	low		No. Yeah.	
+283	2334.66	2336.69	doctor	medium		If no, then stay frustrated.	then stay frustrated > and say fustrated
+284	2338.16	2345.64	patient	high	c	Alright. My Mine goes this Goes to this other place when the disputing comes.	my mine goes > cuz | the disputing comes > that is eating tums
+285	2346.58	2348.06	doctor	low		To which other place?	
+286	2348.94	2355.06	patient	medium		Oh, I know. Jessa, you can't dispute it because it's too hard for you and you should be better at it.	jessa > just so | t > -
+287	2355.32	2355.99	doctor	low		Hello.	
+288	2357.66	2378.41	patient	medium		That is no. Because I'm You know, how you don't always realize exactly what you're thinking when you're thinking it because we're talking about the same time. Maybe if I were sitting in a room meditating by myself, I would know what the thought was. But when I'm talking to you, it's	that is no > let us know
+289	2378.69	2406.49	patient	medium		not always as quick. But now that is what it is. It is that. How do you not know? This is what I'm thinking. Jessa, how do you not know already? You've been doing this. This is me. You've always been doing this for five sessions. Debbie has given you homework. She has told you exactly what to do, and you should be able to dispute. You should be in a much better spot.	- > it | jessa > just a | given > giving | dispute > speak
+290	2406.97	2408.92	doctor	low		Could you dispute that right now?	
+291	2410.13	2435.52	patient	medium		Fine. This is all new. This is foreign territory. I've never done anything like this before. I'm doing everything I'm talking Taking a risk by choosing this opportunity to benefit from REBT in my life because I think it is something for the better for me. But I don't have to necessarily get it or know it right away or even in twelve sessions.	fine > - | foreign > for than | rebt > our ebt | it is > there s | know > no
+292	2435.48	2442.32	patient	low		It might take twelve sessions to understand it and then maybe twelve weeks to actually apply it.	
+293	2443.13	2446.85	doctor	medium		Mhmm. Pause. Let that sink in.	mhmm > -
+294	2447.34	2448.42	patient	low		Okay.	
+295	2449.37	2453.33	doctor	low		And if you let yourself believe that, what is the outcome?	
+296	2453.89	2454.90	patient	low		I relax.	
+297	2455.38	2456.38	doctor	low		Hello.	
+298	2457.35	2465.87	patient	medium		I'm not relaxed when I think in that way with the shoulds and the musts.	musts > mus
+299	2465.70	2467.26	doctor	low		Right. Right.	
+300	2468.47	2471.31	patient	low		When I think that way	
+301	2470.71	2475.07	doctor	low		And so when you take the pressure off yourself, do you feel differently?	
+302	2475.48	2478.72	patient	low		oh my god. I feel completely different.	
+303	2478.95	2482.27	doctor	medium		So is this something you'd be willing to	d > -
+304	2482.04	2482.64	patient	low		Yes.	
+305	2482.97	2484.21	doctor	low		keep doing?	
+306	2484.25	2485.81	patient	low		Yes. Absolutely.	
+307	2486.26	2489.01	doctor	medium		And do you see how empowering this is?	empowering > i m powering
+308	2488.89	2490.69	patient	low		It is. It is.	
+309	2491.37	2497.89	doctor	medium		Because it is you being the master or mistress, whatever you prefer, of your own emotional destiny.	- > 4
+310	2498.01	2498.69	patient	low		Yes.	
+311	2499.75	2518.51	doctor	medium		It is you taking the role of captain, watching the ship, watching the turbulent environment, making a choice about how you perceive what is going on and the attitude, working on having greater compassion for yourself as you identify the old habitual self damnation.	and > in | damnation > determination
+312	2518.66	2519.26	patient	medium		Right.	right oh it > bright so
+313	2520.80	2528.87	doctor	low		And disputing and disputation, disputing and disputing. So that creates healthy emotions. Can you see?	
+314	2529.32	2531.28	patient	medium		Oh, it is amazing.	- > this
+315	2531.63	2532.31	doctor	medium		Uh-huh.	huh > -
+316	2533.16	2559.95	patient	medium		Can I ask you, though? I wanted to ask you this last week. Actually, do you feel in being from experience in r e b t that you need that person I don't even wanna say it, should, but that it would be beneficial for the person doing it to be bright, intelligent person? Or do you think that just any	- > and being so experienced | being from experience in r e b t > rebt | wanna > want to
+317	2559.91	2563.24	patient	low		old average Joe off the street could apply these techniques?	
+318	2564.70	2571.70	doctor	medium		Well, it depends on the degree of neurosis average Joe and madame intelligence it has.	- > cheese
+319	2573.42	2576.18	patient	low		It makes I'm sorry.	
+320	2577.36	2582.52	doctor	medium		Most important is understanding sufficiently the REBT techniques.	sufficiently > is officially
+321	2582.54	2583.45	patient	low		Okay.	
+322	2584.40	2588.68	doctor	low		And more important is applying them and taking action and being motivated.	
+323	2589.57	2607.58	patient	medium		Well, the reason I'm asking is because I feel it is, like, almost like a light bulb went off after session five because I I see it more now. But I like to consider myself somebody of high intelligence.	like > - | more now > bordeaux
+324	2608.39	2608.91	doctor	medium		Mhmm.	mhmm > -
+325	2609.56	2635.60	patient	medium		And I think that it is just interesting. I mean, maybe everybody interprets things differently. But I would be curious to know. And did I have that thought that somebody who is just I don't even wanna say of average intelligence, really, but let's just say very basic IQ functioning, if this would even make sense to them. You know, it is.	and > - | wanna > want to | if > and | them > -
+326	2636.58	2640.78	doctor	medium		Tremendously, in many cases, it makes significant difference.	it makes > and make
+327	2640.82	2641.74	patient	low		Okay.	
+328	2642.18	2643.58	doctor	medium		Because if	because > cuz
+329	2643.70	2646.93	patient	medium		Because I would like to apply it to my students as well.	would > was
+330	2647.62	2655.74	doctor	low	c	I hope you do. Even people with psychosis who manage them with appropriate medication can benefit	
+331	2654.83	2655.51	patient	medium		Right.	right > great
+332	2656.52	2667.84	doctor	medium		at the very least. I've seen many work on adopting greater unconditional self acceptance where they remind themselves that they have worth even with their disability.	greater > creator | worth > work
+333	2668.81	2673.24	patient	medium		Wow. So how come they don't have this in more education?	
+334	2674.14	2677.78	doctor	low		I don't know. But let's get back to looking at you.	
+335	2677.79	2680.31	patient	low		Okay. Sorry. I am excited. I	
+336	2680.30	2681.53	doctor	low		Good. I'm glad.	
+337	2683.03	2684.83	doctor	low		You seem less depressed.	
+338	2684.43	2685.51	patient	medium		I am.	am > hate him
+339	2686.31	2689.63	doctor	medium		See, even though we haven't finished the process.	see > -
+340	2690.01	2691.32	patient	low		No. I	
+341	2692.71	2695.31	doctor	low		Is there some more disputing you would do?	
+342	2695.76	2696.36	patient	low		Yeah.	
+343	2697.33	2700.17	doctor	low		And then is there not another step?	
+344	2700.36	2704.56	patient	medium		Yes. There's another step, and there is more disputing.	is > s
+345	2704.85	2705.53	doctor	low		Okay.	
+346	2706.84	2708.48	patient	low		So the one I disputed.	
+347	2709.34	2724.32	doctor	medium		And let me point out to you to you tendencies and let me point out to you tendency you have. And you know we're on the same page, the journey of Jessa having a better life.	to you tendencies > tu tennessee | tendency > tennessee
+348	2724.01	2724.61	patient	low		Yes.	
+349	2725.56	2729.84	doctor	low		When I point out things, it is to help you become more aware.	
+350	2729.87	2731.35	patient	medium		Of course. Yeah.	
+351	2731.32	2736.96	doctor	medium		So the easy tendency you have, if you let yourself, is to be distracted, to shift focus.	let > like
+352	2737.07	2738.07	patient	low		Yes.	
+353	2738.25	2739.89	doctor	low		So just watch it.	
+354	2739.71	2740.47	patient	low		Okay.	
+355	2741.21	2763.59	doctor	medium		Just watch it. It is perhaps is partly contributed to because you are very bright. You do get stimulated when you're encouraged. Your enthusiasm flares, and you'll hop from disputing to asking about, is this good for intelligent people? Before you have completed the disputing. So just watch that.	and you ll hop > in your heart | disputing > disputed
+356	2763.87	2764.47	patient	low		Okay.	
+357	2765.30	2772.62	doctor	medium	c	And if you catch yourself not to tell yourself, oh goodness. Look at me hopeless. Blah blah. But	oh > all
+358	2772.92	2773.84	patient	medium		Right.	right > alright
+359	2774.18	2780.57	doctor	low		tell yourself something like, oh, there I went again. Okay. Now I go back to where I was.	
+360	2780.76	2781.43	patient	low		Okay.	
+361	2782.37	2792.65	doctor	medium		Let's try to make it an intention. It is my recommendation to do your best to listen to yourself as well as you might perceive that I listen to you.	it > in
+362	2793.10	2794.18	patient	low		Okay.	
+363	2794.49	2795.25	doctor	medium		Make sense?	make > makes
+364	2796.86	2816.25	patient	medium		You're so cute. Yes. Yes. You're just It is just I'm so happy you are helping me. I am. I'm not just saying that. I really mean it. It definitely is. I feel like a different person from when I came here because I recognize what is going on.	are > were
+365	2816.99	2819.91	doctor	low		Good. Alright. Back to disputing.	
+366	2821.65	2848.82	patient	medium		More just kidding. Okay. Alright. I know. That was good avoidance technique. Alright. So let's see. So I did the one about what I thought I should have thought about, where I should have Should be at With the r e b t at this point. But being better at disputing, I just did that one.	more just kidding > - | at > up | r e b t > rebt | disputing > speed
+367	2849.10	2849.70	doctor	medium		Mhmm.	mhmm > -
+368	2850.38	2863.91	patient	medium		Now I'd like to dispute the fact that I'm saying I should be I should not be feeling this way. And it is unfair that I been feeling this way as For as long as I have.	now > no | it is > just
+369	2864.36	2868.01	doctor	low		Are you saying unfair as is it shouldn't be?	
+370	2868.43	2870.07	patient	medium		As it shouldn't be. Yeah.	yeah > -
+371	2871.33	2872.32	doctor	medium		Dispute that.	dispute that > disputa
+372	2873.09	2877.61	patient	low		Okay. This one's going to be more challenging.	
+373	2878.21	2879.61	doctor	low		Congratulations	
+374	2882.45	2884.01	doctor	low		for being a psychic.	
+375	2885.91	2886.67	patient	low		Stop.	
+376	2887.74	2892.91	doctor	medium		Well, you just said to me before even attempting it, that is going to be challenging.	
+377	2894.71	2899.78	doctor	medium		Let's say it is going to be challenging. Then	let s say > what day | then > -
+378	2898.11	2901.35	patient	low		Okay. Nothing bad is going to happen.	
+379	2901.58	2905.86	doctor	low		then maybe it is going to be challenging, but maybe it won't be.	
+380	2905.95	2906.63	patient	low		Alright.	
+381	2907.66	2915.67	doctor	low		So is that voice of I should be doing this right or should be easier coming up?	
+382	2915.92	2916.84	patient	medium		Mhmm.	mhmm > -
+383	2917.32	2919.59	doctor	low		What are you going to tell that?	
+384	2920.24	2921.24	patient	low		Shut up.	
+385	2921.47	2923.19	doctor	low		Alright. Now dispute.	
+386	2923.84	2950.51	patient	medium		Okay. Okay. Despite at this time, I'm I'm experiencing some health issues. This is obviously a challenge in my life at this point. It is not something I'm jumping up and down excited about. At the same time, there is an end in sight because nothing lasts forever. And it is okay that that I do feel the way that I do right now in the sense that	- > and | i m experiencing > experienced | lasts > last | that > but
+387	2951.80	2953.92	doctor	low		That you feel what?	
+388	2954.41	2958.37	patient	medium		not well, like, physically, that I'm not feeling good.	like > liked | that > but
+389	2959.08	2962.72	doctor	low		It is not that is okay.	
+390	2963.53	2965.57	patient	low		Okay. It's not okay.	
+391	2966.68	2973.76	doctor	medium		But it is not desirable, but it is in the way it is, and you're taking medication.	in > is
+392	2975.24	2977.03	patient	low		It is the way it is. Right?	
+393	2977.81	2978.97	doctor	low		Aren't you?	
+394	2979.09	2980.09	patient	low		Yes.	
+395	2980.53	2981.21	doctor	low		And?	
+396	2982.29	2991.93	patient	high	c	Well, it's another piece of it because I feel like the medication should be working better and that I shouldn't have any pain with the medication.	working > worse and | shouldn t > should | the > -
+397	2995.26	2997.07	doctor	low		Dispute. Dispute. Dispute.	
+398	2997.84	3023.03	patient	high	x	Okay. The medication will take the edge off, but it is not a cure at all. And there are other things that I can do to expult and make I have to speak with the doctor and speak with a professional and speak about what the next steps are. Because medicine is never a panacea. It's	a cure > accurate | expult and > - | - > sure | pancreas > patriot pincus
+399	3023.95	3051.42	patient	medium		a way of aiding to make me feel better. It's not going to cure or fix the entire situation. There are other aspects to making this journey a little bit easier, and I'll get to that when I speak with someone who knows more about the herniated disc. But I haven't even had that opportunity as of yet. So once I do, I'm hopeful that I'm able to have a little more resolution and not just feel uneducated	aiding > eating | or > - | the > a | once > when
+400	3051.22	3055.03	patient	low		in the terms of what to do next, like next steps.	
+401	3055.61	3068.53	doctor	medium		So, therefore, it is awful and terrible that you've not found the perfect solution to your maladies and that you're still suffering some physical consequences	ve > - | maladies > melodies
+402	3068.53	3069.61	patient	low		No. No.	
+403	3070.18	3071.59	doctor	low		Because you are.	
+404	3071.97	3075.14	patient	medium		Because I'm seeking out what to	seeking > speaking
+405	3075.47	3076.78	doctor	low		You're doing	
+406	3077.26	3079.30	patient	medium		I'm doing something about it.	i m > -
+407	3079.39	3079.99	doctor	low		Yes.	
+408	3081.01	3082.33	patient	low		I'm not just	
+409	3083.08	3086.16	doctor	medium		There is no perfect solution, perhaps.	is > s
+410	3086.38	3089.06	patient	low		There's no perfect solution.	
+411	3089.32	3091.12	doctor	low		It seems that it is so.	
+412	3091.98	3114.55	patient	medium		But I've done some research. I looked a couple things up. I've been hopeful. I think that there are probably some nervousness about going to the doctor tomorrow because it's almost like if I haven't addressed it yet, I haven't heard anything. So it's almost like that no news is good news. But I want to seek answers because	- > nerve and | seek answers > see cancers
+413	3115.05	3119.97	doctor	medium		And you're taking action. Okay. So more disputing. Let us get back to that.	disputing > disputed
+414	3120.37	3127.69	patient	low		okay. I should have been on time for you, like, without just walking in late.	
+415	3128.26	3129.19	doctor	low		Dispute.	
+416	3129.56	3131.76	patient	low		Okay. I was actually disputing.	
+417	3132.26	3133.66	doctor	low		What is the reality?	
+418	3133.95	3137.83	patient	low		The reality is that I was coming from work and that the bus was	
+419	3138.64	3143.40	doctor	low		And how late were you for session, by the way? Not late.	
+420	3143.81	3147.13	patient	medium		well, we walked in simultaneously.	in simultaneously > instantaneously
+421	3147.60	3148.60	doctor	low		Timed well.	
+422	3149.17	3150.97	patient	low		So if the bus was late	
+423	3151.60	3153.32	doctor	low		Could you control that?	
+424	3153.54	3156.93	patient	low		And I said, oh, I don't even do that. Alright.	
+425	3157.93	3159.64	doctor	medium		Just get to the shoulds.	shoulds > shirts
+426	3159.86	3164.05	patient	medium		Okay. Even if I'm late, which I wasn't terribly bad,	ok > -
+427	3167.76	3168.76	patient	low		Even	
+428	3169.71	3172.07	doctor	low		Does that make you a terrible person?	
+429	3174.96	3176.12	patient	low		That was the thought.	
+430	3176.59	3178.23	doctor	low		Yes. Dispute.	
+431	3179.13	3190.61	patient	medium		Okay. No. But then I had another thought that I was terrible for not contacting you to let you know that I was running late. So which one do you want me to dispute?	dispute > spume
+432	3191.12	3191.80	doctor	medium		Both.	both both > -
+433	3193.56	3200.88	patient	low		Okay. It was more that first one. It was more that one.	
+434	3201.23	3203.59	doctor	low		Both. Dispute. Dispute.	
+435	3204.20	3213.78	patient	medium		Okay. So it's certain It is certainly part of my life to be late sometimes when you're dependent upon public transport Transportation and coming from a job.	certain > soon | transport > transit | and > -
+436	3214.24	3217.40	doctor	low		And there's the part of being a fallible human.	
+437	3218.79	3228.96	patient	medium		Okay. I can make mistakes and be running late, and it's not the end of the world. And w is not going to come down hard for me On me if	w > debbie
+438	3229.27	3229.95	doctor	low		Maybe.	
+439	3230.60	3233.44	patient	medium		Okay. Might. Mhmm.	might mhmm > mites
+440	3235.12	3236.76	doctor	low		And if she does?	
+441	3237.30	3244.46	patient	medium		And if you do, it's not the end of the world. You'll survive as will I. No one is going to die	will > well | no > know
+442	3244.89	3245.57	doctor	low		Probably.	
+443	3245.86	3248.53	patient	low		because I was a couple minutes late.	
+444	3248.78	3249.94	doctor	low		We hope.	
+445	3250.00	3251.56	patient	low		Yeah. We hope.	
+446	3251.50	3252.82	doctor	low		I'm joking.	
+447	3252.88	3253.96	patient	low		Okay.	
+448	3254.46	3256.18	doctor	low		You realize that. Right?	
+449	3256.64	3275.63	patient	medium		Yeah. I did. And then what was the second one that I was that I should I should have called you to let you know. And that not let me just say that the first thought first and not doing that makes me irresponsible.	that > but | irresponsible as > responsible
+450	3276.17	3277.57	doctor	low		As I shouldn't be.	
+451	3278.45	3283.53	patient	medium		As I see, you always add that last part, and that is the	- > will
+452	3284.12	3286.57	doctor	low		Which I'm encouraging you to do too.	
+453	3287.33	3313.44	patient	medium		Okay. Okay. I mean, I meant it before as we were coming to a close. I might want to just write down a few of those because I That stuff I forgot once the session ends. I forgot that piece That last piece of it. The last piece is I think the clincher because	because > cuz | that > have | clincher > country
+454	3313.48	3332.49	patient	medium		you have other thoughts. But then at the end of the thought is that which I shouldn't be, which I must do, which is the clincher thought. Like, it is it is one that ties up Ties it up all me.	quencher > conscious | all > on
+455	3333.45	3336.93	doctor	low	c	Creates the depression, anxiety, and the	
+456	3336.88	3337.88	patient	low		Yes.	
+457	3338.18	3339.34	doctor	medium		So to speak.	so to speak > the bastille
+458	3339.52	3342.52	patient	low		Okay. Let me see.	
+459	3343.22	3346.05	doctor	low		Should have called me	
+460	3344.96	3346.36	patient	low		I should have called you.	
+461	3346.59	3348.39	doctor	low		and not doing that	
+462	3348.30	3352.65	patient	medium		And not doing that makes me a responsible, thoughtless person.	a > -
+463	3352.67	3355.43	doctor	low		as I	
+464	3354.06	3358.49	patient	medium		As I shouldn't be. I should be more responsible. I should be more thoughtful.	shouldn t > should have
+465	3359.22	3360.30	doctor	medium		Dispute.	dispute oh > so
+466	3360.71	3362.99	patient	low		Okay. This one is tough. I need help.	
+467	3363.70	3366.45	doctor	low		Oh, it is tough, you say. Try.	
+468	3369.63	3384.39	doctor	medium		Alright. Talk to me. We'll exchange roles. I should have called you, Jessa, when I was going to be late. It makes me an irresponsible, no good person. I feel disgusting. I feel I'm not acting adult enough. I I just feel depressed.	we ll > will | roles > rules | it > and
+469	3385.45	3394.51	patient	medium		Okay. Okay. Debbie, are you aware right now that that is quite okay that you didn't reach out in that	that > but | that > but
+470	3395.36	3397.07	doctor	low		Shouldn't I be more responsible?	
+471	3397.91	3408.96	patient	low		I mean, it would be nice if you were able to make a phone call. But if you were in the middle of transportation and couldn't get to doing it, I'm sure that, Debbie, I'm talking If I'm talking to you.	
+472	3409.42	3411.86	doctor	low		Yes. You are in reverse roles.	
+473	3412.93	3422.32	patient	low		I would It would be under that you would be under understand. That would be very understanding.	
+474	3423.47	3426.06	doctor	medium		It is just not good enough, is it?	is it > visit
+475	3429.38	3434.06	doctor	medium		When I'm not really on top of everything, shouldn't I be after all?	shouldn t i > should not
+476	3435.30	3436.38	patient	low		No. It is.	
+477	3436.74	3446.59	doctor	medium		What do you mean no? Shouldn't I be an example of a really fine, efficient human being, especially if I work with young kids and all, shouldn't I?	no shouldn t i > now shania | shouldn t i > should not
+478	3450.27	3459.27	patient	medium		I I can't. I mean, I can, which is funny. No. Because you're human, and humans don't do everything exactly how they should.	i > - | because > cuz | should > shed
+479	3459.89	3464.01	doctor	low		But I should be better than that. I mean, I was taught to have high standards.	
+480	3464.76	3466.72	patient	low		You're being very hard on yourself.	
+481	3467.91	3472.34	doctor	low		Are you suggesting suggesting I not be hard on myself?	
+482	3472.37	3473.29	patient	low		Yes.	
+483	3473.59	3474.59	doctor	low		Really?	
+484	3475.25	3476.97	patient	low		I think you're torturing yourself.	
+485	3477.51	3484.23	doctor	medium		Okay. End of role play. Jessa, I think you're very talented at torturing yourself.	end of > and a
+486	3485.79	3486.94	patient	low		I know.	
+487	3487.55	3491.75	doctor	medium		When you think the way I expressed when I was role playing, would you agree?	expressed > express
+488	3493.31	3493.90	patient	low		Yes.	
+489	3494.70	3502.90	doctor	low		So, again, can you complete the disputing of that last point without having to do it perfectly?	
+490	3505.51	3507.14	doctor	low		May I throw that in?	
+491	3508.36	3523.46	patient	medium		Yes. Why can't I ask a question about this whole thing? Why does it feel this is the part I'm confused about? Why does it feel actually uncomfortable to dispute?	t > - | actually > ashley
+492	3524.13	3526.89	doctor	low		You tell me the probable answer.	
+493	3527.72	3532.08	patient	low		Probably because I've never done this before, so it's new.	
+494	3532.70	3539.49	doctor	low		And this idea that you and we went over this before, that you should be able to do it by now.	
+495	3540.89	3543.17	doctor	low		We went over this. It is	
+496	3543.18	3544.81	patient	low		I know. It is.	
+497	3546.73	3550.21	doctor	low		it is your tendency to demand perfection from yourself.	
+498	3553.65	3557.77	patient	medium	c	It's a lot. It's exhausting. I'm exhausted.	it s a lot > -
+499	3558.50	3560.78	doctor	low		I'm glad you noticed that.	
+500	3561.33	3564.73	patient	low	c	I'm so exhausted right now. I'm like, oh my god.	
+501	3566.36	3568.64	doctor	medium		But you see how you	- > are
+502	3570.14	3573.94	patient	low	c	I'm in a better mood, but I'm exhausted, if that makes sense.	
+503	3574.52	3584.36	doctor	low		It makes a lot of sense because you are putting insane, insane pressure on yourself. Your choice. Am I putting the pressure on you to do it perfectly well?	
+504	3584.79	3587.87	patient	low		No. I don't think so. No.	
+505	3588.17	3591.89	doctor	low		I am encouraging you to dispute. I'm energetic.	
+506	3591.99	3592.67	patient	low		Yeah.	
+507	3593.45	3597.25	doctor	medium		But am I telling you, do it perfectly well, Jessa?	but > what | jessa > chessa
+508	3597.20	3598.13	patient	medium		No.	no > don t
+509	3598.57	3601.25	doctor	low		No. So you're adding that, are you not?	
+510	3601.61	3602.36	patient	low		I am.	
+511	3603.22	3612.38	doctor	high	c	So that is my hypothesis. You're finding it it is hard because you add to the task. You should be able to do it better. You should do it right.	it > -
+512	3612.54	3613.14	patient	low		Yes.	
+513	3613.62	3623.75	doctor	medium		So you just notice you have the primary kind of disturb emotion and that what is called the secondary one, you worry about that. So back to disputing.	disturb emotion > disturbing motion | disputing > disputed
+514	3623.79	3624.78	patient	low		Okay.	
+515	3625.15	3627.75	doctor	low		So	
+516	3626.74	3638.22	patient	medium		Wait. Now I just forgot which one we were disputing. Oh, about the phone call and that I should've called and	wait now > no | ve > have
+517	3637.88	3640.88	doctor	low		been a model of efficiency and perfection	
+518	3641.79	3642.71	patient	medium		right.	right that > bright but
+519	3643.09	3643.85	doctor	low		dispute.	
+520	3645.79	3669.40	patient	low		That in thinking about this, Debbie, is I don't know on this one. I really don't because I think that it's probably for me. This is where I challenge myself in the most, making sure that I appear that I do everything responsibly. And so it is most Almost like pulling off a veneer.	
+521	3670.24	3691.62	patient	medium		And that is why I don't really want to do this one because it feels like, oh, Debbie actually did know that I was struggling to get across town and that I wasn't going to call. But it almost feels like a cover. Like, I'm admitting this, but that is that I'm not perfect. And I	actually > ashley | admitting > going to wedding
+522	3692.10	3693.58	doctor	low		As I should be.	
+523	3694.07	3694.99	patient	low		yes.	
+524	3695.30	3696.78	doctor	low		Could you just	
+525	3697.91	3700.43	patient	medium		This is why I'm having a hard time at this one.	at > right
+526	3701.38	3704.14	doctor	low		Because of your demand that you should be perfect?	
+527	3704.68	3728.12	patient	medium		Yes. So I apologize for not being able to come up with the perfect answer right now. But that is obviously how I torture myself throughout the day. So And, also, I really don't know what to say. I don't know how to dispute that one, and I don't know why I don't know how to dispute it.	- > for her
+528	3728.17	3729.09	doctor	low		Which one?	
+529	3730.08	3735.61	patient	low		The last one, about the phone call. I feel like the doctor was easy	
+530	3737.01	3751.36	patient	medium		That was easier to dispute. The one about me feeling like I shouldn't be feeling this was easier, but this one with the phone call really hurt hard. It is really hard.	this > - | hard > hurt
+531	3751.82	3754.42	doctor	low		So what? So it is hard.	
+532	3754.60	3756.32	patient	low		But I don't even have an answer.	
+533	3756.86	3760.26	doctor	low		Well, you started to dispute it. Get back to it.	
+534	3762.89	3766.93	doctor	medium		What is the right Irrational belief? And then dispute it.	right > -
+535	3768.05	3790.53	patient	medium		The irrational belief is that you're not going to like me anymore if I don't get here on time. And that you're going to not want me to come back and that you're going to be finished with this because you thought I was being irresponsible, that I wasn't here as I should be more responsible because I arranged to do the session with you.	that > but | more responsible > worse possible | to do > you
+536	3791.32	3798.32	doctor	medium		Mhmm. So first of all, were you aware that all of those assumptions are self created by you because?	mhmm so > the | of > -
+537	3799.66	3804.51	patient	medium		No. I'm not aware of that. No. I guess I am because you just pointed out.	no > now
+538	3804.83	3805.83	doctor	low		Okay.	
+539	3806.62	3808.26	patient	low		But I was not aware of that.	
+540	3809.23	3811.27	doctor	low		Okay. Can you read my mind?	
+541	3811.38	3811.98	patient	medium		No.	no > -
+542	3812.76	3824.09	doctor	low		So how can you assume with certainty that I have those attitudes that you assumed I would have, none of which I do or by the way or would have, by the way?	
+543	3825.70	3828.39	patient	medium		How can I? I can't.	
+544	3829.11	3839.71	doctor	medium		Well, notice that you told me that you believed in your drama queen friend who is not a doctor, who is telling you you're going to be paralyzed for the rest of your life.	who is > was
+545	3840.42	3841.34	patient	medium		Yes.	yes > cooking gas
+546	3841.68	3846.84	doctor	medium		It is the same tendency to assume and not question. Assume and not question.	it > - | assume and > assuming
+547	3846.98	3847.66	patient	low		Okay.	
+548	3848.49	3852.68	doctor	low		So time is moving on, and we're not going to have time now.	
+549	3854.68	3860.07	patient	high	c	Let me just borrow the pen. I want to just write a few things down to remind myself.	let me > or maybe you | pen > pain | down > done
+550	3860.48	3863.40	doctor	low		Okay. Write them down, and then I'll talk to you.	
+551	3864.36	3867.48	patient	low		Okay. Thank you. I could do both.	
+552	3867.86	3873.65	doctor	low		No. Focus. Focus on one thing at a time. How is that for a quaint idea?	
+553	3877.84	3878.52	patient	low		Okay.	
+554	3879.87	3889.59	doctor	medium		Okay. So you haven't disputed all of the irrational beliefs that you came up with. You came up with a good many. Well done with that.	rational > irrational
+555	3891.81	3898.24	doctor	medium		And in the interest of time, just working now on those ones you did dispute in the last ten minutes,	dispute > to see it
+556	3899.09	3900.01	patient	low		Okay.	
+557	3900.29	3906.80	doctor	medium		come up with the effective new philosophy in relation to the irrational belief that you've disputed	effective > active | belief > beliefs
+558	3906.77	3907.45	patient	low		Okay.	
+559	3907.96	3909.36	doctor	low		imperfectly.	
+560	3910.92	3912.40	doctor	low		Did you hear that?	
+561	3913.22	3915.18	patient	low		Imperfectly. Yeah.	
+562	3915.24	3915.92	doctor	low		Right.	
+563	3918.41	3929.77	patient	medium		The effective new philosophy. Let's do the doctor one or the going to the doctor and should be feeling better. Can we do that?	the > - | can > -
+564	3930.12	3930.72	doctor	medium		Mhmm.	mhmm > -
+565	3934.05	3936.57	doctor	low		There may be no perfect solution.	
+566	3937.03	3940.42	patient	low		Okay. There may be no perfect solution for what I'm experiencing.	
+567	3941.33	3950.62	doctor	low		And I can keep investigating. I can stand not having the one perfect solution, which may not even exist. How does that sound?	
+568	3951.38	3964.30	patient	medium		Sounds great. There may be no perfect solution. I will continue to investigate and check out different options in order to feel better physically. But it may may not be one perfect answer.	sounds great > trumpgret | but it may > -
+569	3965.29	3967.17	doctor	low		And can I stand it?	
+570	3967.16	3973.59	patient	medium		I And I can stand it. I'm not going to fall apart or play woe me or	i > - | woe > with
+571	3974.09	3975.57	doctor	low		Unless you let yourself.	
+572	3975.80	3977.84	patient	medium		unless I allow myself to.	
+573	3979.08	3989.11	doctor	medium		And when you make yourself depressed about either your physical condition or you're doing this process imperfectly, what is the effective new philosophy?	imperfectly > in perfectly
+574	3989.37	4013.58	patient	medium		To remind myself that I am a fallible human that does make mistakes, that doesn't do everything exactly like an ingredient that you put together, and come up with something perfect. Model person. And that I'll still be loved. And if I'm not loved, then that is I have to love myself so that	to > - | a > - | that > but | i ll > all | - > it
+575	4013.83	4016.51	doctor	low		I can accept myself unconditionally.	
+576	4017.22	4024.80	patient	medium		I can I can? I can still accept myself despite not being a perfect human. There is no such thing.	is > s
+577	4025.35	4027.31	doctor	low		What was the last thing you said?	
+578	4028.20	4030.01	patient	low		There is no such thing.	
+579	4030.66	4033.11	doctor	low		Good to hear you say that. Right.	
+580	4033.49	4036.57	patient	low		It is really scary to do this kind of stuff, though.	
+581	4037.22	4048.26	doctor	medium		You're making it scary by demanding what? Here we go here we go again. Good that you're noticing this. What are you telling yourself to make make it scary?	here we go > eureka | good that > goodbye
+582	4049.67	4053.63	patient	low		I can't believe I've been like this for thirty five years and never knew.	
+583	4055.03	4068.28	patient	medium		And that I didn't and I didn't recognize what have you been doing, Jessa. You went to therapy. You've you went to school for this. You should know more.	that > - | jessa > just a | therapy > farabee | ve > -
+584	4069.30	4078.22	doctor	medium		So are you willing to accept that up until this recent point, you haven't known more? Because if you had known more, you might have done things differently.	known > no
+585	4078.19	4078.78	patient	low		Yes.	
+586	4080.26	4081.82	doctor	medium		But here we are now.	now > -
+587	4083.33	4085.20	doctor	low		The past is the past.	
+588	4085.55	4086.07	patient	low		Yes.	
+589	4087.01	4108.80	doctor	medium		And you have the freedom and choice to imperfectly, step by step, work on creating a healthier inner emotional life. Yay. So dwell on what you didn't know about how you suffered or think about I'm ready I'm already changing myself at times, and I can continue to. Your choice.	work on > regarding | yay > yes
+590	4109.16	4109.69	patient	low		Okay.	
+591	4110.40	4121.81	doctor	medium		Yes. So in the time we've had tonight, we act We actually didn't even discuss your last week's homework, which was to	act we > actually
+592	4121.42	4124.98	patient	low		Dispute the whole weekend with my parents.	
+593	4125.46	4142.64	doctor	medium		to dispute ideas about your parents and write down useful eats. In a few of our sessions, you pointed out included tonight that you would like more comfort and familiar Familiarity with the d step and the e step.	and > in the | useful eats > used to eat | familiarity > familiar | step > stuff | e step > easter
+594	4142.42	4143.34	patient	medium		Mhmm.	mhmm > -
+595	4144.12	4147.19	doctor	low		And that will only come with From practice,	
+596	4147.22	4148.54	patient	low		That is true.	
+597	4148.84	4151.84	doctor	low		including making mistakes and not making mistakes.	
+598	4151.94	4152.78	patient	low		True.	
+599	4153.31	4155.35	doctor	low		So did you do your homework?	
+600	4154.82	4155.98	patient	low		Yes. I did.	
+601	4156.83	4159.19	doctor	medium		Did did you feel some progress?	did > -
+602	4159.44	4174.47	patient	medium		Yeah. I did. I did. I definitely felt progress. I think that it clearly It was easy to do other stuff. It has been up until now, the other stuff, the beliefs that I had, the a's at all.	it > and | the > about
+603	4177.07	4179.91	patient	low		And then when it came to the	
+604	4180.45	4181.37	doctor	low		Disputing.	
+605	4182.91	4194.82	patient	low		disputing part, it's a little harder. But it definitely got easier as I did more because I did a bunch. So, yeah, it just	
+606	4196.54	4202.50	patient	medium		We are creatures of habit. And so I This is a new habit.	i > - | a > the | habit > hobbit
+607	4203.44	4205.80	doctor	medium		If we let ourselves be	
+608	4206.95	4216.91	patient	low		So, yes, when we let ourselves to be So this is a new These are new habitual things that I	
+609	4217.14	4218.62	doctor	medium		New behaviors.	behaviors > behavior
+610	4218.26	4224.46	patient	medium		new behaviors that I need to or not need to No. No.	- > know | no that would be > baby
+611	4224.66	4226.23	doctor	low		That would be good for you.	
+612	4226.50	4245.64	patient	medium		That would be helpful for me in order to be happier and not to feel this enormous amount of pressure that I never realized I did until now, which is astonishing to tell you the truth. I can't really lie about it. And I think like anything, I guess, with over time, you build a different mantra.	really > - | over time > overtime
+613	4246.30	4248.65	doctor	low		If you put that in the effort,	
+614	4248.54	4249.22	patient	low		Yeah.	
+615	4250.13	4259.05	doctor	medium		which takes, first, awareness and catching the old habitual thoughts and actions and challenging, not leaving them unquestioned.	and > in | unquestioned > on question
+616	4259.03	4259.63	patient	low		Right.	
+617	4260.77	4283.38	doctor	medium		It can be enlightening if you choose to see that it See it that way, the situation on Friday night where you unthinkingly took literally didn't question what the guy told you, and the result was hysteria. And then when you stopped and thought about it, you felt a calm within a you felt calm within a very short time.	and > in | a > -
+618	4284.02	4306.99	patient	medium		It was a short time. And the good news, I know we have to come to an end now in this session. But the good news was that I did actually speak to him the next day. And he was angry at me because I did actually read out Reach out to tell him that I was going to the doctor. And I used your tactic to tell him that I wasn't going right away.	and > in | this > the | but the > with a | out > -
+619	4308.64	4336.28	patient	medium		It was an hour and a half before. I was still just reeling over what had happened and did really feel like calling him. And I did actually He reached out to me. And I said, I want to let you know that as much as you might think you knew about Knew a lot about a herniated disc, thank you for sharing. I did do some research myself. And as much as you thought x, y, and z	reeling > really | and > to | think > see | knew > the new | you > he
+620	4337.06	4360.61	patient	medium		wasn't exactly what you said. So next time, maybe just be a little more cautious before you start sharing information with people that you think might be in their best interest but really isn't what is the reality. And I was pretty assertive with him, which is new for me. So I guess if I want to focus on what I did Yeah.	maybe > baby
+621	4361.17	4362.10	doctor	low		Well done.	
+622	4363.58	4365.70	patient	medium		So, yeah, it felt good, actually.	felt > s all
+623	4366.23	4370.03	doctor	low		So you've been assertive with your drama queen friend,	
+624	4371.35	4373.79	doctor	medium		and you've been assertive with your dad.	and you ve been assertive > minnesota
+625	4373.58	4374.26	patient	low		Yes.	
+626	4374.79	4377.23	doctor	medium		And your dad hasn't disowned you yet.	disowned > disowns
+627	4377.32	4378.32	patient	medium		No.	no > now
+628	4378.88	4383.80	doctor	medium		And I don't know what what your friend is going to do, but whatever he	but > or
+629	4384.20	4386.16	patient	medium		My friend. Oh, yeah. The friend.	the friend > -
+630	4386.47	4389.56	doctor	low		Yes. Who told you that you were going to be	
+631	4389.98	4395.94	patient	low		You didn't call him the drama queen friend, so I didn't know who you were talking about.	
+632	4395.91	4398.67	doctor	medium		oh, your drama queen friend. Yes.	friend > friends
+633	4398.62	4400.50	patient	low		The drama queen friend. Okay.	
+634	4401.27	4420.15	doctor	medium		However, it would be very good for you if he did do another performance like that to give you the opportunity to assess how much you're going to take him seriously or not and to give you the opportunity to not upset yourself. However, we saw We shall see. What will be, will be.	did > could | saw > so
+635	4420.56	4447.44	doctor	medium		But the important thing now is to keep on practicing your awareness. And I hope the willingness to continue to be gentler on gentler on yourself and unconditionally accepting and at peace with you as an imperfect human being like the rest of us. An imperfect human being who is blessed with many gifts, by the way. It is not about about not enjoying your assets.	i hope > help | and > in | accepting > accepted | - > improper | it is > there s | about > -
+636	4447.44	4448.44	patient	low		Right.	
+637	4448.83	4451.19	doctor	low		Celebrate them. Enjoy them.	
+638	4450.96	4451.56	patient	medium		Right.	right > -
+639	4452.83	4475.13	doctor	medium		But know that they're just assets. And, essentially, with or without them, you're acceptable. If you make mistakes, the mistakes may not be permanent. You can work on changing them, but you are a person of worth, bottom line, full stop. That would be a good, healthy view to work on having more of more of the time.	re > are | assets > asked | you re > your | full stop > - | view > being
+640	4475.31	4476.39	patient	low		Thank you, Debbie.	
+641	4476.67	4478.07	doctor	medium		Yes, Jessa.	jessa > jessica
+642	4478.36	4479.61	patient	low		Very helpful.	
+643	4479.87	4487.91	doctor	medium		Homework. What do you think would be helpful what do you think would be helpful for you to work on this week?	- > do you
+644	4488.52	4517.55	patient	medium		I think what actually would be helpful, instead of focusing on the should, the must, and writing that down, I think talking about it how you did with the next step, like, going that next level. Because I think it's important for me to really get the concept that it's not just I should be. Like, it's not so simple as I should be a good student. It is. If I'm not, like,	should > shud | must > musk
+645	4517.74	4529.35	patient	low		in other words, all the worst possible putting it all out there in terms of what I really think, not just going by the books and looking at homework of	
+646	4530.04	4534.56	doctor	low		So be more thorough in your expression of your irrational beliefs.	
+647	4534.19	4535.03	patient	low		Exactly.	
+648	4535.64	4536.24	doctor	medium		Mhmm.	mhmm mhmm it is > that s
+649	4537.84	4549.88	patient	medium		Really investigating it instead of just, like, giving you a performance of of this is what I should say to Debbie when she comes. Really doing my own.	of of > so | debbie > demi | - > you
+650	4550.39	4550.91	doctor	low		Mhmm.	
+651	4552.53	4580.48	patient	medium		Well, meaning that I, in other words, if you give me homework, you know my thought already. It is, well, you know, because you're not a psychic, but you kind of get the theme of how I think, which is that I should do my homework. And so if I'm doing it, I'm doing it to give to you. Like, I did my work. Or I'm doing it because I'm really investigated where the sort of	know > don t | and > in
+652	4581.00	4603.55	patient	medium		The thought sort of goes astray. That it is so I think the best for me right now would be to investigate, to see To really stop and think and go through it instead of just anyone can write down a bunch of I shouldn't be perfect. I should be That is so easy. That that is not.	shouldn t > should have
+653	4604.48	4611.96	doctor	medium		It is not so easy for everyone and anyone, but but, apparently, that is easier for you than the disputing.	disputing > disputed
+654	4613.18	4615.14	patient	medium		It is easier than disputing. Yeah.	disputing yeah > dispute india
+655	4615.72	4622.97	doctor	medium		And what you've recognized tonight is that it will serve you well to be more thorough in expressing the irrational beliefs.	ve recognized > recognize | in > and | rational > irrational
+656	4623.32	4624.01	patient	low		Yes.	
+657	4624.62	4629.54	doctor	medium		So, yes, let's make the That a part of your homework. May I give you more?	a part > apart
+658	4629.50	4632.58	patient	medium		Oh, yeah. And then the disputing, of course.	the disputing > that is speeding
+659	4633.58	4651.54	doctor	medium		Well, I want the whole a b c d e. I want the whole enchilada, as they would say. I don't know who came up with that expression. But So, yes, I would like you to do a good number of the a, b, c, d, e's all the way, the full process.	a b c d e > abcde | a b c d e s > abcde
+660	4651.99	4652.60	patient	low		Okay.	
+661	4653.25	4665.85	doctor	medium		Thoroughly. So, yes, more thoroughly b, which is what you just came up with, would be good for you. And thoroughly a, thoroughly c, thoroughly d, and thoroughly e.	b > be | thoroughly > sara lee | thoroughly c thoroughly > the release easterly | and thoroughly e in > p really eat i m
+662	4666.18	4667.10	patient	low		Alright.	
+663	4667.39	4673.19	doctor	medium		In past weeks, you've said you're really comfortable with d and e. So,	and > -
+664	4672.89	4673.82	patient	medium		Mhmm.	mhmm > -
+665	4674.19	4675.91	doctor	low		yes, more of	
+666	4676.25	4677.66	patient	medium		More of D and E.	and e > d
+667	4678.03	4678.63	doctor	low		Yes.	
+668	4678.96	4679.88	patient	low		Okay.	
+669	4680.07	4685.47	doctor	medium		Whilst reminding yourself that you don't need to do it perfectly well.	whilst > will
+670	4685.12	4685.80	patient	low		Right.	
+671	4686.55	4693.23	doctor	low		I'm urging you to do it the best you can. And when we get together for next session, we will go over that.	
+672	4693.30	4694.62	patient	low		Okay. Sounds good.	
+673	4695.24	4705.53	doctor	medium		Specifically, I would like you and tell me what you think of this to do one or some a, b, c, d, e's in relation to when you make yourself feel depressed.	a b c d e s in > abcde
+674	4705.47	4706.07	patient	low		Okay.	
+675	4707.16	4717.76	doctor	medium		And could include one around the activating activating event connected to your girlfriend and your expectations of your Of yourself.	the activating > that activated | your > yourself
+676	4719.06	4737.82	doctor	medium	c	So on the depression, you can use the instance of your girlfriend in anything and everything else. I'm sure the week will bring you opportunities. And, again, I'm just underlining the primary goal of of your homework in this coming week is greater thoroughness.	in > and | of > - | thoroughness > service
+677	4737.90	4738.66	patient	low		Greater.	
+678	4739.78	4750.02	doctor	medium		And identifying the b's that you come up with that and the d's and the e's, which for a few weeks you have said you're not really comfortable with.	identifying > identify meeting | b s > beast | d s > deez | e s which > eve switch
+679	4749.81	4750.74	patient	medium		Mhmm.	mhmm > -
+680	4750.93	4752.10	doctor	low		Make sense?	
+681	4751.97	4752.50	patient	low		Yeah.	
+682	4752.93	4754.02	doctor	low		Will you do that?	
+683	4754.63	4758.11	patient	medium		It makes imperfect sense. No. I'm kidding.	imperfect > perfect | no > know
+684	4762.39	4766.75	doctor	medium		Alright. Any final comments, thoughts, or questions before we finish tonight?	- > hahaha | we > you
+685	4767.37	4783.92	patient	medium		So just so that I'm making sure that I'm understanding this really, what is this What what this down to? And the gist of REBT is that we do make ourselves depressed.	so > - | what what this down to > sound too
+686	4784.42	4789.24	doctor	low		Yes. Which is not to deny that in some people. There is the	
+687	4789.16	4790.64	patient	low		There is the biochemical.	
+688	4791.52	4793.88	doctor	low		the biochemical components.	
+689	4793.89	4797.69	patient	medium		Yeah. That was my essential question. Yeah?	yeah > you
+690	4798.08	4803.49	doctor	medium		Okay. However, when one comes up with very clear shoulds,	ok however when 1 comes up with > -
+691	4803.41	4805.94	patient	low		You kind of see	
+692	4805.36	4810.36	doctor	low	c	and you're not in a feeling of depression for days and months and weeks,	
+693	4810.25	4810.85	patient	medium		Right.	right true > -
+694	4811.92	4820.13	doctor	medium		it is fairly safe to assume that it is not the biochemical but your shoulds that are creating or largely creating it.	it > - | shoulds > shirts
+695	4820.45	4822.41	patient	medium		True. That makes sense. Yeah.	yeah > -
+696	4822.89	4831.56	doctor	low		You know, it is it is it is often fairly clear when there is also the biochemical.	
+697	4831.27	4832.35	patient	low		I see.	
+698	4832.95	4839.56	doctor	medium	c	Would you agree with me in your instance that you described tonight despite being on steroids and the pain?	instance > innocence
+699	4839.91	4840.59	patient	low		Yes.	
+700	4840.81	4842.45	doctor	medium		It was your should.	should > shed
+701	4842.80	4844.28	patient	medium		It was my should.	should > son
+702	4844.33	4845.33	doctor	low		Alright?	
+703	4846.64	4849.64	patient	low		It is. It is the way I talk to myself.	
+704	4849.85	4854.29	doctor	low		So any other	
+705	4852.40	4857.71	patient	low		It is just hard to know what comes first. But I think if we start with	
+706	4857.97	4860.41	doctor	medium		just do your a b c's. How	a b c s > abcs
+707	4860.47	4862.43	patient	low		Okay. Fine. I got it.	
+708	4863.57	4867.86	doctor	low		are you feeling now in comparison to how you felt an hour or so ago?	
+709	4868.07	4873.80	patient	low		Definitely better. More empowered and more ready to sort of attack a lot of these thoughts and	
+710	4873.99	4875.63	doctor	medium		The irrational.	the irrational > what are rational
+711	4876.07	4878.28	patient	medium		attack the irrational beliefs. Yeah.	yeah > the app
+712	4878.87	4883.31	doctor	low		Are you feeling as frustrated, anxious, or depressed as you?	
+713	4883.83	4886.19	patient	medium		Not as much. Not as much.	not > -
+714	4886.74	4888.79	doctor	low		And why do you think that is?	
+715	4888.63	4895.87	patient	medium		Because I'm recognizing what is actually creating these disturbing emotions and situations that	because > cuz
+716	4894.18	4901.33	doctor	medium		So you're feeling. You said more empowered. You're feeling, therefore, I guess, less a victim of the circumstances.	empowered > powers
+717	4901.17	4902.65	patient	low		right. Right.	
+718	4904.17	4915.69	doctor	medium		And you have a different A slightly different attitude. So I'm just pointing out to you, noticing yourself. You have related to related to me that you feel different in a better way.	to > till | noticing > notice in | in a > and what
+719	4915.51	4916.51	patient	low		Yes. I do.	
+720	4917.41	4919.13	doctor	low		You did it. Did you see that?	
+721	4919.31	4920.23	patient	medium		Mhmm.	mhmm > -
+722	4920.61	4922.41	doctor	low		Okay. Well done.	
+723	4922.35	4923.11	patient	low		Thank you.	
+724	4923.73	4925.13	doctor	low		Keep up the good work.	

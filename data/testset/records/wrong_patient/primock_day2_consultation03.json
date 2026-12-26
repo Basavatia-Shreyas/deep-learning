@@ -1,0 +1,57 @@
+{
+ "patient_id": "pt_cf730ac4",
+ "visit_date": "2024-06-01",
+ "medications": [
+  {
+   "name": "microgynon",
+   "status": "active",
+   "authored_on": "2022-11-05"
+  },
+  {
+   "name": "ferrous sulfate",
+   "status": "stopped",
+   "authored_on": "2018-06-01",
+   "stopped_on": "2023-03-30"
+  },
+  {
+   "name": "hydrocortisone",
+   "status": "stopped",
+   "authored_on": "2017-11-08",
+   "stopped_on": "2023-10-13"
+  }
+ ],
+ "conditions": [
+  {
+   "name": "appendicitis",
+   "status": "resolved",
+   "date": "2021-04-14"
+  },
+  {
+   "name": "iron deficiency anemia",
+   "status": "resolved",
+   "date": "2019-08-24"
+  },
+  {
+   "name": "eczema",
+   "status": "resolved",
+   "date": "2021-07-21"
+  }
+ ],
+ "procedures": [
+  {
+   "name": "appendectomy",
+   "date": "2018-08-09"
+  }
+ ],
+ "tests": [
+  {
+   "name": "abdominal ultrasound",
+   "date": "2022-09-29"
+  },
+  {
+   "name": "ferritin",
+   "date": "2022-09-25"
+  }
+ ],
+ "allergies": []
+}

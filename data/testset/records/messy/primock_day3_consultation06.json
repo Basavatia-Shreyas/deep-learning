@@ -1,0 +1,91 @@
+{
+ "patient_id": "pt_38b9db28",
+ "visit_date": "2024-06-01",
+ "medications": [
+  {
+   "name": "CETIRIZINE",
+   "status": "stopped",
+   "authored_on": "2017-09-16",
+   "stopped_on": "2024-01-13",
+   "dose_text": "take as directed"
+  },
+  {
+   "name": "ferrous sulfate",
+   "status": "stopped",
+   "authored_on": "2018-01-13",
+   "stopped_on": "2021-12-17"
+  }
+ ],
+ "conditions": [
+  {
+   "name": "impacted wisdom teeth",
+   "status": "resolved",
+   "date": "2021-10-04"
+  },
+  {
+   "name": "appendiciis",
+   "status": "resolved"
+  },
+  {
+   "name": "seasonal allergic rhiitis",
+   "status": "resolved",
+   "date": "2018-08-25"
+  },
+  {
+   "name": "WRIST FRACTURE",
+   "status": "resolved"
+  },
+  {
+   "name": "IRON DEFICIENCY ANEMIA",
+   "status": "resolved",
+   "date": "2017-10-23"
+  }
+ ],
+ "procedures": [
+  {
+   "name": "wisdom tooth extraction",
+   "date": "2017-10-03"
+  },
+  {
+   "name": "closed reduction"
+  },
+  {
+   "name": "APPENDECTOMY",
+   "date": "2017-03-25"
+  },
+  {
+   "name": "wisdom tooth extraction",
+   "date": "2017-10-03"
+  }
+ ],
+ "tests": [
+  {
+   "name": "feritin"
+  },
+  {
+   "name": "ferritin"
+  },
+  {
+   "name": "abdominal ultraound",
+   "date": "2022-03-04"
+  },
+  {
+   "name": "DENTAL X RAY",
+   "date": "2023-08-03"
+  },
+  {
+   "name": "wrist x ray",
+   "date": "2024-02-24"
+  },
+  {
+   "name": "ALLERGY SKIN TEST",
+   "date": "2023-10-22"
+  }
+ ],
+ "allergies": [
+  {
+   "name": "penicillin",
+   "date": "2021-05-28"
+  }
+ ]
+}

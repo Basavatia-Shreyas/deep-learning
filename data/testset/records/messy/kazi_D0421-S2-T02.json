@@ -1,0 +1,82 @@
+{
+ "patient_id": "pt_17d19a51",
+ "visit_date": "2024-06-01",
+ "medications": [
+  {
+   "name": "FERROUS SULFATE",
+   "status": "stopped",
+   "authored_on": "2020-10-15",
+   "stopped_on": "2023-06-28",
+   "dose_text": "bid prn"
+  },
+  {
+   "name": "onzetra",
+   "status": "stopped",
+   "stopped_on": "2023-10-23"
+  },
+  {
+   "name": "benzoyl peroide",
+   "status": "stopped",
+   "authored_on": "2021-08-22",
+   "stopped_on": "2023-07-28",
+   "dose_text": "1 tab po qd"
+  }
+ ],
+ "conditions": [
+  {
+   "name": "impacted wsdom teeth",
+   "status": "resolved"
+  },
+  {
+   "name": "migraines NOS",
+   "status": "active",
+   "date": "2021-05-25"
+  },
+  {
+   "name": "iron deficiency anemia",
+   "status": "active"
+  },
+  {
+   "name": "recurrent tonsillitis",
+   "status": "resolved",
+   "date": "2015-05-03"
+  },
+  {
+   "name": "acne vularis",
+   "status": "active",
+   "date": "2015-08-23"
+  },
+  {
+   "name": "migraine",
+   "status": "active",
+   "date": "2021-05-25"
+  }
+ ],
+ "procedures": [
+  {
+   "name": "TONSILLECTOMY"
+  },
+  {
+   "name": "wisdom tooth extraction",
+   "date": "2019-11-11"
+  }
+ ],
+ "tests": [
+  {
+   "name": "throat cultre"
+  },
+  {
+   "name": "ferritin",
+   "date": "2022-01-29"
+  },
+  {
+   "name": "dental x ray",
+   "date": "2023-01-03"
+  },
+  {
+   "name": "dental x ray",
+   "date": "2023-01-03"
+  }
+ ],
+ "allergies": []
+}

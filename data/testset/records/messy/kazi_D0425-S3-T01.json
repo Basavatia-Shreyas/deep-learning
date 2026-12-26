@@ -1,0 +1,91 @@
+{
+ "patient_id": "pt_37f2eca1",
+ "visit_date": "2024-06-01",
+ "medications": [
+  {
+   "name": "wal zyr",
+   "status": "active",
+   "authored_on": "2023-01-09",
+   "dose_text": "bid prn"
+  },
+  {
+   "name": "cholecalciferol",
+   "status": "active",
+   "authored_on": "2023-09-18",
+   "dose_text": "take as directed"
+  },
+  {
+   "name": "chlecalciferol",
+   "status": "active",
+   "authored_on": "2023-09-18",
+   "dose_text": "take as directed"
+  },
+  {
+   "name": "del aqua",
+   "status": "active",
+   "authored_on": "2020-11-13"
+  }
+ ],
+ "conditions": [
+  {
+   "name": "seasonal allergic rhinitis",
+   "status": "active",
+   "date": "2018-04-03"
+  },
+  {
+   "name": "appedicitis",
+   "status": "resolved",
+   "date": "2019-09-01"
+  },
+  {
+   "name": "vitamin d deficiency",
+   "status": "active"
+  },
+  {
+   "name": "IMPACTED WISDOM TEETH",
+   "status": "resolved",
+   "date": "2018-12-11"
+  },
+  {
+   "name": "ACNE VULGARIS",
+   "status": "active",
+   "date": "2021-02-25"
+  },
+  {
+   "name": "impacted wisdom teeth",
+   "status": "resolved",
+   "date": "2018-12-11"
+  }
+ ],
+ "procedures": [
+  {
+   "name": "appendectomy",
+   "date": "2018-09-18"
+  },
+  {
+   "name": "appendectomy",
+   "date": "2018-09-18"
+  },
+  {
+   "name": "WISDOM TOOTH EXTRACTION",
+   "date": "2021-02-21"
+  }
+ ],
+ "tests": [
+  {
+   "name": "allergy skintest",
+   "date": "2022-02-11"
+  },
+  {
+   "name": "VITAMIN D LEVEL"
+  },
+  {
+   "name": "DENTAL X RAY"
+  },
+  {
+   "name": "abdominal ultrasound",
+   "date": "2023-01-28"
+  }
+ ],
+ "allergies": []
+}

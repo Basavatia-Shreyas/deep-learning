@@ -1,0 +1,73 @@
+{
+ "patient_id": "pt_100c0bd1",
+ "visit_date": "2024-06-01",
+ "medications": [
+  {
+   "name": "benzoyl peroxide",
+   "status": "active",
+   "authored_on": "2020-08-14"
+  },
+  {
+   "name": "decara",
+   "status": "active",
+   "authored_on": "2023-10-18"
+  }
+ ],
+ "conditions": [
+  {
+   "name": "appendicitis",
+   "status": "resolved",
+   "date": "2018-07-10"
+  },
+  {
+   "name": "reurrent tonsillitis",
+   "status": "resolved",
+   "date": "2017-03-09"
+  },
+  {
+   "name": "VITAMIN D DEFICIENCY",
+   "status": "active",
+   "date": "2021-05-17"
+  },
+  {
+   "name": "appendiitis",
+   "status": "resolved",
+   "date": "2018-07-10"
+  },
+  {
+   "name": "ACNE VULGARIS",
+   "status": "active"
+  }
+ ],
+ "procedures": [
+  {
+   "name": "APPENDECTOMY",
+   "date": "2016-05-30"
+  },
+  {
+   "name": "TONSILLECTOMY"
+  },
+  {
+   "name": "appendectomy",
+   "date": "2016-05-30"
+  }
+ ],
+ "tests": [
+  {
+   "name": "VITAMIN D LEVEL",
+   "date": "2023-04-12"
+  },
+  {
+   "name": "abdominal ultrasound"
+  },
+  {
+   "name": "THROAT CULTURE"
+  }
+ ],
+ "allergies": [
+  {
+   "name": "latex",
+   "date": "2019-01-22"
+  }
+ ]
+}

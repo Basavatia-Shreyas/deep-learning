@@ -1,0 +1,46 @@
+{
+ "patient_id": "pt_7b7f8aa3",
+ "visit_date": "2024-06-01",
+ "medications": [
+  {
+   "name": "SUMATRIPTAN",
+   "status": "active",
+   "authored_on": "2022-08-29",
+   "dose_text": "1 po qhs"
+  },
+  {
+   "name": "cetirizine",
+   "status": "active",
+   "authored_on": "2023-05-19"
+  },
+  {
+   "name": "gynecort",
+   "status": "active",
+   "authored_on": "2022-11-26"
+  }
+ ],
+ "conditions": [
+  {
+   "name": "eczema",
+   "status": "active",
+   "date": "2016-11-13"
+  },
+  {
+   "name": "migraines NOS",
+   "status": "active"
+  },
+  {
+   "name": "SEASONAL ALLERGIC RHINITIS",
+   "status": "active",
+   "date": "2020-06-09"
+  }
+ ],
+ "procedures": [],
+ "tests": [
+  {
+   "name": "allergyskin test",
+   "date": "2024-01-14"
+  }
+ ],
+ "allergies": []
+}

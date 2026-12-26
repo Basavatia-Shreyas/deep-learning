@@ -1,0 +1,51 @@
+{"speaker": "doctor", "text": "So, What brought you here today?"}
+{"speaker": "patient", "text": "Doctor, I have been having shortness of breath, and I have been feeling fatigue for the past two weeks. The pain is just so much; you know how bad it is when you are struggling with your breath. Then another thing is fatigue. The fatigue is just constant, it never goes, it doesn't want to go."}
+{"speaker": "doctor", "text": "Okay, So can you tell me more about it?"}
+{"speaker": "patient", "text": "When it starts, it feels as if I am, I am looking for my breath, as in, as in I am gasping for my breath, like something is choking me, as if I am going to die the next minute and it actually started small gradually."}
+{"speaker": "doctor", "text": "Okay. I will be asking you few more questions about that. You said shortness of breath started gradually. Can you explain on the fatigue, Is there any thing you do that makes it worse?"}
+{"speaker": "patient", "text": "Yes Doctor. The fatigue is just constant. It doesn't go at all and it doesn't matter what I do, it will still be there and it doesn't even have any time that it use to come. I always feel the same way morning, afternoon and night. The thing is just there."}
+{"speaker": "doctor", "text": "Okay, Is there any other symptoms you get, like chest pain, palpitation, dizziness, or fainting?"}
+{"speaker": "patient", "text": "No, not at all, just cough."}
+{"speaker": "doctor", "text": "Okay, When the cough comes, How long does it last? Does it come during the day or at night? At what time does it normally come?"}
+{"speaker": "patient", "text": "The truth is that the cough comes, it comes on its own, but mostly, it used to come at night. It used to disturb me well at night."}
+{"speaker": "doctor", "text": "Okay, Is there any other thing that makes the shortness of breath worse? Like standing up, lying flat, exertion? Do you feel relieved by any of those things?"}
+{"speaker": "patient", "text": "Yes, yes it's worse on exertion and even when I'm lying flat. But, but whenever I shift like this and sit down, sit up, I will feel better. The thing will no longer be disturbing me that much again. So I think its better when I'm sitting up."}
+{"speaker": "doctor", "text": "Okay, on a scale of 1-10, Can you describe how bad it is?"}
+{"speaker": "patient", "text": "I would say 10 Doc. 10"}
+{"speaker": "doctor", "text": "Okay, What do you think could be causing this?"}
+{"speaker": "patient", "text": "I don't know. I really don't know."}
+{"speaker": "doctor", "text": "Are you worried about it?"}
+{"speaker": "patient", "text": "I am really scared, I am afraid because my father died of stroke. I am scared."}
+{"speaker": "doctor", "text": "I am sorry to hear about that. It must have been very difficult. Is there any thing you think I can help you do today?"}
+{"speaker": "patient", "text": "Doc, You have so many things to for me because I want to feel better. I just want you to tell me that I will be fine and you would do everything in your power to make sure that I am fine."}
+{"speaker": "doctor", "text": "okay, if I heard you correctly, you said you've been having shortness of breath, and you've been feeling fatigued for the past two weeks. Okay, you said when it starts, you start gasping for breath, like something is choking you as if you are going to die today or tomorrow, and it started gradually. Okay, I have few more questions to ask on your symptoms. Any pain or swelling in your legs or abdomen? Is there any cough, or like dry cough?"}
+{"speaker": "patient", "text": "Yes, my legs are swollen, they are swelling up, even my abdomen, they are swelling up too and that cough I told you about that time, its dry cough."}
+{"speaker": "doctor", "text": "Do you have any other medical conditions?"}
+{"speaker": "patient", "text": "Yes, I do. I was diagnosed of hypertension. That should be 10 years ago and I didn't really manage it very well. It was poorly, very poorly controlled."}
+{"speaker": "doctor", "text": "Are you allergic to any drugs?"}
+{"speaker": "patient", "text": "No, not one that I know of. I am not."}
+{"speaker": "doctor", "text": "You mentioned that your father had a stroke. How old was he when he died?"}
+{"speaker": "patient", "text": "My father, was 60 years old when he died of a stroke."}
+{"speaker": "doctor", "text": "Any other medical problem that runs in your family?"}
+{"speaker": "patient", "text": "Yes, my mother has diabetes. she has diabetes."}
+{"speaker": "doctor", "text": "Okay, if I heard you correctly, you said , ok you said you have swellings in your legs and abdomen if I heard you correctly and your cough is very dry and you are diagnosed of hypertension last 10 years and it was poorly controlled and you also said your father had a stroke and died at 60 years, and you also said your mom is diabetic. Okay, I'm going to ask you a few more questions about yourself if you don't mind."}
+{"speaker": "patient", "text": "okay"}
+{"speaker": "doctor", "text": "Do you smoke?"}
+{"speaker": "patient", "text": "Yes I do, I smoke very well, very very well."}
+{"speaker": "doctor", "text": "Okay, how many do you smoke, like in a day, how often do you do it? Do you do it every day?"}
+{"speaker": "patient", "text": "Doctor, I smoke very well. I smoke like one pack of cigar every day, and I have done this for the, for thirty years now."}
+{"speaker": "doctor", "text": "All right, do you drink alcohol?"}
+{"speaker": "patient", "text": "yes, I do, I drink"}
+{"speaker": "doctor", "text": "Okay, how many do you drink, like, how often do you drink?"}
+{"speaker": "patient", "text": "I drink once in a while, its not every time. like when I go out to party with my, with some of my colleagues them, I use to drink like one or sometimes two."}
+{"speaker": "doctor", "text": "Okay, that means you prefer to smoke more than to drink?"}
+{"speaker": "patient", "text": "Yes, Doctor."}
+{"speaker": "doctor", "text": "Okay, do you take any recreational drugs?"}
+{"speaker": "patient", "text": "No, I don't, I can not."}
+{"speaker": "doctor", "text": "Okay, do you live by yourself? What I mean is, do you stay only you?"}
+{"speaker": "patient", "text": "No, doctor. I stay with my family, I stay with my wife and my daughter."}
+{"speaker": "doctor", "text": "Okay, your daughter of how many years, of how old?"}
+{"speaker": "patient", "text": "My daughter is just ten years old."}
+{"speaker": "doctor", "text": "Okay, Have you traveled abroad recently?"}
+{"speaker": "patient", "text": "No I've not traveled, I have been around for a while now."}
+{"speaker": "doctor", "text": "Okay, I'm going to go through what we've discussed so that anything I said and it wasn't what you said, you now let me know. At first, you said you are having shortness of breath, and you are feeling fatigued for the past two weeks, and the pain is just too much on you, the pain is just too much on you, and you do struggle with your breath, and the fatigue is constant. Okay, like something is choking you like you are going to die in next minute, and you said that it started gradually. Okay, like both in the morning, afternoon, and night, the fatigue is constant, and you said the shortness of breath is usually worse, like when you are lying and doing exertion, and on a scale of 10 and you also said your father died of stroke at 60 years. You said you have pain and swelling in your legs and abdomen, and your cough is usually dry; you also said your mom is diabetic. Okay, and you are hypertensive. Okay, and you do smoke and drink alcohol, too, but you smoke more than alcohol. And you don't take any recreational drugs. Okay, I just want to let you know that all these questions are as relevant as treatment. From the questions, we get the symptoms, and then we know the next step to follow. Okay, and you live with your wife and your daughter of ten years. Okay, you don't live alone, and you've never traveled abroad."}

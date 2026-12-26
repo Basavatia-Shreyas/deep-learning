@@ -1,0 +1,32 @@
+{"speaker": "doctor", "text": "Okay, what brought you here?"}
+{"speaker": "patient", "text": "I have a rectal bleeding and discomfort."}
+{"speaker": "doctor", "text": "How long does the bleeding started?"}
+{"speaker": "patient", "text": "It started two days ago."}
+{"speaker": "doctor", "text": "Okay, can you tell me more about this?"}
+{"speaker": "patient", "text": "The bleeding started 2 days ago. I feel pain. I have bright red stool - blood. I noticed it on toilet paper when i wanted to poop and it does not mix with stool and I have pain and discomfort in my rectal region. It's aching and itching."}
+{"speaker": "doctor", "text": "Did you have abdominal pain?"}
+{"speaker": "patient", "text": "I do not have abdominal pain."}
+{"speaker": "doctor", "text": "Did you have fever?"}
+{"speaker": "patient", "text": "I do not have fever."}
+{"speaker": "doctor", "text": "Did you have weight loss or changes in bowel habit?"}
+{"speaker": "patient", "text": "No."}
+{"speaker": "doctor", "text": "Did you have constipation?"}
+{"speaker": "patient", "text": "No"}
+{"speaker": "doctor", "text": "Did you have straining during bowel movement?"}
+{"speaker": "patient", "text": "No."}
+{"speaker": "doctor", "text": "Have you ever had any similar conditions like that in the past?"}
+{"speaker": "patient", "text": "No"}
+{"speaker": "doctor", "text": "Did you travel?"}
+{"speaker": "patient", "text": "No."}
+{"speaker": "doctor", "text": "Did you have any chronic disease?"}
+{"speaker": "patient", "text": "No."}
+{"speaker": "doctor", "text": "Have you ever undergo any surgery in the past?"}
+{"speaker": "patient", "text": "No."}
+{"speaker": "doctor", "text": "Have anybody in your family experienced anything like this?"}
+{"speaker": "patient", "text": "No."}
+{"speaker": "doctor", "text": "Do you drink?"}
+{"speaker": "patient", "text": "No, I did not drink."}
+{"speaker": "doctor", "text": "Did you take alcohol? Smoke cigarette?"}
+{"speaker": "patient", "text": "No."}
+{"speaker": "doctor", "text": "Do you have allergies to food, to any food?"}
+{"speaker": "patient", "text": "No"}

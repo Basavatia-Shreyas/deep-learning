@@ -1,0 +1,92 @@
+{
+ "patient_id": "pt_a16f0b13",
+ "visit_date": "2024-06-01",
+ "medications": [
+  {
+   "name": "cetirizine",
+   "status": "active",
+   "dose_text": "take as directed"
+  },
+  {
+   "name": "alkindi",
+   "status": "active"
+  },
+  {
+   "name": "BENZOYL PEROXIDE",
+   "status": "active",
+   "authored_on": "2023-03-06",
+   "dose_text": "take as directed"
+  },
+  {
+   "name": "hydrocortisone",
+   "status": "active"
+  }
+ ],
+ "conditions": [
+  {
+   "name": "eczema",
+   "status": "active",
+   "date": "2018-08-11"
+  },
+  {
+   "name": "recurrent tonsillitis",
+   "status": "resolved",
+   "date": "2017-06-01"
+  },
+  {
+   "name": "seasonal allergic rhinitis",
+   "status": "active",
+   "date": "2019-01-02"
+  },
+  {
+   "name": "abronchial asthma",
+   "status": "active",
+   "date": "2019-02-09"
+  },
+  {
+   "name": "abroncial asthma",
+   "status": "active",
+   "date": "2019-02-09"
+  },
+  {
+   "name": "WRIST FRACTURE",
+   "status": "resolved"
+  },
+  {
+   "name": "acne vulgaris",
+   "status": "active",
+   "date": "2016-05-03"
+  }
+ ],
+ "procedures": [
+  {
+   "name": "closed reduction"
+  },
+  {
+   "name": "tonsillectomy"
+  },
+  {
+   "name": "CLOSED REDUCTION"
+  },
+  {
+   "name": "tonsillectomy"
+  }
+ ],
+ "tests": [
+  {
+   "name": "alergy skin test"
+  },
+  {
+   "name": "THROAT CULTURE"
+  },
+  {
+   "name": "wrist x ray",
+   "date": "2022-08-19"
+  }
+ ],
+ "allergies": [
+  {
+   "name": "cephalein"
+  }
+ ]
+}

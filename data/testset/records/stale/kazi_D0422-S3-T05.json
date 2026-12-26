@@ -1,0 +1,69 @@
+{
+ "patient_id": "pt_3a5a21a1",
+ "visit_date": "2024-06-01",
+ "medications": [
+  {
+   "name": "hydrocortisone",
+   "status": "active",
+   "authored_on": "2023-04-25"
+  },
+  {
+   "name": "cholecalciferol",
+   "status": "active",
+   "authored_on": "2023-05-21"
+  }
+ ],
+ "conditions": [
+  {
+   "name": "anxiety",
+   "status": "active",
+   "date": "2021-10-28"
+  },
+  {
+   "name": "seasonal allergic rhinitis",
+   "status": "active",
+   "date": "2017-05-07"
+  },
+  {
+   "name": "eczema",
+   "status": "active",
+   "date": "2015-10-05"
+  },
+  {
+   "name": "wrist fracture",
+   "status": "resolved",
+   "date": "2016-01-18"
+  },
+  {
+   "name": "vitamin d deficiency",
+   "status": "active",
+   "date": "2019-06-12"
+  }
+ ],
+ "procedures": [
+  {
+   "name": "closed reduction",
+   "date": "2019-01-10"
+  }
+ ],
+ "tests": [
+  {
+   "name": "allergy skin test",
+   "date": "2022-04-16"
+  },
+  {
+   "name": "wrist x ray",
+   "date": "2022-06-12"
+  },
+  {
+   "name": "vitamin d level",
+   "date": "2023-04-28"
+  }
+ ],
+ "allergies": [
+  {
+   "name": "cephalexin",
+   "date": "2013-12-23"
+  }
+ ]
+}

@@ -1,0 +1,151 @@
+row	start	end	speaker	priority	checked	text	google_differs
+0	4.62	7.30	doctor	low		I am the psychiatrist here in this department.	
+1	7.82	11.78	patient	low		I came to see you because my GP sent me to see you, didn't he?	
+2	12.56	13.79	doctor	low		Yeah. Yeah.	
+3	13.87	18.30	patient	medium		He said come and see a trick cyclist because then you'll be alright.	because > cuz
+4	18.95	24.20	doctor	medium		Come and see a trick cyclist, a psychiatrist.	- > us
+5	24.66	47.46	patient	medium		Yeah. He not he not had time to listen to me, you see. Okay. He's a GP. He's a doctor. But I don't think he's very clever. He's not very clever because he's not okay. Getting to getting to this, you see, he won't let let me talk about this. He sorta listens to it sometimes, but then sometimes he doesn't.	he > - | sorta listens > sort of listen
+6	48.25	54.48	doctor	low		Right. Can I just clarify why you are here and why I'm here? I'm the psychiatrist.	
+7	55.12	59.16	patient	low		Well, I've come to see you in the emergency clinic today.	
+8	59.96	63.12	doctor	low		Okay. And your GP has asked me to see you?	
+9	63.76	76.58	patient	medium		So that's why I'm here. Is that right? Yeah. Because I got to tell you about this. There's important stuff in there. Really important stuff. Okay. Well, before we start with that, I come to see you.	because > cuz
+10	77.83	82.11	doctor	low		Can I just ask you what you would like me to call you? What name?	
+11	82.72	90.60	patient	low		Yeah. Name name is a game. I don't bother with names. That's just too good. Right. Okay. Call me Audrey.	
+12	91.77	101.08	doctor	medium		Okay. I'm the psychiatrist over here. Okay. Now what is Audrey? Can I ask you how old you are, Audrey?	the > a
+13	101.70	111.18	patient	medium		How old? Oh, don't. You're only as old as the woman you feel, aren't you? I feel quite young and better than most women in their twenties.	oh don t > is odell | twenties > 20s
+14	112.16	115.24	doctor	low		Right. Okay. So how old would that make you, Audrey?	
+15	115.78	144.82	patient	medium		My d ID would say I am thirty five, but I feel twenty three and free. Free food. Food for the soul. A nice bit of soul. Yeah. I. Right. A bit of fish? Ah, fantastic. I'm not half hungry. Right. You have any food? Any food here? You have any food? I'm starving. No? They won't be able to get you any food. Let's Okay. Now let's get back to this. This is important.	d > - | - > and | right > write | bit of > big | fantastic > fantast | 0.5 > - | no > now
+16	144.78	153.25	patient	medium		Yes. That's a good idea. Yep. Okay. This is why I'm here to talk to you about this. Right. Okay. To tell you what's going on.	yep > you
+17	153.92	156.20	doctor	low		Okay. Tell me a bit about this then.	
+18	156.89	171.18	patient	medium		Well, this is this is the work I've been doing, and it's really important. It It's my cure for world hungry Hunger. That's what it is. You know? It's all written down here. Well, it's not written down. It's here. It's at home, in my books at home.	it > if | my cure > mike here | well > while
+19	171.93	172.53	doctor	low		Right.	
+20	173.47	187.28	patient	medium		What I get from the papers, it I get is I get sort of clues, right, as to what I'm supposed to do now and how I'm supposed to get get the other clues to hone it down and come up with a final thing.	what > when | papers it > paper | sort of > soda | hone > hold
+21	188.35	191.59	doctor	medium		And how long has all of this been going on, would you say?	would > what
+22	192.22	194.34	patient	low	c	It's been for ages now.	
+23	194.68	196.48	doctor	low		How long would you say?	
+24	197.10	200.18	patient	high	c	Absolutely ages now. Well, I've been up all week.	ages > i just
+25	200.68	201.67	doctor	low		About a week?	
+26	202.07	220.34	patient	medium		Well, this week, I've been working really hard at it because before, it's been going on longer than a week. Right. But I've been working really hard on it for this week because you normally have another. It's the numbers you see. Right. It's the numbers you have to find out.	it s > is
+27	220.80	223.88	doctor	low		Am I right in thinking you normally do a different job?	
+28	224.30	229.22	patient	low		Yeah. I have a small business with my sister selling pottery. I am a potter.	
+29	229.53	232.85	doctor	low		You're a potter and own a business with your sister?	
+30	232.76	236.00	patient	low		Yeah. Not full time. Just part time.	
+31	236.09	237.09	doctor	low		Okay.	
+32	238.37	240.96	patient	low		Audrey, the odd is what they call me.	
+33	241.29	242.61	doctor	medium		Audrey the odd?	the odd > beyond
+34	242.94	243.86	patient	low		Yeah.	
+35	244.25	245.73	doctor	medium		Who calls you that?	calls > called
+36	245.74	252.10	patient	medium		My sister, Libby. I showed her this, and she told me to go get help and that I was bonkers.	and > in
+37	252.65	254.36	doctor	low		She said that you were bonkers.	
+38	254.98	259.83	patient	low		In fact, she didn't say go away, and she told me to get the fuck away from her.	
+39	259.95	265.03	doctor	low		My goodness. She did. She said, get the fuck away. You're bonkers. Did she?	
+40	266.10	287.25	patient	medium		Anyway, okay. So she did that, and or so I said, yeah. I didn't think she was very clever enough. You know not. And, well, I went to see the doctor about it. Okay. Because I thought I'd show her because she's a doctor. You know? She she's been to university. She's done stuff. Yeah.	or > - | and > end | because > cuz | d > - | because > cuz | she > -
+41	287.28	299.03	patient	medium		No. Thick as shit. She didn't. She said she didn't have time. I thought how you cannot have time to hear about the cure for world hunger, all those starving children. You know what I mean.	no thick as shit > they cash it
+42	299.58	300.50	doctor	low		Right.	
+43	299.71	300.55	patient	low		So	
+44	300.39	301.23	doctor	low		Yeah.	
+45	301.95	306.31	patient	low		that's why she sent me here to tell you to tell you all about it.	
+46	307.11	310.99	doctor	low		Right. Okay. Tell me about it. Tell me what's going on.	
+47	311.88	339.95	patient	medium		Okay. Right. Well, it's I've got my various bits and pieces here I find in the papers, like, you know, the football results. Right? They need adding together. Okay. And then I have found some other information on this page. There are some pages and page numbers there. Right? Add those together and take it away from what's on there. Right? So I do that, and you find and you find you find other things.	various bits > very special | - > to | are > s | there > they re
+48	340.55	342.99	doctor	medium		And then what does that number do then?	then > that
+49	344.38	364.70	patient	medium	c	That number corresponds to numbers I've got on my on my chart at home. I've got a big chart on my wall. Right? And I find that number. Okay. And that adds up to something else. It's it's all there. I mean, that's that's that's really good. I'm gonna get one of those.	i ve got > - | a > the | - > huh | gonna > going to
+50	364.82	365.74	doctor	low		What's that?	
+51	366.65	390.89	patient	medium		That's that's really good. That's that's a phone. It does the Internet right and everything. So I'll be able to find out more stuff, you know, that way when I'm out and about. And so there's numbers you see. I'll use those numbers there. Right? You know, they'll be They'll need adding up. Okay. And talking away from someone Something else.	that s > - | does the > doesn t | i ll > all | else > -
+52	391.73	394.81	doctor	medium		And when you've done all this with all the numbers?	and > -
+53	396.25	399.18	patient	medium	x	Yeah. In the chart. Yeah.	in > and
+54	399.42	402.83	doctor	medium		Where will that leave you? What is it you're headed for?	headed > good
+55	401.61	402.46	patient	low		What	
+56	403.85	408.14	patient	medium		Well, it's the cure for world hunger in it. That's what it is.	- > is | the > a
+57	408.72	410.60	doctor	low		The cure for world hunger?	
+58	411.16	414.16	patient	medium		The cure cure for world hunger. Yeah.	cure > - | yeah > -
+59	414.56	417.00	doctor	medium		Okay. So how's that gonna work then?	gonna > going to | then > been
+60	417.48	434.95	patient	medium		Well, how it works is God tells me, you know, that I'm real I'm doing a really good job. Right. And how great I am and how fantastic it is. I'm working at this. You know? Okay. And I just keep going at it. Okay. You know I don't stop. I don't stop at all.	at > up
+61	435.71	438.95	doctor	low		Okay. Can I just take you back a step?	
+62	439.02	440.34	patient	low		Yeah. Sure.	
+63	440.43	442.47	doctor	low		Because you said God tells you.	
+64	443.10	445.14	patient	low		God tells me. Go on.	
+65	445.16	447.61	doctor	low		Can you tell me a bit more about that?	
+66	447.98	451.38	patient	medium		Well, he he tells me. He just talks to me. Yeah.	he > you | talks > talk
+67	451.89	453.37	doctor	low		He talks to you.	
+68	453.50	455.47	patient	low		Yes. He talks to me.	
+69	455.25	456.41	doctor	low		Okay. Alright.	
+70	457.66	464.11	patient	medium		And he tells me, right. I'm doing a really good job. Okay. I'm I'm fantastic.	and he > annie
+71	464.64	465.96	doctor	low		So God talks.	
+72	467.08	479.60	patient	medium		And I'm really wonderful. Ugh. And I'm great. You know, I'm doing okay. When God talks, I have to show this to people. Right? And that's why I've come here to show you.	ugh > -
+73	480.17	484.06	doctor	low		And when God talks to you Can I just clarify this with you?	
+74	484.40	485.00	patient	low		What?	
+75	485.90	498.90	doctor	high	c	Does he talk to you like I'm talking to you with the voice coming through your ears, or does it feel more like voice doesn't come through your ears, it comes out of your mouth? Voice comes out of your mouth and goes in your ears. Is that right?	voice > boys | ears > ear
+76	499.43	504.75	patient	medium		Yeah. I get. You should know that because you know you're a doctor as well, aren't you?	because > cuz
+77	505.52	506.45	doctor	low		Yeah.	
+78	506.81	509.01	patient	low		So you should know these things.	
+79	509.28	511.97	doctor	low		Yeah. And is that how the voice seems to you?	
+80	512.49	514.69	patient	low	c	I hear him in my ears	
+81	514.70	516.74	doctor	low	c	You hear him in your ears?	
+82	516.73	523.59	patient	medium	c	because that's what I'm used to hearing. And he talks to me with his mouth because he's he's	because > cuz
+83	524.22	528.42	doctor	high	c	So the voice that seems to come through your ears rather than from inside your head.	ears > ear is
+84	529.07	532.79	patient	medium		It's quite loud because he's a big guy. He's a big	because > cuz
+85	532.99	534.47	doctor	low		He's a big guy.	
+86	534.70	538.83	patient	low		he's a big guy. Yeah. Yeah. And he's got a big beard.	
+87	539.23	540.47	doctor	medium		What's he like then?	s he > do you | then > -
+88	541.18	559.97	patient	medium		Well, he's a big guy with a big beard. Yeah. I call him beardy once. He didn't like that. He got a right help. Christ, he I called him Beardy. Beardy. Yeah. I can imagine. Yeah. Because I just And I just kind of So I I I just call him sir.	beardy > beardie | right help > write up | he > ski | beardy beardy > be ready e | because > cuz | i i > -
+89	559.94	561.66	doctor	low		You call him sir.	
+90	561.84	564.45	patient	low		He likes to be called sir. Yeah.	
+91	564.98	570.06	doctor	medium		Okay. And what kind of things when he's talking to you, what kind of things does he say to you?	
+92	570.80	586.26	patient	low		He tells me I'm fantastic. You know, how great I am for doing this and getting stuck into this and keeping at it and that I should show it to people. And that's what that's what I do. I come out and I show it to people. There's some stuff.	
+93	586.93	589.46	doctor	medium		So who have you been showing it to?	it to > at 2
+94	590.07	604.20	patient	medium		Well, okay. Who have I been showing? I I've I've sent copies of stuff to the pope, right, and the archbishop of Canterbury, and none of them have written back. You'd think they would. You know?	i ve > - | and > in | d > -
+95	604.63	611.08	doctor	medium		So no replies yet because they're close to God. They probably know him. They probably met him and stuff.	because > cuz | they > he
+96	611.73	634.78	patient	medium		Yeah. Well, I mean, the pope, he claims to have met him. Right? I mean, you you don't know. Yeah. I would assume the pope knows God. Right? He knows. He's got his address, his telephone number, everything like that. But then, you know, or see the arch archbishop of Canterbury. I think he's just rude because he's not written back at all.	you > - | or > our | arch > our | because > cuz | written > running
+97	635.14	641.26	doctor	medium		Right. It sounds as though this has all been keeping you really busy. Have you been sleeping at all?	right > write
+98	641.30	643.74	patient	medium		No. I haven't had time to sleep. Nah.	nah nah nah nah > now inanna
+99	644.02	645.18	doctor	low		No time to sleep.	
+100	645.55	647.20	patient	low		Nah. Nah. Nah.	
+101	647.40	650.72	doctor	medium		When was the last time you had a good night's sleep, would you say?	s > -
+102	650.83	652.15	patient	low		Don't need it.	
+103	652.12	653.28	doctor	low		You don't need it.	
+104	653.72	664.89	patient	low		Don't need it. I've got all this enthusiasm from God. Right? You know? So what's your It's there. It's the energy inside me. It's there to make me do work.	
+105	665.17	667.70	doctor	medium		So you feel as if you've got a lot of energy.	ve > -
+106	668.13	670.17	patient	low		Yeah. Tons of it. Tons of it.	
+107	670.63	676.75	doctor	low		And how are your thoughts? Are they going fast? Are they Are you thinking lots? Lots of ideas?	
+108	677.58	691.06	patient	low		Well, yeah, you have to think very intensely. You look at stuff down here. There's there's I've got that in the door the other day. You know? Okay. There's lots of numbers out there that need adding up and taking away.	
+109	691.61	698.19	doctor	low		And how are you feeling about yourself, your self esteem? How do you feel about yourself as a person at the moment?	
+110	698.73	710.93	patient	medium		I feel fantastic, you know, because God's telling me. Right. I am Yeah. Okay. And I'm doing a really good job. Yeah. It's all there, and it's all happening.	because > cuz
+111	711.44	722.28	doctor	medium		And tell me this, because I couldn't get it from your GP's letter. Have you ever had anything like this before in your life where you have felt full of energy and lots of bright ideas?	gp s > gps | have > -
+112	723.02	731.38	patient	medium		No. No. It's not happened before. No. But this has been going on for so long. I can't really remember anything else. You know?	has > is
+113	731.98	739.45	doctor	low		And have there ever been any times in your life where you kind of been the opposite, where you had a bit down in the dumps, not much energy?	
+114	740.16	759.15	patient	medium	c	Sometimes. Well, I don't have I have been low sometimes when I was younger, a long time ago. I don't remember. That was long ago. Once, I felt very sad and low, but not now. No. Not now. Doctor put me on Prozac. Didn't do anything, though. Let's get back to this.	but not > -
+115	759.74	762.90	doctor	low	c	Do you remember when you were on Prozac and what dose?	
+116	763.37	765.41	patient	low		No. Long time ago.	
+117	765.52	770.36	doctor	low		Okay. And what about family history? Does anyone in your family have things like this?	
+118	770.89	776.45	patient	low		No. No. It's just me. It's really Well, they're not really that clever. You know?	
+119	776.70	778.42	doctor	medium		Who's not that clever?	who s not that > -
+120	778.64	779.88	patient	low		My family.	
+121	779.98	780.90	doctor	low		Your family.	
+122	781.76	791.88	patient	medium		You know, that's why I've Why I have come to see the doctors, places, hospitals, and things like that because they have clever people. You're a clever person.	ve > -
+123	792.55	797.56	doctor	low		Right. So do you feel as if you're more clever than perhaps other people?	
+124	798.61	808.28	patient	medium		Well, well, well, yeah. You know, I'm certainly more clever than those people at work. Okay. You know, because they're a bit thick.	because > cuz
+125	809.13	817.36	doctor	low		I guess I'm wondering what might have happened to start all of this off for you. Have you had any thoughts yourself what's brought this on?	
+126	818.50	838.89	patient	medium		Well, well, God. Yeah. God. Yeah. Yeah. Okay. And he just came to me one day. Right? One day, he just came to me. You know? Okay. And I started noticing connections with numbers and things. I wonder. It's it's it's all there. You've just got to find it.	right > write
+127	839.66	846.11	doctor	medium		Okay. I wonder. You've got to dig deep and look for it. You know what I mean.	ve > -
+128	846.47	848.35	patient	low		Yeah. Yeah. Right.	
+129	849.02	854.76	doctor	low		Okay. How have you been feeling physically in your physical health? Any problems there?	
+130	855.24	858.56	patient	low		Physically fine. I'm I'm fine. Yeah. Absolutely.	
+131	859.04	864.04	doctor	low	c	And have you been taking any prescribed medications besides the Prozac in the past?	
+132	864.60	873.78	patient	low		No. No. No. Nothing like that. Just like I told you. It was a long time ago. I just need everything that's within me now. I don't need anything else.	
+133	874.01	876.70	doctor	low		And you know how you were saying that your sister?	
+134	877.42	879.38	patient	low		Yeah. Said that you were	
+135	879.73	880.81	doctor	medium		Who? Audrey?	who > do
+136	881.51	899.28	patient	medium		Yeah. Yeah. She said rude things. She said rude things, and I don't like repeating it. She kind of suggested you might be I told you what she said, and I didn't I. She used the f word, and I don't like that. No. No. No. No.	didn t i she used > did not use
+137	899.11	902.11	doctor	low		It sounded like she thought you weren't very well at the moment.	
+138	903.56	921.12	patient	high	c	I'm fine. Now look. Can we look at at this now? Because this is what I want to talk about. It's just that I've come here to talk about this, and you seem to be going off on one for some reason. Yeah. And you're not really paying attention to me.	paying > a pain
+139	921.95	923.43	doctor	medium		Do you wanna do that now?	wanna > want to
+140	924.21	926.89	patient	low		Can we talk a bit more about this now?	
+141	927.33	932.97	doctor	low		Well, I guess. Before we get back into that, I guess what	
+142	931.97	938.71	patient	medium		Well, no. I don't want to get back in. I want to talk about it now. Can we talk about it now, please?	no > now
+143	939.02	943.47	doctor	medium		I guess what I'm wondering is whether this might be a sign that you're not very well at the moment.	what > -
+144	939.23	941.50	patient	low		No.	
+145	944.66	966.38	patient	medium		I'm fine. I want to talk about this. You seem to you seem to want to change the subject. Yeah. So I don't want to talk to you anymore. I've had enough of you, and I've had enough of being here. I want to talk to somebody else. I want to talk to the boss. I want to talk to your boss. Right? Where's your boss?	i > and
+146	966.50	970.13	doctor	medium		Audrey, I am the boss. I'm a consultant, you see.	you see > musi
+147	970.82	976.55	patient	medium		Well, you're a shit's boss, and I want to talk to somebody else. There must be somebody else I can talk to.	you re a shit s > your ships
+148	977.15	978.47	doctor	medium		There isn't, Audrey.	
+149	979.36	995.04	patient	medium		I want to talk to the head person. I'm fed up with talking to the old nag rag. I want to talk to the engineer, the driver of this unit. No more monkeys. I want to talk to the top person, top boss, top dog. That's who I want to talk to.	person top boss top > paw paw stop

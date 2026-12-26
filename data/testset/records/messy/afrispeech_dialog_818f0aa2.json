@@ -1,0 +1,73 @@
+{
+ "patient_id": "pt_16e9f693",
+ "visit_date": "2024-06-01",
+ "medications": [
+  {
+   "name": "imitrex",
+   "status": "stopped",
+   "authored_on": "2019-11-26",
+   "stopped_on": "2022-04-11"
+  },
+  {
+   "name": "HYDROCORTISONE",
+   "status": "stopped",
+   "authored_on": "2021-03-14",
+   "stopped_on": "2024-01-01"
+  },
+  {
+   "name": "decara",
+   "status": "stopped",
+   "authored_on": "2017-10-08",
+   "stopped_on": "2024-02-22"
+  },
+  {
+   "name": "quzyttir",
+   "status": "stopped",
+   "authored_on": "2021-05-05",
+   "stopped_on": "2023-11-11",
+   "dose_text": "bid prn"
+  }
+ ],
+ "conditions": [
+  {
+   "name": "seasonal allergic rhinitis",
+   "status": "active",
+   "date": "2018-11-26"
+  },
+  {
+   "name": "eczema",
+   "status": "active",
+   "date": "2020-08-28"
+  },
+  {
+   "name": "VITAMIN D DEFICIENCY",
+   "status": "active"
+  },
+  {
+   "name": "type 2 dabetes",
+   "status": "active"
+  },
+  {
+   "name": "seasoal allergic rhinitis",
+   "status": "active",
+   "date": "2018-11-26"
+  },
+  {
+   "name": "migraines NOS",
+   "status": "active",
+   "date": "2018-03-02"
+  }
+ ],
+ "procedures": [],
+ "tests": [
+  {
+   "name": "allergy skin test",
+   "date": "2022-01-03"
+  },
+  {
+   "name": "VITAMIN D LEVEL",
+   "date": "2022-08-18"
+  }
+ ],
+ "allergies": []
+}

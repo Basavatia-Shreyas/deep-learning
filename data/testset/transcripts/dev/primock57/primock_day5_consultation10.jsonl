@@ -1,0 +1,135 @@
+{"speaker": "doctor", "text": "Hi there. It's Doctor Smith from Babylon."}
+{"speaker": "doctor", "text": "Can you confirm your name, date of birth, and your home address, please?"}
+{"speaker": "patient", "text": "Um, it's."}
+{"speaker": "patient", "text": ""}
+{"speaker": "doctor", "text": ". Um, I can't hear you at the moment actually. Could you turn it up, the, volume up?"}
+{"speaker": "patient", "text": "Uh, can you hear me better now?"}
+{"speaker": "doctor", "text": ". Yeah, that's better. Thank you."}
+{"speaker": "patient", "text": "Um, OK. Sorry about that."}
+{"speaker": "doctor", "text": "Are you in a private place you can have a consultation?"}
+{"speaker": "patient", "text": "Uh, yes."}
+{"speaker": "doctor", "text": "What can I do for you today?"}
+{"speaker": "patient", "text": "Um, I've been having this, blinding headache for a few days. Um, and it's like, really bothering me and, I find it very hard to focus or, like I can't even go to work."}
+{"speaker": "doctor", "text": "OK, and any headaches in the past before this?"}
+{"speaker": "patient", "text": "Not really just they're, on and off. Um, I recently had a, a one for like two days, um, but it just went away with Ibuprofen, so nothing like, more, longer than two days before."}
+{"speaker": "doctor", "text": "So, how did this start?"}
+{"speaker": "patient", "text": "Um, it just started all of a sudden. I woke up one morning with a headache, and that was three days ago, and I just keep having it."}
+{"speaker": "patient", "text": "Doesn't really go away with Ibuprofen either, I try that, but it just. It gets a little bit better but like, doesn't go away."}
+{"speaker": "doctor", "text": "OK, and whereabouts in your head is the pain?"}
+{"speaker": "patient", "text": "Um, it's kind of all over but, I feel like over my right eye, it's um bit, stronger."}
+{"speaker": "doctor", "text": "OK. Any problems with your vision? Or, any problems tolerating the light?"}
+{"speaker": "patient", "text": "Um, lights definitely make me more sensitive. Like, um, I don't really, like strong lights."}
+{"speaker": "patient", "text": "Um, and um, yeah, vision I think, I get this, shooting light sometimes."}
+{"speaker": "patient", "text": "Um, not sure how to explain it. Just a bit of um, weird kind of vision."}
+{"speaker": "doctor", "text": "OK, and um, any, any nausea or vomiting?"}
+{"speaker": "patient", "text": "Uh, no, feeling a bit sick, but no vomiting."}
+{"speaker": "doctor", "text": "Any tingling? Or numbness? Or weakness anywhere?"}
+{"speaker": "patient", "text": "Um, no."}
+{"speaker": "doctor", "text": "Any change in your smell or taste?"}
+{"speaker": "patient", "text": "No, none at all."}
+{"speaker": "doctor", "text": "Um, and, in the past, when you've had headaches, what have they been like?"}
+{"speaker": "patient", "text": "Um, I was sick but I had no more headache, it's just um, a bit of a pressure, in between my eyes, um."}
+{"speaker": "patient", "text": "But nothing major."}
+{"speaker": "doctor", "text": "OK, and, with, with this, has it been there all the time? Or is it coming and going?"}
+{"speaker": "patient", "text": "Kinda all the time. Um, so when I take Ibuprofen it gets a bit better, so it's a bit, like less um, it, it bothered me less, but then I still have it, it's still there."}
+{"speaker": "doctor", "text": "Um, and what would you say, the severity is? If, if ten is the worst pain you've ever had, and zero is nothing, what would you say the pain is like?"}
+{"speaker": "patient", "text": "I guess it's mostly, eight, and then it kinda comes down to maybe a five."}
+{"speaker": "doctor", "text": "OK, and what about at night-time, are you able to fall asleep?"}
+{"speaker": "patient", "text": "Um, yeah, I'm, sleeping well."}
+{"speaker": "doctor", "text": "Is it waking you up in the night-time?"}
+{"speaker": "patient", "text": "No, no, no. But I can wake up with it in the morning."}
+{"speaker": "doctor", "text": "OK. Any worse when you change position, or bend over, or cough, or anything like that?"}
+{"speaker": "patient", "text": "Mmm."}
+{"speaker": "patient", "text": "Sometimes when I stand up, quickly I get a bit of a, stabbing pain. Um, or if I throw my head like, it I kind of feel like something is moving inside."}
+{"speaker": "doctor", "text": "OK. And have you had any, uh, eye checks recently?"}
+{"speaker": "patient", "text": "Um, yeah, actually had one recently and, nothing changed my vision."}
+{"speaker": "doctor", "text": "OK. And have you had any cold symptoms, sore throat, sore ears, or pain over the sinuses? Any cough or flem?"}
+{"speaker": "patient", "text": "No, no."}
+{"speaker": "patient", "text": ""}
+{"speaker": "doctor", "text": "No. Any, any nose bleeds, or coughing up any blood or anything?"}
+{"speaker": "patient", "text": "No."}
+{"speaker": "doctor", "text": "And just recently, have you been well, or have you had any general problems? Any change in your weight? Or, tiredness, lack of energy, anything like that?"}
+{"speaker": "patient", "text": "Um, no change of weight, maybe um, lack of energy but it might be because, I'm just having these headaches. so I'm find it quite difficult to go through my daily activities, you know when you have this constant headache."}
+{"speaker": "doctor", "text": ""}
+{"speaker": "doctor", "text": "Have you been at work recently?"}
+{"speaker": "patient", "text": "Um, I work from home but, couldn't really manage to, do it all the time. So sometimes I just took a day off."}
+{"speaker": "doctor", "text": "So, you've been, you've had a headache for three days., how many days have you missed off work?"}
+{"speaker": "patient", "text": "Um, so I worked from home all these three days and, um. First day I worked from home and then, um, the second I just took the whole day off. And, today I just tried to work from home the first half of the day but, I, I just stopped in the morning 'cause, I couldn't focus."}
+{"speaker": "doctor", "text": "OK. And, any other, medical problems in the past?"}
+{"speaker": "patient", "text": "Um, I think I only had a, a pain, um, when I was younger but, no causes found and that went away, but that's, the only thing I know of."}
+{"speaker": "doctor", "text": ""}
+{"speaker": "doctor", "text": "OK. Have you been abroad recently at all?"}
+{"speaker": "patient", "text": "No."}
+{"speaker": "doctor", "text": "Do you take any medications?"}
+{"speaker": "patient", "text": "Um, just the pill."}
+{"speaker": "doctor", "text": "Which one?"}
+{"speaker": "patient", "text": "Um,."}
+{"speaker": "doctor", "text": "And when did you start that?"}
+{"speaker": "patient", "text": "Um, about a year ago."}
+{"speaker": "doctor", "text": "Any side effects with that?"}
+{"speaker": "patient", "text": "Uh, no I don't think so."}
+{"speaker": "doctor", "text": "Have you noticed any, any um, increased frequency of headaches since you started that?"}
+{"speaker": "patient", "text": "Um, no,, these headaches just very recently, but nothing um, but nothing really changes."}
+{"speaker": "doctor", "text": ""}
+{"speaker": "doctor", "text": "OK. And when you'd, when you've had, when you described your headaches in the past, you said they were just general. Did you have any visual symptoms? Flashing lights? Nausea, vomiting with them?"}
+{"speaker": "patient", "text": "No."}
+{"speaker": "patient", "text": "No, no."}
+{"speaker": "patient", "text": "No nothing, none of those."}
+{"speaker": "doctor", "text": "Have you had your blood pressure checked recently with your pill?"}
+{"speaker": "patient", "text": "Um, yeah, I had it checked in the pharmacy when I got the pill, and they say it was normal."}
+{"speaker": "doctor", "text": "And when was that?"}
+{"speaker": "patient", "text": "Uh, a year ago."}
+{"speaker": "doctor", "text": "OK. Um, and any allergies to anything?"}
+{"speaker": "patient", "text": "No."}
+{"speaker": "doctor", "text": "And who do you live with at home?"}
+{"speaker": "patient", "text": "Sorry?"}
+{"speaker": "doctor", "text": "Who do you live with at home?"}
+{"speaker": "patient", "text": "Uh, just by myself."}
+{"speaker": "doctor", "text": "OK. And do you smoke?"}
+{"speaker": "patient", "text": "Uh, no."}
+{"speaker": "doctor", "text": "Do you drink any alcohol regularly?"}
+{"speaker": "patient", "text": "Yeah."}
+{"speaker": "doctor", "text": "How much in a normal week do you think?"}
+{"speaker": "patient", "text": "Um, probably like, three, once a week."}
+{"speaker": "doctor", "text": ". OK. And do you take any other drugs at all?"}
+{"speaker": "patient", "text": "Um, no apart from the Ibuprofen that I take, sometimes when, the headache gets really bad, nothing else."}
+{"speaker": "doctor", "text": "OK."}
+{"speaker": "doctor", "text": "Um. So, uh, I mean it's obviously the first time you've had such a bad headache. And you said you'd had some altered light in front of your eyes as well?"}
+{"speaker": "patient", "text": "Yeah."}
+{"speaker": "doctor", "text": "But you haven't had a high temperature. Have you checked your temperature?"}
+{"speaker": "patient", "text": "Uh, no I didn't, I don't really feel, feverish or anything."}
+{"speaker": "doctor", "text": "OK. Um, I mean it, it, it could possibly be a migraine type headache."}
+{"speaker": "doctor", "text": "But, the fact it's still ongoing for three days, we probably should, book you into an appointment to get an examination."}
+{"speaker": "patient", "text": ""}
+{"speaker": "doctor", "text": "Um, obviously, if it settles, in the meantime then, we can cancel that. But we should do a neurological examination, look at the back of your eyes as well."}
+{"speaker": "patient", "text": "OK."}
+{"speaker": "doctor", "text": "Um, in terms of medication, I can prescribe you something, similar to Ibuprofen, but a bit stronger which you can take instead of Ibuprofen. And you can also take Paracetamol at the same time."}
+{"speaker": "patient", "text": ""}
+{"speaker": "patient", "text": "OK."}
+{"speaker": "doctor", "text": "So if you're happy to book a,, appointment with us, with the support line, for us to do a full examination."}
+{"speaker": "doctor", "text": "And start, the medication which I prescribe to you, take it with food."}
+{"speaker": "doctor", "text": "If, if you're, you said that when you go to bed your headache's, OK, and not waking you up in the night-time."}
+{"speaker": "patient", "text": "Yeah it's not, um but, you mentioned migraine and that um, reminded that, my mum, suffers from, like she has migraines, um."}
+{"speaker": "doctor", "text": "OK. Any other family history of medical problems?"}
+{"speaker": "patient", "text": "Um, no I think that's it, but I know that my mum like, she has quite bad migraines, she's like, has the vomiting and everything,."}
+{"speaker": "doctor", "text": "OK that's fine. Um, I mean if, if in the meantime before your appointment your, headache is getting unbearable, getting worse or changing. Then, um, if it's that bad, then you should go to A and E and have an examination."}
+{"speaker": "doctor", "text": "Um,, you can call us for further advice on that."}
+{"speaker": "patient", "text": "OK."}
+{"speaker": "patient", "text": "Mm-hmm, OK."}
+{"speaker": "doctor", "text": "And when, when you have a, an examination with us, we'll check your blood pressure as well."}
+{"speaker": "doctor", "text": "Just to, make sure your pill's still appropriate for you, because sometimes if we, if we do think it's a migraine, then you would have to change your pill. If you've had these flashing lights, and things like that."}
+{"speaker": "patient", "text": ""}
+{"speaker": "patient", "text": "OK,."}
+{"speaker": "patient", "text": "Is there anything in the pill that can cause it? Or is it?"}
+{"speaker": "doctor", "text": "Well, some, so that pill if you were having, regular migraines with um, flashing lights, or, other symptoms. It wouldn't be suitable to stay on that pill, particularly, we'd have to change it to something else."}
+{"speaker": "patient", "text": "All right."}
+{"speaker": "doctor", "text": "But you can carry on with that for the moment."}
+{"speaker": "patient", "text": "OK."}
+{"speaker": "doctor", "text": "Have you got any other questions?"}
+{"speaker": "patient", "text": "Um, so will you like, um, send me a referral to a specialist, or do I have to to confirm?"}
+{"speaker": "doctor", "text": "Uh."}
+{"speaker": "doctor", "text": "Yeah, if you book an appointment with the support team, then we can do a full examination then."}
+{"speaker": "patient", "text": "OK. Perfect."}
+{"speaker": "doctor", "text": "All right then. Take care."}
+{"speaker": "patient", "text": "Thank you very much."}
+{"speaker": "doctor", "text": "Bye."}

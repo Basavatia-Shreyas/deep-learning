@@ -1,0 +1,137 @@
+{"speaker": "doctor", "text": "hello can you hear me ok?"}
+{"speaker": "patient", "text": "Hello. Hi."}
+{"speaker": "doctor", "text": "Right excellent, before I go any further, can I confirm your name and your age please?"}
+{"speaker": "patient", "text": "Yeah I can hear you, hi."}
+{"speaker": "patient", "text": "Sure, um, I'm Amanda Jackson and I'm nineteen years old."}
+{"speaker": "doctor", "text": "Nineteen years old OK Amanda, and how can I help you this afternoon?"}
+{"speaker": "patient", "text": "Um, so it's being going on for a few days now. Um, it's not happened before and I'm bit worried. I've uh it quite hurts when I kind of pee."}
+{"speaker": "doctor", "text": ""}
+{"speaker": "patient", "text": "Um, and yeah it's like I'm going to the toilet a lot more, um."}
+{"speaker": "patient", "text": "And it's really, like I can't, like go to uni properly. I'm just like constantly looking for the toilet."}
+{"speaker": "doctor", "text": ""}
+{"speaker": "patient", "text": "Um, and it kind of hurts sometimes when I'm, like in at the bottom of my tummy as well."}
+{"speaker": "doctor", "text": "Right OK. I'm sorry to hear there's a lot going on there and I can, see why it's affecting you. Um, so you mentioned it's been going on for last three days, mainly the burning pain when you pass urine. Um, you said you're going to the toilet more often as well, that right?"}
+{"speaker": "patient", "text": "Uh, yeah it's been going on for a little bit longer than three days I think actually, maybe just under a week. Um."}
+{"speaker": "doctor", "text": "Ohh and a week, sorry my. OK, uh."}
+{"speaker": "patient", "text": "Sorry no I didn't explain it properly before, um yeah no I it's been going on for about just under a week."}
+{"speaker": "doctor", "text": ""}
+{"speaker": "patient", "text": "Um, and yeah I notice a sort of burning, stinging, when I when I go to the toilet, yeah."}
+{"speaker": "doctor", "text": "Are you noticing any, anything in your urine, predominantly blood or um, discolouration of urine?"}
+{"speaker": "patient", "text": "Um, I think, well today I noticed, um, that it was like a bit pink."}
+{"speaker": "patient", "text": "The, the urine."}
+{"speaker": "doctor", "text": ""}
+{"speaker": "doctor", "text": "OK, uh of any kind of frank blood? I mean red blood at all, in your urine?"}
+{"speaker": "patient", "text": "Yeah, I think just today."}
+{"speaker": "patient", "text": "Um, I think it was probably but I don't know it was pink so."}
+{"speaker": "doctor", "text": "OK. Um, fine we'll we'll have to definitely explore that in a little bit or detail later on. Um, you also mentioned some tummy pain as well, can you tell me a bit more about that pain?"}
+{"speaker": "patient", "text": "Yeah it's kind of at the bottom of my tummy, um, uh mainly when I go to the loo, I think that's when it's worse."}
+{"speaker": "doctor", "text": "OK. Um, can you describe it crampy pain? Is it more of a burning pain?"}
+{"speaker": "patient", "text": "Um, I wouldn't describe it as crampy I don't think it's like a period pain, it's a bit different, it's, it's hard to say, an achey pain I suppose."}
+{"speaker": "doctor", "text": "OK."}
+{"speaker": "doctor", "text": "An aching pain, OK. And does the pain move anywhere else? Does it move towards your back? Towards your sides?"}
+{"speaker": "patient", "text": "No, no, no."}
+{"speaker": "doctor", "text": "OK, all right. Um, any other symptoms? Nausea? Vomiting?"}
+{"speaker": "patient", "text": "No, no nausea vomiting."}
+{"speaker": "doctor", "text": "OK. Any temperatures or fevers?"}
+{"speaker": "patient", "text": "Um no, no not that I've noticed."}
+{"speaker": "doctor", "text": "OK, all right. And how are your bowels at the moment? Are your bowels working OK?"}
+{"speaker": "patient", "text": "Uh I, I usually have a bit of problems with my bowels anyway, so I don't think it's any, different, from what it usually is."}
+{"speaker": "doctor", "text": "OK, and when, when when you say you have problems, what kind of problems do you normally have?"}
+{"speaker": "patient", "text": "Um, I think I have, um, IBS, um, so I just kinda pass, uh, my bowels like quite, quite a lot."}
+{"speaker": "doctor", "text": "Right."}
+{"speaker": "patient", "text": "Um, and sometimes it's quite, it's quite variable like sometimes it's a bit softer, sometimes it's a bit, sorry if it's a bit disgusting but like, sometimes it's a bit uh harder and kind of hard to predict."}
+{"speaker": "doctor", "text": ""}
+{"speaker": "doctor", "text": "OK, all right but, and you've noticed no new symptoms? No, no, no new symptoms in your bowels?"}
+{"speaker": "patient", "text": "Like, yeah OK."}
+{"speaker": "doctor", "text": "Uh. OK, all right. Um, and Amanda sometimes we have to ask quite sensitive questions as you can imagine. Um, uh, can I ask? Are you currently uh, are you currently sexually active? At the moment?"}
+{"speaker": "patient", "text": "No, no, not"}
+{"speaker": "patient", "text": "Uh uh yeah um, I have a, a long-term, um, boyfriend."}
+{"speaker": "doctor", "text": "OK, and um, have you noticed any other discharge from down below? So, from from the front passage?"}
+{"speaker": "patient", "text": "Hmm no I don't think so. Nothing unusual."}
+{"speaker": "doctor", "text": "OK. Have you, do you use any form of contraception?"}
+{"speaker": "patient", "text": "Uh yeah, uh I'm um on the pill."}
+{"speaker": "doctor", "text": "The pill. What kind of pill is it? Is it combined pill or the mini-pill?"}
+{"speaker": "patient", "text": "Uh, combined pill."}
+{"speaker": "doctor", "text": "OK, fine. Um, when was the last time you had um, unprotected sex?"}
+{"speaker": "doctor", "text": "If you don't want me asking."}
+{"speaker": "patient", "text": "Um, uh, I mean, mean unprotected as in like no, no condoms or anything?"}
+{"speaker": "doctor", "text": "Yeah, exactly."}
+{"speaker": "patient", "text": "Um, I, I guess 'cause, um, I don't really use condoms with my boyfriend, like."}
+{"speaker": "patient", "text": "I dunno we've just kind of agreed, uh, so um I guess, a week ago, two weeks ago, quite quite."}
+{"speaker": "doctor", "text": "Yep, a week ago, OK all right."}
+{"speaker": "doctor", "text": "What I'm trying get at is whether um, uh there's any chance you could be pregnant at all. Uh, I know you're on the pill, but um we're we, nonetheless we do have to ask. Um when was your last, when was your last period?"}
+{"speaker": "patient", "text": ""}
+{"speaker": "patient", "text": ""}
+{"speaker": "patient", "text": "Um, two weeks ago."}
+{"speaker": "doctor", "text": "Two weeks ago OK, all right. Just something for us, to bear in mind, if your symptoms don't get any better OK, um."}
+{"speaker": "doctor", "text": "Fine, in terms of your general health otherwise at the moment are you, uh eating and drinking OK?"}
+{"speaker": "patient", "text": "Uh, yeah, yeah eating drinking OK. Um, I did have one kinda concern I dunno"}
+{"speaker": "doctor", "text": ""}
+{"speaker": "patient", "text": "So I I smoked, uh this is quite bad, but I smoked weed for the first time."}
+{"speaker": "patient", "text": "Uh, like a week and a half ago, I I just wondered whether it's related at all, probably not but I just thought I'd get some advice from you."}
+{"speaker": "doctor", "text": "Sure, well thanks for sharing with me. Um, so, I, I don't think it's is related to your symptoms, I think it probably just pure pure coincidence, um."}
+{"speaker": "patient", "text": "Sure OK."}
+{"speaker": "patient", "text": "Sure."}
+{"speaker": "doctor", "text": "But, uh, you know I do strongly advise you to you know, um, make it a regular habit if you can. Um, just for your, just for your general health moving forwards, OK?"}
+{"speaker": "patient", "text": "OK."}
+{"speaker": "doctor", "text": "Um, fine. Moving on, in terms of your health otherwise, do you have any other medical conditions, apart from the IBS, is there anything else I should be aware of?"}
+{"speaker": "patient", "text": "Sure."}
+{"speaker": "patient", "text": "No, nope."}
+{"speaker": "doctor", "text": "No, OK great. And what about any medications that you take on a regular basis, apart from the, um, combined pill?"}
+{"speaker": "patient", "text": "Apart from the pill, um, I take, um, something for the IBS as well. Um it begins with an M, it's pretty hard to pronounce like something, maybe."}
+{"speaker": "doctor", "text": "was it, yeah OK."}
+{"speaker": "patient", "text": "Yeah, yeah that's it. Yeah, yeah that's right."}
+{"speaker": "doctor", "text": "OK, and is that for the cramps, the crampy pain?"}
+{"speaker": "patient", "text": "Yeah, yeah."}
+{"speaker": "doctor", "text": "Yeah OK, and do you have any allergy to any medications?"}
+{"speaker": "patient", "text": "Um, yeah I think there was an antibiotic, um, called Clindamycin mycin."}
+{"speaker": "doctor", "text": "OK, OK, OK."}
+{"speaker": "patient", "text": "Then I took like something and yeah that, that didn't, go too well, with me."}
+{"speaker": "doctor", "text": "Ritib, OK sure, I'll make a note of that. Um, in terms of family history, any history of problems with the bladder or the kidneys?"}
+{"speaker": "patient", "text": "No, no."}
+{"speaker": "doctor", "text": "No, or generally anything else, good. And socially, tell me a bit more about your home situation, who's at home with you?"}
+{"speaker": "patient", "text": "Um, so I am living in halls at the moment, uh at uni um, so uh, uh, I'm just living with a flatmate I suppose, um."}
+{"speaker": "doctor", "text": ""}
+{"speaker": "patient", "text": "But my family, uh, live kind of outside of London not too far away. Um, so yeah the my family are fine and I see them now and then. Uh, yeah things I think, I think they're OK generally."}
+{"speaker": "doctor", "text": "Very good."}
+{"speaker": "doctor", "text": "Great, and what are you studying at university?"}
+{"speaker": "patient", "text": "I'm studying, uh, English."}
+{"speaker": "doctor", "text": "English, OK good, and how are you enjoying your course?"}
+{"speaker": "patient", "text": "Yeah, yeah it's it's going well thanks. Just kind of started a few months ago, a few months ago and yeah I, I really enjoy it. Yeah, yeah it's really fun."}
+{"speaker": "doctor", "text": "Good."}
+{"speaker": "doctor", "text": "Very good, very good, good. Um, in terms of smoking and alcohol, do you, do you participate in either?"}
+{"speaker": "patient", "text": "Uh, as I admitted before I tried weed for the first time, uh, but, uh, I don't smoke. Uh,I drink occasionally, um, kind of socially, um, with friends."}
+{"speaker": "doctor", "text": "O K"}
+{"speaker": "doctor", "text": "OK, what, what's made you have your first joint last week? Was"}
+{"speaker": "patient", "text": "Um, I it was just a party,.Um, there were other people doing it, um."}
+{"speaker": "doctor", "text": "OK."}
+{"speaker": "patient", "text": "I kind of was a little bit tipsy so, probably wasn't thinking quite straight. Um, but yeah I, I completely agree it's not something I wanna get into on a regular basis."}
+{"speaker": "doctor", "text": ""}
+{"speaker": "doctor", "text": "Sure, uh, and obviously as your doctor I'm here to look after you so yeah I I would strongly recommend you, you know, to avoid if you can. Great, um, fine so, at this stage I wouldn't normally examine you, but I think based on your story I think, um, you know, uh, I'm reassured."}
+{"speaker": "patient", "text": "Sure."}
+{"speaker": "doctor", "text": "But the fact that I, I I think it's, um, probably just a simple what we'd say a UTI or a cystitis, bladder infection."}
+{"speaker": "patient", "text": "OK."}
+{"speaker": "doctor", "text": "Uh, you know you haven't got any other symptoms that, suggest to me that there's anything to worry about, so things like fevers and back pain."}
+{"speaker": "doctor", "text": "Um, would be more worrying for me to hear. Um, so it's something we can treat quite readily with antibiotics. Um, so we've got a choice of two antibiotics something called Trimethoprim or, Nitrofurantoin which is a three day course."}
+{"speaker": "patient", "text": ""}
+{"speaker": "patient", "text": ""}
+{"speaker": "patient", "text": "Mm-hmm."}
+{"speaker": "patient", "text": "Mm-hmm."}
+{"speaker": "doctor", "text": "And normally they're usually quite effective, um, for your symptoms. It's probably worth giving us a urine sample today as well if you can, so we can send it off to the lab."}
+{"speaker": "patient", "text": ""}
+{"speaker": "doctor", "text": "And see exactly what's going on there. Um, start the antibiotics, make sure you're well hydrated, drink plenty of fluids."}
+{"speaker": "patient", "text": "OK."}
+{"speaker": "patient", "text": ""}
+{"speaker": "doctor", "text": "Um, if you are having some pain, simple Paracetamol, um, would probably be advisable."}
+{"speaker": "patient", "text": "Yeah."}
+{"speaker": "doctor", "text": "Um, we'll see what the urine sample shows. Um, and if it is indeed positive, we'll know which antibiotics are the right ones."}
+{"speaker": "patient", "text": "OK."}
+{"speaker": "doctor", "text": "Um, but if things still are still not getting any better next week come back and see me, and we can have another look again."}
+{"speaker": "patient", "text": "OK, OK uh great. Um, with, with the urine sample, um, uh, how do I go about doing that, do you know? Is it through the app?"}
+{"speaker": "doctor", "text": "So if I'll give yeah no it's a well uh so yeah good question, so I will give you I will organise uh for you to come in, and drop off a sample at one of our practices, um which we can test there and then, at the urine and send it off to the lab uh we can back in touch with you with the results."}
+{"speaker": "patient", "text": "OK."}
+{"speaker": "patient", "text": "OK perfect. Great."}
+{"speaker": "doctor", "text": "OK, do bear in mind those symptoms I mentioned about the fever and the back pain and vomiting. If you have any of those give me a call, OK?"}
+{"speaker": "patient", "text": "Either back pain, vomiting, great OK. Yeah, I'll watch out for those."}
+{"speaker": "doctor", "text": "All right, OK. Have a good day. Thank you, bye bye."}
+{"speaker": "patient", "text": "OK, great thank you. You too, have a good day, bye bye."}

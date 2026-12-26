@@ -1,0 +1,102 @@
+{
+ "patient_id": "pt_ae9f9635",
+ "visit_date": "2024-06-01",
+ "medications": [
+  {
+   "name": "CHOLECALCIFEROL",
+   "status": "active"
+  },
+  {
+   "name": "MULTI VITAMIN",
+   "status": "active",
+   "authored_on": "2022-11-16"
+  },
+  {
+   "name": "cetirizine",
+   "status": "active",
+   "authored_on": "2024-02-06"
+  },
+  {
+   "name": "rosuvastatin",
+   "status": "active",
+   "authored_on": "2022-03-01"
+  },
+  {
+   "name": "penicillin",
+   "status": "active",
+   "authored_on": "2023-05-26",
+   "dose_text": "bid prn"
+  },
+  {
+   "name": "benzoyl peroxide",
+   "status": "active",
+   "authored_on": "2021-07-31"
+  }
+ ],
+ "conditions": [
+  {
+   "name": "impacted wisdom teeth",
+   "status": "resolved",
+   "date": "2015-02-06"
+  },
+  {
+   "name": "acne vulgaris",
+   "status": "active",
+   "date": "2017-05-14"
+  },
+  {
+   "name": "SEASONAL ALLERGIC RHINITIS",
+   "status": "active",
+   "date": "2018-09-09"
+  },
+  {
+   "name": "hives",
+   "status": "active"
+  },
+  {
+   "name": "vitamin d deficiency",
+   "status": "active",
+   "date": "2022-03-05"
+  },
+  {
+   "name": "PRE DIABETIC",
+   "status": "active",
+   "date": "2020-10-19"
+  },
+  {
+   "name": "vitamin d deficiency",
+   "status": "active",
+   "date": "2022-03-05"
+  },
+  {
+   "name": "acne vulgaris",
+   "status": "active",
+   "date": "2017-05-14"
+  }
+ ],
+ "procedures": [
+  {
+   "name": "wisdom toth extraction",
+   "date": "2019-01-09"
+  }
+ ],
+ "tests": [
+  {
+   "name": "VITAMIN D LEVEL"
+  },
+  {
+   "name": "DENTAL X RAY",
+   "date": "2022-07-30"
+  },
+  {
+   "name": "ALLERGY SKIN TEST",
+   "date": "2022-01-02"
+  }
+ ],
+ "allergies": [
+  {
+   "name": "codine",
+   "date": "2015-03-10"
+  }
+ ]
+}

@@ -1,0 +1,69 @@
+{
+ "patient_id": "pt_a9f9d7f4",
+ "visit_date": "2024-06-01",
+ "medications": [
+  {
+   "name": "sumatriptan",
+   "status": "active",
+   "authored_on": "2024-02-17"
+  },
+  {
+   "name": "benzoyl peroxide",
+   "status": "active",
+   "authored_on": "2022-07-14"
+  },
+  {
+   "name": "hydrocortisone",
+   "status": "active",
+   "authored_on": "2022-01-20"
+  }
+ ],
+ "conditions": [
+  {
+   "name": "impacted wisdom teeth",
+   "status": "resolved",
+   "date": "2014-12-08"
+  },
+  {
+   "name": "wrist fracture",
+   "status": "resolved",
+   "date": "2016-05-04"
+  },
+  {
+   "name": "migraine",
+   "status": "active",
+   "date": "2016-09-29"
+  },
+  {
+   "name": "acne vulgaris",
+   "status": "active",
+   "date": "2021-08-20"
+  },
+  {
+   "name": "eczema",
+   "status": "active",
+   "date": "2019-01-02"
+  }
+ ],
+ "procedures": [
+  {
+   "name": "wisdom tooth extraction",
+   "date": "2018-08-27"
+  },
+  {
+   "name": "closed reduction",
+   "date": "2020-06-25"
+  }
+ ],
+ "tests": [
+  {
+   "name": "dental x ray",
+   "date": "2022-11-28"
+  },
+  {
+   "name": "wrist x ray",
+   "date": "2023-10-15"
+  }
+ ],
+ "allergies": []
+}

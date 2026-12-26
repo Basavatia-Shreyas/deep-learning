@@ -1,0 +1,70 @@
+{
+ "patient_id": "pt_a1b08a92",
+ "visit_date": "2024-06-01",
+ "medications": [
+  {
+   "name": "ferrous sulfate",
+   "status": "stopped",
+   "stopped_on": "2023-07-17",
+   "dose_text": "1 po qhs"
+  },
+  {
+   "name": "sumatriptan",
+   "status": "stopped",
+   "stopped_on": "2022-11-29"
+  }
+ ],
+ "conditions": [
+  {
+   "name": "migraines NOS",
+   "status": "active",
+   "date": "2021-02-28"
+  },
+  {
+   "name": "wrist fracture",
+   "status": "resolved"
+  },
+  {
+   "name": "IRON DEFICIENCY ANEMIA",
+   "status": "active",
+   "date": "2018-08-25"
+  },
+  {
+   "name": "IMPACTED WISDOM TEETH",
+   "status": "resolved",
+   "date": "2018-09-12"
+  },
+  {
+   "name": "iron deficiency anemia",
+   "status": "active",
+   "date": "2018-08-25"
+  }
+ ],
+ "procedures": [
+  {
+   "name": "CLOSED REDUCTION",
+   "date": "2022-01-25"
+  },
+  {
+   "name": "WISDOM TOOTH EXTRACTION",
+   "date": "2019-03-11"
+  },
+  {
+   "name": "closed reduction",
+   "date": "2022-01-25"
+  }
+ ],
+ "tests": [
+  {
+   "name": "DENTAL X RAY"
+  },
+  {
+   "name": "WRIST X RAY"
+  },
+  {
+   "name": "ferrtin",
+   "date": "2022-12-24"
+  }
+ ],
+ "allergies": []
+}

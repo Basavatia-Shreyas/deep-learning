@@ -1,0 +1,83 @@
+{
+ "patient_id": "pt_4fbeebbe",
+ "visit_date": "2024-06-01",
+ "medications": [
+  {
+   "name": "feosol",
+   "status": "active",
+   "authored_on": "2023-12-27",
+   "dose_text": "take as directed"
+  }
+ ],
+ "conditions": [
+  {
+   "name": "iron deficiency anemia",
+   "status": "active",
+   "date": "2021-03-27"
+  },
+  {
+   "name": "eczema",
+   "status": "active",
+   "date": "2020-05-25"
+  },
+  {
+   "name": "SEASONAL ALLERGIC RHINITIS",
+   "status": "active"
+  },
+  {
+   "name": "hypothyroid",
+   "status": "active",
+   "date": "2020-12-10"
+  },
+  {
+   "name": "hypothyroid",
+   "status": "active",
+   "date": "2020-12-10"
+  },
+  {
+   "name": "RECURRENT TONSILLITIS",
+   "status": "resolved",
+   "date": "2018-07-11"
+  },
+  {
+   "name": "impacte wisdom teeth",
+   "status": "resolved",
+   "date": "2020-12-06"
+  }
+ ],
+ "procedures": [
+  {
+   "name": "wisdom tooth extraction",
+   "date": "2020-09-27"
+  },
+  {
+   "name": "tonsillectomy",
+   "date": "2022-06-19"
+  },
+  {
+   "name": "WISDOM TOOTH EXTRACTION",
+   "date": "2020-09-27"
+  }
+ ],
+ "tests": [
+  {
+   "name": "THROAT CULTURE"
+  },
+  {
+   "name": "allergy skin test",
+   "date": "2023-05-03"
+  },
+  {
+   "name": "FERRITIN"
+  },
+  {
+   "name": "ALLERGY SKIN TEST",
+   "date": "2023-05-03"
+  },
+  {
+   "name": "DENTAL X RAY",
+   "date": "2024-04-20"
+  }
+ ],
+ "allergies": []
+}

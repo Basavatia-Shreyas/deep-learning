@@ -57,6 +57,8 @@ class Utt:
     speaker: str
     text: str
     flags: list[str] = field(default_factory=list)
+    accent: str = ""        # US, UK, Indian, African, other; "" = not recorded
+    speaker_id: str = ""    # stable per person within a corpus; "" = not recorded
 
 
 # --------------------------------------------------------------------------

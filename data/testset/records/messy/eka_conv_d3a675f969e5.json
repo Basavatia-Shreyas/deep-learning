@@ -1,0 +1,79 @@
+{
+ "patient_id": "pt_26571a7e",
+ "visit_date": "2024-06-01",
+ "medications": [
+  {
+   "name": "CETIRIZINE",
+   "status": "active"
+  },
+  {
+   "name": "fer in sol",
+   "status": "active",
+   "authored_on": "2020-07-06",
+   "dose_text": "1 tab po qd"
+  },
+  {
+   "name": "BENZOYL PEROXIDE",
+   "status": "active",
+   "dose_text": "1 tab po qd"
+  }
+ ],
+ "conditions": [
+  {
+   "name": "IMPACTED WISDOM TEETH",
+   "status": "resolved",
+   "date": "2021-01-26"
+  },
+  {
+   "name": "RECURRENT TONSILLITIS",
+   "status": "resolved",
+   "date": "2015-11-28"
+  },
+  {
+   "name": "iron deficiency anemia",
+   "status": "active",
+   "date": "2020-01-22"
+  },
+  {
+   "name": "ACNE VULGARIS",
+   "status": "active",
+   "date": "2018-09-11"
+  },
+  {
+   "name": "SEASONAL ALLERGIC RHINITIS",
+   "status": "active"
+  }
+ ],
+ "procedures": [
+  {
+   "name": "tonsillectomy",
+   "date": "2016-07-26"
+  },
+  {
+   "name": "WISDOM TOOTH EXTRACTION"
+  }
+ ],
+ "tests": [
+  {
+   "name": "allergy skin test",
+   "date": "2023-01-10"
+  },
+  {
+   "name": "DENTAL X RAY",
+   "date": "2024-01-08"
+  },
+  {
+   "name": "throat culture",
+   "date": "2022-06-09"
+  },
+  {
+   "name": "ferritin"
+  }
+ ],
+ "allergies": [
+  {
+   "name": "CEPHALEXIN",
+   "date": "2018-05-11"
+  }
+ ]
+}

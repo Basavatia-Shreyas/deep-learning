@@ -1,0 +1,72 @@
+{
+ "patient_id": "pt_c1550196",
+ "visit_date": "2024-06-01",
+ "medications": [
+  {
+   "name": "cetirizine",
+   "status": "active",
+   "authored_on": "2022-03-30"
+  },
+  {
+   "name": "sumatriptan",
+   "status": "active",
+   "authored_on": "2023-03-14"
+  }
+ ],
+ "conditions": [
+  {
+   "name": "impacted wisdom teeth",
+   "status": "resolved",
+   "date": "2014-12-16"
+  },
+  {
+   "name": "seasonal allergic rhinitis",
+   "status": "active",
+   "date": "2018-10-03"
+  },
+  {
+   "name": "recurrent tonsillitis",
+   "status": "resolved",
+   "date": "2019-10-23"
+  },
+  {
+   "name": "appendicitis",
+   "status": "resolved",
+   "date": "2017-01-03"
+  },
+  {
+   "name": "migraine",
+   "status": "active",
+   "date": "2017-09-30"
+  }
+ ],
+ "procedures": [
+  {
+   "name": "wisdom tooth extraction",
+   "date": "2021-03-28"
+  },
+  {
+   "name": "tonsillectomy",
+   "date": "2016-06-22"
+  },
+  {
+   "name": "appendectomy",
+   "date": "2018-10-30"
+  }
+ ],
+ "tests": [
+  {
+   "name": "dental x ray",
+   "date": "2022-07-25"
+  },
+  {
+   "name": "allergy skin test",
+   "date": "2022-06-10"
+  },
+  {
+   "name": "abdominal ultrasound",
+   "date": "2022-11-18"
+  }
+ ],
+ "allergies": []
+}

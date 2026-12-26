@@ -1,0 +1,93 @@
+{
+ "patient_id": "pt_3f0b9eb0",
+ "visit_date": "2024-06-01",
+ "medications": [
+  {
+   "name": "fer in sol",
+   "status": "stopped",
+   "authored_on": "2020-12-28",
+   "stopped_on": "2023-10-26",
+   "dose_text": "1 tab po qd"
+  },
+  {
+   "name": "SUMATRIPTAN",
+   "status": "stopped",
+   "authored_on": "2018-04-10",
+   "stopped_on": "2023-02-16"
+  },
+  {
+   "name": "thera d",
+   "status": "stopped",
+   "authored_on": "2020-08-20",
+   "stopped_on": "2022-05-16",
+   "dose_text": "take as directed"
+  },
+  {
+   "name": "benzoyl peroxide",
+   "status": "stopped",
+   "stopped_on": "2022-01-10",
+   "dose_text": "bid prn"
+  }
+ ],
+ "conditions": [
+  {
+   "name": "WRIST FRACTURE",
+   "status": "resolved",
+   "date": "2017-10-30"
+  },
+  {
+   "name": "ACNE VULGARIS",
+   "status": "active",
+   "date": "2022-03-18"
+  },
+  {
+   "name": "migraines NOS",
+   "status": "active",
+   "date": "2021-03-19"
+  },
+  {
+   "name": "iron deficiency anemia",
+   "status": "active",
+   "date": "2015-05-24"
+  },
+  {
+   "name": "iron deficiency anemia",
+   "status": "active",
+   "date": "2015-05-24"
+  },
+  {
+   "name": "DM",
+   "status": "active",
+   "date": "2023-04-08"
+  },
+  {
+   "name": "vitamin d deficiency",
+   "status": "active"
+  },
+  {
+   "name": "VITAMIN D DEFICIENCY",
+   "status": "active"
+  }
+ ],
+ "procedures": [
+  {
+   "name": "closed reducion",
+   "date": "2016-09-05"
+  }
+ ],
+ "tests": [
+  {
+   "name": "VITAMIN D LEVEL",
+   "date": "2022-12-26"
+  },
+  {
+   "name": "FERRITIN",
+   "date": "2023-01-01"
+  },
+  {
+   "name": "WRIST X RAY",
+   "date": "2023-04-12"
+  }
+ ],
+ "allergies": []
+}

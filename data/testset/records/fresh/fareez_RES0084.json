@@ -1,0 +1,70 @@
+{
+ "patient_id": "pt_37717fa2",
+ "visit_date": "2024-06-01",
+ "medications": [
+  {
+   "name": "acetaminophen",
+   "status": "active",
+   "authored_on": "2022-01-29"
+  },
+  {
+   "name": "ibuprofen",
+   "status": "active",
+   "authored_on": "2022-03-24"
+  },
+  {
+   "name": "metformin",
+   "status": "active",
+   "authored_on": "2023-05-05"
+  },
+  {
+   "name": "hydrocortisone",
+   "status": "stopped",
+   "authored_on": "2021-06-26",
+   "stopped_on": "2023-02-14"
+  }
+ ],
+ "conditions": [
+  {
+   "name": "high cholesterol",
+   "status": "active",
+   "date": "2019-07-13"
+  },
+  {
+   "name": "appendicitis",
+   "status": "resolved",
+   "date": "2015-06-05"
+  },
+  {
+   "name": "wrist fracture",
+   "status": "resolved",
+   "date": "2017-09-29"
+  },
+  {
+   "name": "eczema",
+   "status": "active",
+   "date": "2020-10-06"
+  }
+ ],
+ "procedures": [
+  {
+   "name": "appendectomy",
+   "date": "2020-03-29"
+  },
+  {
+   "name": "closed reduction",
+   "date": "2018-03-27"
+  }
+ ],
+ "tests": [
+  {
+   "name": "abdominal ultrasound",
+   "date": "2022-10-03"
+  },
+  {
+   "name": "wrist x ray",
+   "date": "2023-09-12"
+  }
+ ],
+ "allergies": []
+}

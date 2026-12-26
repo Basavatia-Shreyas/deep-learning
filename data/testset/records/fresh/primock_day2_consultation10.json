@@ -1,0 +1,73 @@
+{
+ "patient_id": "pt_66a9decd",
+ "visit_date": "2024-06-01",
+ "medications": [
+  {
+   "name": "paracetamol",
+   "status": "active",
+   "authored_on": "2023-03-21"
+  },
+  {
+   "name": "sertraline",
+   "status": "active",
+   "authored_on": "2024-03-07"
+  },
+  {
+   "name": "ferrous sulfate",
+   "status": "stopped",
+   "authored_on": "2021-01-28",
+   "stopped_on": "2022-06-28"
+  },
+  {
+   "name": "hydrocortisone",
+   "status": "stopped",
+   "authored_on": "2020-09-21",
+   "stopped_on": "2023-02-06"
+  },
+  {
+   "name": "benzoyl peroxide",
+   "status": "stopped",
+   "authored_on": "2020-08-22",
+   "stopped_on": "2023-12-25"
+  }
+ ],
+ "conditions": [
+  {
+   "name": "iron deficiency anemia",
+   "status": "active",
+   "date": "2016-06-07"
+  },
+  {
+   "name": "appendicitis",
+   "status": "resolved",
+   "date": "2019-01-12"
+  },
+  {
+   "name": "eczema",
+   "status": "active",
+   "date": "2017-03-16"
+  },
+  {
+   "name": "acne vulgaris",
+   "status": "active",
+   "date": "2018-08-07"
+  }
+ ],
+ "procedures": [
+  {
+   "name": "appendectomy",
+   "date": "2021-03-05"
+  }
+ ],
+ "tests": [
+  {
+   "name": "ferritin",
+   "date": "2024-01-05"
+  },
+  {
+   "name": "abdominal ultrasound",
+   "date": "2024-01-13"
+  }
+ ],
+ "allergies": []
+}

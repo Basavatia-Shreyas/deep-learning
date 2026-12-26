@@ -1,0 +1,70 @@
+{"speaker": "patient", "text": "I'm a male."}
+{"speaker": "doctor", "text": "Alright Mr Shedrack. I'll be recording this conversation, before doing that I'll need to ask you for consent to do so. Do I have your consent to record this conversation?"}
+{"speaker": "patient", "text": "You have my consent."}
+{"speaker": "doctor", "text": "Thank you very much Mr Shedrack. So may I know what has brought you to my clinic today?"}
+{"speaker": "patient", "text": "I've been having pain and swelling in my knee."}
+{"speaker": "doctor", "text": "You've been having pain and swelling in your kneel, may I know,is it both kneel or just one kneel?"}
+{"speaker": "patient", "text": "On my knee, on the two knees"}
+{"speaker": "doctor", "text": "Okay, both knees. For how long have this pain been?"}
+{"speaker": "patient", "text": "This pain have been persistent a bit for two weeks."}
+{"speaker": "doctor", "text": "For two weeks,did it start gradually or it started suddenly?"}
+{"speaker": "patient", "text": "It started gradually."}
+{"speaker": "doctor", "text": "Alright, has this pain been localized to just the knee or it radiates to other parts of your body?"}
+{"speaker": "patient", "text": "It has been localized to just the knee."}
+{"speaker": "doctor", "text": "Okay. Do you mind grading this pain, the severity of this pain on a scale of one to ten for me?"}
+{"speaker": "patient", "text": "I'll give it a seven over ten"}
+{"speaker": "doctor", "text": "Seven must be very severe, I apologize for that."}
+{"speaker": "patient", "text": "Thank you sir"}
+{"speaker": "doctor", "text": "So you said it is not radiating, correct?"}
+{"speaker": "patient", "text": "Yes it is not radiating."}
+{"speaker": "doctor", "text": "Is it relieved by any know medication, any over the counter drug, paracetamol, NSAIDs?"}
+{"speaker": "patient", "text": "I've taken pain killers and it has not been relieved by any."}
+{"speaker": "doctor", "text": "Has it progressively worsen over time?"}
+{"speaker": "patient", "text": "It has."}
+{"speaker": "doctor", "text": "Alright. So there's a swelling if I'm not wrong?"}
+{"speaker": "patient", "text": "Yes there's a swelling on the knee"}
+{"speaker": "doctor", "text": "This swelling, it started a week after the pain or it started along side the pain?"}
+{"speaker": "patient", "text": "It came a week after the pain."}
+{"speaker": "doctor", "text": "Okay, has it been progressive?"}
+{"speaker": "patient", "text": "It has been progressive."}
+{"speaker": "doctor", "text": "Is there a redness change of skin discoloration around the swelling or warmth around the swelling?"}
+{"speaker": "patient", "text": "No redness or warmth"}
+{"speaker": "doctor", "text": "Is there an intermittent or a consistent fever?"}
+{"speaker": "patient", "text": "It is associated with fever"}
+{"speaker": "doctor", "text": "Which has been intermittent or constant?"}
+{"speaker": "patient", "text": "It has been intermittent."}
+{"speaker": "doctor", "text": "Okay thank you, is it a high grade fever or a low grade fever?"}
+{"speaker": "patient", "text": "It's high grade"}
+{"speaker": "doctor", "text": "Is there a time of the day when this fever is more?"}
+{"speaker": "patient", "text": "It's worse at night"}
+{"speaker": "doctor", "text": "Okay thank you, I want to know is there a history of trauma to your knee or any part of your body?"}
+{"speaker": "patient", "text": "No history of trauma to my knee or any other parts of my body"}
+{"speaker": "doctor", "text": "Okay thank you. You've never had any surgery on your knees right?"}
+{"speaker": "patient", "text": "No I've not."}
+{"speaker": "doctor", "text": "Okay thank you. Has there been a history of weight loss?"}
+{"speaker": "patient", "text": "No weight loss"}
+{"speaker": "doctor", "text": "How about drenching night sweats, have you been having these trenching night sweats?"}
+{"speaker": "patient", "text": "No night sweats"}
+{"speaker": "doctor", "text": "Do you feel easily fatigued, easily fatiguabilty?"}
+{"speaker": "patient", "text": "No"}
+{"speaker": "doctor", "text": "Okay thank you very much. Have you had similar pain in the past?"}
+{"speaker": "patient", "text": "No, this is the first episode"}
+{"speaker": "doctor", "text": "This is the first episode?"}
+{"speaker": "patient", "text": "Yes sir"}
+{"speaker": "doctor", "text": "Alright. Are you a known hypertensive or diabetic patient?"}
+{"speaker": "patient", "text": "No"}
+{"speaker": "doctor", "text": "Are you asthmatic or sickle cell?"}
+{"speaker": "patient", "text": "I'm not"}
+{"speaker": "doctor", "text": "Are you epileptic?"}
+{"speaker": "patient", "text": "I'm not epileptic"}
+{"speaker": "doctor", "text": "Okay thank you very much. Is there a family history of similar pain? Or a family history of cancer?"}
+{"speaker": "patient", "text": "No"}
+{"speaker": "doctor", "text": "Okay thank you very much. Do you smoke?"}
+{"speaker": "patient", "text": "I don't smoke"}
+{"speaker": "doctor", "text": "Do you drink alcohol?"}
+{"speaker": "patient", "text": "I don't take alcohol"}
+{"speaker": "doctor", "text": "Do you take recreational drugs?"}
+{"speaker": "patient", "text": "I don't take recreational drugs"}
+{"speaker": "doctor", "text": "Alright. Do you have any known drugs, food allergies?"}
+{"speaker": "patient", "text": "No known drugs or food allergy"}
+{"speaker": "doctor", "text": "Okay thank you very much"}

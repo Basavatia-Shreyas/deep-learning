@@ -1,0 +1,60 @@
+{"speaker": "doctor", "text": "May I address you as \"Miss\" or \"Mrs.\"?"}
+{"speaker": "patient", "text": "\"Mrs.\" is okay."}
+{"speaker": "doctor", "text": "How old are you?"}
+{"speaker": "patient", "text": "I'm 26 years old, doctor."}
+{"speaker": "doctor", "text": "So, Mrs. Oge, what brought you here today?"}
+{"speaker": "patient", "text": "Doctor, I've been having this severe pain, sorry not pain, this severe vomiting. I keep vomiting and it's persistent and it started two weeks ago, actually."}
+{"speaker": "doctor", "text": "Okay, can you tell me more about that?"}
+{"speaker": "patient", "text": "Yes, the vomiting actually started suddenly, and it has been basically persistent for like, for that two weeks, like I've not been able to like, digest food, I've not been able to like, eat something and it will stay in there. Whatever I take, whether food or water, or anything at all, fluid, I'll vomit it immediately, like the vomit is just like, it's constant, and of recent, I started noticing indigested food in my vomit. That's it."}
+{"speaker": "doctor", "text": "Okay, I'll just ask you few more questions."}
+{"speaker": "patient", "text": "Okay, go ahead."}
+{"speaker": "doctor", "text": "You said the vomit has been persistent and it contains undigested food recently?"}
+{"speaker": "patient", "text": "Yes, yes."}
+{"speaker": "doctor", "text": "Do you vomit blood?"}
+{"speaker": "patient", "text": "No, I don't. I don't vomit blood."}
+{"speaker": "doctor", "text": "Bile?"}
+{"speaker": "patient", "text": "No, no, no, no."}
+{"speaker": "doctor", "text": "Okay. Are there any other symptoms associated with it?"}
+{"speaker": "patient", "text": "Yes, yes. It comes with, actually comes with this severe nausea and weight loss, like look at me now, like I've been losing weight, and it's because nothing I take in stays there. I end up vomiting it, so I keep losing weight."}
+{"speaker": "doctor", "text": "Okay. Any history of fever, diarrhoea or abdominal pain?"}
+{"speaker": "patient", "text": "No, no, no."}
+{"speaker": "doctor", "text": "Any headache?"}
+{"speaker": "patient", "text": "No, not at all."}
+{"speaker": "doctor", "text": "When was your last menstrual period?"}
+{"speaker": "patient", "text": "That should be around 8 weeks ago, 8 weeks ago."}
+{"speaker": "doctor", "text": "Okay, I see. Have you done any pregnancy test?"}
+{"speaker": "patient", "text": "Yes, I have."}
+{"speaker": "doctor", "text": "What was the result like? Positive or negative?"}
+{"speaker": "patient", "text": "The, the result was positive. It was positive."}
+{"speaker": "doctor", "text": "Have you had history of similar symptoms or experience in your previous pregnancy?"}
+{"speaker": "patient", "text": "No, I haven't, I haven't, and that's what surprises me the most, because my previous pregnancy, like it went well. I haven't had this kind of experience before."}
+{"speaker": "doctor", "text": "What about when you're not pregnant?"}
+{"speaker": "patient", "text": "No I don't, I don't. I haven't."}
+{"speaker": "doctor", "text": "Do you have any chronic illness?"}
+{"speaker": "patient", "text": "No, I don't, I don't have any chronic illness."}
+{"speaker": "doctor", "text": "Have you undergone any surgery before?"}
+{"speaker": "patient", "text": "No doctor, I haven't."}
+{"speaker": "doctor", "text": "Okay. Do you have family history of similar sickness?"}
+{"speaker": "patient", "text": "No, no, I don't have family history of any similar conditions or any similar illness. I don't."}
+{"speaker": "doctor", "text": "Okay. I'm going to ask you a few more questions if you don't mind."}
+{"speaker": "patient", "text": "Okay, go ahead doctor."}
+{"speaker": "doctor", "text": "Do you smoke?"}
+{"speaker": "patient", "text": "No I don't, I don't smoke."}
+{"speaker": "doctor", "text": "Okay. Do you drink alcohol?"}
+{"speaker": "patient", "text": "No, I don't, I don't drink alcohol."}
+{"speaker": "doctor", "text": "Perfect. Are you on any routine or prescribed medication?"}
+{"speaker": "patient", "text": "I'm not really on any prescription drugs, although I started taking my routine drugs, my prenatal vitamins after I confirmed that I was pregnant."}
+{"speaker": "doctor", "text": "Okay. Do you have any food or drug allergies?"}
+{"speaker": "patient", "text": "No, no, no, no, no, I don't, I don't really have any food or drug allergies. None that I am aware of, none that I know of. I don't."}
+{"speaker": "doctor", "text": "Okay. Do you have any question for me?"}
+{"speaker": "patient", "text": "Yes."}
+{"speaker": "doctor", "text": "Okay, go ahead."}
+{"speaker": "patient", "text": "Please doctor, I want to know if my baby will be fine."}
+{"speaker": "doctor", "text": "Yes, your baby will be fine. Are you worried?"}
+{"speaker": "patient", "text": "Yes, I am, I'm very worried."}
+{"speaker": "doctor", "text": "Do not be worried as your pregnancy is progressing well."}
+{"speaker": "patient", "text": "Okay."}
+{"speaker": "doctor", "text": "Any other question for me?"}
+{"speaker": "patient", "text": "No doctor, that's all the questions I have for today."}
+{"speaker": "doctor", "text": "That is it for the consultation. Thank you."}
+{"speaker": "doctor", "text": "From my findings, Mrs. Oge, age 26, is having severe and persistent vomiting, which has lasted for 2 weeks now. She finds it difficult to keep down food or liquid. She started vomiting undigested food recently but is no blood or bile on it. The condition is associated with severe nausea and weight loss. She doesn't have any history of fever, diarrhea, abdominal pain or headache. Her last menstrual period was 8 weeks ago and her pregnancy test read positive. She has no history of similar symptoms in the previous pregnancy, neither does the condition occur when she's not pregnant. She hasn't done any surgery in the past and doesn't have any chronic illness. She also have no family history of similar illness. Mrs. Oge, according to her, does not smoke nor drink. She's not also in any prescription drugs, but she maintained that she started prenatal vitamins after she confirmed pregnant. She doesn't have any known food or drug allergies."}
